@@ -1,0 +1,29 @@
+# Rei Ayanami (Dark) — Ghostty Color Theme
+background = #0c1118
+foreground = #dce6ee
+
+cursor-color = #8bc4d9
+cursor-text = #0c1118
+
+selection-background = #29374a
+selection-foreground = #dce6ee
+
+# Normal ANSI colors (0-7)
+palette = 0=#17202c
+palette = 1=#d96373
+palette = 2=#84c9a1
+palette = 3=#e6c88a
+palette = 4=#8ab4e8
+palette = 5=#b5a4dc
+palette = 6=#8bc4d9
+palette = 7=#c2d0dc
+
+# Bright ANSI colors (8-15)
+palette = 8=#55687b
+palette = 9=#e37b89
+palette = 10=#98d7b2
+palette = 11=#efd6a2
+palette = 12=#a3c6f0
+palette = 13=#c6b8e6
+palette = 14=#9dd2e4
+palette = 15=#dce6ee

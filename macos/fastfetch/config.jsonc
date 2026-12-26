@@ -1,0 +1,154 @@
+// =============================================================================
+// Rei Ayanami — Fastfetch Theme (EVA-00 / MAGI Clinical Telemetry)
+// Matches the Rei Ayanami Discord, Fluxer, Helium, Stylus & Starship themes.
+// Install:
+//   mkdir -p ~/.config/fastfetch
+//   cp fastfetch/* ~/.config/fastfetch/
+//
+// Tip: Uses your transparent Rei portrait automatically in Kitty, Ghostty,
+// WezTerm, iTerm2, etc. To switch back to the ASCII emblem, change "type" to
+// "file" and "source" to "~/.config/fastfetch/rei-logo.txt".
+// =============================================================================
+{
+    "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+    "logo": {
+        "type": "auto",
+        "source": "~/.config/fastfetch/rei-avatar.png",
+        "height": 20,
+        "preserveAspectRatio": true,
+        "padding": {
+            "top": 1,
+            "left": 1,
+            "right": 3
+        }
+    },
+    "display": {
+        "separator": " ",
+        "color": {
+            "keys": "#55687b",
+            "title": "#8bc4d9",
+            "output": "#dce6ee",
+            "separator": "#55687b"
+        },
+        "percent": {
+            "type": ["num", "bar"],
+            "color": {
+                "green": "#84c9a1",
+                "yellow": "#e6c88a",
+                "red": "#d96373"
+            }
+        },
+        "bar": {
+            "char": {
+                "elapsed": "━",
+                "total": "─"
+            },
+            "border": {
+                "left": "",
+                "right": ""
+            },
+            "color": {
+                "elapsed": "#8bc4d9",
+                "total": "#35465c"
+            },
+            "width": 12
+        }
+    },
+    "modules": [
+        {
+            "type": "custom",
+            "format": "{#38;2;85;104;123}╭──────────── {#1}{#38;2;139;196;217}MAGI // PILOT-00{#}{#38;2;85;104;123} ────────────╮"
+        },
+        {
+            "type": "title",
+            "key": "│ {#38;2;139;196;217} pilot   {#38;2;85;104;123}│",
+            "format": "{#1}{#38;2;220;230;238}{user-name}{#}{#38;2;146;167;186}@{#38;2;139;196;217}{host-name}"
+        },
+        {
+            "type": "os",
+            "key": "│ {#38;2;139;196;217}󰀵 system  {#38;2;85;104;123}│"
+        },
+        {
+            "type": "host",
+            "key": "│ {#38;2;130;205;224}󰌢 unit    {#38;2;85;104;123}│"
+        },
+        {
+            "type": "kernel",
+            "key": "│ {#38;2;130;205;224} kernel  {#38;2;85;104;123}│"
+        },
+        {
+            "type": "uptime",
+            "key": "│ {#38;2;138;180;232}󰅐 sync    {#38;2;85;104;123}│"
+        },
+        {
+            "type": "packages",
+            "key": "│ {#38;2;181;164;220}󰏖 pkgs    {#38;2;85;104;123}│"
+        },
+        {
+            "type": "custom",
+            "format": "{#38;2;85;104;123}├──────────── {#1}{#38;2;146;167;186}INTERFACE{#}{#38;2;85;104;123} ───────────────────┤"
+        },
+        {
+            "type": "wm",
+            "key": "│ {#38;2;139;196;217}󱂬 wm      {#38;2;85;104;123}│"
+        },
+        {
+            "type": "display",
+            "key": "│ {#38;2;130;205;224}󰍹 display {#38;2;85;104;123}│",
+            "compactType": "original-with-refresh-rate"
+        },
+        {
+            "type": "terminal",
+            "key": "│ {#38;2;138;180;232} term    {#38;2;85;104;123}│"
+        },
+        {
+            "type": "terminalfont",
+            "key": "│ {#38;2;180;195;235} font    {#38;2;85;104;123}│"
+        },
+        {
+            "type": "shell",
+            "key": "│ {#38;2;132;201;161} shell   {#38;2;85;104;123}│"
+        },
+        {
+            "type": "custom",
+            "format": "{#38;2;85;104;123}├──────────── {#1}{#38;2;217;99;115}TELEMETRY{#}{#38;2;85;104;123} ───────────────────┤"
+        },
+        {
+            "type": "cpu",
+            "key": "│ {#38;2;217;99;115}󰍛 cpu     {#38;2;85;104;123}│",
+            "showPeCoreCount": true
+        },
+        {
+            "type": "gpu",
+            "key": "│ {#38;2;223;145;98}󰢮 gpu     {#38;2;85;104;123}│"
+        },
+        {
+            "type": "memory",
+            "key": "│ {#38;2;139;196;217} memory  {#38;2;85;104;123}│",
+            "format": "{used} / {total}  {percentage-bar} {percentage}"
+        },
+        {
+            "type": "disk",
+            "folders": "/",
+            "key": "│ {#38;2;130;205;224}󰉉 disk    {#38;2;85;104;123}│",
+            "format": "{size-used} / {size-total}  {size-percentage-bar} {size-percentage}"
+        },
+        {
+            "type": "battery",
+            "key": "│ {#38;2;132;201;161}󰁹 power   {#38;2;85;104;123}│"
+        },
+        {
+            "type": "custom",
+            "format": "{#38;2;85;104;123}├──────────────────────────────────────────┤"
+        },
+        {
+            "type": "custom",
+            "key": "│ {#38;2;139;196;217} palette {#38;2;85;104;123}│",
+            "format": "{#38;2;32;43;58} {#38;2;85;104;123} {#38;2;146;167;186} {#38;2;220;230;238} {#38;2;139;196;217} {#38;2;130;205;224} {#38;2;138;180;232} {#38;2;181;164;220} {#38;2;217;99;115} {#38;2;223;145;98} {#38;2;230;200;138} {#38;2;132;201;161}"
+        },
+        {
+            "type": "custom",
+            "format": "{#38;2;85;104;123}╰──────────────────────────────────────────╯"
+        }
+    ]
+}

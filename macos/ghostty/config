@@ -1,0 +1,58 @@
+# ==============================================================================
+# Rei Ayanami — Ghostty 1.4 Config (macOS Frosted Glass & Cold Slate)
+# Matches the Rei Ayanami Discord, Fluxer, Helium, Stylus, Starship & Fastfetch themes.
+#
+# Install:
+#   mkdir -p ~/.config/ghostty/themes
+#   cp ghostty/config ~/.config/ghostty/config
+#   cp ghostty/themes/* ~/.config/ghostty/themes/
+# Reload live in Ghostty: Cmd + Shift + ,
+# ==============================================================================
+
+# Theme (installed in ~/.config/ghostty/themes/)
+# Swap to "dark:rei-ayanami,light:rei-ayanami-light" to follow macOS Dark/Light mode
+theme = rei-ayanami
+
+# Typography (matches Discord & Fluxer)
+font-family = Iosevka Nerd Font
+font-size = 14
+font-thicken = true
+font-thicken-strength = 180
+
+# Frosted macOS glass (matches Discord & Fluxer panels; set opacity to 1 for solid)
+background-opacity = 0.88
+background-blur = 20
+unfocused-split-opacity = 0.78
+unfocused-split-fill = #0a0f15
+split-divider-color = #29374a
+
+# Optional subtle wallpaper inside Ghostty (uncomment to enable):
+# background-image = ~/.config/ghostty/background.png
+# background-image-opacity = 0.14
+# background-image-fit = cover
+# background-image-position = center
+
+# Cursor & selection
+cursor-style = bar
+cursor-style-blink = true
+cursor-click-to-move = true
+copy-on-select = clipboard
+
+# macOS window polish
+window-padding-x = 14
+window-padding-y = 10
+window-padding-balance = true
+window-save-state = always
+window-inherit-working-directory = true
+split-inherit-working-directory = true
+macos-titlebar-style = transparent
+macos-titlebar-proxy-icon = hidden
+macos-window-shadow = true
+macos-option-as-alt = left
+
+# Keep official Ghostty Dock icon so macOS tinted Dock icons stay consistent
+macos-icon = official
+
+# Shell integration (pairs cleanly with Starship & Fastfetch)
+shell-integration = zsh
+shell-integration-features = cursor,sudo,title,ssh-env,path
