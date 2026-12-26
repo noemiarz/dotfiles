@@ -1,5 +1,5 @@
 // =============================================================================
-// Rei Ayanami — Fastfetch Theme
+// Rei Ayanami — Fastfetch Theme (EVA-00)
 // Matches the Rei Ayanami Discord, Fluxer, Helium, Stylus & Starship themes.
 // Install:
 //   mkdir -p ~/.config/fastfetch
@@ -57,7 +57,7 @@
     "modules": [
         {
             "type": "custom",
-            "format": "{#38;2;85;104;123}╭──────────── {#1}{#38;2;139;196;217}REI AYANAMI{#}{#38;2;85;104;123} ─────────────────╮"
+            "format": "{#38;2;85;104;123}╭───────── {#1}{#38;2;139;196;217}EVA-00 // REI AYANAMI{#}{#38;2;85;104;123} ──────────╮"
         },
         {
             "type": "title",
