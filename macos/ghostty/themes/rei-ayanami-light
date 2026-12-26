@@ -1,0 +1,29 @@
+# Rei Ayanami (Light — Clinical Hospital) — Ghostty Color Theme
+background = #eef3f7
+foreground = #2c3a48
+
+cursor-color = #1f6279
+cursor-text = #eef3f7
+
+selection-background = #bfd0dd
+selection-foreground = #2c3a48
+
+# Normal ANSI colors (0-7)
+palette = 0=#3e4f60
+palette = 1=#b8324a
+palette = 2=#2e7d54
+palette = 3=#b87a24
+palette = 4=#2e64b8
+palette = 5=#6f53ad
+palette = 6=#1f6279
+palette = 7=#8396a8
+
+# Bright ANSI colors (8-15)
+palette = 8=#55687b
+palette = 9=#a22a3f
+palette = 10=#266b47
+palette = 11=#c4622d
+palette = 12=#4d82d1
+palette = 13=#b84f86
+palette = 14=#1e829e
+palette = 15=#2c3a48

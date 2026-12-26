@@ -1,0 +1,514 @@
+/**
+ * @name Rei Ayanami
+ * @description Cold clinical slate & ice-blue Fluxer theme with animated Rei Ayanami beach wallpaper (via Fluxer Assets), frosted glass panels, and Iosevka Nerd Font.
+ * @author Antigravity
+ * @version 2.0.0
+ * @tags rei, evangelion, animated, transparent, dark
+ */
+
+:root {
+  /* Typography (matches Discord theme; remove to keep Fluxer's default font) */
+  --rei-font: "Iosevka Nerd Font", "Iosevka NF", "Iosevka Nerd Font Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Apple Color Emoji", monospace;
+  --font-primary: var(--rei-font);
+  --font-display: var(--rei-font);
+  --font-code: var(--rei-font);
+
+  /* Tunable glass & wallpaper parameters (set blurs to 0px to save GPU/battery) */
+  --rei-bg-position: center 38%;
+  --rei-bg-size: cover;
+  --rei-bg-base-color: #0c1118;
+  --rei-panel-blur: 6px;
+  --rei-popout-blur: 14px;
+  --rei-bar-bg: rgba(13, 19, 28, 0.42);
+  --rei-chat-bg: rgba(12, 18, 26, 0.14);
+  --rei-header-bg: rgba(13, 19, 28, 0.34);
+  --rei-popout-bg: rgba(13, 19, 28, 0.84);
+  --rei-card-bg: rgba(18, 26, 38, 0.52);
+  --rei-border-glass: rgba(139, 196, 217, 0.14);
+  --rei-bg-overlay: linear-gradient(
+    180deg,
+    rgba(10, 15, 22, 0.50) 0%,
+    rgba(11, 16, 23, 0.34) 42%,
+    rgba(11, 16, 23, 0.38) 70%,
+    rgba(9, 14, 20, 0.56) 100%
+  );
+  --rei-bg-vignette: radial-gradient(
+    ellipse at 50% 42%,
+    rgba(10, 15, 22, 0.04) 0%,
+    rgba(10, 15, 22, 0.34) 100%
+  );
+
+  /* Surfaces (Rei cold hospital slate) */
+  --background-primary: #0c1118;
+  --background-secondary: #10161f;
+  --background-secondary-lighter: #17202c;
+  --background-secondary-alt: #202b3a;
+  --background-tertiary: #17202c;
+  --background-channel-header: #10161f;
+  --guild-list-foreground: #17202c;
+  --background-header-secondary: #0c1118;
+  --background-header-primary: #17202c;
+  --background-textarea: #10161f;
+  --background-header-primary-hover: #202b3a;
+
+  /* Text */
+  --text-tertiary-secondary: #55687b;
+  --text-tertiary-muted: #667a8d;
+  --text-tertiary: #92a7ba;
+  --text-primary-muted: #7b90a3;
+  --text-chat-muted: #92a7ba;
+  --text-secondary: #c2d0dc;
+  --text-chat: #dce6ee;
+  --text-primary: #dce6ee;
+
+  /* Panels & interactive modifiers */
+  --panel-control-bg: rgba(12, 17, 24, 0.72);
+  --panel-control-border: #667a8d;
+  --panel-control-divider: #55687b;
+  --panel-control-highlight: #55687b;
+  --background-modifier-hover: rgba(139, 196, 217, 0.14);
+  --background-modifier-selected: rgba(139, 196, 217, 0.22);
+  --background-modifier-accent: rgba(32, 43, 58, 0.72);
+  --background-modifier-accent-focus: rgba(41, 55, 74, 0.84);
+
+  /* Control buttons */
+  --control-button-normal-bg: transparent;
+  --control-button-hover-bg: rgba(139, 196, 217, 0.14);
+  --control-button-active-bg: rgba(139, 196, 217, 0.22);
+  --control-button-danger-text: #d96373;
+  --control-button-danger-hover-bg: #d96373;
+
+  /* Brand (Rei ice-blue hair accent) */
+  --brand-primary: #8bc4d9;
+  --brand-secondary: #8bc4d9;
+  --brand-primary-light: #a2d2e3;
+  --brand-primary-fill: #17202c;
+  --text-on-brand-primary: #0c1118;
+
+  /* Status & feedback */
+  --status-online: #84c9a1;
+  --status-idle: #e6c88a;
+  --status-dnd: #cf5062;
+  --status-offline: #667a8d;
+  --status-danger: #d96373;
+  --text-warning: #e6c88a;
+  --plutonium-icon: #df9162;
+  --text-link: #8ab4e8;
+  --text-code: #c2d0dc;
+  --text-selection: #8bc4d959;
+  --text-feedback-positive: #84c9a1;
+
+  /* Mentions & markup */
+  --markup-mention-border: #35465c4d;
+  --markup-everyone-text: #b5a4dc;
+  --markup-everyone-fill: #b5a4dc2e;
+  --markup-everyone-border: #b5a4dc4d;
+  --markup-here-text: #e6c88a;
+  --markup-here-fill: #e6c88a2e;
+  --markup-here-border: #e6c88a4d;
+
+  /* Buttons (WCAG AA+ contrast) */
+  --button-primary-fill: #8bc4d9;
+  --button-primary-active-fill: #74b5ce;
+  --button-primary-text: #0c1118;
+  --button-secondary-fill: #dce6ee1a;
+  --button-secondary-active-fill: #dce6ee26;
+  --button-secondary-text: #dce6ee;
+  --button-danger-fill: #d96373;
+  --button-danger-active-fill: #cf5062;
+  --button-danger-text: #0c1118;
+  --button-danger-outline-border: 1px solid #d96373;
+  --button-danger-outline-text: #d96373;
+  --button-danger-outline-active-fill: #cf5062;
+  --button-ghost-text: #dce6ee;
+  --button-inverted-fill: #17202c;
+  --button-inverted-text: #dce6ee;
+  --button-outline-border: 1px solid #dce6ee4d;
+  --button-outline-text: #dce6ee;
+  --button-outline-active-fill: #dce6ee26;
+  --button-outline-active-border: 1px solid #dce6ee66;
+
+  /* Code, borders, alerts, shadows, scrollbars */
+  --bg-code: rgba(12, 18, 26, 0.78);
+  --bg-code-block: rgba(12, 17, 24, 0.84);
+  --border-color: rgba(139, 196, 217, 0.16);
+  --border-color-hover: rgba(139, 196, 217, 0.30);
+  --border-color-focus: #8bc4d9;
+  --accent-purple: #b5a4dc;
+  --alert-note-color: #82cde0;
+  --alert-tip-color: #84c9a1;
+  --alert-important-color: #b5a4dc;
+  --alert-warning-color: #df9162;
+  --alert-caution-color: #d96373;
+  --shadow-sm: 0 1px 2px #0c111833;
+  --shadow-md: 0 2px 6px #0c11184d, 0 1px 2px #0c111826;
+  --shadow-lg: 0 4px 12px #0c111859, 0 2px 4px #0c111833;
+  --shadow-xl: 0 10px 24px #0c111866, 0 4px 8px #0c111833;
+  --spoiler-overlay-color: #0c111855;
+  --spoiler-overlay-hover-color: #0c111877;
+  --scrollbar-thumb-bg: #8bc4d966;
+  --scrollbar-thumb-bg-hover: #8bc4d9aa;
+  --focus-primary: #8bc4d9;
+}
+
+/* Apply Iosevka Nerd Font cleanly */
+html,
+body,
+button,
+input,
+textarea,
+select {
+  font-family: var(--font-primary);
+}
+
+/* ============================================================================
+ * ANIMATED WALLPAPER LAYER (uses your uploaded full-HD rei.webp asset)
+ * ============================================================================ */
+html {
+  background: var(--rei-bg-base-color) !important;
+}
+
+body,
+[data-flx="app.app.app-wrapper.app-container"] {
+  background: transparent !important;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-color: var(--rei-bg-base-color);
+  background-image:
+    var(--rei-bg-vignette),
+    var(--rei-bg-overlay),
+    fluxer-theme-asset("rei.webp");
+  background-position: center, center, var(--rei-bg-position);
+  background-size: cover, cover, var(--rei-bg-size);
+  background-repeat: no-repeat;
+}
+
+/* ============================================================================
+ * CLEAR OPAQUE FLUXER LAYOUT SHELLS
+ * ============================================================================ */
+[data-flx="messaging.inbox-popout.sidebar"],
+[data-flx="expressions.expression-picker-popout.content"],
+[class^="EmojiPicker.module__emojiPickerListWrapper_"],
+[class^="EmojiPicker.module__categoryList_"],
+[class^="EmojiPicker.module__inspector_"],
+[data-flx="channel.pickers.memes.memes-picker-view.scroller"],
+[class^="GifPicker.module__gifPickerContainer_"],
+[class^="GifPicker.module__gifPickerMain_"],
+[data-flx="channel.pickers.gif.gif-picker-view.virtual-list"],
+[data-flx="app.settings-modal-layout.settings-modal-desktop-content-component.desktop-content"],
+[data-flx="app.native-drag-region.native-drag-region-inner.native-drag-region"],
+[class*="ChannelMembers.module__virtualListContent_"],
+[data-flx="channel.channel-members.lazy-member-list.virtual-row.member--2"],
+[data-flx="channel.member-list-group-header"],
+[class*="ChannelChatLayout.module__textareaArea_"],
+[data-flx="channel.messages.bottom-fade"],
+[data-flx="channel.editing-message-input.textarea-container"],
+[class*="ActiveNowSidebar.module__sidebar_"],
+[class*="ChannelIndexPage.module__searchPanel_"],
+[class*="DiscoveryPage.module__container_"],
+[data-flx="app.guilds-layout.guilds-layout"],
+[data-flx="app.guilds-layout.guild-list.guild-list-scroll-container"],
+[data-flx="app.guilds-layout.content-container"],
+[data-flx="app.outline-frame.frame"],
+[data-flx="app.guilds-layout.main-content"],
+[data-flx="app.guild-layout.guild-layout-container--7"],
+[data-flx="app.favorites-layout.guild-layout-container--4"],
+[class*="ChannelListContent.module__channelListScroller_"],
+[class*="GuildLayout.module__guildMainContent_"],
+[class*="ChannelLayout.module__channelLayoutContainer_"],
+[class*="ChannelIndexPage.module__channelGrid_"],
+[class*="ChannelHeader.module__headerContainer_"],
+[data-flx="channel.channel-chat-layout.container"],
+[data-flx="channel.lexical-channel-textarea-content.textarea-outer"],
+[class*="GuildHeader.module__headerContainer_"],
+[data-flx="app.guilds-layout.user-area-wrapper"],
+[data-flx="channel.guild-members-page.members-table-view.table-surface"],
+[data-flx="channel.guild-members-page.members-table-view.table-head"],
+[class*="Divider.module__text_"],
+[class*="Divider.module__dateWithUnreadText_"],
+[class*="SplashScreen.module__splashOverlay_"],
+[class*="MobileTextareaLayout.module__mobilePlusButton_"],
+[class*="MobileTextareaLayout.module__mobileInputContainer_"],
+[class*="MobileTextareaLayout.module__mobileVoiceButton_"],
+[class*="ChannelHeader.module__iconButtonMobile_"],
+[class*="NotificationsPage.module__container_"],
+[class*="SelectBottomSheet.module__trigger_"],
+[class*="NotificationsPage.module__bookmarkButton_"],
+[class*="MemberListContainer.module__memberListScroller_"],
+[class*="ChannelSearchResults.module__container_"],
+[class*="GuildNavbarSkeleton.module__skeletonHeader_"],
+[data-flx="discovery.discovery.discovery-navbar.navbar"],
+[data-flx="app.discovery-layout.guild-layout-container"],
+[data-flx="channel.lexical-channel-textarea-content.textarea-outer"]::before,
+[class*="DMFriendsView.module__container_"],
+[data-flx="channel.direct-message.dm-layout.content-inner--2"],
+[data-flx="channel.direct-message.dm-list.dm-list-header.show.button"],
+[data-flx="channel.direct-message.dm-list.desktop-scroller"],
+[data-flx="channel.direct-message.dm-list.dm-channel-list"],
+[data-flx="channel.direct-message.dm-layout.content-column--2"],
+[data-flx="channel.direct-message.dm-list.dm-list-container"],
+[data-flx="channel.direct-message.dm-layout.dm-layout-container"],
+[data-flx="channel.direct-message.dm-layout.dm-list-column--2"],
+[class*="DMFriendsView.module__content_"],
+[data-flx="voice.compact-voice-call-view.compact-voice-call-view-inner.section.voice-root-pointer-activity"],
+[data-flx="channel.channel-view.channel-compact-call-surface.compact-call-wrapper"],
+[data-flx="voice.compact-voice-call-view.compact-voice-call-view-inner.content-area"],
+[data-flx="voice.compact-voice-call-view.avatar-fallback-node.audio-avatar-layout"],
+[data-flx="channel.channel-view.guild-channel-view.voice-channel-join-empty-state.voice-join-empty-state"],
+[data-flx="voice.compact-voice-call-view.compact-voice-call-placeholder-view.content-area"],
+[data-flx="voice.compact-voice-call-view.compact-voice-call-placeholder-view.audio-avatar-layout"],
+[data-flx="voice.compact-voice-call-view.compact-voice-call-placeholder-view.container"],
+[data-flx="channel.channel-view.dm-channel-view.compact-call-wrapper"],
+[data-flx="channel.channel-view.guild-channel-view.voice-active-header-wrapper"],
+[data-flx="channel.channel-view.channel-view-scaffold.content-grid"],
+[data-flx="forum.forum-channel-view.view"],
+[data-flx="threads.thread-side-panel.panel"] {
+  background: transparent !important;
+}
+
+/* ============================================================================
+ * CONSISTENT SINGLE-LAYER FROSTED GLASS BARS (matching Discord v1.4.1)
+ * ============================================================================ */
+
+/* Native title bar */
+[data-flx="app.native-titlebar.titlebar"] {
+  background: var(--rei-bar-bg) !important;
+  backdrop-filter: blur(var(--rei-panel-blur));
+  border-bottom: 1px solid var(--rei-border-glass);
+}
+
+/* Server list bar */
+[class*="GuildsLayout.module__guildListScroller"] {
+  background: var(--rei-bar-bg) !important;
+  backdrop-filter: blur(var(--rei-panel-blur));
+  border-right: 1px solid var(--rei-border-glass);
+}
+
+/* Channel & DM sidebar */
+[data-flx="app.guild-sidebar.guild-navbar"],
+[class*="DMLayout.module__dmListColumn_"] {
+  background: var(--rei-bar-bg) !important;
+  backdrop-filter: blur(var(--rei-panel-blur));
+  border-right: 1px solid var(--rei-border-glass);
+}
+
+/* Member list */
+[class*="MemberListContainer.module__memberListContainer_"] {
+  background: var(--rei-bar-bg) !important;
+  backdrop-filter: blur(var(--rei-panel-blur));
+  border-left: 1px solid var(--rei-border-glass);
+}
+
+/* Channel header */
+[class*="ChannelHeader.module__headerWrapper_"] {
+  background: var(--rei-header-bg) !important;
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--rei-border-glass);
+}
+
+/* Airy chat pane so Rei & the animated ocean shine through cleanly */
+[class*="ChannelChatLayout.module__messagesArea_"] {
+  background: var(--rei-chat-bg) !important;
+}
+
+/* User status bar */
+[data-flx="app.user-area.user-area-inner.section"] {
+  background: rgba(12, 18, 26, 0.64) !important;
+  backdrop-filter: blur(var(--rei-panel-blur));
+  border-top: 1px solid var(--rei-border-glass);
+}
+
+/* Message composer */
+[data-flx="channel.lexical-channel-textarea-content.textarea-outer"]::after,
+[data-flx="channel.textarea.composer-action-stack"] {
+  background: rgba(12, 18, 26, 0.72) !important;
+  backdrop-filter: blur(10px);
+}
+
+/* Popouts, menus, emoji/GIF pickers & settings modal keep crisp high-contrast glass */
+[data-flx="messaging.inbox-popout.container"],
+[data-flx="channel.channel-pins-popout.container"],
+[data-flx="expressions.expression-picker-popout.container"],
+[data-flx="threads.thread-browser.container"],
+[data-flx="channel.message-search-bar.message-search-bar.popout-container"],
+[data-flx="ui.action-menu.context-menu.popup"],
+[data-flx="ui.action-menu.context-menu.sub-menu.popup"],
+[data-flx="user.user-settings-modal.modal-root"] {
+  background: var(--rei-popout-bg) !important;
+  backdrop-filter: blur(var(--rei-popout-blur));
+  border: 1px solid var(--rei-border-glass);
+}
+
+[data-flx="app.settings-modal-layout.settings-modal-desktop-sidebar.desktop-sidebar"] {
+  background: rgba(11, 16, 23, 0.65) !important;
+  border-right: 1px solid var(--rei-border-glass);
+}
+
+/* Cards, embeds, search bars & pills */
+[data-flx="forum.forum-post-card.card"],
+[data-flx="forum.forum-post-card.card-media"],
+[data-flx="channel.barriers.barrier-components.barrier-base.div"],
+[data-flx="channel.channel-attachment-area.attachment-action-bar.action-bar"],
+[data-flx="messaging.embeds.embed-card.embed-card.wrapper"],
+[data-flx="channel.embeds.embed.rich-embed.embed"],
+[data-flx="discovery.discovery.discovery-guild-card.card.context-menu"],
+[data-flx="channel.channel-search-results.render-content.message-item"],
+[data-flx="channel.editing-message-input.main-wrapper-editing"],
+[data-flx="messaging.markdown.renderers.common.code-elements.rich-code-block-renderer.div--8"] {
+  background: var(--rei-card-bg) !important;
+  border-color: var(--rei-border-glass);
+}
+
+[data-flx="channel.message-search-bar.message-search-bar.input-container"],
+[data-flx="channel.message-search-bar.filter-option.search-filter"],
+[data-flx="channel.message-reactions.message-reaction-item.reaction-button.click"],
+[data-flx="forum.forum-tag-pill.tag.click.button"],
+[data-flx="forum.forum-tag-pill.tag"],
+[class*="Markup.module__inline_"] {
+  background: rgba(20, 30, 44, 0.62) !important;
+}
+
+[data-flx="forum.forum-tag-pill.tag.click.button"][aria-pressed="true"] {
+  background: var(--brand-primary) !important;
+  color: #0c1118 !important;
+}
+
+/* Subtle text shadow on messages for effortless readability over bright waves */
+[class*="ChannelChatLayout.module__messagesArea_"] {
+  text-shadow: 0 1px 3px rgba(6, 10, 15, 0.78);
+}
+
+/* ============================================================================
+ * SYNTAX HIGHLIGHTING (highlight.js)
+ * ============================================================================ */
+.hljs {
+  color: #c2d0dc;
+  background: rgba(12, 17, 24, 0.84);
+  text-shadow: none;
+}
+.hljs-doctag,
+.hljs-keyword,
+.hljs-meta .hljs-keyword,
+.hljs-template-tag,
+.hljs-template-variable,
+.hljs-type,
+.hljs-variable.language_ {
+  color: #d96373;
+}
+.hljs-title,
+.hljs-title.class_,
+.hljs-title.class_.inherited__,
+.hljs-title.function_ {
+  color: #b5a4dc;
+}
+.hljs-attr,
+.hljs-attribute,
+.hljs-literal,
+.hljs-meta,
+.hljs-number,
+.hljs-operator,
+.hljs-variable,
+.hljs-selector-attr,
+.hljs-selector-class,
+.hljs-selector-id {
+  color: #8ab4e8;
+}
+.hljs-regexp,
+.hljs-string,
+.hljs-meta .hljs-string {
+  color: #82cde0;
+}
+.hljs-built_in,
+.hljs-symbol {
+  color: #df9162;
+}
+.hljs-comment,
+.hljs-code,
+.hljs-formula {
+  color: #7b90a3;
+}
+.hljs-name,
+.hljs-quote,
+.hljs-selector-tag,
+.hljs-selector-pseudo {
+  color: #84c9a1;
+}
+.hljs-subst {
+  color: #92a7ba;
+}
+.hljs-section {
+  color: #8ab4e8;
+}
+.hljs-bullet {
+  color: #e6c88a;
+}
+.hljs-emphasis {
+  color: #92a7ba;
+  font-style: italic;
+}
+.hljs-strong {
+  color: #c2d0dc;
+  font-weight: bold;
+}
+.hljs-addition {
+  color: #84c9a1;
+  background-color: #84c9a126;
+}
+.hljs-deletion {
+  color: #d96373;
+  background-color: #d9637326;
+}
+
+/* ============================================================================
+ * FLUXER COMPONENT OVERRIDES
+ * ============================================================================ */
+[class*="VoiceCallView.module__root"] {
+  background-color: rgba(12, 17, 24, 0.56);
+}
+
+[class*="MobileDownloadNagbar.module__platformIcon"],
+[class*="Divider.module__unreadBadge"],
+[class*="Messages.module__newMessagesBarText"],
+[class*="Messages.module__newMessagesBarAction"],
+[class*="ToggleButton.module__active"],
+[class^="PricingCard.module__cardPricePopular"],
+[class^="PricingCard.module__cardTitlePopular"],
+[class^="PricingCard.module__cardPeriodPopular"],
+[class^="PricingCard.module__badge"] {
+  color: #0c1118;
+  text-shadow: none;
+}
+
+[class*="RadioGroup.module__group"] {
+  --radio-dot-fill: #0c1118;
+}
+
+[class*="Switch.module__switchThumb"],
+[class^="PricingCard.module__popularBadge"] {
+  background-color: #0c1118;
+}
+
+[class*="NativeTitlebar.module__closeButton"]:hover {
+  background-color: #d96373;
+  color: #0c1118;
+}
+
+[class*="ScrollIndicatorOverlay.module__indicator"],
+[class*="ScrollIndicatorOverlay.module__indicatorBrand"] {
+  background-color: rgba(32, 43, 58, 0.90);
+  color: #dce6ee;
+}
+
+[class*="module__clickableItemSelected"] [class*="clickableItemIcon"] {
+  color: #0c1118 !important;
+}
+
+[class^="PlutoniumContent.module__icon"] {
+  color: #df9162;
+}

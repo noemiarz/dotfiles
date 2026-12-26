@@ -1,0 +1,58 @@
+{
+  "manifest_version": 3,
+  "version": "1.0.0",
+  "name": "Rei Ayanami",
+  "description": "Cold clinical slate & ice-blue Chromium / Helium browser theme matching the Rei Ayanami Discord palette.",
+  "icons": {
+    "128": "images/icon128.png"
+  },
+  "theme": {
+    "images": {
+      "theme_ntp_background": "images/ntp_background.png"
+    },
+    "colors": {
+      "frame": [12, 17, 24],
+      "frame_inactive": [10, 15, 21],
+      "frame_incognito": [24, 17, 27],
+      "frame_incognito_inactive": [19, 14, 22],
+
+      "toolbar": [23, 32, 44],
+      "toolbar_button_icon": [139, 196, 217],
+      "toolbar_text": [220, 230, 238],
+      "bookmark_text": [194, 208, 220],
+
+      "tab_text": [220, 230, 238],
+      "tab_background_text": [146, 167, 186],
+      "tab_background_text_inactive": [110, 130, 149],
+      "tab_background_text_incognito": [194, 176, 188],
+      "tab_background_text_incognito_inactive": [142, 126, 137],
+
+      "background_tab": [16, 22, 31],
+      "background_tab_inactive": [13, 19, 27],
+      "background_tab_incognito": [31, 22, 35],
+      "background_tab_incognito_inactive": [25, 18, 29],
+
+      "omnibox_background": [16, 22, 31],
+      "omnibox_text": [220, 230, 238],
+      "button_background": [32, 43, 58, 0.7],
+
+      "ntp_background": [12, 17, 24],
+      "ntp_text": [220, 230, 238],
+      "ntp_link": [139, 196, 217],
+      "ntp_header": [32, 43, 58],
+      "ntp_section": [23, 32, 44]
+    },
+    "tints": {
+      "buttons": [0.544, 0.51, 0.70],
+      "frame_inactive": [-1, -1, 0.45],
+      "frame_incognito": [0.97, 0.35, 0.30],
+      "frame_incognito_inactive": [0.97, 0.25, 0.25],
+      "background_tab": [-1, -1, 0.50]
+    },
+    "properties": {
+      "ntp_background_alignment": "center",
+      "ntp_background_repeat": "no-repeat",
+      "ntp_logo_alternate": 1
+    }
+  }
+}

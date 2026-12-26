@@ -1,0 +1,320 @@
+# ==============================================================================
+# Rei Ayanami — Starship Prompt (EVA-00 / Cold Slate & Ice-Blue Powerline)
+# Matches the Rei Ayanami Discord, Fluxer, Helium, and Stylus themes.
+# Requires a Nerd Font (e.g. Iosevka Nerd Font).
+# Install: cp starship.toml ~/.config/starship.toml
+# ==============================================================================
+
+"$schema" = 'https://starship.rs/config-schema.json'
+
+palette = 'rei_ayanami'
+
+add_newline = true
+
+format = """
+[](ice)\
+$os\
+$username\
+[](fg:ice bg:surface1)\
+$directory\
+[](fg:surface1 bg:surface0)\
+$git_branch\
+$git_status\
+[](fg:surface0 bg:mantle)\
+$c\
+$cpp\
+$rust\
+$golang\
+$nodejs\
+$bun\
+$deno\
+$php\
+$java\
+$kotlin\
+$haskell\
+$python\
+$zig\
+$lua\
+$swift\
+$nix_shell\
+[](fg:mantle bg:surface0)\
+$docker_context\
+$conda\
+[](fg:surface0 bg:crust)\
+$time\
+[ ](fg:crust)\
+$cmd_duration
+$line_break\
+$character"""
+
+right_format = """$status"""
+
+# ------------------------------------------------------------------------------
+# Segment 1: OS & User (Rei ice-blue pill, deep crust ink)
+# ------------------------------------------------------------------------------
+[os]
+disabled = false
+style = "bg:ice fg:crust bold"
+format = "[$symbol]($style)"
+
+[os.symbols]
+Macos = "󰀵 "
+Linux = "󰌽 "
+Windows = " "
+Ubuntu = "󰕈 "
+Debian = "󰣚 "
+Arch = "󰣇 "
+Artix = "󰣇 "
+CachyOS = " "
+Fedora = "󰣛 "
+NixOS = " "
+Gentoo = "󰣨 "
+Alpine = " "
+Manjaro = " "
+Mint = "󰣭 "
+SUSE = " "
+Void = " "
+FreeBSD = " "
+Android = " "
+
+[username]
+show_always = true
+style_user = "bg:ice fg:crust bold"
+style_root = "bg:crimson fg:crust bold"
+format = '[$user ]($style)'
+
+# ------------------------------------------------------------------------------
+# Segment 2: Directory (Cold slate surface1, pale white gown text)
+# ------------------------------------------------------------------------------
+[directory]
+style = "bg:surface1 fg:text"
+read_only = " 󰌾"
+read_only_style = "bg:surface1 fg:crimson"
+format = "[ $path]($style)[$read_only]($read_only_style)[ ]($style)"
+truncation_length = 3
+truncation_symbol = "…/"
+
+[directory.substitutions]
+"Documents" = "󰈙 "
+"Downloads" = " "
+"Music" = "󰝚 "
+"Pictures" = " "
+"Desktop" = " "
+"Developer" = "󰲋 "
+
+# ------------------------------------------------------------------------------
+# Segment 3: Git (Surface0 with ice-blue branch & crimson status accents)
+# ------------------------------------------------------------------------------
+[git_branch]
+symbol = ""
+style = "bg:surface0"
+format = '[[ $symbol $branch ](fg:ice bg:surface0)]($style)'
+
+[git_status]
+style = "bg:surface0"
+format = '[[($all_status$ahead_behind )](fg:crimson bg:surface0 bold)]($style)'
+
+[jj_bookmark]
+symbol = ""
+style = "bg:surface0"
+format = '[[ $symbol $bookmark(@$remote)$diverged( \(+$overflow_count others\)) ](fg:ice bg:surface0)]($style)'
+
+[jj_status]
+style = "bg:surface0"
+format = '[[($all )](fg:crimson bg:surface0 bold)]($style)'
+
+# ------------------------------------------------------------------------------
+# Segment 4: Languages & Toolchains (Mantle pill, cool cyan accents)
+# ------------------------------------------------------------------------------
+[c]
+symbol = ""
+style = "bg:mantle"
+format = '[[ $symbol( $version) ](fg:sky bg:mantle)]($style)'
+
+[cpp]
+symbol = ""
+style = "bg:mantle"
+format = '[[ $symbol( $version) ](fg:sky bg:mantle)]($style)'
+
+[rust]
+symbol = ""
+style = "bg:mantle"
+format = '[[ $symbol( $version) ](fg:peach bg:mantle)]($style)'
+
+[golang]
+symbol = ""
+style = "bg:mantle"
+format = '[[ $symbol( $version) ](fg:sky bg:mantle)]($style)'
+
+[nodejs]
+symbol = ""
+style = "bg:mantle"
+format = '[[ $symbol( $version) ](fg:mint bg:mantle)]($style)'
+
+[bun]
+symbol = ""
+style = "bg:mantle"
+format = '[[ $symbol( $version) ](fg:rosewater bg:mantle)]($style)'
+
+[deno]
+symbol = ""
+style = "bg:mantle"
+format = '[[ $symbol( $version) ](fg:ice bg:mantle)]($style)'
+
+[php]
+symbol = ""
+style = "bg:mantle"
+format = '[[ $symbol( $version) ](fg:mauve bg:mantle)]($style)'
+
+[java]
+symbol = ""
+style = "bg:mantle"
+format = '[[ $symbol( $version) ](fg:peach bg:mantle)]($style)'
+
+[kotlin]
+symbol = ""
+style = "bg:mantle"
+format = '[[ $symbol( $version) ](fg:mauve bg:mantle)]($style)'
+
+[haskell]
+symbol = ""
+style = "bg:mantle"
+format = '[[ $symbol( $version) ](fg:lavender bg:mantle)]($style)'
+
+[python]
+symbol = ""
+style = "bg:mantle"
+format = '[[ $symbol( $version)( \($virtualenv\)) ](fg:ice bg:mantle)]($style)'
+
+[zig]
+symbol = ""
+style = "bg:mantle"
+format = '[[ $symbol( $version) ](fg:amber bg:mantle)]($style)'
+
+[lua]
+symbol = ""
+style = "bg:mantle"
+format = '[[ $symbol( $version) ](fg:blue bg:mantle)]($style)'
+
+[swift]
+symbol = ""
+style = "bg:mantle"
+format = '[[ $symbol( $version) ](fg:peach bg:mantle)]($style)'
+
+[nix_shell]
+symbol = ""
+style = "bg:mantle"
+format = '[[ $symbol( $state) ](fg:ice bg:mantle)]($style)'
+
+# ------------------------------------------------------------------------------
+# Segment 5: Containers & Environments
+# ------------------------------------------------------------------------------
+[docker_context]
+symbol = ""
+style = "bg:surface0"
+format = '[[ $symbol( $context) ](fg:blue bg:surface0)]($style)'
+
+[conda]
+symbol = ""
+style = "bg:surface0"
+format = '[[ $symbol $environment ](fg:mint bg:surface0)]($style)'
+ignore_base = false
+
+# ------------------------------------------------------------------------------
+# Segment 6: Clinical Clock, Duration & Prompt Character
+# ------------------------------------------------------------------------------
+[time]
+disabled = false
+time_format = "%R"
+style = "bg:crust"
+format = '[[   $time ](fg:subtext0 bg:crust)]($style)'
+
+[cmd_duration]
+min_time = 1500
+show_milliseconds = false
+format = "[󱎫 $duration ](fg:amber)"
+disabled = false
+
+[status]
+disabled = false
+symbol = "✘ "
+format = '[$symbol$status](bold fg:crimson)'
+
+[line_break]
+disabled = false
+
+[character]
+disabled = false
+success_symbol = '[❯](bold fg:ice)'
+error_symbol = '[❯](bold fg:crimson)'
+vimcmd_symbol = '[❮](bold fg:mint)'
+vimcmd_replace_one_symbol = '[❮](bold fg:mauve)'
+vimcmd_replace_symbol = '[❮](bold fg:mauve)'
+vimcmd_visual_symbol = '[❮](bold fg:amber)'
+
+# ------------------------------------------------------------------------------
+# Rei Ayanami Palettes (matches Discord, Fluxer, Helium & Stylus)
+# ------------------------------------------------------------------------------
+[palettes.rei_ayanami]
+ice = "#8bc4d9"
+crimson = "#d96373"
+mint = "#84c9a1"
+amber = "#e6c88a"
+rosewater = "#e8d4d8"
+flamingo = "#dfc0c8"
+pink = "#e3a8c4"
+mauve = "#b5a4dc"
+red = "#d96373"
+maroon = "#cf5062"
+peach = "#df9162"
+yellow = "#e6c88a"
+green = "#84c9a1"
+teal = "#8bc4d9"
+sky = "#82cde0"
+sapphire = "#7bb6d8"
+blue = "#8ab4e8"
+lavender = "#b4c3eb"
+text = "#dce6ee"
+subtext1 = "#c2d0dc"
+subtext0 = "#92a7ba"
+overlay2 = "#7b90a3"
+overlay1 = "#667a8d"
+overlay0 = "#55687b"
+surface2 = "#35465c"
+surface1 = "#29374a"
+surface0 = "#202b3a"
+base = "#17202c"
+mantle = "#10161f"
+crust = "#0c1118"
+
+[palettes.rei_ayanami_light]
+ice = "#1f6279"
+crimson = "#b8324a"
+mint = "#2e7d54"
+amber = "#b87a24"
+rosewater = "#b36b78"
+flamingo = "#a85c6b"
+pink = "#b84f86"
+mauve = "#6f53ad"
+red = "#b8324a"
+maroon = "#a22a3f"
+peach = "#c4622d"
+yellow = "#b87a24"
+green = "#2e7d54"
+teal = "#1f6279"
+sky = "#1e829e"
+sapphire = "#257599"
+blue = "#2e64b8"
+lavender = "#5868bd"
+text = "#2c3a48"
+subtext1 = "#3e4f60"
+subtext0 = "#55687b"
+overlay2 = "#5d7184"
+overlay1 = "#6f8396"
+overlay0 = "#8396a8"
+surface2 = "#adc1d0"
+surface1 = "#bfd0dd"
+surface0 = "#cddae4"
+base = "#eef3f7"
+mantle = "#e2ebf2"
+crust = "#d5e0e8"
