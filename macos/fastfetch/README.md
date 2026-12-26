@@ -1,6 +1,6 @@
 # Fastfetch
 
-Rei Ayanami (EVA-00 / MAGI) Fastfetch config.
+Rei Ayanami (EVA-00) Fastfetch config.
 
 ```bash
 mkdir -p ~/.config/fastfetch
