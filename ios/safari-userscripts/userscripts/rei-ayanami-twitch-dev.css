@@ -1,0 +1,647 @@
+/* ==UserStyle==
+@name        Rei Ayanami - Twitch (Dev)
+@description Cold clinical slate & ice-blue Rei Ayanami theme for Twitch (Dev)
+@version     1.0.0
+@match       *://*.dev.twitch.tv/*
+@match       https://discuss.dev.twitch.com/embed/topics*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: light) {
+    :root {
+      --ctp-rosewater: #e8d4d8;
+      --ctp-flamingo: #dfc0c8;
+      --ctp-pink: #e3a8c4;
+      --ctp-mauve: #b5a4dc;
+      --ctp-red: #d96373;
+      --ctp-maroon: #cf5062;
+      --ctp-peach: #df9162;
+      --ctp-yellow: #e6c88a;
+      --ctp-green: #84c9a1;
+      --ctp-teal: #8bc4d9;
+      --ctp-sky: #82cde0;
+      --ctp-sapphire: #7bb6d8;
+      --ctp-blue: #8ab4e8;
+      --ctp-lavender: #b4c3eb;
+      --ctp-text: #dce6ee;
+      --ctp-subtext1: #c2d0dc;
+      --ctp-subtext0: #92a7ba;
+      --ctp-overlay2: #7b90a3;
+      --ctp-overlay1: #667a8d;
+      --ctp-overlay0: #55687b;
+      --ctp-surface2: #35465c;
+      --ctp-surface1: #29374a;
+      --ctp-surface0: #202b3a;
+      --ctp-base: #17202c;
+      --ctp-mantle: #10161f;
+      --ctp-crust: #0c1118;
+      /* Recent announcements */
+      /* Header */
+      /* Footers */
+      /* Code */
+      /* Pills */
+      /* Navbar */
+    }
+    :root,
+    :root body {
+      color: #dce6ee !important;
+      background: #17202c;
+      --primary-medium: #dce6ee;
+      --primary-low: #202b3a;
+      scrollbar-color: #202b3a #10161f;
+    }
+    :root a.btn,
+    :root button.btn {
+      border-color: #8bc4d9;
+      background: #8bc4d9 !important;
+      color: #17202c !important;
+    }
+    :root a.btn:hover,
+    :root button.btn:hover {
+      background: rgba(139, 196, 217, 0.8) !important;
+    }
+    :root .topics-list .topic-list-item .main-link a {
+      color: #8bc4d9;
+    }
+    :root .topic-created-at,
+    :root .topic-last-posted-at,
+    :root .topic-like-count,
+    :root .topic-post-count {
+      color: #92a7ba !important;
+    }
+    :root .nav__container,
+    :root .dev-top-nav {
+      background: #0c1118 !important;
+    }
+    :root .nav__container .tw-link,
+    :root .dev-top-nav .tw-link,
+    :root .nav__container .dev-top-nav__nav-items-container,
+    :root .dev-top-nav .dev-top-nav__nav-items-container {
+      color: #dce6ee !important;
+      background: #0c1118 !important;
+    }
+    :root .nav__container .online,
+    :root .dev-top-nav .online {
+      border-color: #0c1118 !important;
+    }
+    :root .nav__container a.btn.light,
+    :root .dev-top-nav a.btn.light {
+      background: rgba(139, 196, 217, 0.1) !important;
+      color: #dce6ee !important;
+    }
+    :root .nav__container .nav__links a,
+    :root .dev-top-nav .nav__links a {
+      color: #dce6ee;
+    }
+    :root .nav__container .nav__links a:hover,
+    :root .dev-top-nav .nav__links a:hover {
+      color: #92a7ba;
+    }
+    :root .nav__container .nav__links a.active,
+    :root .dev-top-nav .nav__links a.active {
+      color: #8bc4d9;
+      border-color: #8bc4d9;
+    }
+    :root .nav__container .nav__logo svg path,
+    :root .dev-top-nav .nav__logo svg path {
+      fill: #dce6ee;
+    }
+    :root .footer,
+    :root .dev-footer,
+    :root .subscribe-footer {
+      background: #0c1118;
+    }
+    :root .footer h5,
+    :root .dev-footer h5,
+    :root .subscribe-footer h5,
+    :root .footer p,
+    :root .dev-footer p,
+    :root .subscribe-footer p,
+    :root .footer a,
+    :root .dev-footer a,
+    :root .subscribe-footer a,
+    :root .footer div,
+    :root .dev-footer div,
+    :root .subscribe-footer div {
+      color: #dce6ee !important;
+    }
+    :root .footer a:hover,
+    :root .dev-footer a:hover,
+    :root .subscribe-footer a:hover {
+      color: #8bc4d9 !important;
+    }
+    :root .footer svg path,
+    :root .dev-footer svg path,
+    :root .subscribe-footer svg path {
+      fill: #dce6ee !important;
+    }
+    :root .bright-cta {
+      background: #8bc4d9;
+    }
+    :root .bright-cta * {
+      color: #10161f !important;
+    }
+    :root .content-alternate-2 {
+      background: #17202c;
+    }
+    :root .sandbox-tab {
+      color: #dce6ee !important;
+    }
+    :root .why-twitch ul li {
+      background: #17202c;
+      border-color: #202b3a !important;
+    }
+    :root .sandbox-tab.active {
+      color: #8bc4d9 !important;
+      border-color: #8bc4d9 !important;
+    }
+    :root .hero,
+    :root .extension-cta,
+    :root .subscribe-footer {
+      background: #10161f;
+    }
+    :root thead tr th {
+      border-color: #202b3a;
+      background: #10161f;
+    }
+    :root tbody tr td {
+      border-color: #202b3a;
+    }
+    :root tbody tr:nth-child(odd) {
+      background: #17202c !important;
+    }
+    :root tbody tr:nth-child(even) {
+      background: #10161f !important;
+    }
+    :root h1,
+    :root h2,
+    :root h3,
+    :root h4,
+    :root h5,
+    :root h6,
+    :root hr {
+      color: #dce6ee !important;
+      border-color: #202b3a !important;
+    }
+    :root .right-code {
+      background-color: #17202c !important;
+    }
+    :root .right-code p {
+      color: #92a7ba;
+    }
+    :root blockquote {
+      border-color: #8bc4d9;
+      background: #10161f;
+    }
+    :root .content,
+    :root .main,
+    :root .topics-list,
+    :root .doc-content {
+      background: #17202c;
+      border-color: #17202c !important;
+      border-bottom-color: #202b3a !important;
+      border-image: none;
+      -webkit-border-image: none;
+    }
+    :root .content a,
+    :root .main a,
+    :root .topics-list a,
+    :root .doc-content a {
+      color: #8bc4d9;
+    }
+    :root code {
+      border-color: #8bc4d9 !important;
+      background: rgba(139, 196, 217, 0.05) !important;
+      color: #dce6ee !important;
+    }
+    :root .right-code pre,
+    :root pre.highlight,
+    :root pre {
+      border-color: #10161f !important;
+      background: #10161f !important;
+    }
+    :root .right-code pre code,
+    :root pre.highlight code,
+    :root pre code {
+      background: transparent !important;
+      color: #dce6ee !important;
+    }
+    :root .pill-new {
+      color: #17202c !important;
+      background: #8bc4d9 !important;
+    }
+    :root .pill-beta {
+      color: #17202c !important;
+      background: #e6c88a !important;
+    }
+    :root .sidebar {
+      background: #10161f !important;
+      /* Search */
+    }
+    :root .sidebar dl {
+      border-color: #17202c !important;
+    }
+    :root .sidebar dt a,
+    :root .sidebar dl dd a {
+      color: #dce6ee !important;
+    }
+    :root .sidebar dl dd a.active-highlight {
+      color: #8bc4d9 !important;
+    }
+    :root .sidebar dl dd a.active-highlight::before {
+      border-left-color: #8bc4d9 !important;
+    }
+    :root .sidebar dt a:hover {
+      background: #17202c !important;
+    }
+    :root .sidebar input {
+      color: #dce6ee;
+    }
+    :root .sidebar input::placeholder {
+      color: #92a7ba;
+    }
+    :root .sidebar input:focus {
+      background: #0c1118 !important;
+      box-shadow: 0 0 3px 1px rgba(139, 196, 217, 0.7);
+      color: #dce6ee;
+    }
+    :root .sidebar .search-icon svg path {
+      fill: #dce6ee !important;
+    }
+    :root .sidebar .algolia-autocomplete .algolia-docsearch-suggestion--category-header {
+      color: #dce6ee !important;
+      background: #10161f !important;
+      border-color: #17202c !important;
+    }
+    :root .sidebar .algolia-autocomplete .algolia-docsearch-suggestion--highlight {
+      background: #8bc4d9 !important;
+      color: #17202c !important;
+    }
+    :root .sidebar .algolia-autocomplete .algolia-docsearch-suggestion--content {
+      background: #10161f !important;
+    }
+    :root .sidebar .algolia-autocomplete .algolia-docsearch-suggestion--title {
+      color: #dce6ee !important;
+    }
+    :root .sidebar .algolia-autocomplete .algolia-docsearch-suggestion--text {
+      color: #92a7ba !important;
+    }
+    :root .sidebar .algolia-autocomplete .ds-suggestion.ds-cursor .algolia-docsearch-suggestion--content .algolia-docsearch-suggestion--title,
+    :root .sidebar .algolia-autocomplete .ds-suggestion.ds-cursor .algolia-docsearch-suggestion--content .algolia-docsearch-suggestion--text {
+      background: #0c1118 !important;
+    }
+    :root .sidebar .algolia-autocomplete .ds-suggestion.ds-cursor .algolia-docsearch-suggestion--content .algolia-docsearch-suggestion--title .algolia-docsearch-suggestion--highlight,
+    :root .sidebar .algolia-autocomplete .ds-suggestion.ds-cursor .algolia-docsearch-suggestion--content .algolia-docsearch-suggestion--text .algolia-docsearch-suggestion--highlight {
+      background: #17202c !important;
+    }
+    :root ul.grid li.story {
+      border-color: #202b3a;
+    }
+    :root ul.grid li.story h4 a,
+    :root ul.grid li.story a.btn {
+      color: #dce6ee !important;
+    }
+    :root ul.grid li.story a {
+      color: #8bc4d9 !important;
+    }
+    :root ul.grid li.story .story__links a {
+      color: #17202c !important;
+    }
+    :root .submission .relative .outer {
+      background: #10161f;
+    }
+    :root .submission .relative .outer svg path {
+      fill: #dce6ee;
+    }
+    :root .submission .relative .outer button {
+      border-color: #8bc4d9 !important;
+    }
+    :root .submission .relative .outer .tag button {
+      background: #8bc4d9 !important;
+      border-color: #8bc4d9 !important;
+    }
+    :root .submission .relative .outer .author {
+      color: #92a7ba !important;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ctp-rosewater: #e8d4d8;
+      --ctp-flamingo: #dfc0c8;
+      --ctp-pink: #e3a8c4;
+      --ctp-mauve: #b5a4dc;
+      --ctp-red: #d96373;
+      --ctp-maroon: #cf5062;
+      --ctp-peach: #df9162;
+      --ctp-yellow: #e6c88a;
+      --ctp-green: #84c9a1;
+      --ctp-teal: #8bc4d9;
+      --ctp-sky: #82cde0;
+      --ctp-sapphire: #7bb6d8;
+      --ctp-blue: #8ab4e8;
+      --ctp-lavender: #b4c3eb;
+      --ctp-text: #dce6ee;
+      --ctp-subtext1: #c2d0dc;
+      --ctp-subtext0: #92a7ba;
+      --ctp-overlay2: #7b90a3;
+      --ctp-overlay1: #667a8d;
+      --ctp-overlay0: #55687b;
+      --ctp-surface2: #35465c;
+      --ctp-surface1: #29374a;
+      --ctp-surface0: #202b3a;
+      --ctp-base: #17202c;
+      --ctp-mantle: #10161f;
+      --ctp-crust: #0c1118;
+      /* Recent announcements */
+      /* Header */
+      /* Footers */
+      /* Code */
+      /* Pills */
+      /* Navbar */
+    }
+    :root,
+    :root body {
+      color: #dce6ee !important;
+      background: #17202c;
+      --primary-medium: #dce6ee;
+      --primary-low: #202b3a;
+      scrollbar-color: #202b3a #10161f;
+    }
+    :root a.btn,
+    :root button.btn {
+      border-color: #8bc4d9;
+      background: #8bc4d9 !important;
+      color: #17202c !important;
+    }
+    :root a.btn:hover,
+    :root button.btn:hover {
+      background: rgba(139, 196, 217, 0.8) !important;
+    }
+    :root .topics-list .topic-list-item .main-link a {
+      color: #8bc4d9;
+    }
+    :root .topic-created-at,
+    :root .topic-last-posted-at,
+    :root .topic-like-count,
+    :root .topic-post-count {
+      color: #92a7ba !important;
+    }
+    :root .nav__container,
+    :root .dev-top-nav {
+      background: #0c1118 !important;
+    }
+    :root .nav__container .tw-link,
+    :root .dev-top-nav .tw-link,
+    :root .nav__container .dev-top-nav__nav-items-container,
+    :root .dev-top-nav .dev-top-nav__nav-items-container {
+      color: #dce6ee !important;
+      background: #0c1118 !important;
+    }
+    :root .nav__container .online,
+    :root .dev-top-nav .online {
+      border-color: #0c1118 !important;
+    }
+    :root .nav__container a.btn.light,
+    :root .dev-top-nav a.btn.light {
+      background: rgba(139, 196, 217, 0.1) !important;
+      color: #dce6ee !important;
+    }
+    :root .nav__container .nav__links a,
+    :root .dev-top-nav .nav__links a {
+      color: #dce6ee;
+    }
+    :root .nav__container .nav__links a:hover,
+    :root .dev-top-nav .nav__links a:hover {
+      color: #92a7ba;
+    }
+    :root .nav__container .nav__links a.active,
+    :root .dev-top-nav .nav__links a.active {
+      color: #8bc4d9;
+      border-color: #8bc4d9;
+    }
+    :root .nav__container .nav__logo svg path,
+    :root .dev-top-nav .nav__logo svg path {
+      fill: #dce6ee;
+    }
+    :root .footer,
+    :root .dev-footer,
+    :root .subscribe-footer {
+      background: #0c1118;
+    }
+    :root .footer h5,
+    :root .dev-footer h5,
+    :root .subscribe-footer h5,
+    :root .footer p,
+    :root .dev-footer p,
+    :root .subscribe-footer p,
+    :root .footer a,
+    :root .dev-footer a,
+    :root .subscribe-footer a,
+    :root .footer div,
+    :root .dev-footer div,
+    :root .subscribe-footer div {
+      color: #dce6ee !important;
+    }
+    :root .footer a:hover,
+    :root .dev-footer a:hover,
+    :root .subscribe-footer a:hover {
+      color: #8bc4d9 !important;
+    }
+    :root .footer svg path,
+    :root .dev-footer svg path,
+    :root .subscribe-footer svg path {
+      fill: #dce6ee !important;
+    }
+    :root .bright-cta {
+      background: #8bc4d9;
+    }
+    :root .bright-cta * {
+      color: #10161f !important;
+    }
+    :root .content-alternate-2 {
+      background: #17202c;
+    }
+    :root .sandbox-tab {
+      color: #dce6ee !important;
+    }
+    :root .why-twitch ul li {
+      background: #17202c;
+      border-color: #202b3a !important;
+    }
+    :root .sandbox-tab.active {
+      color: #8bc4d9 !important;
+      border-color: #8bc4d9 !important;
+    }
+    :root .hero,
+    :root .extension-cta,
+    :root .subscribe-footer {
+      background: #10161f;
+    }
+    :root thead tr th {
+      border-color: #202b3a;
+      background: #10161f;
+    }
+    :root tbody tr td {
+      border-color: #202b3a;
+    }
+    :root tbody tr:nth-child(odd) {
+      background: #17202c !important;
+    }
+    :root tbody tr:nth-child(even) {
+      background: #10161f !important;
+    }
+    :root h1,
+    :root h2,
+    :root h3,
+    :root h4,
+    :root h5,
+    :root h6,
+    :root hr {
+      color: #dce6ee !important;
+      border-color: #202b3a !important;
+    }
+    :root .right-code {
+      background-color: #17202c !important;
+    }
+    :root .right-code p {
+      color: #92a7ba;
+    }
+    :root blockquote {
+      border-color: #8bc4d9;
+      background: #10161f;
+    }
+    :root .content,
+    :root .main,
+    :root .topics-list,
+    :root .doc-content {
+      background: #17202c;
+      border-color: #17202c !important;
+      border-bottom-color: #202b3a !important;
+      border-image: none;
+      -webkit-border-image: none;
+    }
+    :root .content a,
+    :root .main a,
+    :root .topics-list a,
+    :root .doc-content a {
+      color: #8bc4d9;
+    }
+    :root code {
+      border-color: #8bc4d9 !important;
+      background: rgba(139, 196, 217, 0.05) !important;
+      color: #dce6ee !important;
+    }
+    :root .right-code pre,
+    :root pre.highlight,
+    :root pre {
+      border-color: #10161f !important;
+      background: #10161f !important;
+    }
+    :root .right-code pre code,
+    :root pre.highlight code,
+    :root pre code {
+      background: transparent !important;
+      color: #dce6ee !important;
+    }
+    :root .pill-new {
+      color: #17202c !important;
+      background: #8bc4d9 !important;
+    }
+    :root .pill-beta {
+      color: #17202c !important;
+      background: #e6c88a !important;
+    }
+    :root .sidebar {
+      background: #10161f !important;
+      /* Search */
+    }
+    :root .sidebar dl {
+      border-color: #17202c !important;
+    }
+    :root .sidebar dt a,
+    :root .sidebar dl dd a {
+      color: #dce6ee !important;
+    }
+    :root .sidebar dl dd a.active-highlight {
+      color: #8bc4d9 !important;
+    }
+    :root .sidebar dl dd a.active-highlight::before {
+      border-left-color: #8bc4d9 !important;
+    }
+    :root .sidebar dt a:hover {
+      background: #17202c !important;
+    }
+    :root .sidebar input {
+      color: #dce6ee;
+    }
+    :root .sidebar input::placeholder {
+      color: #92a7ba;
+    }
+    :root .sidebar input:focus {
+      background: #0c1118 !important;
+      box-shadow: 0 0 3px 1px rgba(139, 196, 217, 0.7);
+      color: #dce6ee;
+    }
+    :root .sidebar .search-icon svg path {
+      fill: #dce6ee !important;
+    }
+    :root .sidebar .algolia-autocomplete .algolia-docsearch-suggestion--category-header {
+      color: #dce6ee !important;
+      background: #10161f !important;
+      border-color: #17202c !important;
+    }
+    :root .sidebar .algolia-autocomplete .algolia-docsearch-suggestion--highlight {
+      background: #8bc4d9 !important;
+      color: #17202c !important;
+    }
+    :root .sidebar .algolia-autocomplete .algolia-docsearch-suggestion--content {
+      background: #10161f !important;
+    }
+    :root .sidebar .algolia-autocomplete .algolia-docsearch-suggestion--title {
+      color: #dce6ee !important;
+    }
+    :root .sidebar .algolia-autocomplete .algolia-docsearch-suggestion--text {
+      color: #92a7ba !important;
+    }
+    :root .sidebar .algolia-autocomplete .ds-suggestion.ds-cursor .algolia-docsearch-suggestion--content .algolia-docsearch-suggestion--title,
+    :root .sidebar .algolia-autocomplete .ds-suggestion.ds-cursor .algolia-docsearch-suggestion--content .algolia-docsearch-suggestion--text {
+      background: #0c1118 !important;
+    }
+    :root .sidebar .algolia-autocomplete .ds-suggestion.ds-cursor .algolia-docsearch-suggestion--content .algolia-docsearch-suggestion--title .algolia-docsearch-suggestion--highlight,
+    :root .sidebar .algolia-autocomplete .ds-suggestion.ds-cursor .algolia-docsearch-suggestion--content .algolia-docsearch-suggestion--text .algolia-docsearch-suggestion--highlight {
+      background: #17202c !important;
+    }
+    :root ul.grid li.story {
+      border-color: #202b3a;
+    }
+    :root ul.grid li.story h4 a,
+    :root ul.grid li.story a.btn {
+      color: #dce6ee !important;
+    }
+    :root ul.grid li.story a {
+      color: #8bc4d9 !important;
+    }
+    :root ul.grid li.story .story__links a {
+      color: #17202c !important;
+    }
+    :root .submission .relative .outer {
+      background: #10161f;
+    }
+    :root .submission .relative .outer svg path {
+      fill: #dce6ee;
+    }
+    :root .submission .relative .outer button {
+      border-color: #8bc4d9 !important;
+    }
+    :root .submission .relative .outer .tag button {
+      background: #8bc4d9 !important;
+      border-color: #8bc4d9 !important;
+    }
+    :root .submission .relative .outer .author {
+      color: #92a7ba !important;
+    }
+  }

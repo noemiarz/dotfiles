@@ -1,0 +1,264 @@
+/* ==UserStyle==
+@name        Rei Ayanami - paste.rs
+@description Cold clinical slate & ice-blue Rei Ayanami theme for paste.rs
+@version     1.0.0
+@match       *://*.paste.rs/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: light) {
+    :root {
+      color-scheme: dark;
+      /* Web UI */
+      /* Syntax-highlighted code */
+    }
+    :root ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root body {
+      background-color: #17202c;
+      color: #dce6ee;
+    }
+    :root a {
+      color: #8bc4d9;
+    }
+    :root textarea,
+    :root select,
+    :root input[type="submit"] {
+      background-color: #17202c;
+      color: #dce6ee;
+      border-color: #55687b;
+      border-radius: 4px;
+    }
+    :root textarea:focus,
+    :root select:focus,
+    :root input[type="submit"]:focus {
+      border-color: #8bc4d9;
+      outline-color: #55687b;
+    }
+    :root input[type="submit"]:hover {
+      background-color: #10161f;
+    }
+    :root main {
+      color: #dce6ee;
+      border-color: #202b3a;
+    }
+    :root .code.gutter {
+      background-color: #17202c !important;
+    }
+    :root .code.gutter span {
+      /* Line Numbers */
+      color: #55687b !important;
+    }
+    :root article.markdown-body {
+      color: #dce6ee;
+    }
+    :root article.markdown-body h6 {
+      color: #dce6ee;
+    }
+    :root article.markdown-body a {
+      color: #8bc4d9;
+    }
+    :root article.markdown-body img {
+      background: none;
+    }
+    :root article.markdown-body pre {
+      background: #202b3a;
+    }
+    :root article.markdown-body h1,
+    :root article.markdown-body h2,
+    :root article.markdown-body h3,
+    :root article.markdown-body h4,
+    :root article.markdown-body h5,
+    :root article.markdown-body h6 {
+      border-color: #202b3a;
+    }
+    :root article.markdown-body blockquote {
+      border-color: #29374a;
+    }
+    :root article.markdown-body blockquote p {
+      color: #dce6ee;
+    }
+    :root article.markdown-body table {
+      border-color: #202b3a !important;
+    }
+    :root article.markdown-body table tr,
+    :root article.markdown-body table th,
+    :root article.markdown-body table td {
+      border-color: #29374a;
+      background: none !important;
+    }
+    :root .code.text > pre {
+      background-color: #17202c !important;
+      background-image: none;
+      /* General Text, Braces, Delimiters, Parameters, Classes, Metadata */
+      /* Keywords, Operators */
+      /* Strings */
+      /* Comments */
+      /* Constants, Numbers */
+      /* Methods, Functions */
+      /* Errors */
+    }
+    :root .code.text > pre span {
+      color: red !important;
+    }
+    :root .code.text > pre span[style*="color:#323232"] {
+      color: #dce6ee !important;
+    }
+    :root .code.text > pre span[style*="color:#a71d5d"] {
+      color: #b5a4dc !important;
+    }
+    :root .code.text > pre span[style*="color:#183691"],
+    :root .code.text > pre span[style*="color:#ed6a43"] {
+      color: #84c9a1 !important;
+    }
+    :root .code.text > pre span[style*="color:#969896"] {
+      color: #7b90a3 !important;
+    }
+    :root .code.text > pre span[style*="color:#0086b3"] {
+      color: #df9162 !important;
+    }
+    :root .code.text > pre span[style*="color:#795da3"],
+    :root .code.text > pre span[style*="color:#62a35c"],
+    :root .code.text > pre span[style*="color:#63a35c"] {
+      color: #8ab4e8 !important;
+    }
+    :root .code.text > pre span[style*="background-color:#f5f5f5"][style*="color:#b52a1d"] {
+      color: #dce6ee !important;
+      background: rgba(217, 99, 115, 0.6) !important;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      /* Web UI */
+      /* Syntax-highlighted code */
+    }
+    :root ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root body {
+      background-color: #17202c;
+      color: #dce6ee;
+    }
+    :root a {
+      color: #8bc4d9;
+    }
+    :root textarea,
+    :root select,
+    :root input[type="submit"] {
+      background-color: #17202c;
+      color: #dce6ee;
+      border-color: #55687b;
+      border-radius: 4px;
+    }
+    :root textarea:focus,
+    :root select:focus,
+    :root input[type="submit"]:focus {
+      border-color: #8bc4d9;
+      outline-color: #55687b;
+    }
+    :root input[type="submit"]:hover {
+      background-color: #10161f;
+    }
+    :root main {
+      color: #dce6ee;
+      border-color: #202b3a;
+    }
+    :root .code.gutter {
+      background-color: #17202c !important;
+    }
+    :root .code.gutter span {
+      /* Line Numbers */
+      color: #55687b !important;
+    }
+    :root article.markdown-body {
+      color: #dce6ee;
+    }
+    :root article.markdown-body h6 {
+      color: #dce6ee;
+    }
+    :root article.markdown-body a {
+      color: #8bc4d9;
+    }
+    :root article.markdown-body img {
+      background: none;
+    }
+    :root article.markdown-body pre {
+      background: #202b3a;
+    }
+    :root article.markdown-body h1,
+    :root article.markdown-body h2,
+    :root article.markdown-body h3,
+    :root article.markdown-body h4,
+    :root article.markdown-body h5,
+    :root article.markdown-body h6 {
+      border-color: #202b3a;
+    }
+    :root article.markdown-body blockquote {
+      border-color: #29374a;
+    }
+    :root article.markdown-body blockquote p {
+      color: #dce6ee;
+    }
+    :root article.markdown-body table {
+      border-color: #202b3a !important;
+    }
+    :root article.markdown-body table tr,
+    :root article.markdown-body table th,
+    :root article.markdown-body table td {
+      border-color: #29374a;
+      background: none !important;
+    }
+    :root .code.text > pre {
+      background-color: #17202c !important;
+      background-image: none;
+      /* General Text, Braces, Delimiters, Parameters, Classes, Metadata */
+      /* Keywords, Operators */
+      /* Strings */
+      /* Comments */
+      /* Constants, Numbers */
+      /* Methods, Functions */
+      /* Errors */
+    }
+    :root .code.text > pre span {
+      color: red !important;
+    }
+    :root .code.text > pre span[style*="color:#323232"] {
+      color: #dce6ee !important;
+    }
+    :root .code.text > pre span[style*="color:#a71d5d"] {
+      color: #b5a4dc !important;
+    }
+    :root .code.text > pre span[style*="color:#183691"],
+    :root .code.text > pre span[style*="color:#ed6a43"] {
+      color: #84c9a1 !important;
+    }
+    :root .code.text > pre span[style*="color:#969896"] {
+      color: #7b90a3 !important;
+    }
+    :root .code.text > pre span[style*="color:#0086b3"] {
+      color: #df9162 !important;
+    }
+    :root .code.text > pre span[style*="color:#795da3"],
+    :root .code.text > pre span[style*="color:#62a35c"],
+    :root .code.text > pre span[style*="color:#63a35c"] {
+      color: #8ab4e8 !important;
+    }
+    :root .code.text > pre span[style*="background-color:#f5f5f5"][style*="color:#b52a1d"] {
+      color: #dce6ee !important;
+      background: rgba(217, 99, 115, 0.6) !important;
+    }
+  }

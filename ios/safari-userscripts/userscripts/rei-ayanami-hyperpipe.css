@@ -1,0 +1,116 @@
+/* ==UserStyle==
+@name        Rei Ayanami - Hyperpipe
+@description Cold clinical slate & ice-blue Rei Ayanami theme for Hyperpipe
+@version     1.0.0
+@match       *://*.hyperpipe.surge.sh/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: light) {
+    body {
+      color-scheme: dark;
+      --color-foreground: #8bc4d9 !important;
+      --color-background: #17202c !important;
+      --color-background-soft: #202b3a !important;
+      --color-background-mute: #29374a !important;
+      --color-border: #202b3a !important;
+      --color-border-hover: #55687b !important;
+      --color-shadow: #0c1118 !important;
+      --color-blur: rgba(16, 22, 31, 0.45) !important;
+      --color-gradient: linear-gradient(45deg, #8bc4d9, rgba(139, 196, 217, 0.45));
+      --color-scrollbar: #8bc4d9 !important;
+      --color-heading: #dce6ee !important;
+      --color-text: #dce6ee !important;
+    }
+    body ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    body input::placeholder,
+    body textarea::placeholder {
+      color: #92a7ba !important;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    body {
+      color-scheme: dark;
+      --color-foreground: #8bc4d9 !important;
+      --color-background: #17202c !important;
+      --color-background-soft: #202b3a !important;
+      --color-background-mute: #29374a !important;
+      --color-border: #202b3a !important;
+      --color-border-hover: #55687b !important;
+      --color-shadow: #0c1118 !important;
+      --color-blur: rgba(16, 22, 31, 0.45) !important;
+      --color-gradient: linear-gradient(45deg, #8bc4d9, rgba(139, 196, 217, 0.45));
+      --color-scrollbar: #8bc4d9 !important;
+      --color-heading: #dce6ee !important;
+      --color-text: #dce6ee !important;
+    }
+    body ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    body input::placeholder,
+    body textarea::placeholder {
+      color: #92a7ba !important;
+    }
+  }
+  body[data-theme^="light"] {
+    color-scheme: dark;
+    --color-foreground: #8bc4d9 !important;
+    --color-background: #17202c !important;
+    --color-background-soft: #202b3a !important;
+    --color-background-mute: #29374a !important;
+    --color-border: #202b3a !important;
+    --color-border-hover: #55687b !important;
+    --color-shadow: #0c1118 !important;
+    --color-blur: rgba(16, 22, 31, 0.45) !important;
+    --color-gradient: linear-gradient(45deg, #8bc4d9, rgba(139, 196, 217, 0.45));
+    --color-scrollbar: #8bc4d9 !important;
+    --color-heading: #dce6ee !important;
+    --color-text: #dce6ee !important;
+  }
+  body[data-theme^="light"] ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  body[data-theme^="light"] input::placeholder,
+  body[data-theme^="light"] textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  body[data-theme^="dark"],
+  body[data-theme^="black"],
+  body[data-theme^="dracula"],
+  body[data-theme^="nord"] {
+    color-scheme: dark;
+    --color-foreground: #8bc4d9 !important;
+    --color-background: #17202c !important;
+    --color-background-soft: #202b3a !important;
+    --color-background-mute: #29374a !important;
+    --color-border: #202b3a !important;
+    --color-border-hover: #55687b !important;
+    --color-shadow: #0c1118 !important;
+    --color-blur: rgba(16, 22, 31, 0.45) !important;
+    --color-gradient: linear-gradient(45deg, #8bc4d9, rgba(139, 196, 217, 0.45));
+    --color-scrollbar: #8bc4d9 !important;
+    --color-heading: #dce6ee !important;
+    --color-text: #dce6ee !important;
+  }
+  body[data-theme^="dark"] ::selection,
+  body[data-theme^="black"] ::selection,
+  body[data-theme^="dracula"] ::selection,
+  body[data-theme^="nord"] ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  body[data-theme^="dark"] input::placeholder,
+  body[data-theme^="black"] input::placeholder,
+  body[data-theme^="dracula"] input::placeholder,
+  body[data-theme^="nord"] input::placeholder,
+  body[data-theme^="dark"] textarea::placeholder,
+  body[data-theme^="black"] textarea::placeholder,
+  body[data-theme^="dracula"] textarea::placeholder,
+  body[data-theme^="nord"] textarea::placeholder {
+    color: #92a7ba !important;
+  }

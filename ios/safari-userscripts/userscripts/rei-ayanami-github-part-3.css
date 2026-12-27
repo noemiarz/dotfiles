@@ -1,0 +1,121 @@
+/* ==UserStyle==
+@name        Rei Ayanami - GitHub (part-3)
+@description Cold clinical slate & ice-blue Rei Ayanami theme for GitHub (part-3)
+@version     1.0.0
+@include     /https://notebooks.githubusercontent.com/view/ipynb.*/
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+:root {
+    color-scheme: dark;
+    --jp-border-color0: var(--color-scale-gray-7);
+    --jp-border-color1: var(--color-scale-gray-7);
+    --jp-border-color2: var(--color-scale-gray-8);
+    --jp-border-color3: var(--color-scale-gray-9);
+    --jp-ui-font-color0: #dce6ee;
+    --jp-ui-font-color1: rgba(220, 230, 238, 0.87);
+    --jp-ui-font-color2: rgba(220, 230, 238, 0.54);
+    --jp-ui-font-color3: rgba(220, 230, 238, 0.28);
+    --jp-ui-inverse-font-color0: #0c1118;
+    --jp-ui-inverse-font-color1: rgba(12, 17, 24, 0.8);
+    --jp-ui-inverse-font-color2: rgba(12, 17, 24, 0.5);
+    --jp-ui-inverse-font-color3: rgba(12, 17, 24, 0.3);
+    --jp-content-font-color0: #dce6ee;
+    --jp-content-font-color1: #dce6ee;
+    --jp-content-font-color2: rgba(220, 230, 238, 0.7);
+    --jp-content-font-color3: rgba(220, 230, 238, 0.5);
+    --jp-content-link-color: #7bb6d8;
+    --jp-layout-color0: #17202c !important;
+    --jp-layout-color1: var(--color-scale-gray-9);
+    --jp-layout-color2: var(--color-scale-gray-8);
+    --jp-layout-color3: var(--color-scale-gray-7);
+    --jp-layout-color4: var(--color-scale-gray-6);
+    --jp-inverse-layout-color0: var(--color-scale-white);
+    --jp-inverse-layout-color1: var(--color-scale-white);
+    --jp-inverse-layout-color2: var(--color-scale-gray-2);
+    --jp-inverse-layout-color3: var(--color-scale-gray-4);
+    --jp-inverse-layout-color4: var(--color-scale-gray-6);
+    --jp-brand-color0: var(--color-scale-blue-7);
+    --jp-brand-color1: var(--color-scale-blue-5);
+    --jp-brand-color2: var(--color-scale-blue-3);
+    --jp-brand-color3: var(--color-scale-blue-1);
+    --jp-brand-color4: var(--color-scale-blue-0);
+    --jp-accent-color0: var(--color-scale-green-7);
+    --jp-accent-color1: var(--color-scale-green-5);
+    --jp-accent-color2: var(--color-scale-green-3);
+    --jp-accent-color3: var(--color-scale-green-1);
+    --jp-warn-color0: var(--color-scale-orange-7);
+    --jp-warn-color1: var(--color-scale-orange-5);
+    --jp-warn-color2: var(--color-scale-orange-3);
+    --jp-warn-color3: var(--color-scale-orange-1);
+    --jp-error-color0: var(--color-scale-red-7);
+    --jp-error-color1: var(--color-scale-red-5);
+    --jp-error-color2: var(--color-scale-red-3);
+    --jp-error-color3: var(--color-scale-red-1);
+    --jp-success-color0: var(--color-scale-green-7);
+    --jp-success-color1: var(--color-scale-green-5);
+    --jp-success-color2: var(--color-scale-green-3);
+    --jp-success-color3: var(--color-scale-green-1);
+    --jp-info-color0: var(--color-scale-blue-7);
+    --jp-info-color1: var(--color-scale-blue-5);
+    --jp-info-color2: var(--color-scale-blue-3);
+    --jp-info-color3: var(--color-scale-blue-1);
+    --jp-cell-editor-background: #10161f;
+    --jp-cell-editor-border-color: var(--color-scale-gray-7);
+    --jp-cell-editor-box-shadow: inset 0 0 2px var(--color-scale-blue-3);
+    --jp-cell-prompt-not-active-font-color: rgba(220, 230, 238, 0.5);
+    --jp-cell-inprompt-font-color: var(--color-scale-blue-6);
+    --jp-cell-outprompt-font-color: var(--color-scale-coral-6);
+    --jp-notebook-multiselected-color: rgba(123, 144, 163, 0.14);
+    --jp-rendermime-error-background: rgba(217, 99, 115, 0.18);
+    --jp-rendermime-table-row-background: var(--color-scale-gray-9);
+    --jp-rendermime-table-row-hover-background: rgba(53, 70, 92, 0.14);
+    --jp-dialog-background: rgba(12, 17, 24, 0.6);
+    --jp-toolbar-box-shadow: 0px 0px 2px 0px rgba(12, 17, 24, 0.8);
+    --jp-input-box-shadow: inset 0 0 2px var(--color-scale-blue-3);
+    --jp-input-background: var(--color-scale-gray-8);
+    --jp-input-active-box-shadow-color: rgba(138, 180, 232, 0.3);
+    --jp-editor-selected-focused-background: rgba(138, 180, 232, 0.14);
+    --jp-mirror-editor-keyword-color: var(--color-scale-green-5);
+    --jp-mirror-editor-atom-color: var(--color-scale-blue-3);
+    --jp-mirror-editor-number-color: var(--color-scale-green-4);
+    --jp-mirror-editor-def-color: var(--color-scale-blue-6);
+    --jp-mirror-editor-variable-color: var(--color-scale-gray-3);
+    --jp-mirror-editor-variable-2-color: var(--color-scale-blue-4);
+    --jp-mirror-editor-variable-3-color: var(--color-scale-green-6);
+    --jp-mirror-editor-punctuation-color: var(--color-scale-blue-4);
+    --jp-mirror-editor-property-color: var(--color-scale-blue-4);
+    --jp-mirror-editor-operator-color: #b5a4dc;
+    --jp-mirror-editor-comment-color: #92a7ba;
+    --jp-mirror-editor-string-color: #df9162;
+    --jp-mirror-editor-string-2-color: var(--color-scale-purple-3);
+    --jp-mirror-editor-meta-color: #b5a4dc;
+    --jp-mirror-editor-qualifier-color: var(--color-scale-gray-5);
+    --jp-mirror-editor-builtin-color: var(--color-scale-green-6);
+    --jp-mirror-editor-bracket-color: var(--color-scale-gray-2);
+    --jp-mirror-editor-tag-color: var(--color-scale-blue-7);
+    --jp-mirror-editor-attribute-color: var(--color-scale-blue-7);
+    --jp-mirror-editor-header-color: var(--color-scale-blue-5);
+    --jp-mirror-editor-quote-color: var(--color-scale-green-3);
+    --jp-mirror-editor-link-color: var(--color-scale-blue-7);
+    --jp-mirror-editor-error-color: #d96373;
+    --jp-mirror-editor-hr-color: var(--color-scale-gray-8);
+    --jp-vega-background: var(--color-scale-gray-4);
+    --jp-search-selected-match-background-color: #e6c88a;
+    --jp-search-selected-match-color: #0c1118;
+    --jp-icon-contrast-color0: var(--color-scale-purple-6);
+    --jp-icon-contrast-color1: var(--color-scale-green-6);
+    --jp-icon-contrast-color2: var(--color-scale-pink-6);
+    --jp-icon-contrast-color3: var(--color-scale-blue-6);
+  }
+  :root ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  :root input::placeholder,
+  :root textarea::placeholder {
+    color: #92a7ba !important;
+  }

@@ -1,0 +1,269 @@
+/* ==UserStyle==
+@name        Rei Ayanami - Tuta
+@description Cold clinical slate & ice-blue Rei Ayanami theme for Tuta
+@version     1.0.0
+@match       *://*.app.tuta.com/*
+@match       *://*.mail.tutanota.com/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: light) {
+    :root {
+      color-scheme: dark;
+      /* logo */
+    }
+    :root ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root body,
+    :root drawer-menu,
+    :root .list-bg {
+      background-color: #10161f !important;
+      color: #dce6ee;
+    }
+    :root .list-row {
+      background-color: #17202c;
+    }
+    :root .odd-row {
+      background-color: #202b3a;
+    }
+    :root .header-nav {
+      background-color: #17202c;
+    }
+    :root .elevated-bg,
+    :root .folder-column,
+    :root div[aria-modal] {
+      background-color: #17202c !important;
+    }
+    :root .icon[style*="fill: rgb(78, 78, 78);"] {
+      fill: #dce6ee !important;
+    }
+    :root .icon[style*="fill: rgb(174, 174, 174);"] {
+      fill: #92a7ba !important;
+    }
+    :root .icon[style*="fill: rgb(255, 83, 83);"] {
+      fill: #8bc4d9 !important;
+    }
+    :root .h2 {
+      color: #c2d0dc !important;
+    }
+    :root .bottom-nav {
+      background: #10161f !important;
+      color: #dce6ee !important;
+    }
+    :root .dropdown-button,
+    :root .dropdown-button div {
+      color: #dce6ee !important;
+    }
+    :root .dropdown-button:hover {
+      background-color: #29374a !important;
+    }
+    :root path[style*="fill: #00d2a7;"] {
+      fill: #8bc4d9 !important;
+    }
+    :root path[style*="fill: #c5c7c7;"] {
+      fill: #dce6ee !important;
+    }
+    :root .row-selected {
+      border-color: #8bc4d9 !important;
+      color: #8bc4d9 !important;
+    }
+    :root .row-selected > .nav-button {
+      color: #8bc4d9 !important;
+    }
+    :root .row-selected > .nav-button > .icon {
+      fill: #8bc4d9 !important;
+    }
+    :root .secondary {
+      color: #8bc4d9 !important;
+    }
+    :root .nav-button,
+    :root .sidebar-section.mb {
+      color: #92a7ba !important;
+    }
+    :root .bubble {
+      background-color: #17202c;
+      color: #dce6ee;
+    }
+    :root :where(.mouse-nav) .state-bg:hover,
+    :root :where(.keyboard-nav) .state-bg:hover,
+    :root [style*="background: rgba(139, 139, 139, 0.22)"] {
+      background-color: #202b3a !important;
+    }
+    :root .nav-bg,
+    :root .content-bg,
+    :root [style*="background-color: rgb(35, 35, 35)"] {
+      background-color: #17202c !important;
+    }
+    :root [style*="background-color: rgb(17, 17, 17);"] {
+      background-color: #10161f !important;
+    }
+    :root [style*="background-color: rgba(139, 139, 139, 0.22);"] {
+      background-color: #202b3a !important;
+    }
+    :root [style*="background-color: rgba(139, 139, 139, 0.38);"] {
+      background-color: #29374a !important;
+    }
+    :root [style*="color: rgb(221, 221, 221);"] {
+      color: #dce6ee !important;
+    }
+    :root [style*="color: rgb(174, 174, 174);"] {
+      color: #c2d0dc !important;
+    }
+    :root .teamLabel {
+      background-color: #8bc4d9;
+      color: #10161f;
+    }
+    :root [style*="border: 2px solid rgb(255, 83, 83);"] {
+      border-color: #8bc4d9 !important;
+    }
+    :root [style*="color: rgb(255, 83, 83);"],
+    :root .content-accent-fg {
+      color: #8bc4d9 !important;
+    }
+    :root button.expander {
+      color: #92a7ba !important;
+    }
+    :root .logo-height > svg:nth-child(1) > path:nth-child(2) {
+      fill: #8bc4d9 !important;
+    }
+    :root ::-webkit-scrollbar-thumb {
+      background-color: #29374a;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      /* logo */
+    }
+    :root ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root body,
+    :root drawer-menu,
+    :root .list-bg {
+      background-color: #10161f !important;
+      color: #dce6ee;
+    }
+    :root .list-row {
+      background-color: #17202c;
+    }
+    :root .odd-row {
+      background-color: #202b3a;
+    }
+    :root .header-nav {
+      background-color: #17202c;
+    }
+    :root .elevated-bg,
+    :root .folder-column,
+    :root div[aria-modal] {
+      background-color: #17202c !important;
+    }
+    :root .icon[style*="fill: rgb(78, 78, 78);"] {
+      fill: #dce6ee !important;
+    }
+    :root .icon[style*="fill: rgb(174, 174, 174);"] {
+      fill: #92a7ba !important;
+    }
+    :root .icon[style*="fill: rgb(255, 83, 83);"] {
+      fill: #8bc4d9 !important;
+    }
+    :root .h2 {
+      color: #c2d0dc !important;
+    }
+    :root .bottom-nav {
+      background: #10161f !important;
+      color: #dce6ee !important;
+    }
+    :root .dropdown-button,
+    :root .dropdown-button div {
+      color: #dce6ee !important;
+    }
+    :root .dropdown-button:hover {
+      background-color: #29374a !important;
+    }
+    :root path[style*="fill: #00d2a7;"] {
+      fill: #8bc4d9 !important;
+    }
+    :root path[style*="fill: #c5c7c7;"] {
+      fill: #dce6ee !important;
+    }
+    :root .row-selected {
+      border-color: #8bc4d9 !important;
+      color: #8bc4d9 !important;
+    }
+    :root .row-selected > .nav-button {
+      color: #8bc4d9 !important;
+    }
+    :root .row-selected > .nav-button > .icon {
+      fill: #8bc4d9 !important;
+    }
+    :root .secondary {
+      color: #8bc4d9 !important;
+    }
+    :root .nav-button,
+    :root .sidebar-section.mb {
+      color: #92a7ba !important;
+    }
+    :root .bubble {
+      background-color: #17202c;
+      color: #dce6ee;
+    }
+    :root :where(.mouse-nav) .state-bg:hover,
+    :root :where(.keyboard-nav) .state-bg:hover,
+    :root [style*="background: rgba(139, 139, 139, 0.22)"] {
+      background-color: #202b3a !important;
+    }
+    :root .nav-bg,
+    :root .content-bg,
+    :root [style*="background-color: rgb(35, 35, 35)"] {
+      background-color: #17202c !important;
+    }
+    :root [style*="background-color: rgb(17, 17, 17);"] {
+      background-color: #10161f !important;
+    }
+    :root [style*="background-color: rgba(139, 139, 139, 0.22);"] {
+      background-color: #202b3a !important;
+    }
+    :root [style*="background-color: rgba(139, 139, 139, 0.38);"] {
+      background-color: #29374a !important;
+    }
+    :root [style*="color: rgb(221, 221, 221);"] {
+      color: #dce6ee !important;
+    }
+    :root [style*="color: rgb(174, 174, 174);"] {
+      color: #c2d0dc !important;
+    }
+    :root .teamLabel {
+      background-color: #8bc4d9;
+      color: #10161f;
+    }
+    :root [style*="border: 2px solid rgb(255, 83, 83);"] {
+      border-color: #8bc4d9 !important;
+    }
+    :root [style*="color: rgb(255, 83, 83);"],
+    :root .content-accent-fg {
+      color: #8bc4d9 !important;
+    }
+    :root button.expander {
+      color: #92a7ba !important;
+    }
+    :root .logo-height > svg:nth-child(1) > path:nth-child(2) {
+      fill: #8bc4d9 !important;
+    }
+    :root ::-webkit-scrollbar-thumb {
+      background-color: #29374a;
+    }
+  }

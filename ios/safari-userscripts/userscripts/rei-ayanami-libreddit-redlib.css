@@ -1,0 +1,199 @@
+/* ==UserStyle==
+@name        Rei Ayanami - Libreddit/Redlib
+@description Cold clinical slate & ice-blue Rei Ayanami theme for Libreddit/Redlib
+@version     1.0.0
+@match       *://*.libredd.it/*
+@match       *://*.libreddit.spike.codes/*
+@match       *://*.libreddit.dothq.co/*
+@match       *://*.libreddit.kavin.rocks/*
+@match       *://*.reddit.invak.id/*
+@match       *://*.reddit.phii.me/*
+@match       *://*.lr.riverside.rocks/*
+@match       *://*.libreddit.strongthany.cc/*
+@match       *://*.libreddit.database.red/*
+@match       *://*.libreddit.privacy.com.de/*
+@match       *://*.libreddit.domain.glass/*
+@match       *://*.libreddit.sugoma.tk/*
+@match       *://*.libreddit.jamiethalacker.dev/*
+@match       *://*.reddit.artemislena.eu/*
+@match       *://*.r.nf/*
+@match       *://*.libreddit.some-things.org/*
+@match       *://*.reddit.stuehieyr.com/*
+@match       *://*.lr.mint.lgbt/*
+@match       *://*.libreddit.igna.rocks/*
+@match       *://*.libreddit.autarkic.org/*
+@match       *://*.libreddit.flux.industries/*
+@match       *://*.libreddit.drivet.xyz/*
+@match       *://*.lr.oversold.host/*
+@match       *://*.libreddit.de/*
+@match       *://*.libreddit.pussthecat.org/*
+@match       *://*.libreddit.mutahar.rocks/*
+@match       *://*.libreddit.northboot.xyz/*
+@match       *://*.leddit.xyz/*
+@match       *://*.de.leddit.xyz/*
+@match       *://*.lr.cowfee.moe/*
+@match       *://*.libreddit.hu/*
+@match       *://*.libreddit.totaldarkness.net/*
+@match       *://*.libreddit.esmailelbob.xyz/*
+@match       *://*.lr.vern.cc/*
+@match       *://*.libreddit.nl/*
+@match       *://*.lr.stilic.ml/*
+@match       *://*.reddi.tk/*
+@match       *://*.libreddit.bus-hit.me/*
+@match       *://*.libreddit.datatunnel.xyz/*
+@match       *://*.libreddit.crewz.me/*
+@match       *://*.r.walkx.org/*
+@match       *://*.libreddit.kylrth.com/*
+@match       *://*.libreddit.yonalee.eu/*
+@match       *://*.libreddit.winscloud.net/*
+@match       *://*.libreddit.tiekoetter.com/*
+@match       *://*.reddit.rtrace.io/*
+@match       *://*.libreddit.lunar.icu/*
+@match       *://*.libreddit.privacydev.net/*
+@match       *://*.libreddit.notyourcomputer.net/*
+@match       *://*.r.ahwx.org/*
+@match       *://*.bob.fr.to/*
+@match       *://*.reddit.beparanoid.de/*
+@match       *://*.libreddit.dcs0.hu/*
+@match       *://*.reddit.dr460nf1r3.org/*
+@match       *://*.rd.jae.su/*
+@match       *://*.libreddit.mha.fi/*
+@match       *://*.libreddit.foss.wtf/*
+@match       *://*.libreddit.encrypted-data.xyz/*
+@match       *://*.libreddit.eu.org/*
+@match       *://*.l.opnxng.com/*
+@match       *://*.safereddit.com/*
+@match       *://*.libreddit.projectsegfau.lt/*
+@match       *://*.redlib.catsarch.com/*
+@match       *://*.reddit.idevicehacked.com/*
+@match       *://*.redlib.freedit.eu/*
+@match       *://*.redlib.perennialte.ch/*
+@match       *://*.redlib.tux.pizza/*
+@match       *://*.redlib.vimmer.dev/*
+@match       *://*.lr.n8pjl.ca/*
+@match       *://*.reddit.owo.si/*
+@match       *://*.redlib.ducks.party/*
+@match       *://*.red.ngn.tf/*
+@match       *://*.redlib.dnfetheus.xyz/*
+@match       *://*.redlib.cow.rip/*
+@match       *://*.r.darrennathanael.com/*
+@match       *://*.redlib.kittywi.re/*
+@match       *://*.redlib.privacyredirect.com/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+.light,
+  .gruvboxlight {
+    color-scheme: dark;
+    --accent: #8bc4d9 !important;
+    --green: #84c9a1 !important;
+    --text: #dce6ee !important;
+    --foreground: #0c1118 !important;
+    --background: #17202c !important;
+    --outside: #10161f !important;
+    --post: #10161f !important;
+    --panel-border: none !important;
+    --highlighted: #202b3a !important;
+    --visited: #55687b !important;
+    --shadow: 0 5px 15px 0 transparent !important;
+    --nsfw: #df9162 !important;
+    --admin: #cf5062 !important;
+    /* thumbnail titles */
+  }
+  .light ::selection,
+  .gruvboxlight ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  .light input::placeholder,
+  .gruvboxlight input::placeholder,
+  .light textarea::placeholder,
+  .gruvboxlight textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  .light .post_thumbnail span,
+  .gruvboxlight .post_thumbnail span {
+    background-color: #17202c;
+    color: #dce6ee;
+  }
+  .dark,
+  .black,
+  .doomone,
+  .gruvboxdark,
+  .dracula,
+  .gold,
+  .laserwave,
+  .nord,
+  .rosebox,
+  .violet,
+  :root {
+    color-scheme: dark;
+    --accent: #8bc4d9 !important;
+    --green: #84c9a1 !important;
+    --text: #dce6ee !important;
+    --foreground: #0c1118 !important;
+    --background: #17202c !important;
+    --outside: #10161f !important;
+    --post: #10161f !important;
+    --panel-border: none !important;
+    --highlighted: #202b3a !important;
+    --visited: #55687b !important;
+    --shadow: 0 5px 15px 0 transparent !important;
+    --nsfw: #df9162 !important;
+    --admin: #cf5062 !important;
+    /* thumbnail titles */
+  }
+  .dark ::selection,
+  .black ::selection,
+  .doomone ::selection,
+  .gruvboxdark ::selection,
+  .dracula ::selection,
+  .gold ::selection,
+  .laserwave ::selection,
+  .nord ::selection,
+  .rosebox ::selection,
+  .violet ::selection,
+  :root ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  .dark input::placeholder,
+  .black input::placeholder,
+  .doomone input::placeholder,
+  .gruvboxdark input::placeholder,
+  .dracula input::placeholder,
+  .gold input::placeholder,
+  .laserwave input::placeholder,
+  .nord input::placeholder,
+  .rosebox input::placeholder,
+  .violet input::placeholder,
+  :root input::placeholder,
+  .dark textarea::placeholder,
+  .black textarea::placeholder,
+  .doomone textarea::placeholder,
+  .gruvboxdark textarea::placeholder,
+  .dracula textarea::placeholder,
+  .gold textarea::placeholder,
+  .laserwave textarea::placeholder,
+  .nord textarea::placeholder,
+  .rosebox textarea::placeholder,
+  .violet textarea::placeholder,
+  :root textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  .dark .post_thumbnail span,
+  .black .post_thumbnail span,
+  .doomone .post_thumbnail span,
+  .gruvboxdark .post_thumbnail span,
+  .dracula .post_thumbnail span,
+  .gold .post_thumbnail span,
+  .laserwave .post_thumbnail span,
+  .nord .post_thumbnail span,
+  .rosebox .post_thumbnail span,
+  .violet .post_thumbnail span,
+  :root .post_thumbnail span {
+    background-color: #17202c;
+    color: #dce6ee;
+  }

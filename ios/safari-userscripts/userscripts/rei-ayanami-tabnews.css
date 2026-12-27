@@ -1,0 +1,392 @@
+/* ==UserStyle==
+@name        Rei Ayanami - TabNews
+@description Cold clinical slate & ice-blue Rei Ayanami theme for TabNews
+@version     1.0.0
+@match       *://*.tabnews.com.br/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+:root:has(div[data-color-mode="dark"]) {
+    color-scheme: dark;
+    --bgColor-default: #17202c;
+    --bgColor-emphasis: #0c1118;
+    --fgColor-default: #dce6ee;
+    --bgColor-neutral-emphasis: #92a7ba;
+    --bgColor-accent-emphasis: #8bc4d9;
+    --fgColor-accent: #8bc4d9;
+    --fgColor-onEmphasis: #dce6ee;
+    --color-accent-fg: #8bc4d9;
+    --fgColor-muted: #55687b;
+    --borderColor-default: #202b3a;
+    --button-default-bgColor-rest: #17202c;
+    --button-default-bgColor-hover: #0c1118;
+    --button-default-fgColor-rest: #dce6ee;
+    --button-default-fgColor-hover: #dce6ee;
+    --button-primary-bgColor-rest: #8bc4d9;
+    --button-primary-bgColor-disabled: rgba(139, 196, 217, 0.85);
+    --button-primary-fgColor-disabled: #dce6ee;
+    --button-primary-fgColor-rest: #202b3a;
+    --button-primary-bgColor-hover: #78bad3;
+    --button-primary-fgColor-hover: #202b3a;
+    --button-default-bgColor-active: #17202c;
+    --controlKnob-bgColor-rest: #0c1118;
+    --bgColor-accent-muted: #10161f;
+    --fgColor-danger: #d96373;
+    --button-danger-bgColor-hover: #d96373;
+    --control-danger-fgColor-hover: #d96373;
+    --control-danger-bgColor-hover: #10161f;
+    --bgColor-success-emphasis: #84c9a1;
+    --fgColor-success: #84c9a1;
+    /* Create post box */
+    --codeMirror-fgColor: #dce6ee;
+    --bgColor-muted: #17202c;
+    --bgColor-inset: #17202c;
+    --color-prettylights-syntax-markup-heading: #dce6ee;
+    --color-prettylights-syntax-markup-inserted-text: #92a7ba;
+    --color-prettylights-syntax-string: #8ab4e8;
+    /* Header */
+    --header-bgColor: #10161f;
+    --header-fgColor-default: #dce6ee;
+    --color-header-text: #dce6ee;
+    --header-fgColor-logo: #dce6ee;
+    --color-header-logo: #dce6ee;
+    --color-checks-input-placeholder-text: #dce6ee;
+    --headerSearch-bgColor: #10161f;
+    --headerSearch-borderColor: #55687b;
+    --color-prettylights-syntax-variable: #b5a4dc;
+    --color-prettylights-syntax-markup-list: #dce6ee;
+    /* Style the button to change theme when light theme is on */
+    /* Style the "Status" page */
+    /* Style the "Search with Google" overlay box */
+  }
+  :root:has(div[data-color-mode="dark"]) ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  :root:has(div[data-color-mode="dark"]) input::placeholder,
+  :root:has(div[data-color-mode="dark"]) textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  :root:has(div[data-color-mode="dark"]) input[type="checkbox"] {
+    --fgColor-onEmphasis: #202b3a;
+  }
+  :root:has(div[data-color-mode="dark"]) #nprogress .bar {
+    background: #8bc4d9;
+  }
+  :root:has(div[data-color-mode="dark"]) button[style="--button-color: #e7dfc3;"] svg {
+    color: #82cde0;
+  }
+  :root:has(div[data-color-mode="dark"]) button[style="--button-color: #ecdc0f99;"] svg {
+    color: #e6c88a;
+  }
+  :root:has(div[data-color-mode="dark"]) svg[fill="#0969da"] {
+    fill: #8ab4e8;
+  }
+  :root:has(div[data-color-mode="dark"]) svg[fill="#2da44e"] {
+    fill: #84c9a1;
+  }
+  :root:has(div[data-color-mode="dark"]) text {
+    fill: #dce6ee;
+  }
+  :root:has(div[data-color-mode="dark"]) path.recharts-rectangle {
+    fill: #8bc4d9;
+  }
+  :root:has(div[data-color-mode="dark"]) path.recharts-rectangle.recharts-tooltip-cursor {
+    fill: #55687b;
+  }
+  :root:has(div[data-color-mode="dark"]) div.recharts-default-tooltip {
+    border-color: #55687b !important;
+  }
+  :root:has(div[data-color-mode="dark"]) li.recharts-tooltip-item {
+    color: #8bc4d9 !important;
+  }
+  :root:has(div[data-color-mode="dark"]) div[overflow="hidden"] {
+    border-color: #55687b;
+  }
+  :root:has(div[data-color-mode="dark"]) div[overflow="hidden"] * {
+    border-color: #55687b;
+  }
+  :root:has(div[data-color-mode="dark"]) div[class*="Overlay__StyledOverlay"] {
+    background: #17202c;
+  }
+  :root:has(div[data-color-mode="dark"]) div[class*="Overlay__StyledOverlay"] h2 {
+    color: #dce6ee;
+  }
+  :root:has(div[data-color-mode="dark"]) div[class*="Overlay__StyledOverlay"] .gsc-control-cse {
+    background: #17202c;
+    border-color: transparent;
+  }
+  :root:has(div[data-color-mode="dark"]) div[class*="Overlay__StyledOverlay"] .gsc-input-box {
+    background: #17202c;
+    border-color: #55687b;
+  }
+  :root:has(div[data-color-mode="dark"]) div[class*="Overlay__StyledOverlay"] .gsc-input {
+    background: transparent;
+    color: #dce6ee;
+  }
+  :root:has(div[data-color-mode="dark"]) div[class*="Overlay__StyledOverlay"] .gsc-search-button > button {
+    border-color: #55687b;
+    background: #17202c !important;
+  }
+  :root:has(div[data-color-mode="dark"]) div[class*="Overlay__StyledOverlay"] .gsc-search-button > button svg {
+    fill: #dce6ee;
+  }
+  :root:has(div[data-color-mode="dark"]) .gsc-completion-container {
+    background: #17202c !important;
+    border-color: #55687b;
+  }
+  :root:has(div[data-color-mode="dark"]) .gsc-completion-container .gsc-completion-selected {
+    background: #0c1118;
+  }
+  :root:has(div[data-color-mode="dark"]) .gsc-completion-container span {
+    color: #dce6ee !important;
+  }
+  :root:has(div[data-color-mode="dark"]) .gsc-refinementhActive,
+  :root:has(div[data-color-mode="dark"]) .gsc-refinementhInactive {
+    color: #dce6ee;
+    background: #17202c;
+    border-color: #8bc4d9;
+  }
+  :root:has(div[data-color-mode="dark"]) .gsc-option-menu-container {
+    color: #dce6ee;
+  }
+  :root:has(div[data-color-mode="dark"]) .gsc-option-menu-container .gsc-selected-option-container {
+    background: #17202c;
+    border-color: #dce6ee;
+    color: #dce6ee;
+  }
+  :root:has(div[data-color-mode="dark"]) .gsc-option-menu-container .gsc-option-menu {
+    background: #17202c;
+  }
+  :root:has(div[data-color-mode="dark"]) .gsc-option-menu-container .gsc-option-menu .gsc-option-menu-item-highlighted {
+    background: #0c1118;
+  }
+  :root:has(div[data-color-mode="dark"]) .gsc-result-info,
+  :root:has(div[data-color-mode="dark"]) .gsc-orderby-label,
+  :root:has(div[data-color-mode="dark"]) .gs-label,
+  :root:has(div[data-color-mode="dark"]) .gs-title,
+  :root:has(div[data-color-mode="dark"]) .gs-snippet,
+  :root:has(div[data-color-mode="dark"]) .gsc-option-menu-item,
+  :root:has(div[data-color-mode="dark"]) .gscb_a {
+    color: #dce6ee !important;
+  }
+  :root:has(div[data-color-mode="dark"]) .gsc-result-info b,
+  :root:has(div[data-color-mode="dark"]) .gsc-orderby-label b,
+  :root:has(div[data-color-mode="dark"]) .gs-label b,
+  :root:has(div[data-color-mode="dark"]) .gs-title b,
+  :root:has(div[data-color-mode="dark"]) .gs-snippet b,
+  :root:has(div[data-color-mode="dark"]) .gsc-option-menu-item b,
+  :root:has(div[data-color-mode="dark"]) .gscb_a b {
+    color: #dce6ee !important;
+  }
+  :root:has(div[data-color-mode="dark"]) .gsc-webResult {
+    border-color: transparent;
+    background: #17202c;
+  }
+  :root:has(div[data-color-mode="dark"]) .gsc-webResult .gsc-url-top > * {
+    color: #8bc4d9;
+  }
+  :root:has(div[data-color-mode="dark"]) .gsc-cursor-page {
+    background: #17202c;
+    color: #dce6ee;
+    border-color: #dce6ee;
+  }
+  :root:has(div[data-color-mode="dark"]) .gcsc-find-more-on-google {
+    color: #dce6ee;
+  }
+  :root:has(div[data-color-mode="dark"]) .gcsc-find-more-on-google svg {
+    fill: #dce6ee;
+  }
+  :root:has(div[data-color-mode="light"]) {
+    color-scheme: dark;
+    --bgColor-default: #17202c;
+    --bgColor-emphasis: #0c1118;
+    --fgColor-default: #dce6ee;
+    --bgColor-neutral-emphasis: #92a7ba;
+    --bgColor-accent-emphasis: #8bc4d9;
+    --fgColor-accent: #8bc4d9;
+    --fgColor-onEmphasis: #dce6ee;
+    --color-accent-fg: #8bc4d9;
+    --fgColor-muted: #55687b;
+    --borderColor-default: #202b3a;
+    --button-default-bgColor-rest: #17202c;
+    --button-default-bgColor-hover: #0c1118;
+    --button-default-fgColor-rest: #dce6ee;
+    --button-default-fgColor-hover: #dce6ee;
+    --button-primary-bgColor-rest: #8bc4d9;
+    --button-primary-bgColor-disabled: rgba(139, 196, 217, 0.85);
+    --button-primary-fgColor-disabled: #dce6ee;
+    --button-primary-fgColor-rest: #202b3a;
+    --button-primary-bgColor-hover: #78bad3;
+    --button-primary-fgColor-hover: #202b3a;
+    --button-default-bgColor-active: #17202c;
+    --controlKnob-bgColor-rest: #0c1118;
+    --bgColor-accent-muted: #10161f;
+    --fgColor-danger: #d96373;
+    --button-danger-bgColor-hover: #d96373;
+    --control-danger-fgColor-hover: #d96373;
+    --control-danger-bgColor-hover: #10161f;
+    --bgColor-success-emphasis: #84c9a1;
+    --fgColor-success: #84c9a1;
+    /* Create post box */
+    --codeMirror-fgColor: #dce6ee;
+    --bgColor-muted: #17202c;
+    --bgColor-inset: #17202c;
+    --color-prettylights-syntax-markup-heading: #dce6ee;
+    --color-prettylights-syntax-markup-inserted-text: #92a7ba;
+    --color-prettylights-syntax-string: #8ab4e8;
+    /* Header */
+    --header-bgColor: #10161f;
+    --header-fgColor-default: #dce6ee;
+    --color-header-text: #dce6ee;
+    --header-fgColor-logo: #dce6ee;
+    --color-header-logo: #dce6ee;
+    --color-checks-input-placeholder-text: #dce6ee;
+    --headerSearch-bgColor: #10161f;
+    --headerSearch-borderColor: #55687b;
+    --color-prettylights-syntax-variable: #b5a4dc;
+    --color-prettylights-syntax-markup-list: #dce6ee;
+    /* Style the button to change theme when light theme is on */
+    /* Style the "Status" page */
+    /* Style the "Search with Google" overlay box */
+  }
+  :root:has(div[data-color-mode="light"]) ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  :root:has(div[data-color-mode="light"]) input::placeholder,
+  :root:has(div[data-color-mode="light"]) textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  :root:has(div[data-color-mode="light"]) input[type="checkbox"] {
+    --fgColor-onEmphasis: #202b3a;
+  }
+  :root:has(div[data-color-mode="light"]) #nprogress .bar {
+    background: #8bc4d9;
+  }
+  :root:has(div[data-color-mode="light"]) button[style="--button-color: #e7dfc3;"] svg {
+    color: #82cde0;
+  }
+  :root:has(div[data-color-mode="light"]) button[style="--button-color: #ecdc0f99;"] svg {
+    color: #e6c88a;
+  }
+  :root:has(div[data-color-mode="light"]) svg[fill="#0969da"] {
+    fill: #8ab4e8;
+  }
+  :root:has(div[data-color-mode="light"]) svg[fill="#2da44e"] {
+    fill: #84c9a1;
+  }
+  :root:has(div[data-color-mode="light"]) text {
+    fill: #dce6ee;
+  }
+  :root:has(div[data-color-mode="light"]) path.recharts-rectangle {
+    fill: #8bc4d9;
+  }
+  :root:has(div[data-color-mode="light"]) path.recharts-rectangle.recharts-tooltip-cursor {
+    fill: #55687b;
+  }
+  :root:has(div[data-color-mode="light"]) div.recharts-default-tooltip {
+    border-color: #55687b !important;
+  }
+  :root:has(div[data-color-mode="light"]) li.recharts-tooltip-item {
+    color: #8bc4d9 !important;
+  }
+  :root:has(div[data-color-mode="light"]) div[overflow="hidden"] {
+    border-color: #55687b;
+  }
+  :root:has(div[data-color-mode="light"]) div[overflow="hidden"] * {
+    border-color: #55687b;
+  }
+  :root:has(div[data-color-mode="light"]) div[class*="Overlay__StyledOverlay"] {
+    background: #17202c;
+  }
+  :root:has(div[data-color-mode="light"]) div[class*="Overlay__StyledOverlay"] h2 {
+    color: #dce6ee;
+  }
+  :root:has(div[data-color-mode="light"]) div[class*="Overlay__StyledOverlay"] .gsc-control-cse {
+    background: #17202c;
+    border-color: transparent;
+  }
+  :root:has(div[data-color-mode="light"]) div[class*="Overlay__StyledOverlay"] .gsc-input-box {
+    background: #17202c;
+    border-color: #55687b;
+  }
+  :root:has(div[data-color-mode="light"]) div[class*="Overlay__StyledOverlay"] .gsc-input {
+    background: transparent;
+    color: #dce6ee;
+  }
+  :root:has(div[data-color-mode="light"]) div[class*="Overlay__StyledOverlay"] .gsc-search-button > button {
+    border-color: #55687b;
+    background: #17202c !important;
+  }
+  :root:has(div[data-color-mode="light"]) div[class*="Overlay__StyledOverlay"] .gsc-search-button > button svg {
+    fill: #dce6ee;
+  }
+  :root:has(div[data-color-mode="light"]) .gsc-completion-container {
+    background: #17202c !important;
+    border-color: #55687b;
+  }
+  :root:has(div[data-color-mode="light"]) .gsc-completion-container .gsc-completion-selected {
+    background: #0c1118;
+  }
+  :root:has(div[data-color-mode="light"]) .gsc-completion-container span {
+    color: #dce6ee !important;
+  }
+  :root:has(div[data-color-mode="light"]) .gsc-refinementhActive,
+  :root:has(div[data-color-mode="light"]) .gsc-refinementhInactive {
+    color: #dce6ee;
+    background: #17202c;
+    border-color: #8bc4d9;
+  }
+  :root:has(div[data-color-mode="light"]) .gsc-option-menu-container {
+    color: #dce6ee;
+  }
+  :root:has(div[data-color-mode="light"]) .gsc-option-menu-container .gsc-selected-option-container {
+    background: #17202c;
+    border-color: #dce6ee;
+    color: #dce6ee;
+  }
+  :root:has(div[data-color-mode="light"]) .gsc-option-menu-container .gsc-option-menu {
+    background: #17202c;
+  }
+  :root:has(div[data-color-mode="light"]) .gsc-option-menu-container .gsc-option-menu .gsc-option-menu-item-highlighted {
+    background: #0c1118;
+  }
+  :root:has(div[data-color-mode="light"]) .gsc-result-info,
+  :root:has(div[data-color-mode="light"]) .gsc-orderby-label,
+  :root:has(div[data-color-mode="light"]) .gs-label,
+  :root:has(div[data-color-mode="light"]) .gs-title,
+  :root:has(div[data-color-mode="light"]) .gs-snippet,
+  :root:has(div[data-color-mode="light"]) .gsc-option-menu-item,
+  :root:has(div[data-color-mode="light"]) .gscb_a {
+    color: #dce6ee !important;
+  }
+  :root:has(div[data-color-mode="light"]) .gsc-result-info b,
+  :root:has(div[data-color-mode="light"]) .gsc-orderby-label b,
+  :root:has(div[data-color-mode="light"]) .gs-label b,
+  :root:has(div[data-color-mode="light"]) .gs-title b,
+  :root:has(div[data-color-mode="light"]) .gs-snippet b,
+  :root:has(div[data-color-mode="light"]) .gsc-option-menu-item b,
+  :root:has(div[data-color-mode="light"]) .gscb_a b {
+    color: #dce6ee !important;
+  }
+  :root:has(div[data-color-mode="light"]) .gsc-webResult {
+    border-color: transparent;
+    background: #17202c;
+  }
+  :root:has(div[data-color-mode="light"]) .gsc-webResult .gsc-url-top > * {
+    color: #8bc4d9;
+  }
+  :root:has(div[data-color-mode="light"]) .gsc-cursor-page {
+    background: #17202c;
+    color: #dce6ee;
+    border-color: #dce6ee;
+  }
+  :root:has(div[data-color-mode="light"]) .gcsc-find-more-on-google {
+    color: #dce6ee;
+  }
+  :root:has(div[data-color-mode="light"]) .gcsc-find-more-on-google svg {
+    fill: #dce6ee;
+  }

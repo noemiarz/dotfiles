@@ -1,0 +1,196 @@
+/* ==UserStyle==
+@name        Rei Ayanami - NixOS Search
+@description Cold clinical slate & ice-blue Rei Ayanami theme for NixOS Search
+@version     1.0.0
+@match       *://*.search.nixos.org/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: light) {
+    :root:not([data-theme]) {
+      color-scheme: dark;
+      --background-color: #17202c;
+      --badge-background: #35465c;
+      --button-active-background: #29374a;
+      --button-active-hover-background: #35465c;
+      --button-background: #202b3a;
+      --button-hover-background: #35465c;
+      --color-active-hover-tab: #29374a;
+      --color-active-tab: #202b3a;
+      --color-hover-tab: #29374a;
+      --headerbar-background-color: #10161f;
+      --hover-background: #202b3a;
+      --link-color: #8bc4d9;
+      --info-label-background: #8bc4d9;
+      --dark-blue: #8bc4d9;
+      --light-blue: #8bc4d9;
+      --line-color: #202b3a;
+      --search-result-short-details-color: #c2d0dc;
+      --search-result-divider-line-color: #202b3a;
+      --search-result-title-color: #8bc4d9;
+      --search-sidebar-link-color: #dce6ee;
+      --search-sidebar-selected-link-background: #8bc4d9;
+      --search-sidebar-selected-link-color: #0c1118;
+      --terminal-background: #202b3a;
+      --terminal-color: #dce6ee;
+      --text-color: #dce6ee;
+      --text-color-light: #dce6ee;
+      --text-color-warning: #e6c88a;
+      /* Experimental Flakes label */
+    }
+    :root:not([data-theme]) ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root:not([data-theme]) input::placeholder,
+    :root:not([data-theme]) textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root:not([data-theme]) .badge {
+      color: #dce6ee;
+    }
+    :root:not([data-theme]) .label {
+      color: #17202c;
+      text-shadow: none;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme]) {
+      color-scheme: dark;
+      --background-color: #17202c;
+      --badge-background: #35465c;
+      --button-active-background: #29374a;
+      --button-active-hover-background: #35465c;
+      --button-background: #202b3a;
+      --button-hover-background: #35465c;
+      --color-active-hover-tab: #29374a;
+      --color-active-tab: #202b3a;
+      --color-hover-tab: #29374a;
+      --headerbar-background-color: #10161f;
+      --hover-background: #202b3a;
+      --link-color: #8bc4d9;
+      --info-label-background: #8bc4d9;
+      --dark-blue: #8bc4d9;
+      --light-blue: #8bc4d9;
+      --line-color: #202b3a;
+      --search-result-short-details-color: #c2d0dc;
+      --search-result-divider-line-color: #202b3a;
+      --search-result-title-color: #8bc4d9;
+      --search-sidebar-link-color: #dce6ee;
+      --search-sidebar-selected-link-background: #8bc4d9;
+      --search-sidebar-selected-link-color: #0c1118;
+      --terminal-background: #202b3a;
+      --terminal-color: #dce6ee;
+      --text-color: #dce6ee;
+      --text-color-light: #dce6ee;
+      --text-color-warning: #e6c88a;
+      /* Experimental Flakes label */
+    }
+    :root:not([data-theme]) ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root:not([data-theme]) input::placeholder,
+    :root:not([data-theme]) textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root:not([data-theme]) .badge {
+      color: #dce6ee;
+    }
+    :root:not([data-theme]) .label {
+      color: #17202c;
+      text-shadow: none;
+    }
+  }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --background-color: #17202c;
+    --badge-background: #35465c;
+    --button-active-background: #29374a;
+    --button-active-hover-background: #35465c;
+    --button-background: #202b3a;
+    --button-hover-background: #35465c;
+    --color-active-hover-tab: #29374a;
+    --color-active-tab: #202b3a;
+    --color-hover-tab: #29374a;
+    --headerbar-background-color: #10161f;
+    --hover-background: #202b3a;
+    --link-color: #8bc4d9;
+    --info-label-background: #8bc4d9;
+    --dark-blue: #8bc4d9;
+    --light-blue: #8bc4d9;
+    --line-color: #202b3a;
+    --search-result-short-details-color: #c2d0dc;
+    --search-result-divider-line-color: #202b3a;
+    --search-result-title-color: #8bc4d9;
+    --search-sidebar-link-color: #dce6ee;
+    --search-sidebar-selected-link-background: #8bc4d9;
+    --search-sidebar-selected-link-color: #0c1118;
+    --terminal-background: #202b3a;
+    --terminal-color: #dce6ee;
+    --text-color: #dce6ee;
+    --text-color-light: #dce6ee;
+    --text-color-warning: #e6c88a;
+    /* Experimental Flakes label */
+  }
+  :root[data-theme="dark"] ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  :root[data-theme="dark"] input::placeholder,
+  :root[data-theme="dark"] textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  :root[data-theme="dark"] .badge {
+    color: #dce6ee;
+  }
+  :root[data-theme="dark"] .label {
+    color: #17202c;
+    text-shadow: none;
+  }
+  :root[data-theme="light"] {
+    color-scheme: dark;
+    --background-color: #17202c;
+    --badge-background: #35465c;
+    --button-active-background: #29374a;
+    --button-active-hover-background: #35465c;
+    --button-background: #202b3a;
+    --button-hover-background: #35465c;
+    --color-active-hover-tab: #29374a;
+    --color-active-tab: #202b3a;
+    --color-hover-tab: #29374a;
+    --headerbar-background-color: #10161f;
+    --hover-background: #202b3a;
+    --link-color: #8bc4d9;
+    --info-label-background: #8bc4d9;
+    --dark-blue: #8bc4d9;
+    --light-blue: #8bc4d9;
+    --line-color: #202b3a;
+    --search-result-short-details-color: #c2d0dc;
+    --search-result-divider-line-color: #202b3a;
+    --search-result-title-color: #8bc4d9;
+    --search-sidebar-link-color: #dce6ee;
+    --search-sidebar-selected-link-background: #8bc4d9;
+    --search-sidebar-selected-link-color: #0c1118;
+    --terminal-background: #202b3a;
+    --terminal-color: #dce6ee;
+    --text-color: #dce6ee;
+    --text-color-light: #dce6ee;
+    --text-color-warning: #e6c88a;
+    /* Experimental Flakes label */
+  }
+  :root[data-theme="light"] ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  :root[data-theme="light"] input::placeholder,
+  :root[data-theme="light"] textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  :root[data-theme="light"] .badge {
+    color: #dce6ee;
+  }
+  :root[data-theme="light"] .label {
+    color: #17202c;
+    text-shadow: none;
+  }

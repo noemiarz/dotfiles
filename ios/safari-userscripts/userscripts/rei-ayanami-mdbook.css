@@ -1,0 +1,220 @@
+/* ==UserStyle==
+@name        Rei Ayanami - mdBook
+@description Cold clinical slate & ice-blue Rei Ayanami theme for mdBook
+@version     1.0.0
+@match       *://*.rust-lang.github.io/*
+@match       *://*.doc.rust-lang.org/*
+@match       *://*.rust-book.cs.brown.edu/*
+@match       *://*.rustc-dev-guide.rust-lang.org/*
+@match       *://*.forge.rust-lang.org/*
+@match       *://*.lang-team.rust-lang.org/*
+@match       *://*.doc.redox-os.org/*
+@match       https://lukaswirth.dev/tlborm/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+@import url("https://unpkg.com/@catppuccin/highlightjs@1.0.0/css/catppuccin-variables.css");
+  @media (prefers-color-scheme: light) {
+    :root {
+      color-scheme: dark;
+      --ctp-rosewater: #e8d4d8;
+      --ctp-flamingo: #dfc0c8;
+      --ctp-pink: #e3a8c4;
+      --ctp-mauve: #b5a4dc;
+      --ctp-red: #d96373;
+      --ctp-maroon: #cf5062;
+      --ctp-peach: #df9162;
+      --ctp-yellow: #e6c88a;
+      --ctp-green: #84c9a1;
+      --ctp-teal: #8bc4d9;
+      --ctp-sky: #82cde0;
+      --ctp-sapphire: #7bb6d8;
+      --ctp-blue: #8ab4e8;
+      --ctp-lavender: #b4c3eb;
+      --ctp-text: #dce6ee;
+      --ctp-subtext1: #c2d0dc;
+      --ctp-subtext0: #92a7ba;
+      --ctp-overlay2: #7b90a3;
+      --ctp-overlay1: #667a8d;
+      --ctp-overlay0: #55687b;
+      --ctp-surface2: #35465c;
+      --ctp-surface1: #29374a;
+      --ctp-surface0: #202b3a;
+      --ctp-base: #17202c;
+      --ctp-mantle: #10161f;
+      --ctp-crust: #0c1118;
+      --bg: #17202c;
+      --fg: #dce6ee;
+      --sidebar-bg: #10161f;
+      --sidebar-fg: #dce6ee;
+      --sidebar-non-existant: #55687b;
+      --sidebar-active: #8ab4e8;
+      --sidebar-spacer: #55687b;
+      --scrollbar: #55687b;
+      --icons: #55687b;
+      --icons-hover: #7b90a3;
+      --links: #8ab4e8;
+      --inline-code-color: #dce6ee;
+      --theme-popup-bg: #10161f;
+      --theme-popup-border: #55687b;
+      --theme-hover: #55687b;
+      --quote-bg: #10161f;
+      --quote-border: #0c1118;
+      --table-border-color: #202b3a;
+      --table-header-bg: #3a5160;
+      --table-alternate-bg: #10161f;
+      --searchbar-border-color: #202b3a;
+      --searchbar-bg: #10161f;
+      --searchbar-fg: #dce6ee;
+      --searchbar-shadow-color: #0c1118;
+      --searchresults-header-fg: #dce6ee;
+      --searchresults-border-color: #35465c;
+      --searchresults-li-bg: #17202c;
+      --sidebar-header-border-color: #b4c3eb;
+      --search-mark-bg: #df9162;
+      --warning-border: #df9162;
+      --copy-button-filter: brightness(0) saturate(100%) invert(74%) sepia(68%) saturate(1305%) hue-rotate(184deg) brightness(114%) contrast(46%);
+      --copy-button-filter-hover: brightness(0) saturate(100%) invert(72%) sepia(17%) saturate(1165%) hue-rotate(183deg) brightness(95%) contrast(91%);
+      --blockquote-note-color: #8ab4e8;
+      --blockquote-tip-color: #84c9a1;
+      --blockquote-important-color: #b5a4dc;
+      --blockquote-warning-color: #e6c88a;
+      --blockquote-caution-color: #d96373;
+      /* https://github.com/cognitive-engineering-lab/mdbook-quiz */
+      --mdbook-incorrect: #d96373;
+      --mdbook-correct: #84c9a1;
+    }
+    :root ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root code.hljs {
+      color: #dce6ee;
+      background: #10161f;
+    }
+    :root blockquote blockquote {
+      border-top-color: #35465c;
+      border-bottom-color: #35465c;
+    }
+    :root hr {
+      color: #35465c;
+    }
+    :root del {
+      color: #7b90a3;
+    }
+    :root .ace_gutter {
+      color: #667a8d;
+      background: #10161f;
+    }
+    :root .ace_gutter-active-line.ace_gutter-cell {
+      color: #e3a8c4;
+      background: #10161f;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --ctp-rosewater: #e8d4d8;
+      --ctp-flamingo: #dfc0c8;
+      --ctp-pink: #e3a8c4;
+      --ctp-mauve: #b5a4dc;
+      --ctp-red: #d96373;
+      --ctp-maroon: #cf5062;
+      --ctp-peach: #df9162;
+      --ctp-yellow: #e6c88a;
+      --ctp-green: #84c9a1;
+      --ctp-teal: #8bc4d9;
+      --ctp-sky: #82cde0;
+      --ctp-sapphire: #7bb6d8;
+      --ctp-blue: #8ab4e8;
+      --ctp-lavender: #b4c3eb;
+      --ctp-text: #dce6ee;
+      --ctp-subtext1: #c2d0dc;
+      --ctp-subtext0: #92a7ba;
+      --ctp-overlay2: #7b90a3;
+      --ctp-overlay1: #667a8d;
+      --ctp-overlay0: #55687b;
+      --ctp-surface2: #35465c;
+      --ctp-surface1: #29374a;
+      --ctp-surface0: #202b3a;
+      --ctp-base: #17202c;
+      --ctp-mantle: #10161f;
+      --ctp-crust: #0c1118;
+      --bg: #17202c;
+      --fg: #dce6ee;
+      --sidebar-bg: #10161f;
+      --sidebar-fg: #dce6ee;
+      --sidebar-non-existant: #55687b;
+      --sidebar-active: #8ab4e8;
+      --sidebar-spacer: #55687b;
+      --scrollbar: #55687b;
+      --icons: #55687b;
+      --icons-hover: #7b90a3;
+      --links: #8ab4e8;
+      --inline-code-color: #dce6ee;
+      --theme-popup-bg: #10161f;
+      --theme-popup-border: #55687b;
+      --theme-hover: #55687b;
+      --quote-bg: #10161f;
+      --quote-border: #0c1118;
+      --table-border-color: #202b3a;
+      --table-header-bg: #3a5160;
+      --table-alternate-bg: #10161f;
+      --searchbar-border-color: #202b3a;
+      --searchbar-bg: #10161f;
+      --searchbar-fg: #dce6ee;
+      --searchbar-shadow-color: #0c1118;
+      --searchresults-header-fg: #dce6ee;
+      --searchresults-border-color: #35465c;
+      --searchresults-li-bg: #17202c;
+      --sidebar-header-border-color: #b4c3eb;
+      --search-mark-bg: #df9162;
+      --warning-border: #df9162;
+      --copy-button-filter: brightness(0) saturate(100%) invert(74%) sepia(68%) saturate(1305%) hue-rotate(184deg) brightness(114%) contrast(46%);
+      --copy-button-filter-hover: brightness(0) saturate(100%) invert(72%) sepia(17%) saturate(1165%) hue-rotate(183deg) brightness(95%) contrast(91%);
+      --blockquote-note-color: #8ab4e8;
+      --blockquote-tip-color: #84c9a1;
+      --blockquote-important-color: #b5a4dc;
+      --blockquote-warning-color: #e6c88a;
+      --blockquote-caution-color: #d96373;
+      /* https://github.com/cognitive-engineering-lab/mdbook-quiz */
+      --mdbook-incorrect: #d96373;
+      --mdbook-correct: #84c9a1;
+    }
+    :root ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root code.hljs {
+      color: #dce6ee;
+      background: #10161f;
+    }
+    :root blockquote blockquote {
+      border-top-color: #35465c;
+      border-bottom-color: #35465c;
+    }
+    :root hr {
+      color: #35465c;
+    }
+    :root del {
+      color: #7b90a3;
+    }
+    :root .ace_gutter {
+      color: #667a8d;
+      background: #10161f;
+    }
+    :root .ace_gutter-active-line.ace_gutter-cell {
+      color: #e3a8c4;
+      background: #10161f;
+    }
+  }

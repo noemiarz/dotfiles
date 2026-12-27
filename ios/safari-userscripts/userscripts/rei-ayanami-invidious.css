@@ -1,0 +1,796 @@
+/* ==UserStyle==
+@name        Rei Ayanami - Invidious
+@description Cold clinical slate & ice-blue Rei Ayanami theme for Invidious
+@version     1.0.0
+@match       *://*.anontube.lvkaszus.pl/*
+@match       *://*.inv.citw.lgbt/*
+@match       *://*.inv.in.projectsegfau.lt/*
+@match       *://*.inv.tux.pizza/*
+@match       *://*.inv.us.projectsegfau.lt/*
+@match       *://*.inv.zzls.xyz/*
+@match       *://*.invidious.asir.dev/*
+@match       *://*.invidious.drgns.space/*
+@match       *://*.invidious.einfachzocken.eu/*
+@match       *://*.invidious.fdn.fr/*
+@match       *://*.invidious.io.lol/*
+@match       *://*.invidious.lunar.icu/*
+@match       *://*.invidious.nerdvpn.de/*
+@match       *://*.invidious.no-logs.com/*
+@match       *://*.invidious.perennialte.ch/*
+@match       *://*.invidious.privacydev.net/*
+@match       *://*.invidious.private.coffee/*
+@match       *://*.invidious.projectsegfau.lt/*
+@match       *://*.invidious.protokolla.fi/*
+@match       *://*.invidious.slipfox.xyz/*
+@match       *://*.iv.datura.network/*
+@match       *://*.iv.ggtyler.dev/*
+@match       *://*.iv.melmac.space/*
+@match       *://*.iv.nboeck.de/*
+@match       *://*.iv.winston.sh/*
+@match       *://*.onion.tube/*
+@match       *://*.vid.priv.au/*
+@match       *://*.vid.puffyan.us/*
+@match       *://*.yewtu.be/*
+@match       *://*.yt.artemislena.eu/*
+@match       *://*.yt.cdaut.de/*
+@match       *://*.yt.drgnz.club/*
+@match       *://*.yt.oelrichsgarcia.de/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: light) {
+    .no-theme {
+      color-scheme: dark;
+      background-color: #17202c !important;
+      color: #dce6ee !important;
+      /* video player background */
+      /* watch progress on videos */
+      /* Channel owner comments */
+    }
+    .no-theme ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    .no-theme input::placeholder,
+    .no-theme textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    .no-theme a,
+    .no-theme .pure-menu-heading {
+      color: #8bc4d9;
+    }
+    .no-theme a:hover,
+    .no-theme .pure-menu-heading:hover,
+    .no-theme a:focus,
+    .no-theme .pure-menu-heading:focus,
+    .no-theme a:active,
+    .no-theme .pure-menu-heading:active {
+      color: #9ecedf !important;
+    }
+    .no-theme hr,
+    .no-theme legend {
+      border-color: #29374a;
+      border-style: solid;
+    }
+    .no-theme legend {
+      color: #8bc4d9 !important;
+    }
+    .no-theme .pure-button-primary {
+      background-color: #29374a !important;
+      color: #dce6ee !important;
+      border-color: #29374a !important;
+    }
+    .no-theme .pure-button-primary:hover,
+    .no-theme .pure-button-primary:focus {
+      background-color: #35465c !important;
+      color: #dce6ee !important;
+      border-color: #29374a !important;
+    }
+    .no-theme .pure-button-secondary {
+      background-color: #8bc4d9 !important;
+      color: #0c1118 !important;
+      border-color: #29374a !important;
+    }
+    .no-theme .pure-button-secondary:hover,
+    .no-theme .pure-button-secondary:focus {
+      background-color: #93c8dc !important;
+      color: #0c1118 !important;
+      border-color: #29374a !important;
+    }
+    .no-theme #subscribe {
+      background-color: #8bc4d9 !important;
+      color: #0c1118 !important;
+    }
+    .no-theme #subscribe :hover,
+    .no-theme #subscribe :focus {
+      background-color: #9ecedf !important;
+      color: #0c1118 !important;
+    }
+    .no-theme #filters-box {
+      background-color: #202b3a !important;
+    }
+    .no-theme .underlined {
+      border-color: #667a8d;
+    }
+    .no-theme .video-js .vjs-control-bar,
+    .no-theme .vjs-menu-button-popup .vjs-menu .vjs-menu-content {
+      background-color: #0c1118 !important;
+      color: #dce6ee !important;
+    }
+    .no-theme .video-js .vjs-slider:hover,
+    .no-theme .video-js button:hover {
+      color: #8bc4d9 !important;
+    }
+    .no-theme .video-js .vjs-slider {
+      background-color: #35465c !important;
+    }
+    .no-theme .video-js .vjs-load-progress,
+    .no-theme .video-js .vjs-load-progress div {
+      background-color: #35465c !important;
+    }
+    .no-theme .video-js.player-style-invidious .vjs-play-progress {
+      background-color: #8bc4d9 !important;
+    }
+    .no-theme .vjs-menu li.vjs-menu-item:focus,
+    .no-theme .vjs-menu li.vjs-menu-item:hover {
+      background-color: #202b3a !important;
+      color: #dce6ee !important;
+    }
+    .no-theme .vjs-menu li.vjs-selected,
+    .no-theme .vjs-menu li.vjs-selected:focus,
+    .no-theme .vjs-menu li.vjs-selected:hover {
+      background-color: #8ab4e8 !important;
+    }
+    .no-theme .vjs-menu li.vjs-selected,
+    .no-theme .vjs-menu li.vjs-selected:focus,
+    .no-theme .vjs-menu li.vjs-selected:hover,
+    .no-theme .js-focus-visible .vjs-menu li.vjs-selected:hover {
+      color: #0c1118 !important;
+    }
+    .no-theme .vjs-modal-dialog-content {
+      backdrop-filter: blur(4px);
+    }
+    .no-theme .vjs-share__title {
+      color: #dce6ee !important;
+    }
+    .no-theme .vjs-share__subtitle {
+      color: #92a7ba !important;
+      opacity: 100% !important;
+    }
+    .no-theme .vjs-share__short-link {
+      color: #dce6ee !important;
+      background: #17202c !important;
+    }
+    .no-theme .vjs-share__btn {
+      background: #0c1118 !important;
+    }
+    .no-theme .vjs-share__btn svg path {
+      fill: #dce6ee !important;
+    }
+    .no-theme #related-videos > .h-box > div:not(#autoplay-controls) {
+      margin-bottom: 48px !important;
+    }
+    .no-theme footer a,
+    .no-theme footer span {
+      color: #92a7ba !important;
+    }
+    .no-theme footer span a:hover,
+    .no-theme footer span:has(i):hover {
+      color: #8bc4d9 !important;
+    }
+    .no-theme .pure-form-message-inline {
+      color: #92a7ba;
+    }
+    .no-theme select,
+    .no-theme input[type="text"],
+    .no-theme input[type="number"],
+    .no-theme input[type="input"],
+    .no-theme input[type="password"] {
+      color: #dce6ee !important;
+      background-color: #202b3a !important;
+      border-color: #29374a !important;
+      box-shadow: none !important;
+    }
+    .no-theme select:active,
+    .no-theme input[type="text"]:active,
+    .no-theme input[type="number"]:active,
+    .no-theme input[type="input"]:active,
+    .no-theme input[type="password"]:active {
+      color: #dce6ee !important;
+    }
+    .no-theme input[type="search"] {
+      color: #dce6ee !important;
+      background-color: #17202c !important;
+      border-bottom-color: #667a8d !important;
+      box-shadow: none !important;
+    }
+    .no-theme input[type="checkbox"] {
+      background-color: #35465c;
+      border-color: #29374a;
+      height: 1rem;
+      width: 1rem;
+      -webkit-appearance: none;
+      appearance: none;
+      cursor: pointer;
+    }
+    .no-theme input[type="checkbox"]:checked {
+      background-image: url("data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22%238bc4d9%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Cpath%20d%3D%22M12.207%204.793a1%201%200%200%201%200%201.414l-5%205a1%201%200%200%201-1.414%200l-2-2a1%201%200%200%201%201.414-1.414L6.5%209.086l4.293-4.293a1%201%200%200%201%201.414%200%22/%3E%3C/svg%3E");
+    }
+    .no-theme #player-container > .video-js > video,
+    .no-theme .vjs-poster {
+      background-color: #10161f !important;
+    }
+    .no-theme div.watched-indicator {
+      background-color: #d96373;
+    }
+    .no-theme a.channel-owner {
+      color: #0c1118;
+      background-color: #8bc4d9;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    .no-theme {
+      color-scheme: dark;
+      background-color: #17202c !important;
+      color: #dce6ee !important;
+      /* video player background */
+      /* watch progress on videos */
+      /* Channel owner comments */
+    }
+    .no-theme ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    .no-theme input::placeholder,
+    .no-theme textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    .no-theme a,
+    .no-theme .pure-menu-heading {
+      color: #8bc4d9;
+    }
+    .no-theme a:hover,
+    .no-theme .pure-menu-heading:hover,
+    .no-theme a:focus,
+    .no-theme .pure-menu-heading:focus,
+    .no-theme a:active,
+    .no-theme .pure-menu-heading:active {
+      color: #9ecedf !important;
+    }
+    .no-theme hr,
+    .no-theme legend {
+      border-color: #29374a;
+      border-style: solid;
+    }
+    .no-theme legend {
+      color: #8bc4d9 !important;
+    }
+    .no-theme .pure-button-primary {
+      background-color: #29374a !important;
+      color: #dce6ee !important;
+      border-color: #29374a !important;
+    }
+    .no-theme .pure-button-primary:hover,
+    .no-theme .pure-button-primary:focus {
+      background-color: #35465c !important;
+      color: #dce6ee !important;
+      border-color: #29374a !important;
+    }
+    .no-theme .pure-button-secondary {
+      background-color: #8bc4d9 !important;
+      color: #0c1118 !important;
+      border-color: #29374a !important;
+    }
+    .no-theme .pure-button-secondary:hover,
+    .no-theme .pure-button-secondary:focus {
+      background-color: #93c8dc !important;
+      color: #0c1118 !important;
+      border-color: #29374a !important;
+    }
+    .no-theme #subscribe {
+      background-color: #8bc4d9 !important;
+      color: #0c1118 !important;
+    }
+    .no-theme #subscribe :hover,
+    .no-theme #subscribe :focus {
+      background-color: #9ecedf !important;
+      color: #0c1118 !important;
+    }
+    .no-theme #filters-box {
+      background-color: #202b3a !important;
+    }
+    .no-theme .underlined {
+      border-color: #667a8d;
+    }
+    .no-theme .video-js .vjs-control-bar,
+    .no-theme .vjs-menu-button-popup .vjs-menu .vjs-menu-content {
+      background-color: #0c1118 !important;
+      color: #dce6ee !important;
+    }
+    .no-theme .video-js .vjs-slider:hover,
+    .no-theme .video-js button:hover {
+      color: #8bc4d9 !important;
+    }
+    .no-theme .video-js .vjs-slider {
+      background-color: #35465c !important;
+    }
+    .no-theme .video-js .vjs-load-progress,
+    .no-theme .video-js .vjs-load-progress div {
+      background-color: #35465c !important;
+    }
+    .no-theme .video-js.player-style-invidious .vjs-play-progress {
+      background-color: #8bc4d9 !important;
+    }
+    .no-theme .vjs-menu li.vjs-menu-item:focus,
+    .no-theme .vjs-menu li.vjs-menu-item:hover {
+      background-color: #202b3a !important;
+      color: #dce6ee !important;
+    }
+    .no-theme .vjs-menu li.vjs-selected,
+    .no-theme .vjs-menu li.vjs-selected:focus,
+    .no-theme .vjs-menu li.vjs-selected:hover {
+      background-color: #8ab4e8 !important;
+    }
+    .no-theme .vjs-menu li.vjs-selected,
+    .no-theme .vjs-menu li.vjs-selected:focus,
+    .no-theme .vjs-menu li.vjs-selected:hover,
+    .no-theme .js-focus-visible .vjs-menu li.vjs-selected:hover {
+      color: #0c1118 !important;
+    }
+    .no-theme .vjs-modal-dialog-content {
+      backdrop-filter: blur(4px);
+    }
+    .no-theme .vjs-share__title {
+      color: #dce6ee !important;
+    }
+    .no-theme .vjs-share__subtitle {
+      color: #92a7ba !important;
+      opacity: 100% !important;
+    }
+    .no-theme .vjs-share__short-link {
+      color: #dce6ee !important;
+      background: #17202c !important;
+    }
+    .no-theme .vjs-share__btn {
+      background: #0c1118 !important;
+    }
+    .no-theme .vjs-share__btn svg path {
+      fill: #dce6ee !important;
+    }
+    .no-theme #related-videos > .h-box > div:not(#autoplay-controls) {
+      margin-bottom: 48px !important;
+    }
+    .no-theme footer a,
+    .no-theme footer span {
+      color: #92a7ba !important;
+    }
+    .no-theme footer span a:hover,
+    .no-theme footer span:has(i):hover {
+      color: #8bc4d9 !important;
+    }
+    .no-theme .pure-form-message-inline {
+      color: #92a7ba;
+    }
+    .no-theme select,
+    .no-theme input[type="text"],
+    .no-theme input[type="number"],
+    .no-theme input[type="input"],
+    .no-theme input[type="password"] {
+      color: #dce6ee !important;
+      background-color: #202b3a !important;
+      border-color: #29374a !important;
+      box-shadow: none !important;
+    }
+    .no-theme select:active,
+    .no-theme input[type="text"]:active,
+    .no-theme input[type="number"]:active,
+    .no-theme input[type="input"]:active,
+    .no-theme input[type="password"]:active {
+      color: #dce6ee !important;
+    }
+    .no-theme input[type="search"] {
+      color: #dce6ee !important;
+      background-color: #17202c !important;
+      border-bottom-color: #667a8d !important;
+      box-shadow: none !important;
+    }
+    .no-theme input[type="checkbox"] {
+      background-color: #35465c;
+      border-color: #29374a;
+      height: 1rem;
+      width: 1rem;
+      -webkit-appearance: none;
+      appearance: none;
+      cursor: pointer;
+    }
+    .no-theme input[type="checkbox"]:checked {
+      background-image: url("data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22%238bc4d9%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Cpath%20d%3D%22M12.207%204.793a1%201%200%200%201%200%201.414l-5%205a1%201%200%200%201-1.414%200l-2-2a1%201%200%200%201%201.414-1.414L6.5%209.086l4.293-4.293a1%201%200%200%201%201.414%200%22/%3E%3C/svg%3E");
+    }
+    .no-theme #player-container > .video-js > video,
+    .no-theme .vjs-poster {
+      background-color: #10161f !important;
+    }
+    .no-theme div.watched-indicator {
+      background-color: #d96373;
+    }
+    .no-theme a.channel-owner {
+      color: #0c1118;
+      background-color: #8bc4d9;
+    }
+  }
+  .light-theme {
+    color-scheme: dark;
+    background-color: #17202c !important;
+    color: #dce6ee !important;
+    /* video player background */
+    /* watch progress on videos */
+    /* Channel owner comments */
+  }
+  .light-theme ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  .light-theme input::placeholder,
+  .light-theme textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  .light-theme a,
+  .light-theme .pure-menu-heading {
+    color: #8bc4d9;
+  }
+  .light-theme a:hover,
+  .light-theme .pure-menu-heading:hover,
+  .light-theme a:focus,
+  .light-theme .pure-menu-heading:focus,
+  .light-theme a:active,
+  .light-theme .pure-menu-heading:active {
+    color: #9ecedf !important;
+  }
+  .light-theme hr,
+  .light-theme legend {
+    border-color: #29374a;
+    border-style: solid;
+  }
+  .light-theme legend {
+    color: #8bc4d9 !important;
+  }
+  .light-theme .pure-button-primary {
+    background-color: #29374a !important;
+    color: #dce6ee !important;
+    border-color: #29374a !important;
+  }
+  .light-theme .pure-button-primary:hover,
+  .light-theme .pure-button-primary:focus {
+    background-color: #35465c !important;
+    color: #dce6ee !important;
+    border-color: #29374a !important;
+  }
+  .light-theme .pure-button-secondary {
+    background-color: #8bc4d9 !important;
+    color: #0c1118 !important;
+    border-color: #29374a !important;
+  }
+  .light-theme .pure-button-secondary:hover,
+  .light-theme .pure-button-secondary:focus {
+    background-color: #93c8dc !important;
+    color: #0c1118 !important;
+    border-color: #29374a !important;
+  }
+  .light-theme #subscribe {
+    background-color: #8bc4d9 !important;
+    color: #0c1118 !important;
+  }
+  .light-theme #subscribe :hover,
+  .light-theme #subscribe :focus {
+    background-color: #9ecedf !important;
+    color: #0c1118 !important;
+  }
+  .light-theme #filters-box {
+    background-color: #202b3a !important;
+  }
+  .light-theme .underlined {
+    border-color: #667a8d;
+  }
+  .light-theme .video-js .vjs-control-bar,
+  .light-theme .vjs-menu-button-popup .vjs-menu .vjs-menu-content {
+    background-color: #0c1118 !important;
+    color: #dce6ee !important;
+  }
+  .light-theme .video-js .vjs-slider:hover,
+  .light-theme .video-js button:hover {
+    color: #8bc4d9 !important;
+  }
+  .light-theme .video-js .vjs-slider {
+    background-color: #35465c !important;
+  }
+  .light-theme .video-js .vjs-load-progress,
+  .light-theme .video-js .vjs-load-progress div {
+    background-color: #35465c !important;
+  }
+  .light-theme .video-js.player-style-invidious .vjs-play-progress {
+    background-color: #8bc4d9 !important;
+  }
+  .light-theme .vjs-menu li.vjs-menu-item:focus,
+  .light-theme .vjs-menu li.vjs-menu-item:hover {
+    background-color: #202b3a !important;
+    color: #dce6ee !important;
+  }
+  .light-theme .vjs-menu li.vjs-selected,
+  .light-theme .vjs-menu li.vjs-selected:focus,
+  .light-theme .vjs-menu li.vjs-selected:hover {
+    background-color: #8ab4e8 !important;
+  }
+  .light-theme .vjs-menu li.vjs-selected,
+  .light-theme .vjs-menu li.vjs-selected:focus,
+  .light-theme .vjs-menu li.vjs-selected:hover,
+  .light-theme .js-focus-visible .vjs-menu li.vjs-selected:hover {
+    color: #0c1118 !important;
+  }
+  .light-theme .vjs-modal-dialog-content {
+    backdrop-filter: blur(4px);
+  }
+  .light-theme .vjs-share__title {
+    color: #dce6ee !important;
+  }
+  .light-theme .vjs-share__subtitle {
+    color: #92a7ba !important;
+    opacity: 100% !important;
+  }
+  .light-theme .vjs-share__short-link {
+    color: #dce6ee !important;
+    background: #17202c !important;
+  }
+  .light-theme .vjs-share__btn {
+    background: #0c1118 !important;
+  }
+  .light-theme .vjs-share__btn svg path {
+    fill: #dce6ee !important;
+  }
+  .light-theme #related-videos > .h-box > div:not(#autoplay-controls) {
+    margin-bottom: 48px !important;
+  }
+  .light-theme footer a,
+  .light-theme footer span {
+    color: #92a7ba !important;
+  }
+  .light-theme footer span a:hover,
+  .light-theme footer span:has(i):hover {
+    color: #8bc4d9 !important;
+  }
+  .light-theme .pure-form-message-inline {
+    color: #92a7ba;
+  }
+  .light-theme select,
+  .light-theme input[type="text"],
+  .light-theme input[type="number"],
+  .light-theme input[type="input"],
+  .light-theme input[type="password"] {
+    color: #dce6ee !important;
+    background-color: #202b3a !important;
+    border-color: #29374a !important;
+    box-shadow: none !important;
+  }
+  .light-theme select:active,
+  .light-theme input[type="text"]:active,
+  .light-theme input[type="number"]:active,
+  .light-theme input[type="input"]:active,
+  .light-theme input[type="password"]:active {
+    color: #dce6ee !important;
+  }
+  .light-theme input[type="search"] {
+    color: #dce6ee !important;
+    background-color: #17202c !important;
+    border-bottom-color: #667a8d !important;
+    box-shadow: none !important;
+  }
+  .light-theme input[type="checkbox"] {
+    background-color: #35465c;
+    border-color: #29374a;
+    height: 1rem;
+    width: 1rem;
+    -webkit-appearance: none;
+    appearance: none;
+    cursor: pointer;
+  }
+  .light-theme input[type="checkbox"]:checked {
+    background-image: url("data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22%238bc4d9%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Cpath%20d%3D%22M12.207%204.793a1%201%200%200%201%200%201.414l-5%205a1%201%200%200%201-1.414%200l-2-2a1%201%200%200%201%201.414-1.414L6.5%209.086l4.293-4.293a1%201%200%200%201%201.414%200%22/%3E%3C/svg%3E");
+  }
+  .light-theme #player-container > .video-js > video,
+  .light-theme .vjs-poster {
+    background-color: #10161f !important;
+  }
+  .light-theme div.watched-indicator {
+    background-color: #d96373;
+  }
+  .light-theme a.channel-owner {
+    color: #0c1118;
+    background-color: #8bc4d9;
+  }
+  .dark-theme {
+    color-scheme: dark;
+    background-color: #17202c !important;
+    color: #dce6ee !important;
+    /* video player background */
+    /* watch progress on videos */
+    /* Channel owner comments */
+  }
+  .dark-theme ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  .dark-theme input::placeholder,
+  .dark-theme textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  .dark-theme a,
+  .dark-theme .pure-menu-heading {
+    color: #8bc4d9;
+  }
+  .dark-theme a:hover,
+  .dark-theme .pure-menu-heading:hover,
+  .dark-theme a:focus,
+  .dark-theme .pure-menu-heading:focus,
+  .dark-theme a:active,
+  .dark-theme .pure-menu-heading:active {
+    color: #9ecedf !important;
+  }
+  .dark-theme hr,
+  .dark-theme legend {
+    border-color: #29374a;
+    border-style: solid;
+  }
+  .dark-theme legend {
+    color: #8bc4d9 !important;
+  }
+  .dark-theme .pure-button-primary {
+    background-color: #29374a !important;
+    color: #dce6ee !important;
+    border-color: #29374a !important;
+  }
+  .dark-theme .pure-button-primary:hover,
+  .dark-theme .pure-button-primary:focus {
+    background-color: #35465c !important;
+    color: #dce6ee !important;
+    border-color: #29374a !important;
+  }
+  .dark-theme .pure-button-secondary {
+    background-color: #8bc4d9 !important;
+    color: #0c1118 !important;
+    border-color: #29374a !important;
+  }
+  .dark-theme .pure-button-secondary:hover,
+  .dark-theme .pure-button-secondary:focus {
+    background-color: #93c8dc !important;
+    color: #0c1118 !important;
+    border-color: #29374a !important;
+  }
+  .dark-theme #subscribe {
+    background-color: #8bc4d9 !important;
+    color: #0c1118 !important;
+  }
+  .dark-theme #subscribe :hover,
+  .dark-theme #subscribe :focus {
+    background-color: #9ecedf !important;
+    color: #0c1118 !important;
+  }
+  .dark-theme #filters-box {
+    background-color: #202b3a !important;
+  }
+  .dark-theme .underlined {
+    border-color: #667a8d;
+  }
+  .dark-theme .video-js .vjs-control-bar,
+  .dark-theme .vjs-menu-button-popup .vjs-menu .vjs-menu-content {
+    background-color: #0c1118 !important;
+    color: #dce6ee !important;
+  }
+  .dark-theme .video-js .vjs-slider:hover,
+  .dark-theme .video-js button:hover {
+    color: #8bc4d9 !important;
+  }
+  .dark-theme .video-js .vjs-slider {
+    background-color: #35465c !important;
+  }
+  .dark-theme .video-js .vjs-load-progress,
+  .dark-theme .video-js .vjs-load-progress div {
+    background-color: #35465c !important;
+  }
+  .dark-theme .video-js.player-style-invidious .vjs-play-progress {
+    background-color: #8bc4d9 !important;
+  }
+  .dark-theme .vjs-menu li.vjs-menu-item:focus,
+  .dark-theme .vjs-menu li.vjs-menu-item:hover {
+    background-color: #202b3a !important;
+    color: #dce6ee !important;
+  }
+  .dark-theme .vjs-menu li.vjs-selected,
+  .dark-theme .vjs-menu li.vjs-selected:focus,
+  .dark-theme .vjs-menu li.vjs-selected:hover {
+    background-color: #8ab4e8 !important;
+  }
+  .dark-theme .vjs-menu li.vjs-selected,
+  .dark-theme .vjs-menu li.vjs-selected:focus,
+  .dark-theme .vjs-menu li.vjs-selected:hover,
+  .dark-theme .js-focus-visible .vjs-menu li.vjs-selected:hover {
+    color: #0c1118 !important;
+  }
+  .dark-theme .vjs-modal-dialog-content {
+    backdrop-filter: blur(4px);
+  }
+  .dark-theme .vjs-share__title {
+    color: #dce6ee !important;
+  }
+  .dark-theme .vjs-share__subtitle {
+    color: #92a7ba !important;
+    opacity: 100% !important;
+  }
+  .dark-theme .vjs-share__short-link {
+    color: #dce6ee !important;
+    background: #17202c !important;
+  }
+  .dark-theme .vjs-share__btn {
+    background: #0c1118 !important;
+  }
+  .dark-theme .vjs-share__btn svg path {
+    fill: #dce6ee !important;
+  }
+  .dark-theme #related-videos > .h-box > div:not(#autoplay-controls) {
+    margin-bottom: 48px !important;
+  }
+  .dark-theme footer a,
+  .dark-theme footer span {
+    color: #92a7ba !important;
+  }
+  .dark-theme footer span a:hover,
+  .dark-theme footer span:has(i):hover {
+    color: #8bc4d9 !important;
+  }
+  .dark-theme .pure-form-message-inline {
+    color: #92a7ba;
+  }
+  .dark-theme select,
+  .dark-theme input[type="text"],
+  .dark-theme input[type="number"],
+  .dark-theme input[type="input"],
+  .dark-theme input[type="password"] {
+    color: #dce6ee !important;
+    background-color: #202b3a !important;
+    border-color: #29374a !important;
+    box-shadow: none !important;
+  }
+  .dark-theme select:active,
+  .dark-theme input[type="text"]:active,
+  .dark-theme input[type="number"]:active,
+  .dark-theme input[type="input"]:active,
+  .dark-theme input[type="password"]:active {
+    color: #dce6ee !important;
+  }
+  .dark-theme input[type="search"] {
+    color: #dce6ee !important;
+    background-color: #17202c !important;
+    border-bottom-color: #667a8d !important;
+    box-shadow: none !important;
+  }
+  .dark-theme input[type="checkbox"] {
+    background-color: #35465c;
+    border-color: #29374a;
+    height: 1rem;
+    width: 1rem;
+    -webkit-appearance: none;
+    appearance: none;
+    cursor: pointer;
+  }
+  .dark-theme input[type="checkbox"]:checked {
+    background-image: url("data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22%238bc4d9%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Cpath%20d%3D%22M12.207%204.793a1%201%200%200%201%200%201.414l-5%205a1%201%200%200%201-1.414%200l-2-2a1%201%200%200%201%201.414-1.414L6.5%209.086l4.293-4.293a1%201%200%200%201%201.414%200%22/%3E%3C/svg%3E");
+  }
+  .dark-theme #player-container > .video-js > video,
+  .dark-theme .vjs-poster {
+    background-color: #10161f !important;
+  }
+  .dark-theme div.watched-indicator {
+    background-color: #d96373;
+  }
+  .dark-theme a.channel-owner {
+    color: #0c1118;
+    background-color: #8bc4d9;
+  }

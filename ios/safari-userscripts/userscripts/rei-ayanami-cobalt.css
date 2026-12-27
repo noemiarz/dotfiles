@@ -1,0 +1,152 @@
+/* ==UserStyle==
+@name        Rei Ayanami - cobalt
+@description Cold clinical slate & ice-blue Rei Ayanami theme for cobalt
+@version     1.0.0
+@match       *://*.cobalt.tools/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+[data-theme="dark"] {
+    color-scheme: dark;
+    --primary: #17202c;
+    --secondary: #dce6ee;
+    --gray: #92a7ba;
+    --blue: #8ab4e8;
+    --green: #84c9a1;
+    --red: #cf5062;
+    --medium-red: #d96373;
+    --dark-red: #d96373;
+    --white: #0c1118;
+    --button: #202b3a;
+    --button-hover: #171f2a;
+    --button-active-hover: #829ab0;
+    --button-elevated: #29374a;
+    --button-elevated-hover: #202b3a;
+    --button-text: #dce6ee;
+    --sidebar-bg: #10161f;
+    --sidebar-hover: #202b3a;
+    --sidebar-highlight: #dce6ee;
+    --input-border: #35465c;
+    --popup-bg: #10161f;
+    --toggle-bg-enabled: #8bc4d9;
+  }
+  [data-theme="dark"] ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  [data-theme="dark"] input::placeholder,
+  [data-theme="dark"] textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  [data-theme="dark"] #donate-page {
+    --donate-gradient-start: #29374a !important;
+    --donate-gradient-end: #202b3a !important;
+  }
+  [data-theme="dark"] #banner-left {
+    color: #dce6ee;
+  }
+  [data-theme="dark"] #banner-subtitle {
+    color: #92a7ba;
+    opacity: 1;
+  }
+  [data-theme="dark"] .donate-card button {
+    color: #dce6ee !important;
+  }
+  [data-theme="dark"] .donate-card {
+    color: #dce6ee;
+  }
+  [data-theme="dark"] .donate-card-title {
+    color: #dce6ee;
+  }
+  [data-theme="dark"] .donate-card-subtitle {
+    color: #92a7ba;
+    opacity: 1;
+  }
+  [data-theme="dark"] #input-container.focused {
+    box-shadow: 0 0 0 2px #dce6ee inset !important;
+  }
+  [data-theme="dark"] #input-dollar-sign {
+    color: #dce6ee;
+  }
+  [data-theme="dark"] #donation-custom-input {
+    color: #dce6ee !important;
+  }
+  [data-theme="dark"] #cobalt-logo path {
+    fill: #dce6ee;
+  }
+  [data-theme="dark"] .sidebar-tab.active {
+    background-color: #8bc4d9 !important;
+  }
+  [data-theme="light"] {
+    color-scheme: dark;
+    --primary: #17202c;
+    --secondary: #dce6ee;
+    --gray: #92a7ba;
+    --blue: #8ab4e8;
+    --green: #84c9a1;
+    --red: #cf5062;
+    --medium-red: #d96373;
+    --dark-red: #d96373;
+    --white: #0c1118;
+    --button: #202b3a;
+    --button-hover: #171f2a;
+    --button-active-hover: #829ab0;
+    --button-elevated: #29374a;
+    --button-elevated-hover: #202b3a;
+    --button-text: #dce6ee;
+    --sidebar-bg: #10161f;
+    --sidebar-hover: #202b3a;
+    --sidebar-highlight: #dce6ee;
+    --input-border: #35465c;
+    --popup-bg: #10161f;
+    --toggle-bg-enabled: #8bc4d9;
+  }
+  [data-theme="light"] ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  [data-theme="light"] input::placeholder,
+  [data-theme="light"] textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  [data-theme="light"] #donate-page {
+    --donate-gradient-start: #29374a !important;
+    --donate-gradient-end: #202b3a !important;
+  }
+  [data-theme="light"] #banner-left {
+    color: #dce6ee;
+  }
+  [data-theme="light"] #banner-subtitle {
+    color: #92a7ba;
+    opacity: 1;
+  }
+  [data-theme="light"] .donate-card button {
+    color: #dce6ee !important;
+  }
+  [data-theme="light"] .donate-card {
+    color: #dce6ee;
+  }
+  [data-theme="light"] .donate-card-title {
+    color: #dce6ee;
+  }
+  [data-theme="light"] .donate-card-subtitle {
+    color: #92a7ba;
+    opacity: 1;
+  }
+  [data-theme="light"] #input-container.focused {
+    box-shadow: 0 0 0 2px #dce6ee inset !important;
+  }
+  [data-theme="light"] #input-dollar-sign {
+    color: #dce6ee;
+  }
+  [data-theme="light"] #donation-custom-input {
+    color: #dce6ee !important;
+  }
+  [data-theme="light"] #cobalt-logo path {
+    fill: #dce6ee;
+  }
+  [data-theme="light"] .sidebar-tab.active {
+    background-color: #8bc4d9 !important;
+  }

@@ -1,0 +1,1668 @@
+/* ==UserStyle==
+@name        Rei Ayanami - 7TV
+@description Cold clinical slate & ice-blue Rei Ayanami theme for 7TV
+@version     1.0.0
+@match       *://*.7tv.app/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+.light-theme {
+    color-scheme: dark;
+    background-color: #17202c;
+    --secondary: #202b3a;
+    --secondary-text: #dce6ee;
+    --secondary-hover: #202b3a;
+    --secondary-active: #202b3a;
+    --secondary-disabled: #0c1118;
+    --secondary-border: transparent;
+    --primary: #8bc4d9;
+    --primary-text: #0c1118;
+    --primary-hover: #78bad3;
+    --primary-active: #78bad3;
+    --primary-disabled: #92a7ba;
+    --primary-border: transparent;
+    --bg-dark: #0c1118;
+    --bg-medium: #10161f;
+    --bg-light: #17202c;
+    --text: #dce6ee;
+    --text-light: #92a7ba;
+    --layout-border: transparent;
+    --border-active: #17202c;
+    --store: #b5a4dc;
+    --preview: #10161f;
+    --danger: #df9162;
+    --approve: #84c9a1;
+    --rename: #7bb6d8;
+    --staff: #d96373;
+    --staff-bg: rgba(217, 99, 115, 0.2);
+    --admin-merge: #b5a4dc;
+    --admin-unlist: #df9162;
+    /* Sub progress bar */
+    /* Subscribe gradients */
+    /* Home page glow */
+    /* Sub badge progress bar */
+  }
+  .light-theme ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  .light-theme input::placeholder,
+  .light-theme textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  .light-theme .flag {
+    /* Emote is in selected emote set */
+    /* Emote is unlisted */
+    /* Emote is trending */
+    /* Emote is overlaying */
+    /* Personal emote set */
+  }
+  .light-theme .flag[style*="#57ab5a"] {
+    color: #84c9a1 !important;
+    background-color: rgba(132, 201, 161, 0.2) !important;
+  }
+  .light-theme .flag[style*="#529bf5"] {
+    color: #8bc4d9 !important;
+    background-color: rgba(139, 196, 217, 0.2) !important;
+  }
+  .light-theme .flag[style*="#eb3d26"] {
+    color: #d96373 !important;
+  }
+  .light-theme .flag[style*="#eb3d26"][style*="background-color"] {
+    background-color: rgba(217, 99, 115, 0.2) !important;
+  }
+  .light-theme .flag[style*="#e0823d"] {
+    color: #df9162 !important;
+  }
+  .light-theme .flag[style*="#e0823d"][style*="background-color"] {
+    background-color: rgba(223, 145, 98, 0.2) !important;
+  }
+  .light-theme .flag[style*="#fc8dc7"] {
+    color: #e3a8c4 !important;
+  }
+  .light-theme .flag[style*="#fc8dc7"][style*="background-color"] {
+    background-color: rgba(227, 168, 196, 0.2) !important;
+  }
+  .light-theme .flag[style*="#b083f0"] {
+    color: #b5a4dc !important;
+  }
+  .light-theme .badge {
+    color: #17202c;
+  }
+  .light-theme .emote,
+  .light-theme .emote-set {
+    /* Emote is in selected emote set */
+    /* Emote is unlisted */
+    /* Emote is trending */
+    /* Emote is overlaying */
+    /* Emote set is a personal emote set */
+    /* Emote set is a special emote set */
+  }
+  .light-theme .emote[style*="--highlight-active: #529bf5"],
+  .light-theme .emote-set[style*="--highlight-active: #529bf5"] {
+    --highlight: rgba(139, 196, 217, 0.8) !important;
+    --highlight-active: #8bc4d9 !important;
+  }
+  .light-theme .emote[style*="--highlight-active: #529bf5"].emote-set .name,
+  .light-theme .emote-set[style*="--highlight-active: #529bf5"].emote-set .name {
+    color: #8bc4d9 !important;
+  }
+  .light-theme .emote[style*="--highlight-active: #eb3d26"],
+  .light-theme .emote-set[style*="--highlight-active: #eb3d26"] {
+    --highlight: rgba(217, 99, 115, 0.8) !important;
+    --highlight-active: #d96373 !important;
+  }
+  .light-theme .emote[style*="--highlight-active: #e0823d"],
+  .light-theme .emote-set[style*="--highlight-active: #e0823d"] {
+    --highlight: rgba(223, 145, 98, 0.8) !important;
+    --highlight-active: #df9162 !important;
+  }
+  .light-theme .emote[style*="--highlight-active: #fc8dc7"],
+  .light-theme .emote-set[style*="--highlight-active: #fc8dc7"] {
+    --highlight: rgba(227, 168, 196, 0.8) !important;
+    --highlight-active: #e3a8c4 !important;
+  }
+  .light-theme .emote.emote-set[style*="--highlight-active: #b083f0"],
+  .light-theme .emote-set.emote-set[style*="--highlight-active: #b083f0"] {
+    --highlight: rgba(181, 164, 220, 0.8) !important;
+    --highlight-active: #b5a4dc !important;
+  }
+  .light-theme .emote.emote-set[style*="--highlight-active: #b083f0"].emote-set .name,
+  .light-theme .emote-set.emote-set[style*="--highlight-active: #b083f0"].emote-set .name {
+    color: #b5a4dc !important;
+  }
+  .light-theme .emote.emote-set[style*="--highlight-active: #fcc200"],
+  .light-theme .emote-set.emote-set[style*="--highlight-active: #fcc200"] {
+    --highlight: rgba(230, 200, 138, 0.8) !important;
+    --highlight-active: #e6c88a !important;
+  }
+  .light-theme .emote.emote-set[style*="--highlight-active: #fcc200"].emote-set .name,
+  .light-theme .emote-set.emote-set[style*="--highlight-active: #fcc200"].emote-set .name,
+  .light-theme .emote.emote-set[style*="--highlight-active: #fcc200"].emote-set .flag,
+  .light-theme .emote-set.emote-set[style*="--highlight-active: #fcc200"].emote-set .flag {
+    color: #e6c88a !important;
+  }
+  .light-theme img.image,
+  .light-theme .profile-picture,
+  .light-theme .profile-name .name,
+  .light-theme .user,
+  .light-theme .user-link,
+  .light-theme .username .name,
+  .light-theme .role > span,
+  .light-theme .side-bar .name,
+  .light-theme .roles > span {
+    /* Admin */
+    /* Moderator */
+    /* Event coordinator */
+    /* Verified */
+    /* Subscriber */
+  }
+  .light-theme img.image[style*="255, 70, 70"],
+  .light-theme .profile-picture[style*="255, 70, 70"],
+  .light-theme .profile-name .name[style*="255, 70, 70"],
+  .light-theme .user[style*="255, 70, 70"],
+  .light-theme .user-link[style*="255, 70, 70"],
+  .light-theme .username .name[style*="255, 70, 70"],
+  .light-theme .role > span[style*="255, 70, 70"],
+  .light-theme .side-bar .name[style*="255, 70, 70"],
+  .light-theme .roles > span[style*="255, 70, 70"],
+  .light-theme img.image[style*="255, 70, 70"] span,
+  .light-theme .profile-picture[style*="255, 70, 70"] span,
+  .light-theme .profile-name .name[style*="255, 70, 70"] span,
+  .light-theme .user[style*="255, 70, 70"] span,
+  .light-theme .user-link[style*="255, 70, 70"] span,
+  .light-theme .username .name[style*="255, 70, 70"] span,
+  .light-theme .role > span[style*="255, 70, 70"] span,
+  .light-theme .side-bar .name[style*="255, 70, 70"] span,
+  .light-theme .roles > span[style*="255, 70, 70"] span,
+  .light-theme img.image[style*="255, 70, 70"] img,
+  .light-theme .profile-picture[style*="255, 70, 70"] img,
+  .light-theme .profile-name .name[style*="255, 70, 70"] img,
+  .light-theme .user[style*="255, 70, 70"] img,
+  .light-theme .user-link[style*="255, 70, 70"] img,
+  .light-theme .username .name[style*="255, 70, 70"] img,
+  .light-theme .role > span[style*="255, 70, 70"] img,
+  .light-theme .side-bar .name[style*="255, 70, 70"] img,
+  .light-theme .roles > span[style*="255, 70, 70"] img {
+    color: #d96373 !important;
+    border-color: #d96373 !important;
+  }
+  .light-theme img.image[style*="50, 168, 82"],
+  .light-theme .profile-picture[style*="50, 168, 82"],
+  .light-theme .profile-name .name[style*="50, 168, 82"],
+  .light-theme .user[style*="50, 168, 82"],
+  .light-theme .user-link[style*="50, 168, 82"],
+  .light-theme .username .name[style*="50, 168, 82"],
+  .light-theme .role > span[style*="50, 168, 82"],
+  .light-theme .side-bar .name[style*="50, 168, 82"],
+  .light-theme .roles > span[style*="50, 168, 82"],
+  .light-theme img.image[style*="50, 168, 82"] span,
+  .light-theme .profile-picture[style*="50, 168, 82"] span,
+  .light-theme .profile-name .name[style*="50, 168, 82"] span,
+  .light-theme .user[style*="50, 168, 82"] span,
+  .light-theme .user-link[style*="50, 168, 82"] span,
+  .light-theme .username .name[style*="50, 168, 82"] span,
+  .light-theme .role > span[style*="50, 168, 82"] span,
+  .light-theme .side-bar .name[style*="50, 168, 82"] span,
+  .light-theme .roles > span[style*="50, 168, 82"] span,
+  .light-theme img.image[style*="50, 168, 82"] img,
+  .light-theme .profile-picture[style*="50, 168, 82"] img,
+  .light-theme .profile-name .name[style*="50, 168, 82"] img,
+  .light-theme .user[style*="50, 168, 82"] img,
+  .light-theme .user-link[style*="50, 168, 82"] img,
+  .light-theme .username .name[style*="50, 168, 82"] img,
+  .light-theme .role > span[style*="50, 168, 82"] img,
+  .light-theme .side-bar .name[style*="50, 168, 82"] img,
+  .light-theme .roles > span[style*="50, 168, 82"] img {
+    color: #84c9a1 !important;
+    border-color: #84c9a1 !important;
+  }
+  .light-theme img.image[style*="23, 235, 182"],
+  .light-theme .profile-picture[style*="23, 235, 182"],
+  .light-theme .profile-name .name[style*="23, 235, 182"],
+  .light-theme .user[style*="23, 235, 182"],
+  .light-theme .user-link[style*="23, 235, 182"],
+  .light-theme .username .name[style*="23, 235, 182"],
+  .light-theme .role > span[style*="23, 235, 182"],
+  .light-theme .side-bar .name[style*="23, 235, 182"],
+  .light-theme .roles > span[style*="23, 235, 182"],
+  .light-theme img.image[style*="177, 235, 52"],
+  .light-theme .profile-picture[style*="177, 235, 52"],
+  .light-theme .profile-name .name[style*="177, 235, 52"],
+  .light-theme .user[style*="177, 235, 52"],
+  .light-theme .user-link[style*="177, 235, 52"],
+  .light-theme .username .name[style*="177, 235, 52"],
+  .light-theme .role > span[style*="177, 235, 52"],
+  .light-theme .side-bar .name[style*="177, 235, 52"],
+  .light-theme .roles > span[style*="177, 235, 52"],
+  .light-theme img.image[style*="68, 194, 135"],
+  .light-theme .profile-picture[style*="68, 194, 135"],
+  .light-theme .profile-name .name[style*="68, 194, 135"],
+  .light-theme .user[style*="68, 194, 135"],
+  .light-theme .user-link[style*="68, 194, 135"],
+  .light-theme .username .name[style*="68, 194, 135"],
+  .light-theme .role > span[style*="68, 194, 135"],
+  .light-theme .side-bar .name[style*="68, 194, 135"],
+  .light-theme .roles > span[style*="68, 194, 135"],
+  .light-theme img.image[style*="23, 235, 182"] span,
+  .light-theme .profile-picture[style*="23, 235, 182"] span,
+  .light-theme .profile-name .name[style*="23, 235, 182"] span,
+  .light-theme .user[style*="23, 235, 182"] span,
+  .light-theme .user-link[style*="23, 235, 182"] span,
+  .light-theme .username .name[style*="23, 235, 182"] span,
+  .light-theme .role > span[style*="23, 235, 182"] span,
+  .light-theme .side-bar .name[style*="23, 235, 182"] span,
+  .light-theme .roles > span[style*="23, 235, 182"] span,
+  .light-theme img.image[style*="177, 235, 52"] span,
+  .light-theme .profile-picture[style*="177, 235, 52"] span,
+  .light-theme .profile-name .name[style*="177, 235, 52"] span,
+  .light-theme .user[style*="177, 235, 52"] span,
+  .light-theme .user-link[style*="177, 235, 52"] span,
+  .light-theme .username .name[style*="177, 235, 52"] span,
+  .light-theme .role > span[style*="177, 235, 52"] span,
+  .light-theme .side-bar .name[style*="177, 235, 52"] span,
+  .light-theme .roles > span[style*="177, 235, 52"] span,
+  .light-theme img.image[style*="68, 194, 135"] span,
+  .light-theme .profile-picture[style*="68, 194, 135"] span,
+  .light-theme .profile-name .name[style*="68, 194, 135"] span,
+  .light-theme .user[style*="68, 194, 135"] span,
+  .light-theme .user-link[style*="68, 194, 135"] span,
+  .light-theme .username .name[style*="68, 194, 135"] span,
+  .light-theme .role > span[style*="68, 194, 135"] span,
+  .light-theme .side-bar .name[style*="68, 194, 135"] span,
+  .light-theme .roles > span[style*="68, 194, 135"] span {
+    color: #8bc4d9 !important;
+    border-color: #8bc4d9 !important;
+  }
+  .light-theme img.image[style*="182, 56, 181"],
+  .light-theme .profile-picture[style*="182, 56, 181"],
+  .light-theme .profile-name .name[style*="182, 56, 181"],
+  .light-theme .user[style*="182, 56, 181"],
+  .light-theme .user-link[style*="182, 56, 181"],
+  .light-theme .username .name[style*="182, 56, 181"],
+  .light-theme .role > span[style*="182, 56, 181"],
+  .light-theme .side-bar .name[style*="182, 56, 181"],
+  .light-theme .roles > span[style*="182, 56, 181"],
+  .light-theme img.image[style*="182, 56, 181"] span,
+  .light-theme .profile-picture[style*="182, 56, 181"] span,
+  .light-theme .profile-name .name[style*="182, 56, 181"] span,
+  .light-theme .user[style*="182, 56, 181"] span,
+  .light-theme .user-link[style*="182, 56, 181"] span,
+  .light-theme .username .name[style*="182, 56, 181"] span,
+  .light-theme .role > span[style*="182, 56, 181"] span,
+  .light-theme .side-bar .name[style*="182, 56, 181"] span,
+  .light-theme .roles > span[style*="182, 56, 181"] span,
+  .light-theme img.image[style*="182, 56, 181"] img,
+  .light-theme .profile-picture[style*="182, 56, 181"] img,
+  .light-theme .profile-name .name[style*="182, 56, 181"] img,
+  .light-theme .user[style*="182, 56, 181"] img,
+  .light-theme .user-link[style*="182, 56, 181"] img,
+  .light-theme .username .name[style*="182, 56, 181"] img,
+  .light-theme .role > span[style*="182, 56, 181"] img,
+  .light-theme .side-bar .name[style*="182, 56, 181"] img,
+  .light-theme .roles > span[style*="182, 56, 181"] img {
+    color: #e3a8c4 !important;
+    border-color: #e3a8c4 !important;
+  }
+  .light-theme img.image[style*="145, 70, 255"],
+  .light-theme .profile-picture[style*="145, 70, 255"],
+  .light-theme .profile-name .name[style*="145, 70, 255"],
+  .light-theme .user[style*="145, 70, 255"],
+  .light-theme .user-link[style*="145, 70, 255"],
+  .light-theme .username .name[style*="145, 70, 255"],
+  .light-theme .role > span[style*="145, 70, 255"],
+  .light-theme .side-bar .name[style*="145, 70, 255"],
+  .light-theme .roles > span[style*="145, 70, 255"],
+  .light-theme img.image[style*="145, 70, 255"] span,
+  .light-theme .profile-picture[style*="145, 70, 255"] span,
+  .light-theme .profile-name .name[style*="145, 70, 255"] span,
+  .light-theme .user[style*="145, 70, 255"] span,
+  .light-theme .user-link[style*="145, 70, 255"] span,
+  .light-theme .username .name[style*="145, 70, 255"] span,
+  .light-theme .role > span[style*="145, 70, 255"] span,
+  .light-theme .side-bar .name[style*="145, 70, 255"] span,
+  .light-theme .roles > span[style*="145, 70, 255"] span,
+  .light-theme img.image[style*="145, 70, 255"] img,
+  .light-theme .profile-picture[style*="145, 70, 255"] img,
+  .light-theme .profile-name .name[style*="145, 70, 255"] img,
+  .light-theme .user[style*="145, 70, 255"] img,
+  .light-theme .user-link[style*="145, 70, 255"] img,
+  .light-theme .username .name[style*="145, 70, 255"] img,
+  .light-theme .role > span[style*="145, 70, 255"] img,
+  .light-theme .side-bar .name[style*="145, 70, 255"] img,
+  .light-theme .roles > span[style*="145, 70, 255"] img {
+    color: #b5a4dc !important;
+    border-color: #b5a4dc !important;
+  }
+  .light-theme img.image[style*="255, 170, 0"],
+  .light-theme .profile-picture[style*="255, 170, 0"],
+  .light-theme .profile-name .name[style*="255, 170, 0"],
+  .light-theme .user[style*="255, 170, 0"],
+  .light-theme .user-link[style*="255, 170, 0"],
+  .light-theme .username .name[style*="255, 170, 0"],
+  .light-theme .role > span[style*="255, 170, 0"],
+  .light-theme .side-bar .name[style*="255, 170, 0"],
+  .light-theme .roles > span[style*="255, 170, 0"],
+  .light-theme img.image[style*="255, 170, 0"] span,
+  .light-theme .profile-picture[style*="255, 170, 0"] span,
+  .light-theme .profile-name .name[style*="255, 170, 0"] span,
+  .light-theme .user[style*="255, 170, 0"] span,
+  .light-theme .user-link[style*="255, 170, 0"] span,
+  .light-theme .username .name[style*="255, 170, 0"] span,
+  .light-theme .role > span[style*="255, 170, 0"] span,
+  .light-theme .side-bar .name[style*="255, 170, 0"] span,
+  .light-theme .roles > span[style*="255, 170, 0"] span,
+  .light-theme img.image[style*="255, 170, 0"] img,
+  .light-theme .profile-picture[style*="255, 170, 0"] img,
+  .light-theme .profile-name .name[style*="255, 170, 0"] img,
+  .light-theme .user[style*="255, 170, 0"] img,
+  .light-theme .user-link[style*="255, 170, 0"] img,
+  .light-theme .username .name[style*="255, 170, 0"] img,
+  .light-theme .role > span[style*="255, 170, 0"] img,
+  .light-theme .side-bar .name[style*="255, 170, 0"] img,
+  .light-theme .roles > span[style*="255, 170, 0"] img {
+    color: #e6c88a !important;
+    border-color: #e6c88a !important;
+  }
+  .light-theme .hero {
+    color: #dce6ee;
+  }
+  .light-theme .hero svg {
+    color: #dce6ee !important;
+  }
+  .light-theme .hero .for-all {
+    -webkit-text-stroke-color: #dce6ee !important;
+  }
+  .light-theme .hero::before {
+    background: radial-gradient(180% 80% at 0% 100%, #dce6ee 0%, #8ab4e8 25%, rgba(181, 164, 220, 0.9) 56%, rgba(181, 164, 220, 0.5) 79%, transparent 100%), #0c1118;
+  }
+  .light-theme .progress-circle #progress {
+    stroke: #8bc4d9;
+  }
+  .light-theme .subgrid .badge {
+    color: #92a7ba !important;
+  }
+  .light-theme .gradient {
+    color: #dce6ee !important;
+  }
+  .light-theme .gradient.g1 {
+    background: radial-gradient(150% 180% at 50% 180%, #df9162, #e6c88a 1%, #e6c88a 25%, #10161f 75%), var(--secondary) !important;
+  }
+  .light-theme .gradient.g2 {
+    background: radial-gradient(150% 180% at 50% 180%, #dce6ee, #d96373 1%, #d96373 25%, #10161f 75%), var(--secondary) !important;
+  }
+  .light-theme .gradient.g3 {
+    background: radial-gradient(150% 180% at 50% 180%, #df9162, #e3a8c4 1%, #b5a4dc 25%, #10161f 75%), var(--secondary) !important;
+  }
+  .light-theme .gradient.g5 {
+    background: radial-gradient(150% 180% at 50% 180%, #df9162, #7bb6d8 1%, #7bb6d8 25%, #10161f 75%), var(--secondary) !important;
+  }
+  .light-theme .weird-smiley::before,
+  .light-theme .feature .background {
+    background-image: radial-gradient(circle at bottom, rgba(181, 164, 220, 0.2), rgba(123, 182, 216, 0.2)) !important;
+  }
+  .light-theme .banner {
+    color: #17202c;
+  }
+  .light-theme .banner[style="--gradient-color: #9227cf"] {
+    --gradient-color: #b5a4dc !important;
+  }
+  .light-theme .banner[style="--gradient-color: #27cfb1"] {
+    --gradient-color: #8bc4d9 !important;
+  }
+  .light-theme .banner[style="--gradient-color: #ff11bc"] {
+    --gradient-color: #d96373 !important;
+  }
+  .light-theme .banner::before {
+    background: radial-gradient(100% 100% at 50% 0%, #dce6ee 0%, var(--gradient-color) 33%, #b5a4dc 64%, rgba(181, 164, 220, 0.5) 80%, #10161f 100%), var(--bg-medium) !important;
+  }
+  .light-theme progress[value].bar::-webkit-progress-bar,
+  .light-theme progress[value].bar::-moz-progress-bar {
+    background: #8bc4d9 !important;
+  }
+  .dark-theme {
+    color-scheme: dark;
+    background-color: #17202c;
+    --secondary: #202b3a;
+    --secondary-text: #dce6ee;
+    --secondary-hover: #202b3a;
+    --secondary-active: #202b3a;
+    --secondary-disabled: #0c1118;
+    --secondary-border: transparent;
+    --primary: #8bc4d9;
+    --primary-text: #0c1118;
+    --primary-hover: #78bad3;
+    --primary-active: #78bad3;
+    --primary-disabled: #92a7ba;
+    --primary-border: transparent;
+    --bg-dark: #0c1118;
+    --bg-medium: #10161f;
+    --bg-light: #17202c;
+    --text: #dce6ee;
+    --text-light: #92a7ba;
+    --layout-border: transparent;
+    --border-active: #17202c;
+    --store: #b5a4dc;
+    --preview: #10161f;
+    --danger: #df9162;
+    --approve: #84c9a1;
+    --rename: #7bb6d8;
+    --staff: #d96373;
+    --staff-bg: rgba(217, 99, 115, 0.2);
+    --admin-merge: #b5a4dc;
+    --admin-unlist: #df9162;
+    /* Sub progress bar */
+    /* Subscribe gradients */
+    /* Home page glow */
+    /* Sub badge progress bar */
+  }
+  .dark-theme ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  .dark-theme input::placeholder,
+  .dark-theme textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  .dark-theme .flag {
+    /* Emote is in selected emote set */
+    /* Emote is unlisted */
+    /* Emote is trending */
+    /* Emote is overlaying */
+    /* Personal emote set */
+  }
+  .dark-theme .flag[style*="#57ab5a"] {
+    color: #84c9a1 !important;
+    background-color: rgba(132, 201, 161, 0.2) !important;
+  }
+  .dark-theme .flag[style*="#529bf5"] {
+    color: #8bc4d9 !important;
+    background-color: rgba(139, 196, 217, 0.2) !important;
+  }
+  .dark-theme .flag[style*="#eb3d26"] {
+    color: #d96373 !important;
+  }
+  .dark-theme .flag[style*="#eb3d26"][style*="background-color"] {
+    background-color: rgba(217, 99, 115, 0.2) !important;
+  }
+  .dark-theme .flag[style*="#e0823d"] {
+    color: #df9162 !important;
+  }
+  .dark-theme .flag[style*="#e0823d"][style*="background-color"] {
+    background-color: rgba(223, 145, 98, 0.2) !important;
+  }
+  .dark-theme .flag[style*="#fc8dc7"] {
+    color: #e3a8c4 !important;
+  }
+  .dark-theme .flag[style*="#fc8dc7"][style*="background-color"] {
+    background-color: rgba(227, 168, 196, 0.2) !important;
+  }
+  .dark-theme .flag[style*="#b083f0"] {
+    color: #b5a4dc !important;
+  }
+  .dark-theme .badge {
+    color: #17202c;
+  }
+  .dark-theme .emote,
+  .dark-theme .emote-set {
+    /* Emote is in selected emote set */
+    /* Emote is unlisted */
+    /* Emote is trending */
+    /* Emote is overlaying */
+    /* Emote set is a personal emote set */
+    /* Emote set is a special emote set */
+  }
+  .dark-theme .emote[style*="--highlight-active: #529bf5"],
+  .dark-theme .emote-set[style*="--highlight-active: #529bf5"] {
+    --highlight: rgba(139, 196, 217, 0.8) !important;
+    --highlight-active: #8bc4d9 !important;
+  }
+  .dark-theme .emote[style*="--highlight-active: #529bf5"].emote-set .name,
+  .dark-theme .emote-set[style*="--highlight-active: #529bf5"].emote-set .name {
+    color: #8bc4d9 !important;
+  }
+  .dark-theme .emote[style*="--highlight-active: #eb3d26"],
+  .dark-theme .emote-set[style*="--highlight-active: #eb3d26"] {
+    --highlight: rgba(217, 99, 115, 0.8) !important;
+    --highlight-active: #d96373 !important;
+  }
+  .dark-theme .emote[style*="--highlight-active: #e0823d"],
+  .dark-theme .emote-set[style*="--highlight-active: #e0823d"] {
+    --highlight: rgba(223, 145, 98, 0.8) !important;
+    --highlight-active: #df9162 !important;
+  }
+  .dark-theme .emote[style*="--highlight-active: #fc8dc7"],
+  .dark-theme .emote-set[style*="--highlight-active: #fc8dc7"] {
+    --highlight: rgba(227, 168, 196, 0.8) !important;
+    --highlight-active: #e3a8c4 !important;
+  }
+  .dark-theme .emote.emote-set[style*="--highlight-active: #b083f0"],
+  .dark-theme .emote-set.emote-set[style*="--highlight-active: #b083f0"] {
+    --highlight: rgba(181, 164, 220, 0.8) !important;
+    --highlight-active: #b5a4dc !important;
+  }
+  .dark-theme .emote.emote-set[style*="--highlight-active: #b083f0"].emote-set .name,
+  .dark-theme .emote-set.emote-set[style*="--highlight-active: #b083f0"].emote-set .name {
+    color: #b5a4dc !important;
+  }
+  .dark-theme .emote.emote-set[style*="--highlight-active: #fcc200"],
+  .dark-theme .emote-set.emote-set[style*="--highlight-active: #fcc200"] {
+    --highlight: rgba(230, 200, 138, 0.8) !important;
+    --highlight-active: #e6c88a !important;
+  }
+  .dark-theme .emote.emote-set[style*="--highlight-active: #fcc200"].emote-set .name,
+  .dark-theme .emote-set.emote-set[style*="--highlight-active: #fcc200"].emote-set .name,
+  .dark-theme .emote.emote-set[style*="--highlight-active: #fcc200"].emote-set .flag,
+  .dark-theme .emote-set.emote-set[style*="--highlight-active: #fcc200"].emote-set .flag {
+    color: #e6c88a !important;
+  }
+  .dark-theme img.image,
+  .dark-theme .profile-picture,
+  .dark-theme .profile-name .name,
+  .dark-theme .user,
+  .dark-theme .user-link,
+  .dark-theme .username .name,
+  .dark-theme .role > span,
+  .dark-theme .side-bar .name,
+  .dark-theme .roles > span {
+    /* Admin */
+    /* Moderator */
+    /* Event coordinator */
+    /* Verified */
+    /* Subscriber */
+  }
+  .dark-theme img.image[style*="255, 70, 70"],
+  .dark-theme .profile-picture[style*="255, 70, 70"],
+  .dark-theme .profile-name .name[style*="255, 70, 70"],
+  .dark-theme .user[style*="255, 70, 70"],
+  .dark-theme .user-link[style*="255, 70, 70"],
+  .dark-theme .username .name[style*="255, 70, 70"],
+  .dark-theme .role > span[style*="255, 70, 70"],
+  .dark-theme .side-bar .name[style*="255, 70, 70"],
+  .dark-theme .roles > span[style*="255, 70, 70"],
+  .dark-theme img.image[style*="255, 70, 70"] span,
+  .dark-theme .profile-picture[style*="255, 70, 70"] span,
+  .dark-theme .profile-name .name[style*="255, 70, 70"] span,
+  .dark-theme .user[style*="255, 70, 70"] span,
+  .dark-theme .user-link[style*="255, 70, 70"] span,
+  .dark-theme .username .name[style*="255, 70, 70"] span,
+  .dark-theme .role > span[style*="255, 70, 70"] span,
+  .dark-theme .side-bar .name[style*="255, 70, 70"] span,
+  .dark-theme .roles > span[style*="255, 70, 70"] span,
+  .dark-theme img.image[style*="255, 70, 70"] img,
+  .dark-theme .profile-picture[style*="255, 70, 70"] img,
+  .dark-theme .profile-name .name[style*="255, 70, 70"] img,
+  .dark-theme .user[style*="255, 70, 70"] img,
+  .dark-theme .user-link[style*="255, 70, 70"] img,
+  .dark-theme .username .name[style*="255, 70, 70"] img,
+  .dark-theme .role > span[style*="255, 70, 70"] img,
+  .dark-theme .side-bar .name[style*="255, 70, 70"] img,
+  .dark-theme .roles > span[style*="255, 70, 70"] img {
+    color: #d96373 !important;
+    border-color: #d96373 !important;
+  }
+  .dark-theme img.image[style*="50, 168, 82"],
+  .dark-theme .profile-picture[style*="50, 168, 82"],
+  .dark-theme .profile-name .name[style*="50, 168, 82"],
+  .dark-theme .user[style*="50, 168, 82"],
+  .dark-theme .user-link[style*="50, 168, 82"],
+  .dark-theme .username .name[style*="50, 168, 82"],
+  .dark-theme .role > span[style*="50, 168, 82"],
+  .dark-theme .side-bar .name[style*="50, 168, 82"],
+  .dark-theme .roles > span[style*="50, 168, 82"],
+  .dark-theme img.image[style*="50, 168, 82"] span,
+  .dark-theme .profile-picture[style*="50, 168, 82"] span,
+  .dark-theme .profile-name .name[style*="50, 168, 82"] span,
+  .dark-theme .user[style*="50, 168, 82"] span,
+  .dark-theme .user-link[style*="50, 168, 82"] span,
+  .dark-theme .username .name[style*="50, 168, 82"] span,
+  .dark-theme .role > span[style*="50, 168, 82"] span,
+  .dark-theme .side-bar .name[style*="50, 168, 82"] span,
+  .dark-theme .roles > span[style*="50, 168, 82"] span,
+  .dark-theme img.image[style*="50, 168, 82"] img,
+  .dark-theme .profile-picture[style*="50, 168, 82"] img,
+  .dark-theme .profile-name .name[style*="50, 168, 82"] img,
+  .dark-theme .user[style*="50, 168, 82"] img,
+  .dark-theme .user-link[style*="50, 168, 82"] img,
+  .dark-theme .username .name[style*="50, 168, 82"] img,
+  .dark-theme .role > span[style*="50, 168, 82"] img,
+  .dark-theme .side-bar .name[style*="50, 168, 82"] img,
+  .dark-theme .roles > span[style*="50, 168, 82"] img {
+    color: #84c9a1 !important;
+    border-color: #84c9a1 !important;
+  }
+  .dark-theme img.image[style*="23, 235, 182"],
+  .dark-theme .profile-picture[style*="23, 235, 182"],
+  .dark-theme .profile-name .name[style*="23, 235, 182"],
+  .dark-theme .user[style*="23, 235, 182"],
+  .dark-theme .user-link[style*="23, 235, 182"],
+  .dark-theme .username .name[style*="23, 235, 182"],
+  .dark-theme .role > span[style*="23, 235, 182"],
+  .dark-theme .side-bar .name[style*="23, 235, 182"],
+  .dark-theme .roles > span[style*="23, 235, 182"],
+  .dark-theme img.image[style*="177, 235, 52"],
+  .dark-theme .profile-picture[style*="177, 235, 52"],
+  .dark-theme .profile-name .name[style*="177, 235, 52"],
+  .dark-theme .user[style*="177, 235, 52"],
+  .dark-theme .user-link[style*="177, 235, 52"],
+  .dark-theme .username .name[style*="177, 235, 52"],
+  .dark-theme .role > span[style*="177, 235, 52"],
+  .dark-theme .side-bar .name[style*="177, 235, 52"],
+  .dark-theme .roles > span[style*="177, 235, 52"],
+  .dark-theme img.image[style*="68, 194, 135"],
+  .dark-theme .profile-picture[style*="68, 194, 135"],
+  .dark-theme .profile-name .name[style*="68, 194, 135"],
+  .dark-theme .user[style*="68, 194, 135"],
+  .dark-theme .user-link[style*="68, 194, 135"],
+  .dark-theme .username .name[style*="68, 194, 135"],
+  .dark-theme .role > span[style*="68, 194, 135"],
+  .dark-theme .side-bar .name[style*="68, 194, 135"],
+  .dark-theme .roles > span[style*="68, 194, 135"],
+  .dark-theme img.image[style*="23, 235, 182"] span,
+  .dark-theme .profile-picture[style*="23, 235, 182"] span,
+  .dark-theme .profile-name .name[style*="23, 235, 182"] span,
+  .dark-theme .user[style*="23, 235, 182"] span,
+  .dark-theme .user-link[style*="23, 235, 182"] span,
+  .dark-theme .username .name[style*="23, 235, 182"] span,
+  .dark-theme .role > span[style*="23, 235, 182"] span,
+  .dark-theme .side-bar .name[style*="23, 235, 182"] span,
+  .dark-theme .roles > span[style*="23, 235, 182"] span,
+  .dark-theme img.image[style*="177, 235, 52"] span,
+  .dark-theme .profile-picture[style*="177, 235, 52"] span,
+  .dark-theme .profile-name .name[style*="177, 235, 52"] span,
+  .dark-theme .user[style*="177, 235, 52"] span,
+  .dark-theme .user-link[style*="177, 235, 52"] span,
+  .dark-theme .username .name[style*="177, 235, 52"] span,
+  .dark-theme .role > span[style*="177, 235, 52"] span,
+  .dark-theme .side-bar .name[style*="177, 235, 52"] span,
+  .dark-theme .roles > span[style*="177, 235, 52"] span,
+  .dark-theme img.image[style*="68, 194, 135"] span,
+  .dark-theme .profile-picture[style*="68, 194, 135"] span,
+  .dark-theme .profile-name .name[style*="68, 194, 135"] span,
+  .dark-theme .user[style*="68, 194, 135"] span,
+  .dark-theme .user-link[style*="68, 194, 135"] span,
+  .dark-theme .username .name[style*="68, 194, 135"] span,
+  .dark-theme .role > span[style*="68, 194, 135"] span,
+  .dark-theme .side-bar .name[style*="68, 194, 135"] span,
+  .dark-theme .roles > span[style*="68, 194, 135"] span {
+    color: #8bc4d9 !important;
+    border-color: #8bc4d9 !important;
+  }
+  .dark-theme img.image[style*="182, 56, 181"],
+  .dark-theme .profile-picture[style*="182, 56, 181"],
+  .dark-theme .profile-name .name[style*="182, 56, 181"],
+  .dark-theme .user[style*="182, 56, 181"],
+  .dark-theme .user-link[style*="182, 56, 181"],
+  .dark-theme .username .name[style*="182, 56, 181"],
+  .dark-theme .role > span[style*="182, 56, 181"],
+  .dark-theme .side-bar .name[style*="182, 56, 181"],
+  .dark-theme .roles > span[style*="182, 56, 181"],
+  .dark-theme img.image[style*="182, 56, 181"] span,
+  .dark-theme .profile-picture[style*="182, 56, 181"] span,
+  .dark-theme .profile-name .name[style*="182, 56, 181"] span,
+  .dark-theme .user[style*="182, 56, 181"] span,
+  .dark-theme .user-link[style*="182, 56, 181"] span,
+  .dark-theme .username .name[style*="182, 56, 181"] span,
+  .dark-theme .role > span[style*="182, 56, 181"] span,
+  .dark-theme .side-bar .name[style*="182, 56, 181"] span,
+  .dark-theme .roles > span[style*="182, 56, 181"] span,
+  .dark-theme img.image[style*="182, 56, 181"] img,
+  .dark-theme .profile-picture[style*="182, 56, 181"] img,
+  .dark-theme .profile-name .name[style*="182, 56, 181"] img,
+  .dark-theme .user[style*="182, 56, 181"] img,
+  .dark-theme .user-link[style*="182, 56, 181"] img,
+  .dark-theme .username .name[style*="182, 56, 181"] img,
+  .dark-theme .role > span[style*="182, 56, 181"] img,
+  .dark-theme .side-bar .name[style*="182, 56, 181"] img,
+  .dark-theme .roles > span[style*="182, 56, 181"] img {
+    color: #e3a8c4 !important;
+    border-color: #e3a8c4 !important;
+  }
+  .dark-theme img.image[style*="145, 70, 255"],
+  .dark-theme .profile-picture[style*="145, 70, 255"],
+  .dark-theme .profile-name .name[style*="145, 70, 255"],
+  .dark-theme .user[style*="145, 70, 255"],
+  .dark-theme .user-link[style*="145, 70, 255"],
+  .dark-theme .username .name[style*="145, 70, 255"],
+  .dark-theme .role > span[style*="145, 70, 255"],
+  .dark-theme .side-bar .name[style*="145, 70, 255"],
+  .dark-theme .roles > span[style*="145, 70, 255"],
+  .dark-theme img.image[style*="145, 70, 255"] span,
+  .dark-theme .profile-picture[style*="145, 70, 255"] span,
+  .dark-theme .profile-name .name[style*="145, 70, 255"] span,
+  .dark-theme .user[style*="145, 70, 255"] span,
+  .dark-theme .user-link[style*="145, 70, 255"] span,
+  .dark-theme .username .name[style*="145, 70, 255"] span,
+  .dark-theme .role > span[style*="145, 70, 255"] span,
+  .dark-theme .side-bar .name[style*="145, 70, 255"] span,
+  .dark-theme .roles > span[style*="145, 70, 255"] span,
+  .dark-theme img.image[style*="145, 70, 255"] img,
+  .dark-theme .profile-picture[style*="145, 70, 255"] img,
+  .dark-theme .profile-name .name[style*="145, 70, 255"] img,
+  .dark-theme .user[style*="145, 70, 255"] img,
+  .dark-theme .user-link[style*="145, 70, 255"] img,
+  .dark-theme .username .name[style*="145, 70, 255"] img,
+  .dark-theme .role > span[style*="145, 70, 255"] img,
+  .dark-theme .side-bar .name[style*="145, 70, 255"] img,
+  .dark-theme .roles > span[style*="145, 70, 255"] img {
+    color: #b5a4dc !important;
+    border-color: #b5a4dc !important;
+  }
+  .dark-theme img.image[style*="255, 170, 0"],
+  .dark-theme .profile-picture[style*="255, 170, 0"],
+  .dark-theme .profile-name .name[style*="255, 170, 0"],
+  .dark-theme .user[style*="255, 170, 0"],
+  .dark-theme .user-link[style*="255, 170, 0"],
+  .dark-theme .username .name[style*="255, 170, 0"],
+  .dark-theme .role > span[style*="255, 170, 0"],
+  .dark-theme .side-bar .name[style*="255, 170, 0"],
+  .dark-theme .roles > span[style*="255, 170, 0"],
+  .dark-theme img.image[style*="255, 170, 0"] span,
+  .dark-theme .profile-picture[style*="255, 170, 0"] span,
+  .dark-theme .profile-name .name[style*="255, 170, 0"] span,
+  .dark-theme .user[style*="255, 170, 0"] span,
+  .dark-theme .user-link[style*="255, 170, 0"] span,
+  .dark-theme .username .name[style*="255, 170, 0"] span,
+  .dark-theme .role > span[style*="255, 170, 0"] span,
+  .dark-theme .side-bar .name[style*="255, 170, 0"] span,
+  .dark-theme .roles > span[style*="255, 170, 0"] span,
+  .dark-theme img.image[style*="255, 170, 0"] img,
+  .dark-theme .profile-picture[style*="255, 170, 0"] img,
+  .dark-theme .profile-name .name[style*="255, 170, 0"] img,
+  .dark-theme .user[style*="255, 170, 0"] img,
+  .dark-theme .user-link[style*="255, 170, 0"] img,
+  .dark-theme .username .name[style*="255, 170, 0"] img,
+  .dark-theme .role > span[style*="255, 170, 0"] img,
+  .dark-theme .side-bar .name[style*="255, 170, 0"] img,
+  .dark-theme .roles > span[style*="255, 170, 0"] img {
+    color: #e6c88a !important;
+    border-color: #e6c88a !important;
+  }
+  .dark-theme .hero {
+    color: #dce6ee;
+  }
+  .dark-theme .hero svg {
+    color: #dce6ee !important;
+  }
+  .dark-theme .hero .for-all {
+    -webkit-text-stroke-color: #dce6ee !important;
+  }
+  .dark-theme .hero::before {
+    background: radial-gradient(180% 80% at 0% 100%, #dce6ee 0%, #8ab4e8 25%, rgba(181, 164, 220, 0.9) 56%, rgba(181, 164, 220, 0.5) 79%, transparent 100%), #0c1118;
+  }
+  .dark-theme .progress-circle #progress {
+    stroke: #8bc4d9;
+  }
+  .dark-theme .subgrid .badge {
+    color: #92a7ba !important;
+  }
+  .dark-theme .gradient {
+    color: #dce6ee !important;
+  }
+  .dark-theme .gradient.g1 {
+    background: radial-gradient(150% 180% at 50% 180%, #df9162, #e6c88a 1%, #e6c88a 25%, #10161f 75%), var(--secondary) !important;
+  }
+  .dark-theme .gradient.g2 {
+    background: radial-gradient(150% 180% at 50% 180%, #dce6ee, #d96373 1%, #d96373 25%, #10161f 75%), var(--secondary) !important;
+  }
+  .dark-theme .gradient.g3 {
+    background: radial-gradient(150% 180% at 50% 180%, #df9162, #e3a8c4 1%, #b5a4dc 25%, #10161f 75%), var(--secondary) !important;
+  }
+  .dark-theme .gradient.g5 {
+    background: radial-gradient(150% 180% at 50% 180%, #df9162, #7bb6d8 1%, #7bb6d8 25%, #10161f 75%), var(--secondary) !important;
+  }
+  .dark-theme .weird-smiley::before,
+  .dark-theme .feature .background {
+    background-image: radial-gradient(circle at bottom, rgba(181, 164, 220, 0.2), rgba(123, 182, 216, 0.2)) !important;
+  }
+  .dark-theme .banner {
+    color: #17202c;
+  }
+  .dark-theme .banner[style="--gradient-color: #9227cf"] {
+    --gradient-color: #b5a4dc !important;
+  }
+  .dark-theme .banner[style="--gradient-color: #27cfb1"] {
+    --gradient-color: #8bc4d9 !important;
+  }
+  .dark-theme .banner[style="--gradient-color: #ff11bc"] {
+    --gradient-color: #d96373 !important;
+  }
+  .dark-theme .banner::before {
+    background: radial-gradient(100% 100% at 50% 0%, #dce6ee 0%, var(--gradient-color) 33%, #b5a4dc 64%, rgba(181, 164, 220, 0.5) 80%, #10161f 100%), var(--bg-medium) !important;
+  }
+  .dark-theme progress[value].bar::-webkit-progress-bar,
+  .dark-theme progress[value].bar::-moz-progress-bar {
+    background: #8bc4d9 !important;
+  }
+  @media (prefers-color-scheme: light) {
+    .system-theme {
+      color-scheme: dark;
+      background-color: #17202c;
+      --secondary: #202b3a;
+      --secondary-text: #dce6ee;
+      --secondary-hover: #202b3a;
+      --secondary-active: #202b3a;
+      --secondary-disabled: #0c1118;
+      --secondary-border: transparent;
+      --primary: #8bc4d9;
+      --primary-text: #0c1118;
+      --primary-hover: #78bad3;
+      --primary-active: #78bad3;
+      --primary-disabled: #92a7ba;
+      --primary-border: transparent;
+      --bg-dark: #0c1118;
+      --bg-medium: #10161f;
+      --bg-light: #17202c;
+      --text: #dce6ee;
+      --text-light: #92a7ba;
+      --layout-border: transparent;
+      --border-active: #17202c;
+      --store: #b5a4dc;
+      --preview: #10161f;
+      --danger: #df9162;
+      --approve: #84c9a1;
+      --rename: #7bb6d8;
+      --staff: #d96373;
+      --staff-bg: rgba(217, 99, 115, 0.2);
+      --admin-merge: #b5a4dc;
+      --admin-unlist: #df9162;
+      /* Sub progress bar */
+      /* Subscribe gradients */
+      /* Home page glow */
+      /* Sub badge progress bar */
+    }
+    .system-theme ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    .system-theme input::placeholder,
+    .system-theme textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    .system-theme .flag {
+      /* Emote is in selected emote set */
+      /* Emote is unlisted */
+      /* Emote is trending */
+      /* Emote is overlaying */
+      /* Personal emote set */
+    }
+    .system-theme .flag[style*="#57ab5a"] {
+      color: #84c9a1 !important;
+      background-color: rgba(132, 201, 161, 0.2) !important;
+    }
+    .system-theme .flag[style*="#529bf5"] {
+      color: #8bc4d9 !important;
+      background-color: rgba(139, 196, 217, 0.2) !important;
+    }
+    .system-theme .flag[style*="#eb3d26"] {
+      color: #d96373 !important;
+    }
+    .system-theme .flag[style*="#eb3d26"][style*="background-color"] {
+      background-color: rgba(217, 99, 115, 0.2) !important;
+    }
+    .system-theme .flag[style*="#e0823d"] {
+      color: #df9162 !important;
+    }
+    .system-theme .flag[style*="#e0823d"][style*="background-color"] {
+      background-color: rgba(223, 145, 98, 0.2) !important;
+    }
+    .system-theme .flag[style*="#fc8dc7"] {
+      color: #e3a8c4 !important;
+    }
+    .system-theme .flag[style*="#fc8dc7"][style*="background-color"] {
+      background-color: rgba(227, 168, 196, 0.2) !important;
+    }
+    .system-theme .flag[style*="#b083f0"] {
+      color: #b5a4dc !important;
+    }
+    .system-theme .badge {
+      color: #17202c;
+    }
+    .system-theme .emote,
+    .system-theme .emote-set {
+      /* Emote is in selected emote set */
+      /* Emote is unlisted */
+      /* Emote is trending */
+      /* Emote is overlaying */
+      /* Emote set is a personal emote set */
+      /* Emote set is a special emote set */
+    }
+    .system-theme .emote[style*="--highlight-active: #529bf5"],
+    .system-theme .emote-set[style*="--highlight-active: #529bf5"] {
+      --highlight: rgba(139, 196, 217, 0.8) !important;
+      --highlight-active: #8bc4d9 !important;
+    }
+    .system-theme .emote[style*="--highlight-active: #529bf5"].emote-set .name,
+    .system-theme .emote-set[style*="--highlight-active: #529bf5"].emote-set .name {
+      color: #8bc4d9 !important;
+    }
+    .system-theme .emote[style*="--highlight-active: #eb3d26"],
+    .system-theme .emote-set[style*="--highlight-active: #eb3d26"] {
+      --highlight: rgba(217, 99, 115, 0.8) !important;
+      --highlight-active: #d96373 !important;
+    }
+    .system-theme .emote[style*="--highlight-active: #e0823d"],
+    .system-theme .emote-set[style*="--highlight-active: #e0823d"] {
+      --highlight: rgba(223, 145, 98, 0.8) !important;
+      --highlight-active: #df9162 !important;
+    }
+    .system-theme .emote[style*="--highlight-active: #fc8dc7"],
+    .system-theme .emote-set[style*="--highlight-active: #fc8dc7"] {
+      --highlight: rgba(227, 168, 196, 0.8) !important;
+      --highlight-active: #e3a8c4 !important;
+    }
+    .system-theme .emote.emote-set[style*="--highlight-active: #b083f0"],
+    .system-theme .emote-set.emote-set[style*="--highlight-active: #b083f0"] {
+      --highlight: rgba(181, 164, 220, 0.8) !important;
+      --highlight-active: #b5a4dc !important;
+    }
+    .system-theme .emote.emote-set[style*="--highlight-active: #b083f0"].emote-set .name,
+    .system-theme .emote-set.emote-set[style*="--highlight-active: #b083f0"].emote-set .name {
+      color: #b5a4dc !important;
+    }
+    .system-theme .emote.emote-set[style*="--highlight-active: #fcc200"],
+    .system-theme .emote-set.emote-set[style*="--highlight-active: #fcc200"] {
+      --highlight: rgba(230, 200, 138, 0.8) !important;
+      --highlight-active: #e6c88a !important;
+    }
+    .system-theme .emote.emote-set[style*="--highlight-active: #fcc200"].emote-set .name,
+    .system-theme .emote-set.emote-set[style*="--highlight-active: #fcc200"].emote-set .name,
+    .system-theme .emote.emote-set[style*="--highlight-active: #fcc200"].emote-set .flag,
+    .system-theme .emote-set.emote-set[style*="--highlight-active: #fcc200"].emote-set .flag {
+      color: #e6c88a !important;
+    }
+    .system-theme img.image,
+    .system-theme .profile-picture,
+    .system-theme .profile-name .name,
+    .system-theme .user,
+    .system-theme .user-link,
+    .system-theme .username .name,
+    .system-theme .role > span,
+    .system-theme .side-bar .name,
+    .system-theme .roles > span {
+      /* Admin */
+      /* Moderator */
+      /* Event coordinator */
+      /* Verified */
+      /* Subscriber */
+    }
+    .system-theme img.image[style*="255, 70, 70"],
+    .system-theme .profile-picture[style*="255, 70, 70"],
+    .system-theme .profile-name .name[style*="255, 70, 70"],
+    .system-theme .user[style*="255, 70, 70"],
+    .system-theme .user-link[style*="255, 70, 70"],
+    .system-theme .username .name[style*="255, 70, 70"],
+    .system-theme .role > span[style*="255, 70, 70"],
+    .system-theme .side-bar .name[style*="255, 70, 70"],
+    .system-theme .roles > span[style*="255, 70, 70"],
+    .system-theme img.image[style*="255, 70, 70"] span,
+    .system-theme .profile-picture[style*="255, 70, 70"] span,
+    .system-theme .profile-name .name[style*="255, 70, 70"] span,
+    .system-theme .user[style*="255, 70, 70"] span,
+    .system-theme .user-link[style*="255, 70, 70"] span,
+    .system-theme .username .name[style*="255, 70, 70"] span,
+    .system-theme .role > span[style*="255, 70, 70"] span,
+    .system-theme .side-bar .name[style*="255, 70, 70"] span,
+    .system-theme .roles > span[style*="255, 70, 70"] span,
+    .system-theme img.image[style*="255, 70, 70"] img,
+    .system-theme .profile-picture[style*="255, 70, 70"] img,
+    .system-theme .profile-name .name[style*="255, 70, 70"] img,
+    .system-theme .user[style*="255, 70, 70"] img,
+    .system-theme .user-link[style*="255, 70, 70"] img,
+    .system-theme .username .name[style*="255, 70, 70"] img,
+    .system-theme .role > span[style*="255, 70, 70"] img,
+    .system-theme .side-bar .name[style*="255, 70, 70"] img,
+    .system-theme .roles > span[style*="255, 70, 70"] img {
+      color: #d96373 !important;
+      border-color: #d96373 !important;
+    }
+    .system-theme img.image[style*="50, 168, 82"],
+    .system-theme .profile-picture[style*="50, 168, 82"],
+    .system-theme .profile-name .name[style*="50, 168, 82"],
+    .system-theme .user[style*="50, 168, 82"],
+    .system-theme .user-link[style*="50, 168, 82"],
+    .system-theme .username .name[style*="50, 168, 82"],
+    .system-theme .role > span[style*="50, 168, 82"],
+    .system-theme .side-bar .name[style*="50, 168, 82"],
+    .system-theme .roles > span[style*="50, 168, 82"],
+    .system-theme img.image[style*="50, 168, 82"] span,
+    .system-theme .profile-picture[style*="50, 168, 82"] span,
+    .system-theme .profile-name .name[style*="50, 168, 82"] span,
+    .system-theme .user[style*="50, 168, 82"] span,
+    .system-theme .user-link[style*="50, 168, 82"] span,
+    .system-theme .username .name[style*="50, 168, 82"] span,
+    .system-theme .role > span[style*="50, 168, 82"] span,
+    .system-theme .side-bar .name[style*="50, 168, 82"] span,
+    .system-theme .roles > span[style*="50, 168, 82"] span,
+    .system-theme img.image[style*="50, 168, 82"] img,
+    .system-theme .profile-picture[style*="50, 168, 82"] img,
+    .system-theme .profile-name .name[style*="50, 168, 82"] img,
+    .system-theme .user[style*="50, 168, 82"] img,
+    .system-theme .user-link[style*="50, 168, 82"] img,
+    .system-theme .username .name[style*="50, 168, 82"] img,
+    .system-theme .role > span[style*="50, 168, 82"] img,
+    .system-theme .side-bar .name[style*="50, 168, 82"] img,
+    .system-theme .roles > span[style*="50, 168, 82"] img {
+      color: #84c9a1 !important;
+      border-color: #84c9a1 !important;
+    }
+    .system-theme img.image[style*="23, 235, 182"],
+    .system-theme .profile-picture[style*="23, 235, 182"],
+    .system-theme .profile-name .name[style*="23, 235, 182"],
+    .system-theme .user[style*="23, 235, 182"],
+    .system-theme .user-link[style*="23, 235, 182"],
+    .system-theme .username .name[style*="23, 235, 182"],
+    .system-theme .role > span[style*="23, 235, 182"],
+    .system-theme .side-bar .name[style*="23, 235, 182"],
+    .system-theme .roles > span[style*="23, 235, 182"],
+    .system-theme img.image[style*="177, 235, 52"],
+    .system-theme .profile-picture[style*="177, 235, 52"],
+    .system-theme .profile-name .name[style*="177, 235, 52"],
+    .system-theme .user[style*="177, 235, 52"],
+    .system-theme .user-link[style*="177, 235, 52"],
+    .system-theme .username .name[style*="177, 235, 52"],
+    .system-theme .role > span[style*="177, 235, 52"],
+    .system-theme .side-bar .name[style*="177, 235, 52"],
+    .system-theme .roles > span[style*="177, 235, 52"],
+    .system-theme img.image[style*="68, 194, 135"],
+    .system-theme .profile-picture[style*="68, 194, 135"],
+    .system-theme .profile-name .name[style*="68, 194, 135"],
+    .system-theme .user[style*="68, 194, 135"],
+    .system-theme .user-link[style*="68, 194, 135"],
+    .system-theme .username .name[style*="68, 194, 135"],
+    .system-theme .role > span[style*="68, 194, 135"],
+    .system-theme .side-bar .name[style*="68, 194, 135"],
+    .system-theme .roles > span[style*="68, 194, 135"],
+    .system-theme img.image[style*="23, 235, 182"] span,
+    .system-theme .profile-picture[style*="23, 235, 182"] span,
+    .system-theme .profile-name .name[style*="23, 235, 182"] span,
+    .system-theme .user[style*="23, 235, 182"] span,
+    .system-theme .user-link[style*="23, 235, 182"] span,
+    .system-theme .username .name[style*="23, 235, 182"] span,
+    .system-theme .role > span[style*="23, 235, 182"] span,
+    .system-theme .side-bar .name[style*="23, 235, 182"] span,
+    .system-theme .roles > span[style*="23, 235, 182"] span,
+    .system-theme img.image[style*="177, 235, 52"] span,
+    .system-theme .profile-picture[style*="177, 235, 52"] span,
+    .system-theme .profile-name .name[style*="177, 235, 52"] span,
+    .system-theme .user[style*="177, 235, 52"] span,
+    .system-theme .user-link[style*="177, 235, 52"] span,
+    .system-theme .username .name[style*="177, 235, 52"] span,
+    .system-theme .role > span[style*="177, 235, 52"] span,
+    .system-theme .side-bar .name[style*="177, 235, 52"] span,
+    .system-theme .roles > span[style*="177, 235, 52"] span,
+    .system-theme img.image[style*="68, 194, 135"] span,
+    .system-theme .profile-picture[style*="68, 194, 135"] span,
+    .system-theme .profile-name .name[style*="68, 194, 135"] span,
+    .system-theme .user[style*="68, 194, 135"] span,
+    .system-theme .user-link[style*="68, 194, 135"] span,
+    .system-theme .username .name[style*="68, 194, 135"] span,
+    .system-theme .role > span[style*="68, 194, 135"] span,
+    .system-theme .side-bar .name[style*="68, 194, 135"] span,
+    .system-theme .roles > span[style*="68, 194, 135"] span {
+      color: #8bc4d9 !important;
+      border-color: #8bc4d9 !important;
+    }
+    .system-theme img.image[style*="182, 56, 181"],
+    .system-theme .profile-picture[style*="182, 56, 181"],
+    .system-theme .profile-name .name[style*="182, 56, 181"],
+    .system-theme .user[style*="182, 56, 181"],
+    .system-theme .user-link[style*="182, 56, 181"],
+    .system-theme .username .name[style*="182, 56, 181"],
+    .system-theme .role > span[style*="182, 56, 181"],
+    .system-theme .side-bar .name[style*="182, 56, 181"],
+    .system-theme .roles > span[style*="182, 56, 181"],
+    .system-theme img.image[style*="182, 56, 181"] span,
+    .system-theme .profile-picture[style*="182, 56, 181"] span,
+    .system-theme .profile-name .name[style*="182, 56, 181"] span,
+    .system-theme .user[style*="182, 56, 181"] span,
+    .system-theme .user-link[style*="182, 56, 181"] span,
+    .system-theme .username .name[style*="182, 56, 181"] span,
+    .system-theme .role > span[style*="182, 56, 181"] span,
+    .system-theme .side-bar .name[style*="182, 56, 181"] span,
+    .system-theme .roles > span[style*="182, 56, 181"] span,
+    .system-theme img.image[style*="182, 56, 181"] img,
+    .system-theme .profile-picture[style*="182, 56, 181"] img,
+    .system-theme .profile-name .name[style*="182, 56, 181"] img,
+    .system-theme .user[style*="182, 56, 181"] img,
+    .system-theme .user-link[style*="182, 56, 181"] img,
+    .system-theme .username .name[style*="182, 56, 181"] img,
+    .system-theme .role > span[style*="182, 56, 181"] img,
+    .system-theme .side-bar .name[style*="182, 56, 181"] img,
+    .system-theme .roles > span[style*="182, 56, 181"] img {
+      color: #e3a8c4 !important;
+      border-color: #e3a8c4 !important;
+    }
+    .system-theme img.image[style*="145, 70, 255"],
+    .system-theme .profile-picture[style*="145, 70, 255"],
+    .system-theme .profile-name .name[style*="145, 70, 255"],
+    .system-theme .user[style*="145, 70, 255"],
+    .system-theme .user-link[style*="145, 70, 255"],
+    .system-theme .username .name[style*="145, 70, 255"],
+    .system-theme .role > span[style*="145, 70, 255"],
+    .system-theme .side-bar .name[style*="145, 70, 255"],
+    .system-theme .roles > span[style*="145, 70, 255"],
+    .system-theme img.image[style*="145, 70, 255"] span,
+    .system-theme .profile-picture[style*="145, 70, 255"] span,
+    .system-theme .profile-name .name[style*="145, 70, 255"] span,
+    .system-theme .user[style*="145, 70, 255"] span,
+    .system-theme .user-link[style*="145, 70, 255"] span,
+    .system-theme .username .name[style*="145, 70, 255"] span,
+    .system-theme .role > span[style*="145, 70, 255"] span,
+    .system-theme .side-bar .name[style*="145, 70, 255"] span,
+    .system-theme .roles > span[style*="145, 70, 255"] span,
+    .system-theme img.image[style*="145, 70, 255"] img,
+    .system-theme .profile-picture[style*="145, 70, 255"] img,
+    .system-theme .profile-name .name[style*="145, 70, 255"] img,
+    .system-theme .user[style*="145, 70, 255"] img,
+    .system-theme .user-link[style*="145, 70, 255"] img,
+    .system-theme .username .name[style*="145, 70, 255"] img,
+    .system-theme .role > span[style*="145, 70, 255"] img,
+    .system-theme .side-bar .name[style*="145, 70, 255"] img,
+    .system-theme .roles > span[style*="145, 70, 255"] img {
+      color: #b5a4dc !important;
+      border-color: #b5a4dc !important;
+    }
+    .system-theme img.image[style*="255, 170, 0"],
+    .system-theme .profile-picture[style*="255, 170, 0"],
+    .system-theme .profile-name .name[style*="255, 170, 0"],
+    .system-theme .user[style*="255, 170, 0"],
+    .system-theme .user-link[style*="255, 170, 0"],
+    .system-theme .username .name[style*="255, 170, 0"],
+    .system-theme .role > span[style*="255, 170, 0"],
+    .system-theme .side-bar .name[style*="255, 170, 0"],
+    .system-theme .roles > span[style*="255, 170, 0"],
+    .system-theme img.image[style*="255, 170, 0"] span,
+    .system-theme .profile-picture[style*="255, 170, 0"] span,
+    .system-theme .profile-name .name[style*="255, 170, 0"] span,
+    .system-theme .user[style*="255, 170, 0"] span,
+    .system-theme .user-link[style*="255, 170, 0"] span,
+    .system-theme .username .name[style*="255, 170, 0"] span,
+    .system-theme .role > span[style*="255, 170, 0"] span,
+    .system-theme .side-bar .name[style*="255, 170, 0"] span,
+    .system-theme .roles > span[style*="255, 170, 0"] span,
+    .system-theme img.image[style*="255, 170, 0"] img,
+    .system-theme .profile-picture[style*="255, 170, 0"] img,
+    .system-theme .profile-name .name[style*="255, 170, 0"] img,
+    .system-theme .user[style*="255, 170, 0"] img,
+    .system-theme .user-link[style*="255, 170, 0"] img,
+    .system-theme .username .name[style*="255, 170, 0"] img,
+    .system-theme .role > span[style*="255, 170, 0"] img,
+    .system-theme .side-bar .name[style*="255, 170, 0"] img,
+    .system-theme .roles > span[style*="255, 170, 0"] img {
+      color: #e6c88a !important;
+      border-color: #e6c88a !important;
+    }
+    .system-theme .hero {
+      color: #dce6ee;
+    }
+    .system-theme .hero svg {
+      color: #dce6ee !important;
+    }
+    .system-theme .hero .for-all {
+      -webkit-text-stroke-color: #dce6ee !important;
+    }
+    .system-theme .hero::before {
+      background: radial-gradient(180% 80% at 0% 100%, #dce6ee 0%, #8ab4e8 25%, rgba(181, 164, 220, 0.9) 56%, rgba(181, 164, 220, 0.5) 79%, transparent 100%), #0c1118;
+    }
+    .system-theme .progress-circle #progress {
+      stroke: #8bc4d9;
+    }
+    .system-theme .subgrid .badge {
+      color: #92a7ba !important;
+    }
+    .system-theme .gradient {
+      color: #dce6ee !important;
+    }
+    .system-theme .gradient.g1 {
+      background: radial-gradient(150% 180% at 50% 180%, #df9162, #e6c88a 1%, #e6c88a 25%, #10161f 75%), var(--secondary) !important;
+    }
+    .system-theme .gradient.g2 {
+      background: radial-gradient(150% 180% at 50% 180%, #dce6ee, #d96373 1%, #d96373 25%, #10161f 75%), var(--secondary) !important;
+    }
+    .system-theme .gradient.g3 {
+      background: radial-gradient(150% 180% at 50% 180%, #df9162, #e3a8c4 1%, #b5a4dc 25%, #10161f 75%), var(--secondary) !important;
+    }
+    .system-theme .gradient.g5 {
+      background: radial-gradient(150% 180% at 50% 180%, #df9162, #7bb6d8 1%, #7bb6d8 25%, #10161f 75%), var(--secondary) !important;
+    }
+    .system-theme .weird-smiley::before,
+    .system-theme .feature .background {
+      background-image: radial-gradient(circle at bottom, rgba(181, 164, 220, 0.2), rgba(123, 182, 216, 0.2)) !important;
+    }
+    .system-theme .banner {
+      color: #17202c;
+    }
+    .system-theme .banner[style="--gradient-color: #9227cf"] {
+      --gradient-color: #b5a4dc !important;
+    }
+    .system-theme .banner[style="--gradient-color: #27cfb1"] {
+      --gradient-color: #8bc4d9 !important;
+    }
+    .system-theme .banner[style="--gradient-color: #ff11bc"] {
+      --gradient-color: #d96373 !important;
+    }
+    .system-theme .banner::before {
+      background: radial-gradient(100% 100% at 50% 0%, #dce6ee 0%, var(--gradient-color) 33%, #b5a4dc 64%, rgba(181, 164, 220, 0.5) 80%, #10161f 100%), var(--bg-medium) !important;
+    }
+    .system-theme progress[value].bar::-webkit-progress-bar,
+    .system-theme progress[value].bar::-moz-progress-bar {
+      background: #8bc4d9 !important;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    .system-theme {
+      color-scheme: dark;
+      background-color: #17202c;
+      --secondary: #202b3a;
+      --secondary-text: #dce6ee;
+      --secondary-hover: #202b3a;
+      --secondary-active: #202b3a;
+      --secondary-disabled: #0c1118;
+      --secondary-border: transparent;
+      --primary: #8bc4d9;
+      --primary-text: #0c1118;
+      --primary-hover: #78bad3;
+      --primary-active: #78bad3;
+      --primary-disabled: #92a7ba;
+      --primary-border: transparent;
+      --bg-dark: #0c1118;
+      --bg-medium: #10161f;
+      --bg-light: #17202c;
+      --text: #dce6ee;
+      --text-light: #92a7ba;
+      --layout-border: transparent;
+      --border-active: #17202c;
+      --store: #b5a4dc;
+      --preview: #10161f;
+      --danger: #df9162;
+      --approve: #84c9a1;
+      --rename: #7bb6d8;
+      --staff: #d96373;
+      --staff-bg: rgba(217, 99, 115, 0.2);
+      --admin-merge: #b5a4dc;
+      --admin-unlist: #df9162;
+      /* Sub progress bar */
+      /* Subscribe gradients */
+      /* Home page glow */
+      /* Sub badge progress bar */
+    }
+    .system-theme ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    .system-theme input::placeholder,
+    .system-theme textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    .system-theme .flag {
+      /* Emote is in selected emote set */
+      /* Emote is unlisted */
+      /* Emote is trending */
+      /* Emote is overlaying */
+      /* Personal emote set */
+    }
+    .system-theme .flag[style*="#57ab5a"] {
+      color: #84c9a1 !important;
+      background-color: rgba(132, 201, 161, 0.2) !important;
+    }
+    .system-theme .flag[style*="#529bf5"] {
+      color: #8bc4d9 !important;
+      background-color: rgba(139, 196, 217, 0.2) !important;
+    }
+    .system-theme .flag[style*="#eb3d26"] {
+      color: #d96373 !important;
+    }
+    .system-theme .flag[style*="#eb3d26"][style*="background-color"] {
+      background-color: rgba(217, 99, 115, 0.2) !important;
+    }
+    .system-theme .flag[style*="#e0823d"] {
+      color: #df9162 !important;
+    }
+    .system-theme .flag[style*="#e0823d"][style*="background-color"] {
+      background-color: rgba(223, 145, 98, 0.2) !important;
+    }
+    .system-theme .flag[style*="#fc8dc7"] {
+      color: #e3a8c4 !important;
+    }
+    .system-theme .flag[style*="#fc8dc7"][style*="background-color"] {
+      background-color: rgba(227, 168, 196, 0.2) !important;
+    }
+    .system-theme .flag[style*="#b083f0"] {
+      color: #b5a4dc !important;
+    }
+    .system-theme .badge {
+      color: #17202c;
+    }
+    .system-theme .emote,
+    .system-theme .emote-set {
+      /* Emote is in selected emote set */
+      /* Emote is unlisted */
+      /* Emote is trending */
+      /* Emote is overlaying */
+      /* Emote set is a personal emote set */
+      /* Emote set is a special emote set */
+    }
+    .system-theme .emote[style*="--highlight-active: #529bf5"],
+    .system-theme .emote-set[style*="--highlight-active: #529bf5"] {
+      --highlight: rgba(139, 196, 217, 0.8) !important;
+      --highlight-active: #8bc4d9 !important;
+    }
+    .system-theme .emote[style*="--highlight-active: #529bf5"].emote-set .name,
+    .system-theme .emote-set[style*="--highlight-active: #529bf5"].emote-set .name {
+      color: #8bc4d9 !important;
+    }
+    .system-theme .emote[style*="--highlight-active: #eb3d26"],
+    .system-theme .emote-set[style*="--highlight-active: #eb3d26"] {
+      --highlight: rgba(217, 99, 115, 0.8) !important;
+      --highlight-active: #d96373 !important;
+    }
+    .system-theme .emote[style*="--highlight-active: #e0823d"],
+    .system-theme .emote-set[style*="--highlight-active: #e0823d"] {
+      --highlight: rgba(223, 145, 98, 0.8) !important;
+      --highlight-active: #df9162 !important;
+    }
+    .system-theme .emote[style*="--highlight-active: #fc8dc7"],
+    .system-theme .emote-set[style*="--highlight-active: #fc8dc7"] {
+      --highlight: rgba(227, 168, 196, 0.8) !important;
+      --highlight-active: #e3a8c4 !important;
+    }
+    .system-theme .emote.emote-set[style*="--highlight-active: #b083f0"],
+    .system-theme .emote-set.emote-set[style*="--highlight-active: #b083f0"] {
+      --highlight: rgba(181, 164, 220, 0.8) !important;
+      --highlight-active: #b5a4dc !important;
+    }
+    .system-theme .emote.emote-set[style*="--highlight-active: #b083f0"].emote-set .name,
+    .system-theme .emote-set.emote-set[style*="--highlight-active: #b083f0"].emote-set .name {
+      color: #b5a4dc !important;
+    }
+    .system-theme .emote.emote-set[style*="--highlight-active: #fcc200"],
+    .system-theme .emote-set.emote-set[style*="--highlight-active: #fcc200"] {
+      --highlight: rgba(230, 200, 138, 0.8) !important;
+      --highlight-active: #e6c88a !important;
+    }
+    .system-theme .emote.emote-set[style*="--highlight-active: #fcc200"].emote-set .name,
+    .system-theme .emote-set.emote-set[style*="--highlight-active: #fcc200"].emote-set .name,
+    .system-theme .emote.emote-set[style*="--highlight-active: #fcc200"].emote-set .flag,
+    .system-theme .emote-set.emote-set[style*="--highlight-active: #fcc200"].emote-set .flag {
+      color: #e6c88a !important;
+    }
+    .system-theme img.image,
+    .system-theme .profile-picture,
+    .system-theme .profile-name .name,
+    .system-theme .user,
+    .system-theme .user-link,
+    .system-theme .username .name,
+    .system-theme .role > span,
+    .system-theme .side-bar .name,
+    .system-theme .roles > span {
+      /* Admin */
+      /* Moderator */
+      /* Event coordinator */
+      /* Verified */
+      /* Subscriber */
+    }
+    .system-theme img.image[style*="255, 70, 70"],
+    .system-theme .profile-picture[style*="255, 70, 70"],
+    .system-theme .profile-name .name[style*="255, 70, 70"],
+    .system-theme .user[style*="255, 70, 70"],
+    .system-theme .user-link[style*="255, 70, 70"],
+    .system-theme .username .name[style*="255, 70, 70"],
+    .system-theme .role > span[style*="255, 70, 70"],
+    .system-theme .side-bar .name[style*="255, 70, 70"],
+    .system-theme .roles > span[style*="255, 70, 70"],
+    .system-theme img.image[style*="255, 70, 70"] span,
+    .system-theme .profile-picture[style*="255, 70, 70"] span,
+    .system-theme .profile-name .name[style*="255, 70, 70"] span,
+    .system-theme .user[style*="255, 70, 70"] span,
+    .system-theme .user-link[style*="255, 70, 70"] span,
+    .system-theme .username .name[style*="255, 70, 70"] span,
+    .system-theme .role > span[style*="255, 70, 70"] span,
+    .system-theme .side-bar .name[style*="255, 70, 70"] span,
+    .system-theme .roles > span[style*="255, 70, 70"] span,
+    .system-theme img.image[style*="255, 70, 70"] img,
+    .system-theme .profile-picture[style*="255, 70, 70"] img,
+    .system-theme .profile-name .name[style*="255, 70, 70"] img,
+    .system-theme .user[style*="255, 70, 70"] img,
+    .system-theme .user-link[style*="255, 70, 70"] img,
+    .system-theme .username .name[style*="255, 70, 70"] img,
+    .system-theme .role > span[style*="255, 70, 70"] img,
+    .system-theme .side-bar .name[style*="255, 70, 70"] img,
+    .system-theme .roles > span[style*="255, 70, 70"] img {
+      color: #d96373 !important;
+      border-color: #d96373 !important;
+    }
+    .system-theme img.image[style*="50, 168, 82"],
+    .system-theme .profile-picture[style*="50, 168, 82"],
+    .system-theme .profile-name .name[style*="50, 168, 82"],
+    .system-theme .user[style*="50, 168, 82"],
+    .system-theme .user-link[style*="50, 168, 82"],
+    .system-theme .username .name[style*="50, 168, 82"],
+    .system-theme .role > span[style*="50, 168, 82"],
+    .system-theme .side-bar .name[style*="50, 168, 82"],
+    .system-theme .roles > span[style*="50, 168, 82"],
+    .system-theme img.image[style*="50, 168, 82"] span,
+    .system-theme .profile-picture[style*="50, 168, 82"] span,
+    .system-theme .profile-name .name[style*="50, 168, 82"] span,
+    .system-theme .user[style*="50, 168, 82"] span,
+    .system-theme .user-link[style*="50, 168, 82"] span,
+    .system-theme .username .name[style*="50, 168, 82"] span,
+    .system-theme .role > span[style*="50, 168, 82"] span,
+    .system-theme .side-bar .name[style*="50, 168, 82"] span,
+    .system-theme .roles > span[style*="50, 168, 82"] span,
+    .system-theme img.image[style*="50, 168, 82"] img,
+    .system-theme .profile-picture[style*="50, 168, 82"] img,
+    .system-theme .profile-name .name[style*="50, 168, 82"] img,
+    .system-theme .user[style*="50, 168, 82"] img,
+    .system-theme .user-link[style*="50, 168, 82"] img,
+    .system-theme .username .name[style*="50, 168, 82"] img,
+    .system-theme .role > span[style*="50, 168, 82"] img,
+    .system-theme .side-bar .name[style*="50, 168, 82"] img,
+    .system-theme .roles > span[style*="50, 168, 82"] img {
+      color: #84c9a1 !important;
+      border-color: #84c9a1 !important;
+    }
+    .system-theme img.image[style*="23, 235, 182"],
+    .system-theme .profile-picture[style*="23, 235, 182"],
+    .system-theme .profile-name .name[style*="23, 235, 182"],
+    .system-theme .user[style*="23, 235, 182"],
+    .system-theme .user-link[style*="23, 235, 182"],
+    .system-theme .username .name[style*="23, 235, 182"],
+    .system-theme .role > span[style*="23, 235, 182"],
+    .system-theme .side-bar .name[style*="23, 235, 182"],
+    .system-theme .roles > span[style*="23, 235, 182"],
+    .system-theme img.image[style*="177, 235, 52"],
+    .system-theme .profile-picture[style*="177, 235, 52"],
+    .system-theme .profile-name .name[style*="177, 235, 52"],
+    .system-theme .user[style*="177, 235, 52"],
+    .system-theme .user-link[style*="177, 235, 52"],
+    .system-theme .username .name[style*="177, 235, 52"],
+    .system-theme .role > span[style*="177, 235, 52"],
+    .system-theme .side-bar .name[style*="177, 235, 52"],
+    .system-theme .roles > span[style*="177, 235, 52"],
+    .system-theme img.image[style*="68, 194, 135"],
+    .system-theme .profile-picture[style*="68, 194, 135"],
+    .system-theme .profile-name .name[style*="68, 194, 135"],
+    .system-theme .user[style*="68, 194, 135"],
+    .system-theme .user-link[style*="68, 194, 135"],
+    .system-theme .username .name[style*="68, 194, 135"],
+    .system-theme .role > span[style*="68, 194, 135"],
+    .system-theme .side-bar .name[style*="68, 194, 135"],
+    .system-theme .roles > span[style*="68, 194, 135"],
+    .system-theme img.image[style*="23, 235, 182"] span,
+    .system-theme .profile-picture[style*="23, 235, 182"] span,
+    .system-theme .profile-name .name[style*="23, 235, 182"] span,
+    .system-theme .user[style*="23, 235, 182"] span,
+    .system-theme .user-link[style*="23, 235, 182"] span,
+    .system-theme .username .name[style*="23, 235, 182"] span,
+    .system-theme .role > span[style*="23, 235, 182"] span,
+    .system-theme .side-bar .name[style*="23, 235, 182"] span,
+    .system-theme .roles > span[style*="23, 235, 182"] span,
+    .system-theme img.image[style*="177, 235, 52"] span,
+    .system-theme .profile-picture[style*="177, 235, 52"] span,
+    .system-theme .profile-name .name[style*="177, 235, 52"] span,
+    .system-theme .user[style*="177, 235, 52"] span,
+    .system-theme .user-link[style*="177, 235, 52"] span,
+    .system-theme .username .name[style*="177, 235, 52"] span,
+    .system-theme .role > span[style*="177, 235, 52"] span,
+    .system-theme .side-bar .name[style*="177, 235, 52"] span,
+    .system-theme .roles > span[style*="177, 235, 52"] span,
+    .system-theme img.image[style*="68, 194, 135"] span,
+    .system-theme .profile-picture[style*="68, 194, 135"] span,
+    .system-theme .profile-name .name[style*="68, 194, 135"] span,
+    .system-theme .user[style*="68, 194, 135"] span,
+    .system-theme .user-link[style*="68, 194, 135"] span,
+    .system-theme .username .name[style*="68, 194, 135"] span,
+    .system-theme .role > span[style*="68, 194, 135"] span,
+    .system-theme .side-bar .name[style*="68, 194, 135"] span,
+    .system-theme .roles > span[style*="68, 194, 135"] span {
+      color: #8bc4d9 !important;
+      border-color: #8bc4d9 !important;
+    }
+    .system-theme img.image[style*="182, 56, 181"],
+    .system-theme .profile-picture[style*="182, 56, 181"],
+    .system-theme .profile-name .name[style*="182, 56, 181"],
+    .system-theme .user[style*="182, 56, 181"],
+    .system-theme .user-link[style*="182, 56, 181"],
+    .system-theme .username .name[style*="182, 56, 181"],
+    .system-theme .role > span[style*="182, 56, 181"],
+    .system-theme .side-bar .name[style*="182, 56, 181"],
+    .system-theme .roles > span[style*="182, 56, 181"],
+    .system-theme img.image[style*="182, 56, 181"] span,
+    .system-theme .profile-picture[style*="182, 56, 181"] span,
+    .system-theme .profile-name .name[style*="182, 56, 181"] span,
+    .system-theme .user[style*="182, 56, 181"] span,
+    .system-theme .user-link[style*="182, 56, 181"] span,
+    .system-theme .username .name[style*="182, 56, 181"] span,
+    .system-theme .role > span[style*="182, 56, 181"] span,
+    .system-theme .side-bar .name[style*="182, 56, 181"] span,
+    .system-theme .roles > span[style*="182, 56, 181"] span,
+    .system-theme img.image[style*="182, 56, 181"] img,
+    .system-theme .profile-picture[style*="182, 56, 181"] img,
+    .system-theme .profile-name .name[style*="182, 56, 181"] img,
+    .system-theme .user[style*="182, 56, 181"] img,
+    .system-theme .user-link[style*="182, 56, 181"] img,
+    .system-theme .username .name[style*="182, 56, 181"] img,
+    .system-theme .role > span[style*="182, 56, 181"] img,
+    .system-theme .side-bar .name[style*="182, 56, 181"] img,
+    .system-theme .roles > span[style*="182, 56, 181"] img {
+      color: #e3a8c4 !important;
+      border-color: #e3a8c4 !important;
+    }
+    .system-theme img.image[style*="145, 70, 255"],
+    .system-theme .profile-picture[style*="145, 70, 255"],
+    .system-theme .profile-name .name[style*="145, 70, 255"],
+    .system-theme .user[style*="145, 70, 255"],
+    .system-theme .user-link[style*="145, 70, 255"],
+    .system-theme .username .name[style*="145, 70, 255"],
+    .system-theme .role > span[style*="145, 70, 255"],
+    .system-theme .side-bar .name[style*="145, 70, 255"],
+    .system-theme .roles > span[style*="145, 70, 255"],
+    .system-theme img.image[style*="145, 70, 255"] span,
+    .system-theme .profile-picture[style*="145, 70, 255"] span,
+    .system-theme .profile-name .name[style*="145, 70, 255"] span,
+    .system-theme .user[style*="145, 70, 255"] span,
+    .system-theme .user-link[style*="145, 70, 255"] span,
+    .system-theme .username .name[style*="145, 70, 255"] span,
+    .system-theme .role > span[style*="145, 70, 255"] span,
+    .system-theme .side-bar .name[style*="145, 70, 255"] span,
+    .system-theme .roles > span[style*="145, 70, 255"] span,
+    .system-theme img.image[style*="145, 70, 255"] img,
+    .system-theme .profile-picture[style*="145, 70, 255"] img,
+    .system-theme .profile-name .name[style*="145, 70, 255"] img,
+    .system-theme .user[style*="145, 70, 255"] img,
+    .system-theme .user-link[style*="145, 70, 255"] img,
+    .system-theme .username .name[style*="145, 70, 255"] img,
+    .system-theme .role > span[style*="145, 70, 255"] img,
+    .system-theme .side-bar .name[style*="145, 70, 255"] img,
+    .system-theme .roles > span[style*="145, 70, 255"] img {
+      color: #b5a4dc !important;
+      border-color: #b5a4dc !important;
+    }
+    .system-theme img.image[style*="255, 170, 0"],
+    .system-theme .profile-picture[style*="255, 170, 0"],
+    .system-theme .profile-name .name[style*="255, 170, 0"],
+    .system-theme .user[style*="255, 170, 0"],
+    .system-theme .user-link[style*="255, 170, 0"],
+    .system-theme .username .name[style*="255, 170, 0"],
+    .system-theme .role > span[style*="255, 170, 0"],
+    .system-theme .side-bar .name[style*="255, 170, 0"],
+    .system-theme .roles > span[style*="255, 170, 0"],
+    .system-theme img.image[style*="255, 170, 0"] span,
+    .system-theme .profile-picture[style*="255, 170, 0"] span,
+    .system-theme .profile-name .name[style*="255, 170, 0"] span,
+    .system-theme .user[style*="255, 170, 0"] span,
+    .system-theme .user-link[style*="255, 170, 0"] span,
+    .system-theme .username .name[style*="255, 170, 0"] span,
+    .system-theme .role > span[style*="255, 170, 0"] span,
+    .system-theme .side-bar .name[style*="255, 170, 0"] span,
+    .system-theme .roles > span[style*="255, 170, 0"] span,
+    .system-theme img.image[style*="255, 170, 0"] img,
+    .system-theme .profile-picture[style*="255, 170, 0"] img,
+    .system-theme .profile-name .name[style*="255, 170, 0"] img,
+    .system-theme .user[style*="255, 170, 0"] img,
+    .system-theme .user-link[style*="255, 170, 0"] img,
+    .system-theme .username .name[style*="255, 170, 0"] img,
+    .system-theme .role > span[style*="255, 170, 0"] img,
+    .system-theme .side-bar .name[style*="255, 170, 0"] img,
+    .system-theme .roles > span[style*="255, 170, 0"] img {
+      color: #e6c88a !important;
+      border-color: #e6c88a !important;
+    }
+    .system-theme .hero {
+      color: #dce6ee;
+    }
+    .system-theme .hero svg {
+      color: #dce6ee !important;
+    }
+    .system-theme .hero .for-all {
+      -webkit-text-stroke-color: #dce6ee !important;
+    }
+    .system-theme .hero::before {
+      background: radial-gradient(180% 80% at 0% 100%, #dce6ee 0%, #8ab4e8 25%, rgba(181, 164, 220, 0.9) 56%, rgba(181, 164, 220, 0.5) 79%, transparent 100%), #0c1118;
+    }
+    .system-theme .progress-circle #progress {
+      stroke: #8bc4d9;
+    }
+    .system-theme .subgrid .badge {
+      color: #92a7ba !important;
+    }
+    .system-theme .gradient {
+      color: #dce6ee !important;
+    }
+    .system-theme .gradient.g1 {
+      background: radial-gradient(150% 180% at 50% 180%, #df9162, #e6c88a 1%, #e6c88a 25%, #10161f 75%), var(--secondary) !important;
+    }
+    .system-theme .gradient.g2 {
+      background: radial-gradient(150% 180% at 50% 180%, #dce6ee, #d96373 1%, #d96373 25%, #10161f 75%), var(--secondary) !important;
+    }
+    .system-theme .gradient.g3 {
+      background: radial-gradient(150% 180% at 50% 180%, #df9162, #e3a8c4 1%, #b5a4dc 25%, #10161f 75%), var(--secondary) !important;
+    }
+    .system-theme .gradient.g5 {
+      background: radial-gradient(150% 180% at 50% 180%, #df9162, #7bb6d8 1%, #7bb6d8 25%, #10161f 75%), var(--secondary) !important;
+    }
+    .system-theme .weird-smiley::before,
+    .system-theme .feature .background {
+      background-image: radial-gradient(circle at bottom, rgba(181, 164, 220, 0.2), rgba(123, 182, 216, 0.2)) !important;
+    }
+    .system-theme .banner {
+      color: #17202c;
+    }
+    .system-theme .banner[style="--gradient-color: #9227cf"] {
+      --gradient-color: #b5a4dc !important;
+    }
+    .system-theme .banner[style="--gradient-color: #27cfb1"] {
+      --gradient-color: #8bc4d9 !important;
+    }
+    .system-theme .banner[style="--gradient-color: #ff11bc"] {
+      --gradient-color: #d96373 !important;
+    }
+    .system-theme .banner::before {
+      background: radial-gradient(100% 100% at 50% 0%, #dce6ee 0%, var(--gradient-color) 33%, #b5a4dc 64%, rgba(181, 164, 220, 0.5) 80%, #10161f 100%), var(--bg-medium) !important;
+    }
+    .system-theme progress[value].bar::-webkit-progress-bar,
+    .system-theme progress[value].bar::-moz-progress-bar {
+      background: #8bc4d9 !important;
+    }
+  }

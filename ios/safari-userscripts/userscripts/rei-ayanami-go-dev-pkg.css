@@ -1,0 +1,434 @@
+/* ==UserStyle==
+@name        Rei Ayanami - go.dev (pkg.go.dev)
+@description Cold clinical slate & ice-blue Rei Ayanami theme for go.dev (pkg.go.dev)
+@version     1.0.0
+@match       *://*.pkg.go.dev/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: light) {
+    :root[data-theme="auto"] .go-Carousel .go-Carousel-nextSlide img,
+    :root:not([data-theme]) .go-Carousel .go-Carousel-nextSlide img {
+      content: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20height%3D%2224px%22%20viewBox%3D%220%200%2024%2024%22%20width%3D%2224px%22%20fill%3D%22%23dce6ee%22%3E%3Cpath%20d%3D%22M0%200h24v24H0z%22%20fill%3D%22none%22/%3E%3Cpath%20d%3D%22m10%2017%205-5-5-5z%22/%3E%3C/svg%3E");
+      filter: none;
+    }
+    :root[data-theme="auto"] .go-Carousel .go-Carousel-prevSlide img,
+    :root:not([data-theme]) .go-Carousel .go-Carousel-prevSlide img {
+      content: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20height%3D%2224px%22%20viewBox%3D%220%200%2024%2024%22%20width%3D%2224px%22%20fill%3D%22%23dce6ee%22%3E%3Cpath%20d%3D%22m14%207-5%205%205%205z%22/%3E%3Cpath%20d%3D%22M24%200v24H0V0z%22%20fill%3D%22none%22%20opacity%3D%22.87%22/%3E%3C/svg%3E");
+      filter: none;
+    }
+    :root[data-theme="auto"] .go-Chip--alert,
+    :root:not([data-theme]) .go-Chip--alert {
+      color: #0c1118;
+    }
+    :root[data-theme="auto"] .go-Header .go-Header-submenu,
+    :root:not([data-theme]) .go-Header .go-Header-submenu {
+      border-color: #8bc4d9;
+    }
+    :root[data-theme="auto"] .go-Header .go-Header-menuItem:hover a img.go-Icon,
+    :root:not([data-theme]) .go-Header .go-Header-menuItem:hover a img.go-Icon {
+      filter: brightness(0) saturate(100%) invert(84%) sepia(11%) saturate(1400%) hue-rotate(166deg) brightness(88%) contrast(93%) !important;
+    }
+    :root[data-theme="auto"] .go-Icon:not(.go-Icon--accented),
+    :root:not([data-theme]) .go-Icon:not(.go-Icon--accented) {
+      filter: brightness(0) saturate(100%) invert(90%) sepia(30%) saturate(99%) hue-rotate(178deg) brightness(95%) contrast(97%);
+    }
+    :root[data-theme="auto"] .go-Icon.go-Icon--accented,
+    :root:not([data-theme]) .go-Icon.go-Icon--accented {
+      filter: brightness(0) saturate(100%) invert(84%) sepia(11%) saturate(1400%) hue-rotate(166deg) brightness(88%) contrast(93%);
+    }
+    :root[data-theme="auto"] .go-Main-header[data-raised="true"],
+    :root:not([data-theme]) .go-Main-header[data-raised="true"] {
+      background-color: #0c1118;
+    }
+    :root[data-theme="auto"] .go-Main-navMobile label.go-Label::before,
+    :root:not([data-theme]) .go-Main-navMobile label.go-Label::before {
+      background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20height%3D%2224px%22%20viewBox%3D%220%200%2024%2024%22%20width%3D%2224px%22%20fill%3D%22%23dce6ee%22%3E%3Cpath%20d%3D%22M0%200h24v24H0z%22%20fill%3D%22none%22%20opacity%3D%22.87%22/%3E%3Cpath%20d%3D%22M0%200h24v24H0z%22%20fill%3D%22none%22/%3E%3Cpath%20d%3D%22M4%2013c.55%200%201-.45%201-1s-.45-1-1-1-1%20.45-1%201%20.45%201%201%201m0%204c.55%200%201-.45%201-1s-.45-1-1-1-1%20.45-1%201%20.45%201%201%201m0-8c.55%200%201-.45%201-1s-.45-1-1-1-1%20.45-1%201%20.45%201%201%201m3%204h14v-2H7zm0%204h14v-2H7zM7%207v2h14V7z%22/%3E%3C/svg%3E");
+    }
+    :root[data-theme="auto"] .go-NavigationDrawer .go-NavigationDrawer-header,
+    :root:not([data-theme]) .go-NavigationDrawer .go-NavigationDrawer-header {
+      border-bottom-color: #7b90a3;
+    }
+    :root[data-theme="auto"] .go-NavigationDrawer .go-NavigationDrawer-listItem--active,
+    :root:not([data-theme]) .go-NavigationDrawer .go-NavigationDrawer-listItem--active {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root[data-theme="auto"] .go-SearchForm input[type="search"]::-webkit-search-cancel-button,
+    :root:not([data-theme]) .go-SearchForm input[type="search"]::-webkit-search-cancel-button {
+      display: none;
+    }
+    :root[data-theme="auto"] .go-Footer,
+    :root:not([data-theme]) .go-Footer {
+      background-color: #0c1118;
+    }
+    :root[data-theme="auto"] .go-ShortcutKey::after,
+    :root:not([data-theme]) .go-ShortcutKey::after {
+      background-color: #dce6ee;
+    }
+    :root[data-theme="auto"] .Homepage-helpLink img,
+    :root:not([data-theme]) .Homepage-helpLink img,
+    :root[data-theme="auto"] .UnitFiles-titleLink img,
+    :root:not([data-theme]) .UnitFiles-titleLink img,
+    :root[data-theme="auto"] a[href="https://www.meetup.com/pro/go"] img,
+    :root:not([data-theme]) a[href="https://www.meetup.com/pro/go"] img,
+    :root[data-theme="auto"] a[href="https://github.com/golang/go/wiki/Conferences"] img,
+    :root:not([data-theme]) a[href="https://github.com/golang/go/wiki/Conferences"] img,
+    :root[data-theme="auto"] .Homepage-helpLink img.go-Icon,
+    :root:not([data-theme]) .Homepage-helpLink img.go-Icon,
+    :root[data-theme="auto"] .UnitFiles-titleLink img.go-Icon,
+    :root:not([data-theme]) .UnitFiles-titleLink img.go-Icon,
+    :root[data-theme="auto"] a[href="https://www.meetup.com/pro/go"] img.go-Icon,
+    :root:not([data-theme]) a[href="https://www.meetup.com/pro/go"] img.go-Icon,
+    :root[data-theme="auto"] a[href="https://github.com/golang/go/wiki/Conferences"] img.go-Icon,
+    :root:not([data-theme]) a[href="https://github.com/golang/go/wiki/Conferences"] img.go-Icon,
+    :root[data-theme="auto"] .Homepage-helpLink img.go-Icon:not(.go-Icon--accented),
+    :root:not([data-theme]) .Homepage-helpLink img.go-Icon:not(.go-Icon--accented),
+    :root[data-theme="auto"] .UnitFiles-titleLink img.go-Icon:not(.go-Icon--accented),
+    :root:not([data-theme]) .UnitFiles-titleLink img.go-Icon:not(.go-Icon--accented),
+    :root[data-theme="auto"] a[href="https://www.meetup.com/pro/go"] img.go-Icon:not(.go-Icon--accented),
+    :root:not([data-theme]) a[href="https://www.meetup.com/pro/go"] img.go-Icon:not(.go-Icon--accented),
+    :root[data-theme="auto"] a[href="https://github.com/golang/go/wiki/Conferences"] img.go-Icon:not(.go-Icon--accented),
+    :root:not([data-theme]) a[href="https://github.com/golang/go/wiki/Conferences"] img.go-Icon:not(.go-Icon--accented) {
+      content: url("data:image/svg+xml,%3Csvg%20version%3D%221.1%22%20id%3D%22Layer_1%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20xmlns%3Axlink%3D%22http%3A//www.w3.org/1999/xlink%22%20x%3D%220px%22%20y%3D%220px%22%20viewBox%3D%220%200%2024%2024%22%20xml%3Aspace%3D%22preserve%22%20enable-background%3D%22new%200%200%2024%2024%22%3E%3Cstyle%20type%3D%22text/css%22%3E.st0%7Bfill%3Anone%3B%7D%09.st1%7Bfill%3A%238bc4d9%7D%3B%7D%3C/style%3E%3Cpath%20class%3D%22st0%22%20d%3D%22M0%200h24v24H0z%22/%3E%3Cpath%20class%3D%22st1%22%20d%3D%22M19%2019H5V5h7V3H5c-1.1%200-2%20.9-2%202v14c0%201.1.9%202%202%202h14c1.1%200%202-.9%202-2v-7h-2zM14%203v2h3.6l-9.8%209.8%201.4%201.4L19%206.4V10h2V3z%22/%3E%3C/svg%3E");
+      filter: none;
+    }
+    :root[data-theme="auto"] .Homepage-helpLink a::after,
+    :root:not([data-theme]) .Homepage-helpLink a::after,
+    :root[data-theme="auto"] .UnitFiles-titleLink a::after,
+    :root:not([data-theme]) .UnitFiles-titleLink a::after,
+    :root[data-theme="auto"] a[href="https://www.meetup.com/pro/go"] a::after,
+    :root:not([data-theme]) a[href="https://www.meetup.com/pro/go"] a::after,
+    :root[data-theme="auto"] a[href="https://github.com/golang/go/wiki/Conferences"] a::after,
+    :root:not([data-theme]) a[href="https://github.com/golang/go/wiki/Conferences"] a::after {
+      background-image: url("data:image/svg+xml,%3Csvg%20version%3D%221.1%22%20id%3D%22Layer_1%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20xmlns%3Axlink%3D%22http%3A//www.w3.org/1999/xlink%22%20x%3D%220px%22%20y%3D%220px%22%20viewBox%3D%220%200%2024%2024%22%20xml%3Aspace%3D%22preserve%22%20enable-background%3D%22new%200%200%2024%2024%22%3E%3Cstyle%20type%3D%22text/css%22%3E.st0%7Bfill%3Anone%3B%7D%09.st1%7Bfill%3A%238bc4d9%7D%3B%7D%3C/style%3E%3Cpath%20class%3D%22st0%22%20d%3D%22M0%200h24v24H0z%22/%3E%3Cpath%20class%3D%22st1%22%20d%3D%22M19%2019H5V5h7V3H5c-1.1%200-2%20.9-2%202v14c0%201.1.9%202%202%202h14c1.1%200%202-.9%202-2v-7h-2zM14%203v2h3.6l-9.8%209.8%201.4%201.4L19%206.4V10h2V3z%22/%3E%3C/svg%3E");
+    }
+    :root[data-theme="auto"] .JumpDialog .JumpDialog-active,
+    :root:not([data-theme]) .JumpDialog .JumpDialog-active {
+      color: #0c1118;
+    }
+    :root[data-theme="auto"] .SearchResults-header input[type="search"]::-webkit-search-cancel-button,
+    :root:not([data-theme]) .SearchResults-header input[type="search"]::-webkit-search-cancel-button {
+      display: none;
+    }
+    :root[data-theme="auto"] form.Homepage-search--symbol::before,
+    :root:not([data-theme]) form.Homepage-search--symbol::before {
+      background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20height%3D%2224px%22%20viewBox%3D%220%200%2024%2024%22%20width%3D%2224px%22%20fill%3D%22%238bc4d9%22%3E%3Cpath%20d%3D%22M0%200h24v24H0z%22%20fill%3D%22none%22/%3E%3Cpath%20d%3D%22m20.49%2019-5.73-5.73C15.53%2012.2%2016%2010.91%2016%209.5A6.5%206.5%200%201%200%209.5%2016c1.41%200%202.7-.47%203.77-1.24L19%2020.49zM5%209.5C5%207.01%207.01%205%209.5%205S14%207.01%2014%209.5%2011.99%2014%209.5%2014%205%2011.99%205%209.5%22/%3E%3C/svg%3E");
+    }
+    :root[data-theme="auto"] .UnitMeta .UnitMeta-links img.depsdev-Icon,
+    :root:not([data-theme]) .UnitMeta .UnitMeta-links img.depsdev-Icon {
+      content: url("data:image/svg+xml,%3Csvg%20width%3D%2232%22%20height%3D%2232%22%20viewBox%3D%220%200%2032%2032%22%20fill%3D%22none%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22m13.587%2016.204%202.217%202.217c.26.253.26.667.007.927l-.008.008L3.342%2031.81a.653.653%200%200%201-.92%200L.19%2029.58a.653.653%200%200%201%200-.92l12.462-12.462a.655.655%200%200%201%20.928-.008c0%20.008.007.015.007.015%22%20fill%3D%22%238bc4d9%22/%3E%3Ccircle%20cx%3D%2217%22%20cy%3D%2215%22%20r%3D%2213%22%20stroke%3D%22%238bc4d9%22%20stroke-width%3D%224%22/%3E%3Ccircle%20cx%3D%2217%22%20cy%3D%2215%22%20r%3D%224%22%20stroke%3D%22%238bc4d9%22%20stroke-width%3D%224%22/%3E%3C/svg%3E");
+    }
+    :root[data-theme="auto"] span.Documentation-deprecatedTag,
+    :root:not([data-theme]) span.Documentation-deprecatedTag {
+      color: #0c1118;
+    }
+    :root[data-theme="auto"] pre .comment,
+    :root:not([data-theme]) pre .comment {
+      color: #7b90a3;
+    }
+    :root[data-theme="auto"] pre ins,
+    :root:not([data-theme]) pre ins {
+      color: #8ab4e8;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root[data-theme="auto"] .go-Carousel .go-Carousel-nextSlide img,
+    :root:not([data-theme]) .go-Carousel .go-Carousel-nextSlide img {
+      content: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20height%3D%2224px%22%20viewBox%3D%220%200%2024%2024%22%20width%3D%2224px%22%20fill%3D%22%23dce6ee%22%3E%3Cpath%20d%3D%22M0%200h24v24H0z%22%20fill%3D%22none%22/%3E%3Cpath%20d%3D%22m10%2017%205-5-5-5z%22/%3E%3C/svg%3E");
+      filter: none;
+    }
+    :root[data-theme="auto"] .go-Carousel .go-Carousel-prevSlide img,
+    :root:not([data-theme]) .go-Carousel .go-Carousel-prevSlide img {
+      content: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20height%3D%2224px%22%20viewBox%3D%220%200%2024%2024%22%20width%3D%2224px%22%20fill%3D%22%23dce6ee%22%3E%3Cpath%20d%3D%22m14%207-5%205%205%205z%22/%3E%3Cpath%20d%3D%22M24%200v24H0V0z%22%20fill%3D%22none%22%20opacity%3D%22.87%22/%3E%3C/svg%3E");
+      filter: none;
+    }
+    :root[data-theme="auto"] .go-Chip--alert,
+    :root:not([data-theme]) .go-Chip--alert {
+      color: #0c1118;
+    }
+    :root[data-theme="auto"] .go-Header .go-Header-submenu,
+    :root:not([data-theme]) .go-Header .go-Header-submenu {
+      border-color: #8bc4d9;
+    }
+    :root[data-theme="auto"] .go-Header .go-Header-menuItem:hover a img.go-Icon,
+    :root:not([data-theme]) .go-Header .go-Header-menuItem:hover a img.go-Icon {
+      filter: brightness(0) saturate(100%) invert(84%) sepia(11%) saturate(1400%) hue-rotate(166deg) brightness(88%) contrast(93%) !important;
+    }
+    :root[data-theme="auto"] .go-Icon:not(.go-Icon--accented),
+    :root:not([data-theme]) .go-Icon:not(.go-Icon--accented) {
+      filter: brightness(0) saturate(100%) invert(90%) sepia(30%) saturate(99%) hue-rotate(178deg) brightness(95%) contrast(97%);
+    }
+    :root[data-theme="auto"] .go-Icon.go-Icon--accented,
+    :root:not([data-theme]) .go-Icon.go-Icon--accented {
+      filter: brightness(0) saturate(100%) invert(84%) sepia(11%) saturate(1400%) hue-rotate(166deg) brightness(88%) contrast(93%);
+    }
+    :root[data-theme="auto"] .go-Main-header[data-raised="true"],
+    :root:not([data-theme]) .go-Main-header[data-raised="true"] {
+      background-color: #0c1118;
+    }
+    :root[data-theme="auto"] .go-Main-navMobile label.go-Label::before,
+    :root:not([data-theme]) .go-Main-navMobile label.go-Label::before {
+      background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20height%3D%2224px%22%20viewBox%3D%220%200%2024%2024%22%20width%3D%2224px%22%20fill%3D%22%23dce6ee%22%3E%3Cpath%20d%3D%22M0%200h24v24H0z%22%20fill%3D%22none%22%20opacity%3D%22.87%22/%3E%3Cpath%20d%3D%22M0%200h24v24H0z%22%20fill%3D%22none%22/%3E%3Cpath%20d%3D%22M4%2013c.55%200%201-.45%201-1s-.45-1-1-1-1%20.45-1%201%20.45%201%201%201m0%204c.55%200%201-.45%201-1s-.45-1-1-1-1%20.45-1%201%20.45%201%201%201m0-8c.55%200%201-.45%201-1s-.45-1-1-1-1%20.45-1%201%20.45%201%201%201m3%204h14v-2H7zm0%204h14v-2H7zM7%207v2h14V7z%22/%3E%3C/svg%3E");
+    }
+    :root[data-theme="auto"] .go-NavigationDrawer .go-NavigationDrawer-header,
+    :root:not([data-theme]) .go-NavigationDrawer .go-NavigationDrawer-header {
+      border-bottom-color: #7b90a3;
+    }
+    :root[data-theme="auto"] .go-NavigationDrawer .go-NavigationDrawer-listItem--active,
+    :root:not([data-theme]) .go-NavigationDrawer .go-NavigationDrawer-listItem--active {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root[data-theme="auto"] .go-SearchForm input[type="search"]::-webkit-search-cancel-button,
+    :root:not([data-theme]) .go-SearchForm input[type="search"]::-webkit-search-cancel-button {
+      display: none;
+    }
+    :root[data-theme="auto"] .go-Footer,
+    :root:not([data-theme]) .go-Footer {
+      background-color: #0c1118;
+    }
+    :root[data-theme="auto"] .go-ShortcutKey::after,
+    :root:not([data-theme]) .go-ShortcutKey::after {
+      background-color: #dce6ee;
+    }
+    :root[data-theme="auto"] .Homepage-helpLink img,
+    :root:not([data-theme]) .Homepage-helpLink img,
+    :root[data-theme="auto"] .UnitFiles-titleLink img,
+    :root:not([data-theme]) .UnitFiles-titleLink img,
+    :root[data-theme="auto"] a[href="https://www.meetup.com/pro/go"] img,
+    :root:not([data-theme]) a[href="https://www.meetup.com/pro/go"] img,
+    :root[data-theme="auto"] a[href="https://github.com/golang/go/wiki/Conferences"] img,
+    :root:not([data-theme]) a[href="https://github.com/golang/go/wiki/Conferences"] img,
+    :root[data-theme="auto"] .Homepage-helpLink img.go-Icon,
+    :root:not([data-theme]) .Homepage-helpLink img.go-Icon,
+    :root[data-theme="auto"] .UnitFiles-titleLink img.go-Icon,
+    :root:not([data-theme]) .UnitFiles-titleLink img.go-Icon,
+    :root[data-theme="auto"] a[href="https://www.meetup.com/pro/go"] img.go-Icon,
+    :root:not([data-theme]) a[href="https://www.meetup.com/pro/go"] img.go-Icon,
+    :root[data-theme="auto"] a[href="https://github.com/golang/go/wiki/Conferences"] img.go-Icon,
+    :root:not([data-theme]) a[href="https://github.com/golang/go/wiki/Conferences"] img.go-Icon,
+    :root[data-theme="auto"] .Homepage-helpLink img.go-Icon:not(.go-Icon--accented),
+    :root:not([data-theme]) .Homepage-helpLink img.go-Icon:not(.go-Icon--accented),
+    :root[data-theme="auto"] .UnitFiles-titleLink img.go-Icon:not(.go-Icon--accented),
+    :root:not([data-theme]) .UnitFiles-titleLink img.go-Icon:not(.go-Icon--accented),
+    :root[data-theme="auto"] a[href="https://www.meetup.com/pro/go"] img.go-Icon:not(.go-Icon--accented),
+    :root:not([data-theme]) a[href="https://www.meetup.com/pro/go"] img.go-Icon:not(.go-Icon--accented),
+    :root[data-theme="auto"] a[href="https://github.com/golang/go/wiki/Conferences"] img.go-Icon:not(.go-Icon--accented),
+    :root:not([data-theme]) a[href="https://github.com/golang/go/wiki/Conferences"] img.go-Icon:not(.go-Icon--accented) {
+      content: url("data:image/svg+xml,%3Csvg%20version%3D%221.1%22%20id%3D%22Layer_1%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20xmlns%3Axlink%3D%22http%3A//www.w3.org/1999/xlink%22%20x%3D%220px%22%20y%3D%220px%22%20viewBox%3D%220%200%2024%2024%22%20xml%3Aspace%3D%22preserve%22%20enable-background%3D%22new%200%200%2024%2024%22%3E%3Cstyle%20type%3D%22text/css%22%3E.st0%7Bfill%3Anone%3B%7D%09.st1%7Bfill%3A%238bc4d9%7D%3B%7D%3C/style%3E%3Cpath%20class%3D%22st0%22%20d%3D%22M0%200h24v24H0z%22/%3E%3Cpath%20class%3D%22st1%22%20d%3D%22M19%2019H5V5h7V3H5c-1.1%200-2%20.9-2%202v14c0%201.1.9%202%202%202h14c1.1%200%202-.9%202-2v-7h-2zM14%203v2h3.6l-9.8%209.8%201.4%201.4L19%206.4V10h2V3z%22/%3E%3C/svg%3E");
+      filter: none;
+    }
+    :root[data-theme="auto"] .Homepage-helpLink a::after,
+    :root:not([data-theme]) .Homepage-helpLink a::after,
+    :root[data-theme="auto"] .UnitFiles-titleLink a::after,
+    :root:not([data-theme]) .UnitFiles-titleLink a::after,
+    :root[data-theme="auto"] a[href="https://www.meetup.com/pro/go"] a::after,
+    :root:not([data-theme]) a[href="https://www.meetup.com/pro/go"] a::after,
+    :root[data-theme="auto"] a[href="https://github.com/golang/go/wiki/Conferences"] a::after,
+    :root:not([data-theme]) a[href="https://github.com/golang/go/wiki/Conferences"] a::after {
+      background-image: url("data:image/svg+xml,%3Csvg%20version%3D%221.1%22%20id%3D%22Layer_1%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20xmlns%3Axlink%3D%22http%3A//www.w3.org/1999/xlink%22%20x%3D%220px%22%20y%3D%220px%22%20viewBox%3D%220%200%2024%2024%22%20xml%3Aspace%3D%22preserve%22%20enable-background%3D%22new%200%200%2024%2024%22%3E%3Cstyle%20type%3D%22text/css%22%3E.st0%7Bfill%3Anone%3B%7D%09.st1%7Bfill%3A%238bc4d9%7D%3B%7D%3C/style%3E%3Cpath%20class%3D%22st0%22%20d%3D%22M0%200h24v24H0z%22/%3E%3Cpath%20class%3D%22st1%22%20d%3D%22M19%2019H5V5h7V3H5c-1.1%200-2%20.9-2%202v14c0%201.1.9%202%202%202h14c1.1%200%202-.9%202-2v-7h-2zM14%203v2h3.6l-9.8%209.8%201.4%201.4L19%206.4V10h2V3z%22/%3E%3C/svg%3E");
+    }
+    :root[data-theme="auto"] .JumpDialog .JumpDialog-active,
+    :root:not([data-theme]) .JumpDialog .JumpDialog-active {
+      color: #0c1118;
+    }
+    :root[data-theme="auto"] .SearchResults-header input[type="search"]::-webkit-search-cancel-button,
+    :root:not([data-theme]) .SearchResults-header input[type="search"]::-webkit-search-cancel-button {
+      display: none;
+    }
+    :root[data-theme="auto"] form.Homepage-search--symbol::before,
+    :root:not([data-theme]) form.Homepage-search--symbol::before {
+      background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20height%3D%2224px%22%20viewBox%3D%220%200%2024%2024%22%20width%3D%2224px%22%20fill%3D%22%238bc4d9%22%3E%3Cpath%20d%3D%22M0%200h24v24H0z%22%20fill%3D%22none%22/%3E%3Cpath%20d%3D%22m20.49%2019-5.73-5.73C15.53%2012.2%2016%2010.91%2016%209.5A6.5%206.5%200%201%200%209.5%2016c1.41%200%202.7-.47%203.77-1.24L19%2020.49zM5%209.5C5%207.01%207.01%205%209.5%205S14%207.01%2014%209.5%2011.99%2014%209.5%2014%205%2011.99%205%209.5%22/%3E%3C/svg%3E");
+    }
+    :root[data-theme="auto"] .UnitMeta .UnitMeta-links img.depsdev-Icon,
+    :root:not([data-theme]) .UnitMeta .UnitMeta-links img.depsdev-Icon {
+      content: url("data:image/svg+xml,%3Csvg%20width%3D%2232%22%20height%3D%2232%22%20viewBox%3D%220%200%2032%2032%22%20fill%3D%22none%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22m13.587%2016.204%202.217%202.217c.26.253.26.667.007.927l-.008.008L3.342%2031.81a.653.653%200%200%201-.92%200L.19%2029.58a.653.653%200%200%201%200-.92l12.462-12.462a.655.655%200%200%201%20.928-.008c0%20.008.007.015.007.015%22%20fill%3D%22%238bc4d9%22/%3E%3Ccircle%20cx%3D%2217%22%20cy%3D%2215%22%20r%3D%2213%22%20stroke%3D%22%238bc4d9%22%20stroke-width%3D%224%22/%3E%3Ccircle%20cx%3D%2217%22%20cy%3D%2215%22%20r%3D%224%22%20stroke%3D%22%238bc4d9%22%20stroke-width%3D%224%22/%3E%3C/svg%3E");
+    }
+    :root[data-theme="auto"] span.Documentation-deprecatedTag,
+    :root:not([data-theme]) span.Documentation-deprecatedTag {
+      color: #0c1118;
+    }
+    :root[data-theme="auto"] pre .comment,
+    :root:not([data-theme]) pre .comment {
+      color: #7b90a3;
+    }
+    :root[data-theme="auto"] pre ins,
+    :root:not([data-theme]) pre ins {
+      color: #8ab4e8;
+    }
+  }
+  :root[data-theme="dark"] .go-Carousel .go-Carousel-nextSlide img {
+    content: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20height%3D%2224px%22%20viewBox%3D%220%200%2024%2024%22%20width%3D%2224px%22%20fill%3D%22%23dce6ee%22%3E%3Cpath%20d%3D%22M0%200h24v24H0z%22%20fill%3D%22none%22/%3E%3Cpath%20d%3D%22m10%2017%205-5-5-5z%22/%3E%3C/svg%3E");
+    filter: none;
+  }
+  :root[data-theme="dark"] .go-Carousel .go-Carousel-prevSlide img {
+    content: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20height%3D%2224px%22%20viewBox%3D%220%200%2024%2024%22%20width%3D%2224px%22%20fill%3D%22%23dce6ee%22%3E%3Cpath%20d%3D%22m14%207-5%205%205%205z%22/%3E%3Cpath%20d%3D%22M24%200v24H0V0z%22%20fill%3D%22none%22%20opacity%3D%22.87%22/%3E%3C/svg%3E");
+    filter: none;
+  }
+  :root[data-theme="dark"] .go-Chip--alert {
+    color: #0c1118;
+  }
+  :root[data-theme="dark"] .go-Header .go-Header-submenu {
+    border-color: #8bc4d9;
+  }
+  :root[data-theme="dark"] .go-Header .go-Header-menuItem:hover a img.go-Icon {
+    filter: brightness(0) saturate(100%) invert(84%) sepia(11%) saturate(1400%) hue-rotate(166deg) brightness(88%) contrast(93%) !important;
+  }
+  :root[data-theme="dark"] .go-Icon:not(.go-Icon--accented) {
+    filter: brightness(0) saturate(100%) invert(90%) sepia(30%) saturate(99%) hue-rotate(178deg) brightness(95%) contrast(97%);
+  }
+  :root[data-theme="dark"] .go-Icon.go-Icon--accented {
+    filter: brightness(0) saturate(100%) invert(84%) sepia(11%) saturate(1400%) hue-rotate(166deg) brightness(88%) contrast(93%);
+  }
+  :root[data-theme="dark"] .go-Main-header[data-raised="true"] {
+    background-color: #0c1118;
+  }
+  :root[data-theme="dark"] .go-Main-navMobile label.go-Label::before {
+    background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20height%3D%2224px%22%20viewBox%3D%220%200%2024%2024%22%20width%3D%2224px%22%20fill%3D%22%23dce6ee%22%3E%3Cpath%20d%3D%22M0%200h24v24H0z%22%20fill%3D%22none%22%20opacity%3D%22.87%22/%3E%3Cpath%20d%3D%22M0%200h24v24H0z%22%20fill%3D%22none%22/%3E%3Cpath%20d%3D%22M4%2013c.55%200%201-.45%201-1s-.45-1-1-1-1%20.45-1%201%20.45%201%201%201m0%204c.55%200%201-.45%201-1s-.45-1-1-1-1%20.45-1%201%20.45%201%201%201m0-8c.55%200%201-.45%201-1s-.45-1-1-1-1%20.45-1%201%20.45%201%201%201m3%204h14v-2H7zm0%204h14v-2H7zM7%207v2h14V7z%22/%3E%3C/svg%3E");
+  }
+  :root[data-theme="dark"] .go-NavigationDrawer .go-NavigationDrawer-header {
+    border-bottom-color: #7b90a3;
+  }
+  :root[data-theme="dark"] .go-NavigationDrawer .go-NavigationDrawer-listItem--active {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  :root[data-theme="dark"] .go-SearchForm input[type="search"]::-webkit-search-cancel-button {
+    display: none;
+  }
+  :root[data-theme="dark"] .go-Footer {
+    background-color: #0c1118;
+  }
+  :root[data-theme="dark"] .go-ShortcutKey::after {
+    background-color: #dce6ee;
+  }
+  :root[data-theme="dark"] .Homepage-helpLink img,
+  :root[data-theme="dark"] .UnitFiles-titleLink img,
+  :root[data-theme="dark"] a[href="https://www.meetup.com/pro/go"] img,
+  :root[data-theme="dark"] a[href="https://github.com/golang/go/wiki/Conferences"] img,
+  :root[data-theme="dark"] .Homepage-helpLink img.go-Icon,
+  :root[data-theme="dark"] .UnitFiles-titleLink img.go-Icon,
+  :root[data-theme="dark"] a[href="https://www.meetup.com/pro/go"] img.go-Icon,
+  :root[data-theme="dark"] a[href="https://github.com/golang/go/wiki/Conferences"] img.go-Icon,
+  :root[data-theme="dark"] .Homepage-helpLink img.go-Icon:not(.go-Icon--accented),
+  :root[data-theme="dark"] .UnitFiles-titleLink img.go-Icon:not(.go-Icon--accented),
+  :root[data-theme="dark"] a[href="https://www.meetup.com/pro/go"] img.go-Icon:not(.go-Icon--accented),
+  :root[data-theme="dark"] a[href="https://github.com/golang/go/wiki/Conferences"] img.go-Icon:not(.go-Icon--accented) {
+    content: url("data:image/svg+xml,%3Csvg%20version%3D%221.1%22%20id%3D%22Layer_1%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20xmlns%3Axlink%3D%22http%3A//www.w3.org/1999/xlink%22%20x%3D%220px%22%20y%3D%220px%22%20viewBox%3D%220%200%2024%2024%22%20xml%3Aspace%3D%22preserve%22%20enable-background%3D%22new%200%200%2024%2024%22%3E%3Cstyle%20type%3D%22text/css%22%3E.st0%7Bfill%3Anone%3B%7D%09.st1%7Bfill%3A%238bc4d9%7D%3B%7D%3C/style%3E%3Cpath%20class%3D%22st0%22%20d%3D%22M0%200h24v24H0z%22/%3E%3Cpath%20class%3D%22st1%22%20d%3D%22M19%2019H5V5h7V3H5c-1.1%200-2%20.9-2%202v14c0%201.1.9%202%202%202h14c1.1%200%202-.9%202-2v-7h-2zM14%203v2h3.6l-9.8%209.8%201.4%201.4L19%206.4V10h2V3z%22/%3E%3C/svg%3E");
+    filter: none;
+  }
+  :root[data-theme="dark"] .Homepage-helpLink a::after,
+  :root[data-theme="dark"] .UnitFiles-titleLink a::after,
+  :root[data-theme="dark"] a[href="https://www.meetup.com/pro/go"] a::after,
+  :root[data-theme="dark"] a[href="https://github.com/golang/go/wiki/Conferences"] a::after {
+    background-image: url("data:image/svg+xml,%3Csvg%20version%3D%221.1%22%20id%3D%22Layer_1%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20xmlns%3Axlink%3D%22http%3A//www.w3.org/1999/xlink%22%20x%3D%220px%22%20y%3D%220px%22%20viewBox%3D%220%200%2024%2024%22%20xml%3Aspace%3D%22preserve%22%20enable-background%3D%22new%200%200%2024%2024%22%3E%3Cstyle%20type%3D%22text/css%22%3E.st0%7Bfill%3Anone%3B%7D%09.st1%7Bfill%3A%238bc4d9%7D%3B%7D%3C/style%3E%3Cpath%20class%3D%22st0%22%20d%3D%22M0%200h24v24H0z%22/%3E%3Cpath%20class%3D%22st1%22%20d%3D%22M19%2019H5V5h7V3H5c-1.1%200-2%20.9-2%202v14c0%201.1.9%202%202%202h14c1.1%200%202-.9%202-2v-7h-2zM14%203v2h3.6l-9.8%209.8%201.4%201.4L19%206.4V10h2V3z%22/%3E%3C/svg%3E");
+  }
+  :root[data-theme="dark"] .JumpDialog .JumpDialog-active {
+    color: #0c1118;
+  }
+  :root[data-theme="dark"] .SearchResults-header input[type="search"]::-webkit-search-cancel-button {
+    display: none;
+  }
+  :root[data-theme="dark"] form.Homepage-search--symbol::before {
+    background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20height%3D%2224px%22%20viewBox%3D%220%200%2024%2024%22%20width%3D%2224px%22%20fill%3D%22%238bc4d9%22%3E%3Cpath%20d%3D%22M0%200h24v24H0z%22%20fill%3D%22none%22/%3E%3Cpath%20d%3D%22m20.49%2019-5.73-5.73C15.53%2012.2%2016%2010.91%2016%209.5A6.5%206.5%200%201%200%209.5%2016c1.41%200%202.7-.47%203.77-1.24L19%2020.49zM5%209.5C5%207.01%207.01%205%209.5%205S14%207.01%2014%209.5%2011.99%2014%209.5%2014%205%2011.99%205%209.5%22/%3E%3C/svg%3E");
+  }
+  :root[data-theme="dark"] .UnitMeta .UnitMeta-links img.depsdev-Icon {
+    content: url("data:image/svg+xml,%3Csvg%20width%3D%2232%22%20height%3D%2232%22%20viewBox%3D%220%200%2032%2032%22%20fill%3D%22none%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22m13.587%2016.204%202.217%202.217c.26.253.26.667.007.927l-.008.008L3.342%2031.81a.653.653%200%200%201-.92%200L.19%2029.58a.653.653%200%200%201%200-.92l12.462-12.462a.655.655%200%200%201%20.928-.008c0%20.008.007.015.007.015%22%20fill%3D%22%238bc4d9%22/%3E%3Ccircle%20cx%3D%2217%22%20cy%3D%2215%22%20r%3D%2213%22%20stroke%3D%22%238bc4d9%22%20stroke-width%3D%224%22/%3E%3Ccircle%20cx%3D%2217%22%20cy%3D%2215%22%20r%3D%224%22%20stroke%3D%22%238bc4d9%22%20stroke-width%3D%224%22/%3E%3C/svg%3E");
+  }
+  :root[data-theme="dark"] span.Documentation-deprecatedTag {
+    color: #0c1118;
+  }
+  :root[data-theme="dark"] pre .comment {
+    color: #7b90a3;
+  }
+  :root[data-theme="dark"] pre ins {
+    color: #8ab4e8;
+  }
+  :root[data-theme="light"] .go-Carousel .go-Carousel-nextSlide img {
+    content: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20height%3D%2224px%22%20viewBox%3D%220%200%2024%2024%22%20width%3D%2224px%22%20fill%3D%22%23dce6ee%22%3E%3Cpath%20d%3D%22M0%200h24v24H0z%22%20fill%3D%22none%22/%3E%3Cpath%20d%3D%22m10%2017%205-5-5-5z%22/%3E%3C/svg%3E");
+    filter: none;
+  }
+  :root[data-theme="light"] .go-Carousel .go-Carousel-prevSlide img {
+    content: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20height%3D%2224px%22%20viewBox%3D%220%200%2024%2024%22%20width%3D%2224px%22%20fill%3D%22%23dce6ee%22%3E%3Cpath%20d%3D%22m14%207-5%205%205%205z%22/%3E%3Cpath%20d%3D%22M24%200v24H0V0z%22%20fill%3D%22none%22%20opacity%3D%22.87%22/%3E%3C/svg%3E");
+    filter: none;
+  }
+  :root[data-theme="light"] .go-Chip--alert {
+    color: #0c1118;
+  }
+  :root[data-theme="light"] .go-Header .go-Header-submenu {
+    border-color: #8bc4d9;
+  }
+  :root[data-theme="light"] .go-Header .go-Header-menuItem:hover a img.go-Icon {
+    filter: brightness(0) saturate(100%) invert(84%) sepia(11%) saturate(1400%) hue-rotate(166deg) brightness(88%) contrast(93%) !important;
+  }
+  :root[data-theme="light"] .go-Icon:not(.go-Icon--accented) {
+    filter: brightness(0) saturate(100%) invert(90%) sepia(30%) saturate(99%) hue-rotate(178deg) brightness(95%) contrast(97%);
+  }
+  :root[data-theme="light"] .go-Icon.go-Icon--accented {
+    filter: brightness(0) saturate(100%) invert(84%) sepia(11%) saturate(1400%) hue-rotate(166deg) brightness(88%) contrast(93%);
+  }
+  :root[data-theme="light"] .go-Main-header[data-raised="true"] {
+    background-color: #0c1118;
+  }
+  :root[data-theme="light"] .go-Main-navMobile label.go-Label::before {
+    background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20height%3D%2224px%22%20viewBox%3D%220%200%2024%2024%22%20width%3D%2224px%22%20fill%3D%22%23dce6ee%22%3E%3Cpath%20d%3D%22M0%200h24v24H0z%22%20fill%3D%22none%22%20opacity%3D%22.87%22/%3E%3Cpath%20d%3D%22M0%200h24v24H0z%22%20fill%3D%22none%22/%3E%3Cpath%20d%3D%22M4%2013c.55%200%201-.45%201-1s-.45-1-1-1-1%20.45-1%201%20.45%201%201%201m0%204c.55%200%201-.45%201-1s-.45-1-1-1-1%20.45-1%201%20.45%201%201%201m0-8c.55%200%201-.45%201-1s-.45-1-1-1-1%20.45-1%201%20.45%201%201%201m3%204h14v-2H7zm0%204h14v-2H7zM7%207v2h14V7z%22/%3E%3C/svg%3E");
+  }
+  :root[data-theme="light"] .go-NavigationDrawer .go-NavigationDrawer-header {
+    border-bottom-color: #7b90a3;
+  }
+  :root[data-theme="light"] .go-NavigationDrawer .go-NavigationDrawer-listItem--active {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  :root[data-theme="light"] .go-SearchForm input[type="search"]::-webkit-search-cancel-button {
+    display: none;
+  }
+  :root[data-theme="light"] .go-Footer {
+    background-color: #0c1118;
+  }
+  :root[data-theme="light"] .go-ShortcutKey::after {
+    background-color: #dce6ee;
+  }
+  :root[data-theme="light"] .Homepage-helpLink img,
+  :root[data-theme="light"] .UnitFiles-titleLink img,
+  :root[data-theme="light"] a[href="https://www.meetup.com/pro/go"] img,
+  :root[data-theme="light"] a[href="https://github.com/golang/go/wiki/Conferences"] img,
+  :root[data-theme="light"] .Homepage-helpLink img.go-Icon,
+  :root[data-theme="light"] .UnitFiles-titleLink img.go-Icon,
+  :root[data-theme="light"] a[href="https://www.meetup.com/pro/go"] img.go-Icon,
+  :root[data-theme="light"] a[href="https://github.com/golang/go/wiki/Conferences"] img.go-Icon,
+  :root[data-theme="light"] .Homepage-helpLink img.go-Icon:not(.go-Icon--accented),
+  :root[data-theme="light"] .UnitFiles-titleLink img.go-Icon:not(.go-Icon--accented),
+  :root[data-theme="light"] a[href="https://www.meetup.com/pro/go"] img.go-Icon:not(.go-Icon--accented),
+  :root[data-theme="light"] a[href="https://github.com/golang/go/wiki/Conferences"] img.go-Icon:not(.go-Icon--accented) {
+    content: url("data:image/svg+xml,%3Csvg%20version%3D%221.1%22%20id%3D%22Layer_1%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20xmlns%3Axlink%3D%22http%3A//www.w3.org/1999/xlink%22%20x%3D%220px%22%20y%3D%220px%22%20viewBox%3D%220%200%2024%2024%22%20xml%3Aspace%3D%22preserve%22%20enable-background%3D%22new%200%200%2024%2024%22%3E%3Cstyle%20type%3D%22text/css%22%3E.st0%7Bfill%3Anone%3B%7D%09.st1%7Bfill%3A%238bc4d9%7D%3B%7D%3C/style%3E%3Cpath%20class%3D%22st0%22%20d%3D%22M0%200h24v24H0z%22/%3E%3Cpath%20class%3D%22st1%22%20d%3D%22M19%2019H5V5h7V3H5c-1.1%200-2%20.9-2%202v14c0%201.1.9%202%202%202h14c1.1%200%202-.9%202-2v-7h-2zM14%203v2h3.6l-9.8%209.8%201.4%201.4L19%206.4V10h2V3z%22/%3E%3C/svg%3E");
+    filter: none;
+  }
+  :root[data-theme="light"] .Homepage-helpLink a::after,
+  :root[data-theme="light"] .UnitFiles-titleLink a::after,
+  :root[data-theme="light"] a[href="https://www.meetup.com/pro/go"] a::after,
+  :root[data-theme="light"] a[href="https://github.com/golang/go/wiki/Conferences"] a::after {
+    background-image: url("data:image/svg+xml,%3Csvg%20version%3D%221.1%22%20id%3D%22Layer_1%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20xmlns%3Axlink%3D%22http%3A//www.w3.org/1999/xlink%22%20x%3D%220px%22%20y%3D%220px%22%20viewBox%3D%220%200%2024%2024%22%20xml%3Aspace%3D%22preserve%22%20enable-background%3D%22new%200%200%2024%2024%22%3E%3Cstyle%20type%3D%22text/css%22%3E.st0%7Bfill%3Anone%3B%7D%09.st1%7Bfill%3A%238bc4d9%7D%3B%7D%3C/style%3E%3Cpath%20class%3D%22st0%22%20d%3D%22M0%200h24v24H0z%22/%3E%3Cpath%20class%3D%22st1%22%20d%3D%22M19%2019H5V5h7V3H5c-1.1%200-2%20.9-2%202v14c0%201.1.9%202%202%202h14c1.1%200%202-.9%202-2v-7h-2zM14%203v2h3.6l-9.8%209.8%201.4%201.4L19%206.4V10h2V3z%22/%3E%3C/svg%3E");
+  }
+  :root[data-theme="light"] .JumpDialog .JumpDialog-active {
+    color: #0c1118;
+  }
+  :root[data-theme="light"] .SearchResults-header input[type="search"]::-webkit-search-cancel-button {
+    display: none;
+  }
+  :root[data-theme="light"] form.Homepage-search--symbol::before {
+    background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20height%3D%2224px%22%20viewBox%3D%220%200%2024%2024%22%20width%3D%2224px%22%20fill%3D%22%238bc4d9%22%3E%3Cpath%20d%3D%22M0%200h24v24H0z%22%20fill%3D%22none%22/%3E%3Cpath%20d%3D%22m20.49%2019-5.73-5.73C15.53%2012.2%2016%2010.91%2016%209.5A6.5%206.5%200%201%200%209.5%2016c1.41%200%202.7-.47%203.77-1.24L19%2020.49zM5%209.5C5%207.01%207.01%205%209.5%205S14%207.01%2014%209.5%2011.99%2014%209.5%2014%205%2011.99%205%209.5%22/%3E%3C/svg%3E");
+  }
+  :root[data-theme="light"] .UnitMeta .UnitMeta-links img.depsdev-Icon {
+    content: url("data:image/svg+xml,%3Csvg%20width%3D%2232%22%20height%3D%2232%22%20viewBox%3D%220%200%2032%2032%22%20fill%3D%22none%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20d%3D%22m13.587%2016.204%202.217%202.217c.26.253.26.667.007.927l-.008.008L3.342%2031.81a.653.653%200%200%201-.92%200L.19%2029.58a.653.653%200%200%201%200-.92l12.462-12.462a.655.655%200%200%201%20.928-.008c0%20.008.007.015.007.015%22%20fill%3D%22%238bc4d9%22/%3E%3Ccircle%20cx%3D%2217%22%20cy%3D%2215%22%20r%3D%2213%22%20stroke%3D%22%238bc4d9%22%20stroke-width%3D%224%22/%3E%3Ccircle%20cx%3D%2217%22%20cy%3D%2215%22%20r%3D%224%22%20stroke%3D%22%238bc4d9%22%20stroke-width%3D%224%22/%3E%3C/svg%3E");
+  }
+  :root[data-theme="light"] span.Documentation-deprecatedTag {
+    color: #0c1118;
+  }
+  :root[data-theme="light"] pre .comment {
+    color: #7b90a3;
+  }
+  :root[data-theme="light"] pre ins {
+    color: #8ab4e8;
+  }

@@ -1,0 +1,464 @@
+/* ==UserStyle==
+@name        Rei Ayanami - DeepL
+@description Cold clinical slate & ice-blue Rei Ayanami theme for DeepL
+@version     1.0.0
+@include     /https:\/\/www.deepl.com\/?(.*\/)translator.*$/
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: light) {
+    :root {
+      color-scheme: dark;
+      /* header */
+      /* background */
+      /* text color */
+      /* privacy notice */
+      /* side menu */
+      /* borders */
+      /* hover */
+      /* highlight */
+      /* buttons */
+      /* glossary button */
+      /* pro banner */
+      /* some button colors */
+      /* dropdowns */
+      /* allow mic/get extension prompt */
+      /* icons, svgs and images */
+    }
+    :root ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root .BasePageHeader-module--container--d81cb {
+      background-color: #10161f !important;
+    }
+    :root body {
+      background-color: #17202c !important;
+      color: #dce6ee !important;
+    }
+    :root .bg-neutral-next-50,
+    :root .bg-white,
+    :root .contextual-menu-dragging-area,
+    :root input {
+      background-color: #17202c !important;
+    }
+    :root .pageFooterV2-module--footerOuterContainer--0b055 {
+      background-color: #10161f !important;
+    }
+    :root .scrollablePopiverListRoot-module--root--588fe {
+      background-color: #17202c !important;
+    }
+    :root h1,
+    :root h2,
+    :root h3,
+    :root h4,
+    :root p,
+    :root a,
+    :root button,
+    :root span,
+    :root input,
+    :root ul,
+    :root li,
+    :root .mb-3,
+    :root .mb-4,
+    :root .GlossaryModalWithIllustration-module--content--2bf03,
+    :root .lmt__glossary_editor_glossaryName {
+      color: #dce6ee !important;
+    }
+    :root .text-neutral-next-600 {
+      color: #92a7ba !important;
+    }
+    :root .cookieBanner-module--container--9baef {
+      background-color: #202b3a !important;
+      color: #dce6ee !important;
+    }
+    :root .button-module--button--4f58d.button-module--color_primaryAlt3--cd3cf {
+      border-color: #dce6ee !important;
+    }
+    :root .classicSidemenu-module--menuContainer--35157 {
+      background-color: #17202c !important;
+    }
+    :root .border-black {
+      border-color: #35465c !important;
+    }
+    :root .border-neutral-next-100,
+    :root .StartFreeTrialButton-module--startFreeTrialButton--bd671 {
+      border-color: #202b3a !important;
+    }
+    :root .divide-y > :not([hidden]) ~ :not([hidden]) {
+      border-color: #17202c;
+    }
+    :root .TranslatorTab-module--active--0b6ea .TranslatorTab-module--innerLower--8a080 {
+      background-color: #8bc4d9 !important;
+    }
+    :root .ring-neutral-next-900 {
+      --tw-ring-color: #35465c;
+    }
+    :root .border-neutral-next-900 {
+      border-color: #35465c !important;
+    }
+    :root input {
+      border-color: #202b3a !important;
+    }
+    :root button:hover,
+    :root .bg-blue-next-500:hover {
+      background-color: #29374a !important;
+    }
+    :root a:hover {
+      background-color: #10161f !important;
+    }
+    :root .FlyoutMenuButton-module--flyoutMenuButton--97ae6:hover {
+      background-color: #10161f !important;
+    }
+    :root [class*="SourceTranslatorArea-module--focusBorder--"]:has(
+      div[contenteditable="true"]:focus
+    ) {
+      border-color: #8bc4d9;
+    }
+    :root [class*="PageHeaderLink-module--pageHeaderLink--"]:not(
+      [class*="PageHeaderLink-module--nohover--"]
+    ):hover {
+      color: #8bc4d9;
+      border-color: #8bc4d9;
+    }
+    :root .hover\:bg-\[\#B4DAE8\]:hover {
+      background-color: #35465c !important;
+    }
+    :root .bg-\[\#E1F0F5\] {
+      background-color: #29374a !important;
+    }
+    :root .TranslatorTab-module--cardButton--4b203,
+    :root .bg-\[\#EDF8FC\] {
+      background-color: #202b3a !important;
+      border-color: #202b3a !important;
+    }
+    :root .StartFreeTrialButton-module--startFreeTrialButton--bd671,
+    :root .bg-blue-next-50 {
+      background-color: #202b3a !important;
+    }
+    :root .bg-blue-next-500 {
+      background-color: #202b3a;
+      border-color: #202b3a;
+    }
+    :root .LanguageSelector-module--wrapper--f9f17 {
+      --button-background: #202b3a !important;
+      --button-border-color: #202b3a !important;
+      color: #17202c !important;
+    }
+    :root .CareerBanner-module--container--2ac20 {
+      background-color: #202b3a !important;
+    }
+    :root .lmt__glossaryButton,
+    :root .lmt__glossaryButton__desktop:hover,
+    :root .ModalDialogContent-module--content--5751e {
+      background-color: #202b3a !important;
+    }
+    :root .lmt__glossary_acceptButton,
+    :root .lmt__glossary_editor,
+    :root .lmt__glossary_editor_subBar_top,
+    :root .lmt__glossary_editor_subBar_bottom,
+    :root .lmt__glossary_editor_mainBar,
+    :root .Select-module--wrapper--53ec7 .Select-module--flyout--c91f3,
+    :root .lmt_firstEntry-content,
+    :root .lmt__glossary_newEntry_langButton,
+    :root .Select-module--wrapper--53ec7,
+    :root .Select-module--button--f032e {
+      background-color: #202b3a !important;
+      border-color: #202b3a !important;
+    }
+    :root .desktop-glossary-overwrites .lmt__language_select__menu {
+      background-color: #202b3a !important;
+      color: #dce6ee !important;
+    }
+    :root .lmt__glossary_newEntry_langDropdown.lmt__language_select__menu button .langName {
+      color: #dce6ee !important;
+    }
+    :root .ProBanner2021-module--wrapper--c7e3d,
+    :root .p-8 {
+      background: #17202c !important;
+    }
+    :root .badge-module--badge--c9ebe.badge-module--proDark--a4d4e {
+      background-color: #84c9a1;
+      color: #17202c !important;
+    }
+    :root .button-module--button--a854e.button-module--color_secondary--f171e {
+      background-color: #df9162;
+      border-color: #df9162 !important;
+      color: #17202c !important;
+    }
+    :root .button-module--button--a854e.button-module--variant_outline--b937c {
+      background-color: #202b3a !important;
+      border-color: #202b3a !important;
+    }
+    :root .button-module--button--a854e.button-module--color_primary--bfa59 {
+      background-color: #8ab4e8 !important;
+      border-color: #8ab4e8 !important;
+      color: #17202c !important;
+    }
+    :root .ProductUpdatesContainer-module--updateContainer--16394,
+    :root .ProductUpdateFooter-module--updateFooter--b46f0,
+    :root .LanguageSelector-module--flyout--6bfe6 {
+      background-color: #17202c !important;
+      border-color: #202b3a !important;
+    }
+    :root .bg-neutral-next-900,
+    :root .bg-blue-next-800 {
+      background-color: #202b3a !important;
+      color: #dce6ee !important;
+    }
+    :root svg {
+      color: #dce6ee !important;
+    }
+    :root .lmt__glossary_ad_checkmark,
+    :root .lmt__glossary_arrowDown {
+      border-color: #dce6ee !important;
+    }
+    :root path,
+    :root .DeeplLogoText-module--logoText--34a4f,
+    :root .ProBanner2021-module--lockitem--febe3,
+    :root .FlyoutMenuButton-module--flyoutMenuButton--97ae6::after,
+    :root #top-navi-sidemenu-opener,
+    :root .pageFooterV2-module--socialMediaLinks--71305,
+    :root .ProBanner2021-module--checkitem--2d8e7,
+    :root [src*="https://static.deepl.com/img/app_desktop.svg"] {
+      filter: brightness(0) saturate(100%) invert(90%) sepia(30%) saturate(99%) hue-rotate(178deg) brightness(95%) contrast(97%);
+    }
+    :root .Logo-module--logoImg--1ee7e,
+    :root .LogoLink-module--logoText--33735,
+    :root .deeplLogo-module--logo--ffd7a {
+      filter: brightness(0) saturate(100%) invert(72%) sepia(17%) saturate(1165%) hue-rotate(183deg) brightness(95%) contrast(91%);
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      /* header */
+      /* background */
+      /* text color */
+      /* privacy notice */
+      /* side menu */
+      /* borders */
+      /* hover */
+      /* highlight */
+      /* buttons */
+      /* glossary button */
+      /* pro banner */
+      /* some button colors */
+      /* dropdowns */
+      /* allow mic/get extension prompt */
+      /* icons, svgs and images */
+    }
+    :root ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root .BasePageHeader-module--container--d81cb {
+      background-color: #10161f !important;
+    }
+    :root body {
+      background-color: #17202c !important;
+      color: #dce6ee !important;
+    }
+    :root .bg-neutral-next-50,
+    :root .bg-white,
+    :root .contextual-menu-dragging-area,
+    :root input {
+      background-color: #17202c !important;
+    }
+    :root .pageFooterV2-module--footerOuterContainer--0b055 {
+      background-color: #10161f !important;
+    }
+    :root .scrollablePopiverListRoot-module--root--588fe {
+      background-color: #17202c !important;
+    }
+    :root h1,
+    :root h2,
+    :root h3,
+    :root h4,
+    :root p,
+    :root a,
+    :root button,
+    :root span,
+    :root input,
+    :root ul,
+    :root li,
+    :root .mb-3,
+    :root .mb-4,
+    :root .GlossaryModalWithIllustration-module--content--2bf03,
+    :root .lmt__glossary_editor_glossaryName {
+      color: #dce6ee !important;
+    }
+    :root .text-neutral-next-600 {
+      color: #92a7ba !important;
+    }
+    :root .cookieBanner-module--container--9baef {
+      background-color: #202b3a !important;
+      color: #dce6ee !important;
+    }
+    :root .button-module--button--4f58d.button-module--color_primaryAlt3--cd3cf {
+      border-color: #dce6ee !important;
+    }
+    :root .classicSidemenu-module--menuContainer--35157 {
+      background-color: #17202c !important;
+    }
+    :root .border-black {
+      border-color: #35465c !important;
+    }
+    :root .border-neutral-next-100,
+    :root .StartFreeTrialButton-module--startFreeTrialButton--bd671 {
+      border-color: #202b3a !important;
+    }
+    :root .divide-y > :not([hidden]) ~ :not([hidden]) {
+      border-color: #17202c;
+    }
+    :root .TranslatorTab-module--active--0b6ea .TranslatorTab-module--innerLower--8a080 {
+      background-color: #8bc4d9 !important;
+    }
+    :root .ring-neutral-next-900 {
+      --tw-ring-color: #35465c;
+    }
+    :root .border-neutral-next-900 {
+      border-color: #35465c !important;
+    }
+    :root input {
+      border-color: #202b3a !important;
+    }
+    :root button:hover,
+    :root .bg-blue-next-500:hover {
+      background-color: #29374a !important;
+    }
+    :root a:hover {
+      background-color: #10161f !important;
+    }
+    :root .FlyoutMenuButton-module--flyoutMenuButton--97ae6:hover {
+      background-color: #10161f !important;
+    }
+    :root [class*="SourceTranslatorArea-module--focusBorder--"]:has(
+      div[contenteditable="true"]:focus
+    ) {
+      border-color: #8bc4d9;
+    }
+    :root [class*="PageHeaderLink-module--pageHeaderLink--"]:not(
+      [class*="PageHeaderLink-module--nohover--"]
+    ):hover {
+      color: #8bc4d9;
+      border-color: #8bc4d9;
+    }
+    :root .hover\:bg-\[\#B4DAE8\]:hover {
+      background-color: #35465c !important;
+    }
+    :root .bg-\[\#E1F0F5\] {
+      background-color: #29374a !important;
+    }
+    :root .TranslatorTab-module--cardButton--4b203,
+    :root .bg-\[\#EDF8FC\] {
+      background-color: #202b3a !important;
+      border-color: #202b3a !important;
+    }
+    :root .StartFreeTrialButton-module--startFreeTrialButton--bd671,
+    :root .bg-blue-next-50 {
+      background-color: #202b3a !important;
+    }
+    :root .bg-blue-next-500 {
+      background-color: #202b3a;
+      border-color: #202b3a;
+    }
+    :root .LanguageSelector-module--wrapper--f9f17 {
+      --button-background: #202b3a !important;
+      --button-border-color: #202b3a !important;
+      color: #17202c !important;
+    }
+    :root .CareerBanner-module--container--2ac20 {
+      background-color: #202b3a !important;
+    }
+    :root .lmt__glossaryButton,
+    :root .lmt__glossaryButton__desktop:hover,
+    :root .ModalDialogContent-module--content--5751e {
+      background-color: #202b3a !important;
+    }
+    :root .lmt__glossary_acceptButton,
+    :root .lmt__glossary_editor,
+    :root .lmt__glossary_editor_subBar_top,
+    :root .lmt__glossary_editor_subBar_bottom,
+    :root .lmt__glossary_editor_mainBar,
+    :root .Select-module--wrapper--53ec7 .Select-module--flyout--c91f3,
+    :root .lmt_firstEntry-content,
+    :root .lmt__glossary_newEntry_langButton,
+    :root .Select-module--wrapper--53ec7,
+    :root .Select-module--button--f032e {
+      background-color: #202b3a !important;
+      border-color: #202b3a !important;
+    }
+    :root .desktop-glossary-overwrites .lmt__language_select__menu {
+      background-color: #202b3a !important;
+      color: #dce6ee !important;
+    }
+    :root .lmt__glossary_newEntry_langDropdown.lmt__language_select__menu button .langName {
+      color: #dce6ee !important;
+    }
+    :root .ProBanner2021-module--wrapper--c7e3d,
+    :root .p-8 {
+      background: #17202c !important;
+    }
+    :root .badge-module--badge--c9ebe.badge-module--proDark--a4d4e {
+      background-color: #84c9a1;
+      color: #17202c !important;
+    }
+    :root .button-module--button--a854e.button-module--color_secondary--f171e {
+      background-color: #df9162;
+      border-color: #df9162 !important;
+      color: #17202c !important;
+    }
+    :root .button-module--button--a854e.button-module--variant_outline--b937c {
+      background-color: #202b3a !important;
+      border-color: #202b3a !important;
+    }
+    :root .button-module--button--a854e.button-module--color_primary--bfa59 {
+      background-color: #8ab4e8 !important;
+      border-color: #8ab4e8 !important;
+      color: #17202c !important;
+    }
+    :root .ProductUpdatesContainer-module--updateContainer--16394,
+    :root .ProductUpdateFooter-module--updateFooter--b46f0,
+    :root .LanguageSelector-module--flyout--6bfe6 {
+      background-color: #17202c !important;
+      border-color: #202b3a !important;
+    }
+    :root .bg-neutral-next-900,
+    :root .bg-blue-next-800 {
+      background-color: #202b3a !important;
+      color: #dce6ee !important;
+    }
+    :root svg {
+      color: #dce6ee !important;
+    }
+    :root .lmt__glossary_ad_checkmark,
+    :root .lmt__glossary_arrowDown {
+      border-color: #dce6ee !important;
+    }
+    :root path,
+    :root .DeeplLogoText-module--logoText--34a4f,
+    :root .ProBanner2021-module--lockitem--febe3,
+    :root .FlyoutMenuButton-module--flyoutMenuButton--97ae6::after,
+    :root #top-navi-sidemenu-opener,
+    :root .pageFooterV2-module--socialMediaLinks--71305,
+    :root .ProBanner2021-module--checkitem--2d8e7,
+    :root [src*="https://static.deepl.com/img/app_desktop.svg"] {
+      filter: brightness(0) saturate(100%) invert(90%) sepia(30%) saturate(99%) hue-rotate(178deg) brightness(95%) contrast(97%);
+    }
+    :root .Logo-module--logoImg--1ee7e,
+    :root .LogoLink-module--logoText--33735,
+    :root .deeplLogo-module--logo--ffd7a {
+      filter: brightness(0) saturate(100%) invert(72%) sepia(17%) saturate(1165%) hue-rotate(183deg) brightness(95%) contrast(91%);
+    }
+  }

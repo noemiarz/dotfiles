@@ -1,0 +1,110 @@
+/* ==UserStyle==
+@name        Rei Ayanami - Graphite
+@description Cold clinical slate & ice-blue Rei Ayanami theme for Graphite
+@version     1.0.0
+@match       *://*.app.graphite.com/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+:root[data-theme="light"] {
+    color-scheme: dark;
+    --color-bg-light: #17202c;
+    --color-bg-med: #10161f;
+    --color-bg-dark: #0c1118;
+    --text-color-light: #0c1118;
+    --text-color-default: #dce6ee;
+    --text-color-low-contrast: #dce6ee;
+    --text-color-high-contrast: #dce6ee;
+    --text-color-disabled: #92a7ba;
+    --btn-color-neutral-selected: #202b3a;
+    --btn-color-neutral-default: #202b3a;
+    --btn-color-neutral-hover: #202b3a;
+    --icon-color-default: #dce6ee;
+    --border-color-default: #29374a;
+    --color-gray-60: #202b3a;
+    --color-emphasis-default: #8bc4d9;
+    --color-emphasis-lowest-contrast: #0c1f26;
+    --color-emphasis-low-contrast: #8bc4d9;
+    --color-emphasis-high-contrast: #8bc4d9;
+    --color-emphasis-highest-contrast: #b1d8e6;
+    --color-positive-default: #84c9a1;
+    --color-positive-lowest-contrast: #08130d;
+    --color-positive-low-contrast: #84c9a1;
+    --color-positive-high-contrast: #84c9a1;
+    --color-positive-highest-contrast: #a7d9bc;
+    --color-caution-default: #df9162;
+    --color-caution-lowest-contrast: #0c0603;
+    --color-caution-low-contrast: #df9162;
+    --color-caution-high-contrast: #df9162;
+    --color-caution-highest-contrast: #e8af8c;
+    --color-negative-default: #d96373;
+    --color-negative-lowest-contrast: #080203;
+    --color-negative-low-contrast: #d96373;
+    --color-negative-high-contrast: #d96373;
+    --color-negative-highest-contrast: #e38c98;
+    --color-action-default: #b5a4dc;
+    --color-action-lowest-contrast: #201638;
+    --color-action-low-contrast: #b5a4dc;
+    --color-action-high-contrast: #b5a4dc;
+    --color-action-highest-contrast: #d3c9ea;
+  }
+  :root[data-theme="light"] ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  :root[data-theme="light"] input::placeholder,
+  :root[data-theme="light"] textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --color-bg-light: #17202c;
+    --color-bg-med: #10161f;
+    --color-bg-dark: #0c1118;
+    --text-color-light: #0c1118;
+    --text-color-default: #dce6ee;
+    --text-color-low-contrast: #dce6ee;
+    --text-color-high-contrast: #dce6ee;
+    --text-color-disabled: #92a7ba;
+    --btn-color-neutral-selected: #202b3a;
+    --btn-color-neutral-default: #202b3a;
+    --btn-color-neutral-hover: #202b3a;
+    --icon-color-default: #dce6ee;
+    --border-color-default: #29374a;
+    --color-gray-60: #202b3a;
+    --color-emphasis-default: #8bc4d9;
+    --color-emphasis-lowest-contrast: #0c1f26;
+    --color-emphasis-low-contrast: #8bc4d9;
+    --color-emphasis-high-contrast: #8bc4d9;
+    --color-emphasis-highest-contrast: #b1d8e6;
+    --color-positive-default: #84c9a1;
+    --color-positive-lowest-contrast: #08130d;
+    --color-positive-low-contrast: #84c9a1;
+    --color-positive-high-contrast: #84c9a1;
+    --color-positive-highest-contrast: #a7d9bc;
+    --color-caution-default: #df9162;
+    --color-caution-lowest-contrast: #0c0603;
+    --color-caution-low-contrast: #df9162;
+    --color-caution-high-contrast: #df9162;
+    --color-caution-highest-contrast: #e8af8c;
+    --color-negative-default: #d96373;
+    --color-negative-lowest-contrast: #080203;
+    --color-negative-low-contrast: #d96373;
+    --color-negative-high-contrast: #d96373;
+    --color-negative-highest-contrast: #e38c98;
+    --color-action-default: #b5a4dc;
+    --color-action-lowest-contrast: #201638;
+    --color-action-low-contrast: #b5a4dc;
+    --color-action-high-contrast: #b5a4dc;
+    --color-action-highest-contrast: #d3c9ea;
+  }
+  :root[data-theme="dark"] ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  :root[data-theme="dark"] input::placeholder,
+  :root[data-theme="dark"] textarea::placeholder {
+    color: #92a7ba !important;
+  }

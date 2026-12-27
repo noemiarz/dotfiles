@@ -1,0 +1,148 @@
+/* ==UserStyle==
+@name        Rei Ayanami - InvokeAI
+@description Cold clinical slate & ice-blue Rei Ayanami theme for InvokeAI
+@version     1.0.0
+@include     /http:\/\/(127\.0\.0\.1|localhost):9090(.*)/
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: light) {
+    :root {
+      color-scheme: dark;
+    }
+    :root ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root :root,
+    :root [data-theme]:root {
+      --accent-color-dim: #65b0cc;
+      --accent-color: #8bc4d9;
+      --accent-color-bright: #b1d8e6;
+      --accent-color-hover: var(--accent-color-bright);
+      --root-bg-color: #10161f;
+      --background-color: #17202c;
+      --background-color-light: #202b3a;
+      --background-color-secondary: #17202c;
+      --text-color: #dce6ee;
+      --text-color-secondary: #92a7ba;
+      --subtext-color: #c2d0dc;
+      --subtext-color-bright: #92a7ba;
+      --border-color: #29374a;
+      --border-color-light: #35465c;
+      --tab-color: #8bc4d9;
+      --tab-list-bg: #8bc4d9;
+      --btn-delete-image: #d96373;
+      --status-good-color: #84c9a1;
+      --status-good-color-glow: #a7d9bc;
+      --border-color-invalid: #d96373;
+      --box-shadow-color-invalid: #de7885;
+      --tab-panel-bg: var(--background-color-light);
+      --tab-hover-color: var(--background-color-secondary);
+      --tab-list-text: white;
+      --prompt-bg-color: var(--background-color-light);
+      --switch-bg-color: var(--background-color-secondary);
+      --btn-base-color: var(--background-color-light);
+      --btn-base-color-hover: var(--background-color-secondary);
+      --destructive-color: #d96373;
+      --slider-color: #b4c3eb;
+      --slider-mark-color: var(--slider-color);
+      --switch-bg-active-color: var(--accent-color);
+      --console-icon-button-bg-color: var(--btn-base-color);
+      --console-icon-button-bg-color-hover: var(--btn-base-color-hover);
+      --console-bg-color: var(--background-color-light);
+      --svg-color: var(--text-color);
+      --btn-load-more: var(--background-color-light);
+      --tab-list-text-inactive: var(--text-color-secondary);
+    }
+    :root .invokeai-style-cache-1m5jnul {
+      --number-input-color: var(--text-color-secondary) !important;
+    }
+    :root .invoke-btn,
+    :root .invokeai__button[data-active],
+    :root .site-header-right-side .lang-select-btn[data-selected="true"],
+    :root .site-header-right-side .lang-select-btn[data-selected="true"]:hover,
+    :root button.chakra-button.invokeai__icon-button[data-selected="true"] {
+      --svg-color: var(--root-bg-color);
+      color: var(--root-bg-color) !important;
+    }
+    :root .invokeai-style-cache-vs1g06,
+    :root .invokeai-style-cache-vs1g06:hover {
+      background-color: var(--background-color-light);
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+    }
+    :root ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root :root,
+    :root [data-theme]:root {
+      --accent-color-dim: #65b0cc;
+      --accent-color: #8bc4d9;
+      --accent-color-bright: #b1d8e6;
+      --accent-color-hover: var(--accent-color-bright);
+      --root-bg-color: #10161f;
+      --background-color: #17202c;
+      --background-color-light: #202b3a;
+      --background-color-secondary: #17202c;
+      --text-color: #dce6ee;
+      --text-color-secondary: #92a7ba;
+      --subtext-color: #c2d0dc;
+      --subtext-color-bright: #92a7ba;
+      --border-color: #29374a;
+      --border-color-light: #35465c;
+      --tab-color: #8bc4d9;
+      --tab-list-bg: #8bc4d9;
+      --btn-delete-image: #d96373;
+      --status-good-color: #84c9a1;
+      --status-good-color-glow: #a7d9bc;
+      --border-color-invalid: #d96373;
+      --box-shadow-color-invalid: #de7885;
+      --tab-panel-bg: var(--background-color-light);
+      --tab-hover-color: var(--background-color-secondary);
+      --tab-list-text: white;
+      --prompt-bg-color: var(--background-color-light);
+      --switch-bg-color: var(--background-color-secondary);
+      --btn-base-color: var(--background-color-light);
+      --btn-base-color-hover: var(--background-color-secondary);
+      --destructive-color: #d96373;
+      --slider-color: #b4c3eb;
+      --slider-mark-color: var(--slider-color);
+      --switch-bg-active-color: var(--accent-color);
+      --console-icon-button-bg-color: var(--btn-base-color);
+      --console-icon-button-bg-color-hover: var(--btn-base-color-hover);
+      --console-bg-color: var(--background-color-light);
+      --svg-color: var(--text-color);
+      --btn-load-more: var(--background-color-light);
+      --tab-list-text-inactive: var(--text-color-secondary);
+    }
+    :root .invokeai-style-cache-1m5jnul {
+      --number-input-color: var(--text-color-secondary) !important;
+    }
+    :root .invoke-btn,
+    :root .invokeai__button[data-active],
+    :root .site-header-right-side .lang-select-btn[data-selected="true"],
+    :root .site-header-right-side .lang-select-btn[data-selected="true"]:hover,
+    :root button.chakra-button.invokeai__icon-button[data-selected="true"] {
+      --svg-color: var(--root-bg-color);
+      color: var(--root-bg-color) !important;
+    }
+    :root .invokeai-style-cache-vs1g06,
+    :root .invokeai-style-cache-vs1g06:hover {
+      background-color: var(--background-color-light);
+    }
+  }

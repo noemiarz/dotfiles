@@ -1,0 +1,626 @@
+/* ==UserStyle==
+@name        Rei Ayanami - go.dev (Tour)
+@description Cold clinical slate & ice-blue Rei Ayanami theme for go.dev (Tour)
+@version     1.0.0
+@match       https://go.dev/tour*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: light) {
+    :root[data-theme="auto"] #editor-container #left-side .slide-content,
+    :root:not([data-theme]) #editor-container #left-side .slide-content {
+      background-color: #17202c;
+    }
+    :root[data-theme="auto"] #editor-container #left-side .slide-content a,
+    :root:not([data-theme]) #editor-container #left-side .slide-content a {
+      color: #8bc4d9;
+    }
+    :root[data-theme="auto"] #editor-container #left-side .slide-content code,
+    :root:not([data-theme]) #editor-container #left-side .slide-content code {
+      background-color: #8bc4d9 !important;
+      color: #0c1118;
+    }
+    :root[data-theme="auto"] #editor-container #left-side .slide-content h2,
+    :root:not([data-theme]) #editor-container #left-side .slide-content h2,
+    :root[data-theme="auto"] #editor-container #left-side .slide-content li,
+    :root:not([data-theme]) #editor-container #left-side .slide-content li,
+    :root[data-theme="auto"] #editor-container #left-side .slide-content p,
+    :root:not([data-theme]) #editor-container #left-side .slide-content p {
+      color: #dce6ee;
+    }
+    :root[data-theme="auto"] #editor-container #left-side .slide-content pre,
+    :root:not([data-theme]) #editor-container #left-side .slide-content pre {
+      background-color: #10161f;
+      color: #dce6ee;
+    }
+    :root[data-theme="auto"] #editor-container #left-side .module-bar,
+    :root:not([data-theme]) #editor-container #left-side .module-bar {
+      background-color: #10161f;
+      color: #dce6ee;
+    }
+    :root[data-theme="auto"] #editor-container #left-side .module-bar a,
+    :root:not([data-theme]) #editor-container #left-side .module-bar a {
+      color: #8bc4d9;
+    }
+    :root[data-theme="auto"] #editor-container #right-side,
+    :root:not([data-theme]) #editor-container #right-side {
+      background-color: #17202c;
+    }
+    :root[data-theme="auto"] #editor-container #right-side #explorer,
+    :root:not([data-theme]) #editor-container #right-side #explorer {
+      background-color: #10161f;
+    }
+    :root[data-theme="auto"] #editor-container #right-side #file-editor .CodeMirror,
+    :root:not([data-theme]) #editor-container #right-side #file-editor .CodeMirror {
+      background-color: #17202c;
+    }
+    :root[data-theme="auto"] #editor-container #right-side #file-editor .CodeMirror .CodeMirror-lines,
+    :root:not([data-theme]) #editor-container #right-side #file-editor .CodeMirror .CodeMirror-lines {
+      background-color: #17202c;
+      color: #dce6ee;
+    }
+    :root[data-theme="auto"] #editor-container #right-side #file-editor .CodeMirror .CodeMirror-lines .CodeMirror-linenumber,
+    :root:not([data-theme]) #editor-container #right-side #file-editor .CodeMirror .CodeMirror-lines .CodeMirror-linenumber {
+      color: #667a8d;
+    }
+    :root[data-theme="auto"] #editor-container #right-side #file-editor .CodeMirror .CodeMirror-lines span.cm-atom,
+    :root:not([data-theme]) #editor-container #right-side #file-editor .CodeMirror .CodeMirror-lines span.cm-atom {
+      color: #8ab4e8;
+    }
+    :root[data-theme="auto"] #editor-container #right-side #file-editor .CodeMirror .CodeMirror-lines span.cm-comment,
+    :root:not([data-theme]) #editor-container #right-side #file-editor .CodeMirror .CodeMirror-lines span.cm-comment {
+      color: #df9162;
+    }
+    :root[data-theme="auto"] #editor-container #right-side #file-editor .CodeMirror .CodeMirror-lines span.cm-keyword,
+    :root:not([data-theme]) #editor-container #right-side #file-editor .CodeMirror .CodeMirror-lines span.cm-keyword {
+      color: #b5a4dc;
+    }
+    :root[data-theme="auto"] #editor-container #right-side #file-editor .CodeMirror .CodeMirror-lines span.cm-number,
+    :root:not([data-theme]) #editor-container #right-side #file-editor .CodeMirror .CodeMirror-lines span.cm-number {
+      color: #84c9a1;
+    }
+    :root[data-theme="auto"] #editor-container #right-side #file-editor .CodeMirror .CodeMirror-lines span.cm-string,
+    :root:not([data-theme]) #editor-container #right-side #file-editor .CodeMirror .CodeMirror-lines span.cm-string {
+      color: #d96373;
+    }
+    :root[data-theme="auto"] #editor-container #right-side #file-editor .CodeMirror .CodeMirror-lines span.cm-variable,
+    :root:not([data-theme]) #editor-container #right-side #file-editor .CodeMirror .CodeMirror-lines span.cm-variable {
+      color: #dce6ee;
+    }
+    :root[data-theme="auto"] #editor-container #right-side #file-editor .CodeMirror-gutters,
+    :root:not([data-theme]) #editor-container #right-side #file-editor .CodeMirror-gutters {
+      background-color: #10161f;
+      border-right-color: #35465c;
+    }
+    :root[data-theme="auto"] #editor-container #right-side #file-menu,
+    :root:not([data-theme]) #editor-container #right-side #file-menu {
+      background-color: #10161f;
+    }
+    :root[data-theme="auto"] #editor-container #right-side .output,
+    :root:not([data-theme]) #editor-container #right-side .output {
+      background-color: #17202c;
+    }
+    :root[data-theme="auto"] #editor-container #right-side .output span.stdout,
+    :root:not([data-theme]) #editor-container #right-side .output span.stdout {
+      color: #92a7ba;
+    }
+    :root[data-theme="auto"] #editor-container #right-side .output span.system,
+    :root:not([data-theme]) #editor-container #right-side .output span.system {
+      color: #dce6ee;
+    }
+    :root[data-theme="auto"] #editor-container #right-side a,
+    :root:not([data-theme]) #editor-container #right-side a {
+      background-color: #dce6ee;
+      color: #0c1118;
+    }
+    :root[data-theme="auto"] #editor-container #right-side a#run,
+    :root:not([data-theme]) #editor-container #right-side a#run {
+      background-color: #8bc4d9;
+    }
+    :root[data-theme="auto"] #editor-container #right-side pre.info,
+    :root:not([data-theme]) #editor-container #right-side pre.info {
+      background-color: #202b3a !important;
+    }
+    :root[data-theme="auto"] #editor-container div[vertical-slide],
+    :root:not([data-theme]) #editor-container div[vertical-slide],
+    :root[data-theme="auto"] #editor-container div[horizontal-slide],
+    :root:not([data-theme]) #editor-container div[horizontal-slide] {
+      background-color: #35465c;
+    }
+    :root[data-theme="auto"] .toc,
+    :root:not([data-theme]) .toc {
+      background-color: #17202c;
+    }
+    :root[data-theme="auto"] .toc .toc-page.ng-scope,
+    :root:not([data-theme]) .toc .toc-page.ng-scope {
+      background-color: #10161f;
+      color: #dce6ee;
+    }
+    :root[data-theme="auto"] .toc .toc-module.ng-scope,
+    :root:not([data-theme]) .toc .toc-module.ng-scope {
+      background-color: #10161f;
+    }
+    :root[data-theme="auto"] .toc .toc-module.ng-scope span.ng-binding,
+    :root:not([data-theme]) .toc .toc-module.ng-scope span.ng-binding {
+      background-color: #17202c;
+      color: #8bc4d9;
+    }
+    :root[data-theme="auto"] .toc .toc-module.ng-scope .toc-lesson span.ng-binding,
+    :root:not([data-theme]) .toc .toc-module.ng-scope .toc-lesson span.ng-binding {
+      background-color: #10161f;
+      color: #dce6ee;
+    }
+    :root[data-theme="auto"] .top-bar,
+    :root:not([data-theme]) .top-bar {
+      background-color: #0c1118;
+      color: #dce6ee;
+    }
+    :root[data-theme="auto"] .top-bar span.nav svg,
+    :root:not([data-theme]) .top-bar span.nav svg {
+      fill: #dce6ee;
+    }
+    :root[data-theme="auto"] .wrapper.ng-scope,
+    :root:not([data-theme]) .wrapper.ng-scope {
+      background-color: #17202c;
+    }
+    :root[data-theme="auto"] .wrapper.ng-scope .container,
+    :root:not([data-theme]) .wrapper.ng-scope .container {
+      background-color: #17202c;
+    }
+    :root[data-theme="auto"] .wrapper.ng-scope .container .lesson.ng-scope,
+    :root:not([data-theme]) .wrapper.ng-scope .container .lesson.ng-scope {
+      background-color: #10161f;
+    }
+    :root[data-theme="auto"] .wrapper.ng-scope .container h1,
+    :root:not([data-theme]) .wrapper.ng-scope .container h1,
+    :root[data-theme="auto"] .wrapper.ng-scope .container p,
+    :root:not([data-theme]) .wrapper.ng-scope .container p {
+      color: #dce6ee;
+    }
+    :root[data-theme="auto"] .wrapper.ng-scope .container a,
+    :root:not([data-theme]) .wrapper.ng-scope .container a {
+      color: #8bc4d9;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root[data-theme="auto"] #editor-container #left-side .slide-content,
+    :root:not([data-theme]) #editor-container #left-side .slide-content {
+      background-color: #17202c;
+    }
+    :root[data-theme="auto"] #editor-container #left-side .slide-content a,
+    :root:not([data-theme]) #editor-container #left-side .slide-content a {
+      color: #8bc4d9;
+    }
+    :root[data-theme="auto"] #editor-container #left-side .slide-content code,
+    :root:not([data-theme]) #editor-container #left-side .slide-content code {
+      background-color: #8bc4d9 !important;
+      color: #0c1118;
+    }
+    :root[data-theme="auto"] #editor-container #left-side .slide-content h2,
+    :root:not([data-theme]) #editor-container #left-side .slide-content h2,
+    :root[data-theme="auto"] #editor-container #left-side .slide-content li,
+    :root:not([data-theme]) #editor-container #left-side .slide-content li,
+    :root[data-theme="auto"] #editor-container #left-side .slide-content p,
+    :root:not([data-theme]) #editor-container #left-side .slide-content p {
+      color: #dce6ee;
+    }
+    :root[data-theme="auto"] #editor-container #left-side .slide-content pre,
+    :root:not([data-theme]) #editor-container #left-side .slide-content pre {
+      background-color: #10161f;
+      color: #dce6ee;
+    }
+    :root[data-theme="auto"] #editor-container #left-side .module-bar,
+    :root:not([data-theme]) #editor-container #left-side .module-bar {
+      background-color: #10161f;
+      color: #dce6ee;
+    }
+    :root[data-theme="auto"] #editor-container #left-side .module-bar a,
+    :root:not([data-theme]) #editor-container #left-side .module-bar a {
+      color: #8bc4d9;
+    }
+    :root[data-theme="auto"] #editor-container #right-side,
+    :root:not([data-theme]) #editor-container #right-side {
+      background-color: #17202c;
+    }
+    :root[data-theme="auto"] #editor-container #right-side #explorer,
+    :root:not([data-theme]) #editor-container #right-side #explorer {
+      background-color: #10161f;
+    }
+    :root[data-theme="auto"] #editor-container #right-side #file-editor .CodeMirror,
+    :root:not([data-theme]) #editor-container #right-side #file-editor .CodeMirror {
+      background-color: #17202c;
+    }
+    :root[data-theme="auto"] #editor-container #right-side #file-editor .CodeMirror .CodeMirror-lines,
+    :root:not([data-theme]) #editor-container #right-side #file-editor .CodeMirror .CodeMirror-lines {
+      background-color: #17202c;
+      color: #dce6ee;
+    }
+    :root[data-theme="auto"] #editor-container #right-side #file-editor .CodeMirror .CodeMirror-lines .CodeMirror-linenumber,
+    :root:not([data-theme]) #editor-container #right-side #file-editor .CodeMirror .CodeMirror-lines .CodeMirror-linenumber {
+      color: #667a8d;
+    }
+    :root[data-theme="auto"] #editor-container #right-side #file-editor .CodeMirror .CodeMirror-lines span.cm-atom,
+    :root:not([data-theme]) #editor-container #right-side #file-editor .CodeMirror .CodeMirror-lines span.cm-atom {
+      color: #8ab4e8;
+    }
+    :root[data-theme="auto"] #editor-container #right-side #file-editor .CodeMirror .CodeMirror-lines span.cm-comment,
+    :root:not([data-theme]) #editor-container #right-side #file-editor .CodeMirror .CodeMirror-lines span.cm-comment {
+      color: #df9162;
+    }
+    :root[data-theme="auto"] #editor-container #right-side #file-editor .CodeMirror .CodeMirror-lines span.cm-keyword,
+    :root:not([data-theme]) #editor-container #right-side #file-editor .CodeMirror .CodeMirror-lines span.cm-keyword {
+      color: #b5a4dc;
+    }
+    :root[data-theme="auto"] #editor-container #right-side #file-editor .CodeMirror .CodeMirror-lines span.cm-number,
+    :root:not([data-theme]) #editor-container #right-side #file-editor .CodeMirror .CodeMirror-lines span.cm-number {
+      color: #84c9a1;
+    }
+    :root[data-theme="auto"] #editor-container #right-side #file-editor .CodeMirror .CodeMirror-lines span.cm-string,
+    :root:not([data-theme]) #editor-container #right-side #file-editor .CodeMirror .CodeMirror-lines span.cm-string {
+      color: #d96373;
+    }
+    :root[data-theme="auto"] #editor-container #right-side #file-editor .CodeMirror .CodeMirror-lines span.cm-variable,
+    :root:not([data-theme]) #editor-container #right-side #file-editor .CodeMirror .CodeMirror-lines span.cm-variable {
+      color: #dce6ee;
+    }
+    :root[data-theme="auto"] #editor-container #right-side #file-editor .CodeMirror-gutters,
+    :root:not([data-theme]) #editor-container #right-side #file-editor .CodeMirror-gutters {
+      background-color: #10161f;
+      border-right-color: #35465c;
+    }
+    :root[data-theme="auto"] #editor-container #right-side #file-menu,
+    :root:not([data-theme]) #editor-container #right-side #file-menu {
+      background-color: #10161f;
+    }
+    :root[data-theme="auto"] #editor-container #right-side .output,
+    :root:not([data-theme]) #editor-container #right-side .output {
+      background-color: #17202c;
+    }
+    :root[data-theme="auto"] #editor-container #right-side .output span.stdout,
+    :root:not([data-theme]) #editor-container #right-side .output span.stdout {
+      color: #92a7ba;
+    }
+    :root[data-theme="auto"] #editor-container #right-side .output span.system,
+    :root:not([data-theme]) #editor-container #right-side .output span.system {
+      color: #dce6ee;
+    }
+    :root[data-theme="auto"] #editor-container #right-side a,
+    :root:not([data-theme]) #editor-container #right-side a {
+      background-color: #dce6ee;
+      color: #0c1118;
+    }
+    :root[data-theme="auto"] #editor-container #right-side a#run,
+    :root:not([data-theme]) #editor-container #right-side a#run {
+      background-color: #8bc4d9;
+    }
+    :root[data-theme="auto"] #editor-container #right-side pre.info,
+    :root:not([data-theme]) #editor-container #right-side pre.info {
+      background-color: #202b3a !important;
+    }
+    :root[data-theme="auto"] #editor-container div[vertical-slide],
+    :root:not([data-theme]) #editor-container div[vertical-slide],
+    :root[data-theme="auto"] #editor-container div[horizontal-slide],
+    :root:not([data-theme]) #editor-container div[horizontal-slide] {
+      background-color: #35465c;
+    }
+    :root[data-theme="auto"] .toc,
+    :root:not([data-theme]) .toc {
+      background-color: #17202c;
+    }
+    :root[data-theme="auto"] .toc .toc-page.ng-scope,
+    :root:not([data-theme]) .toc .toc-page.ng-scope {
+      background-color: #10161f;
+      color: #dce6ee;
+    }
+    :root[data-theme="auto"] .toc .toc-module.ng-scope,
+    :root:not([data-theme]) .toc .toc-module.ng-scope {
+      background-color: #10161f;
+    }
+    :root[data-theme="auto"] .toc .toc-module.ng-scope span.ng-binding,
+    :root:not([data-theme]) .toc .toc-module.ng-scope span.ng-binding {
+      background-color: #17202c;
+      color: #8bc4d9;
+    }
+    :root[data-theme="auto"] .toc .toc-module.ng-scope .toc-lesson span.ng-binding,
+    :root:not([data-theme]) .toc .toc-module.ng-scope .toc-lesson span.ng-binding {
+      background-color: #10161f;
+      color: #dce6ee;
+    }
+    :root[data-theme="auto"] .top-bar,
+    :root:not([data-theme]) .top-bar {
+      background-color: #0c1118;
+      color: #dce6ee;
+    }
+    :root[data-theme="auto"] .top-bar span.nav svg,
+    :root:not([data-theme]) .top-bar span.nav svg {
+      fill: #dce6ee;
+    }
+    :root[data-theme="auto"] .wrapper.ng-scope,
+    :root:not([data-theme]) .wrapper.ng-scope {
+      background-color: #17202c;
+    }
+    :root[data-theme="auto"] .wrapper.ng-scope .container,
+    :root:not([data-theme]) .wrapper.ng-scope .container {
+      background-color: #17202c;
+    }
+    :root[data-theme="auto"] .wrapper.ng-scope .container .lesson.ng-scope,
+    :root:not([data-theme]) .wrapper.ng-scope .container .lesson.ng-scope {
+      background-color: #10161f;
+    }
+    :root[data-theme="auto"] .wrapper.ng-scope .container h1,
+    :root:not([data-theme]) .wrapper.ng-scope .container h1,
+    :root[data-theme="auto"] .wrapper.ng-scope .container p,
+    :root:not([data-theme]) .wrapper.ng-scope .container p {
+      color: #dce6ee;
+    }
+    :root[data-theme="auto"] .wrapper.ng-scope .container a,
+    :root:not([data-theme]) .wrapper.ng-scope .container a {
+      color: #8bc4d9;
+    }
+  }
+  :root[data-theme="dark"] #editor-container #left-side .slide-content {
+    background-color: #17202c;
+  }
+  :root[data-theme="dark"] #editor-container #left-side .slide-content a {
+    color: #8bc4d9;
+  }
+  :root[data-theme="dark"] #editor-container #left-side .slide-content code {
+    background-color: #8bc4d9 !important;
+    color: #0c1118;
+  }
+  :root[data-theme="dark"] #editor-container #left-side .slide-content h2,
+  :root[data-theme="dark"] #editor-container #left-side .slide-content li,
+  :root[data-theme="dark"] #editor-container #left-side .slide-content p {
+    color: #dce6ee;
+  }
+  :root[data-theme="dark"] #editor-container #left-side .slide-content pre {
+    background-color: #10161f;
+    color: #dce6ee;
+  }
+  :root[data-theme="dark"] #editor-container #left-side .module-bar {
+    background-color: #10161f;
+    color: #dce6ee;
+  }
+  :root[data-theme="dark"] #editor-container #left-side .module-bar a {
+    color: #8bc4d9;
+  }
+  :root[data-theme="dark"] #editor-container #right-side {
+    background-color: #17202c;
+  }
+  :root[data-theme="dark"] #editor-container #right-side #explorer {
+    background-color: #10161f;
+  }
+  :root[data-theme="dark"] #editor-container #right-side #file-editor .CodeMirror {
+    background-color: #17202c;
+  }
+  :root[data-theme="dark"] #editor-container #right-side #file-editor .CodeMirror .CodeMirror-lines {
+    background-color: #17202c;
+    color: #dce6ee;
+  }
+  :root[data-theme="dark"] #editor-container #right-side #file-editor .CodeMirror .CodeMirror-lines .CodeMirror-linenumber {
+    color: #667a8d;
+  }
+  :root[data-theme="dark"] #editor-container #right-side #file-editor .CodeMirror .CodeMirror-lines span.cm-atom {
+    color: #8ab4e8;
+  }
+  :root[data-theme="dark"] #editor-container #right-side #file-editor .CodeMirror .CodeMirror-lines span.cm-comment {
+    color: #df9162;
+  }
+  :root[data-theme="dark"] #editor-container #right-side #file-editor .CodeMirror .CodeMirror-lines span.cm-keyword {
+    color: #b5a4dc;
+  }
+  :root[data-theme="dark"] #editor-container #right-side #file-editor .CodeMirror .CodeMirror-lines span.cm-number {
+    color: #84c9a1;
+  }
+  :root[data-theme="dark"] #editor-container #right-side #file-editor .CodeMirror .CodeMirror-lines span.cm-string {
+    color: #d96373;
+  }
+  :root[data-theme="dark"] #editor-container #right-side #file-editor .CodeMirror .CodeMirror-lines span.cm-variable {
+    color: #dce6ee;
+  }
+  :root[data-theme="dark"] #editor-container #right-side #file-editor .CodeMirror-gutters {
+    background-color: #10161f;
+    border-right-color: #35465c;
+  }
+  :root[data-theme="dark"] #editor-container #right-side #file-menu {
+    background-color: #10161f;
+  }
+  :root[data-theme="dark"] #editor-container #right-side .output {
+    background-color: #17202c;
+  }
+  :root[data-theme="dark"] #editor-container #right-side .output span.stdout {
+    color: #92a7ba;
+  }
+  :root[data-theme="dark"] #editor-container #right-side .output span.system {
+    color: #dce6ee;
+  }
+  :root[data-theme="dark"] #editor-container #right-side a {
+    background-color: #dce6ee;
+    color: #0c1118;
+  }
+  :root[data-theme="dark"] #editor-container #right-side a#run {
+    background-color: #8bc4d9;
+  }
+  :root[data-theme="dark"] #editor-container #right-side pre.info {
+    background-color: #202b3a !important;
+  }
+  :root[data-theme="dark"] #editor-container div[vertical-slide],
+  :root[data-theme="dark"] #editor-container div[horizontal-slide] {
+    background-color: #35465c;
+  }
+  :root[data-theme="dark"] .toc {
+    background-color: #17202c;
+  }
+  :root[data-theme="dark"] .toc .toc-page.ng-scope {
+    background-color: #10161f;
+    color: #dce6ee;
+  }
+  :root[data-theme="dark"] .toc .toc-module.ng-scope {
+    background-color: #10161f;
+  }
+  :root[data-theme="dark"] .toc .toc-module.ng-scope span.ng-binding {
+    background-color: #17202c;
+    color: #8bc4d9;
+  }
+  :root[data-theme="dark"] .toc .toc-module.ng-scope .toc-lesson span.ng-binding {
+    background-color: #10161f;
+    color: #dce6ee;
+  }
+  :root[data-theme="dark"] .top-bar {
+    background-color: #0c1118;
+    color: #dce6ee;
+  }
+  :root[data-theme="dark"] .top-bar span.nav svg {
+    fill: #dce6ee;
+  }
+  :root[data-theme="dark"] .wrapper.ng-scope {
+    background-color: #17202c;
+  }
+  :root[data-theme="dark"] .wrapper.ng-scope .container {
+    background-color: #17202c;
+  }
+  :root[data-theme="dark"] .wrapper.ng-scope .container .lesson.ng-scope {
+    background-color: #10161f;
+  }
+  :root[data-theme="dark"] .wrapper.ng-scope .container h1,
+  :root[data-theme="dark"] .wrapper.ng-scope .container p {
+    color: #dce6ee;
+  }
+  :root[data-theme="dark"] .wrapper.ng-scope .container a {
+    color: #8bc4d9;
+  }
+  :root[data-theme="light"] #editor-container #left-side .slide-content {
+    background-color: #17202c;
+  }
+  :root[data-theme="light"] #editor-container #left-side .slide-content a {
+    color: #8bc4d9;
+  }
+  :root[data-theme="light"] #editor-container #left-side .slide-content code {
+    background-color: #8bc4d9 !important;
+    color: #0c1118;
+  }
+  :root[data-theme="light"] #editor-container #left-side .slide-content h2,
+  :root[data-theme="light"] #editor-container #left-side .slide-content li,
+  :root[data-theme="light"] #editor-container #left-side .slide-content p {
+    color: #dce6ee;
+  }
+  :root[data-theme="light"] #editor-container #left-side .slide-content pre {
+    background-color: #10161f;
+    color: #dce6ee;
+  }
+  :root[data-theme="light"] #editor-container #left-side .module-bar {
+    background-color: #10161f;
+    color: #dce6ee;
+  }
+  :root[data-theme="light"] #editor-container #left-side .module-bar a {
+    color: #8bc4d9;
+  }
+  :root[data-theme="light"] #editor-container #right-side {
+    background-color: #17202c;
+  }
+  :root[data-theme="light"] #editor-container #right-side #explorer {
+    background-color: #10161f;
+  }
+  :root[data-theme="light"] #editor-container #right-side #file-editor .CodeMirror {
+    background-color: #17202c;
+  }
+  :root[data-theme="light"] #editor-container #right-side #file-editor .CodeMirror .CodeMirror-lines {
+    background-color: #17202c;
+    color: #dce6ee;
+  }
+  :root[data-theme="light"] #editor-container #right-side #file-editor .CodeMirror .CodeMirror-lines .CodeMirror-linenumber {
+    color: #667a8d;
+  }
+  :root[data-theme="light"] #editor-container #right-side #file-editor .CodeMirror .CodeMirror-lines span.cm-atom {
+    color: #8ab4e8;
+  }
+  :root[data-theme="light"] #editor-container #right-side #file-editor .CodeMirror .CodeMirror-lines span.cm-comment {
+    color: #df9162;
+  }
+  :root[data-theme="light"] #editor-container #right-side #file-editor .CodeMirror .CodeMirror-lines span.cm-keyword {
+    color: #b5a4dc;
+  }
+  :root[data-theme="light"] #editor-container #right-side #file-editor .CodeMirror .CodeMirror-lines span.cm-number {
+    color: #84c9a1;
+  }
+  :root[data-theme="light"] #editor-container #right-side #file-editor .CodeMirror .CodeMirror-lines span.cm-string {
+    color: #d96373;
+  }
+  :root[data-theme="light"] #editor-container #right-side #file-editor .CodeMirror .CodeMirror-lines span.cm-variable {
+    color: #dce6ee;
+  }
+  :root[data-theme="light"] #editor-container #right-side #file-editor .CodeMirror-gutters {
+    background-color: #10161f;
+    border-right-color: #35465c;
+  }
+  :root[data-theme="light"] #editor-container #right-side #file-menu {
+    background-color: #10161f;
+  }
+  :root[data-theme="light"] #editor-container #right-side .output {
+    background-color: #17202c;
+  }
+  :root[data-theme="light"] #editor-container #right-side .output span.stdout {
+    color: #92a7ba;
+  }
+  :root[data-theme="light"] #editor-container #right-side .output span.system {
+    color: #dce6ee;
+  }
+  :root[data-theme="light"] #editor-container #right-side a {
+    background-color: #dce6ee;
+    color: #0c1118;
+  }
+  :root[data-theme="light"] #editor-container #right-side a#run {
+    background-color: #8bc4d9;
+  }
+  :root[data-theme="light"] #editor-container #right-side pre.info {
+    background-color: #202b3a !important;
+  }
+  :root[data-theme="light"] #editor-container div[vertical-slide],
+  :root[data-theme="light"] #editor-container div[horizontal-slide] {
+    background-color: #35465c;
+  }
+  :root[data-theme="light"] .toc {
+    background-color: #17202c;
+  }
+  :root[data-theme="light"] .toc .toc-page.ng-scope {
+    background-color: #10161f;
+    color: #dce6ee;
+  }
+  :root[data-theme="light"] .toc .toc-module.ng-scope {
+    background-color: #10161f;
+  }
+  :root[data-theme="light"] .toc .toc-module.ng-scope span.ng-binding {
+    background-color: #17202c;
+    color: #8bc4d9;
+  }
+  :root[data-theme="light"] .toc .toc-module.ng-scope .toc-lesson span.ng-binding {
+    background-color: #10161f;
+    color: #dce6ee;
+  }
+  :root[data-theme="light"] .top-bar {
+    background-color: #0c1118;
+    color: #dce6ee;
+  }
+  :root[data-theme="light"] .top-bar span.nav svg {
+    fill: #dce6ee;
+  }
+  :root[data-theme="light"] .wrapper.ng-scope {
+    background-color: #17202c;
+  }
+  :root[data-theme="light"] .wrapper.ng-scope .container {
+    background-color: #17202c;
+  }
+  :root[data-theme="light"] .wrapper.ng-scope .container .lesson.ng-scope {
+    background-color: #10161f;
+  }
+  :root[data-theme="light"] .wrapper.ng-scope .container h1,
+  :root[data-theme="light"] .wrapper.ng-scope .container p {
+    color: #dce6ee;
+  }
+  :root[data-theme="light"] .wrapper.ng-scope .container a {
+    color: #8bc4d9;
+  }

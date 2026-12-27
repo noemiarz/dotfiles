@@ -1,0 +1,324 @@
+/* ==UserStyle==
+@name        Rei Ayanami - keybr.com
+@description Cold clinical slate & ice-blue Rei Ayanami theme for keybr.com
+@version     1.0.0
+@match       *://*.keybr.com/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+html[data-color="dark"] {
+    color-scheme: dark;
+    --primary-d2: #55687b;
+    --primary-d1: #55687b;
+    --primary: #17202c;
+    --primary-l1: #0c1118;
+    --primary-l2: #10161f;
+    --secondary-d1: #92a7ba;
+    --secondary: #dce6ee;
+    --secondary-l1: #92a7ba;
+    --secondary-l2: #8bc4d9;
+    --secondary-f1: #92a7ba;
+    --secondary-f2: #92a7ba;
+    --accent-d2: #8bc4d9;
+    --accent-d1: #8bc4d9;
+    --accent: #8bc4d9;
+    --accent-l1: #8bc4d9;
+    --accent-l2: #8bc4d9;
+    --error-d1: #d96373;
+    --error: #d96373;
+    --error-l1: #d96373;
+    --shadow-color: rgba(12, 17, 24, 0.88);
+    --slow-key-color: #d96373;
+    --fast-key-color: #84c9a1;
+    --Chart-speed__color: #84c9a1;
+    --Chart-accuracy__color: #df9162;
+    --Chart-complexity__color: #e3a8c4;
+    --Chart-threshold__color: #cf5062;
+    --Chart-hist-h__color: #b4c3eb;
+    --Chart-hist-m__color: #cf5062;
+    --Chart-hist-r__color: #b5a4dc;
+    --KeyboardKey-pointer__color: #8bc4d9;
+    --KeyboardKey-symbol__color: #0c1118;
+    --pinky-zone-color: #84c9a1;
+    --ring-zone-color: #8bc4d9;
+    --middle-zone-color: #e6c88a;
+    --left-index-zone-color: #8ab4e8;
+    --right-index-zone-color: #cf5062;
+    --thumb-zone-color: #b5a4dc;
+    --effort-0-color: #0c1118;
+    --effort-1-color: #0c1118;
+    --effort-2-color: #8bc4d9;
+    --effort-3-color: #8bc4d9;
+    --Value--more__color: #84c9a1;
+    --Value--less__color: #d96373;
+    --KeyboardKey-button--depressed__color: #8bc4d9;
+    --LessonKey--included__color: #0c1118;
+    --LessonKey--uncalibrated__background-color: #202b3a;
+    --LessonKey--excluded__background-color: #202b3a;
+    --LessonKey--excluded__color: #55687b;
+    --DailyGoal-bar__color: #8bc4d9;
+    --KeyboardKey-button__color: #8bc4d9;
+    --textinput__color: #dce6ee;
+    --textinput--special__color: #c2d0dc;
+    --textinput--hit__color: #92a7ba;
+    --textinput--miss__color: #d96373;
+    --syntax-keyword: #b5a4dc;
+    --syntax-string: #84c9a1;
+    --syntax-number: #df9162;
+    --syntax-comment: #7b90a3;
+    --MenuItem__background-color: #10161f;
+    --MenuItem__color: #dce6ee;
+    --MenuItem--hover__background-color: #202b3a;
+    --MenuItem--hover__color: #dce6ee;
+    --KeyboardKey-symbol--dead__color: #d96373;
+    --KeyboardKey-symbol--ligature__color: #8ab4e8;
+    --Name-color: #92a7ba;
+    --Value-color: #8bc4d9;
+    --effort-color: #8bc4d9;
+  }
+  html[data-color="dark"] ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  html[data-color="dark"] input::placeholder,
+  html[data-color="dark"] textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  html[data-color="light"] {
+    color-scheme: dark;
+    --primary-d2: #55687b;
+    --primary-d1: #55687b;
+    --primary: #17202c;
+    --primary-l1: #0c1118;
+    --primary-l2: #10161f;
+    --secondary-d1: #92a7ba;
+    --secondary: #dce6ee;
+    --secondary-l1: #92a7ba;
+    --secondary-l2: #8bc4d9;
+    --secondary-f1: #92a7ba;
+    --secondary-f2: #92a7ba;
+    --accent-d2: #8bc4d9;
+    --accent-d1: #8bc4d9;
+    --accent: #8bc4d9;
+    --accent-l1: #8bc4d9;
+    --accent-l2: #8bc4d9;
+    --error-d1: #d96373;
+    --error: #d96373;
+    --error-l1: #d96373;
+    --shadow-color: rgba(12, 17, 24, 0.88);
+    --slow-key-color: #d96373;
+    --fast-key-color: #84c9a1;
+    --Chart-speed__color: #84c9a1;
+    --Chart-accuracy__color: #df9162;
+    --Chart-complexity__color: #e3a8c4;
+    --Chart-threshold__color: #cf5062;
+    --Chart-hist-h__color: #b4c3eb;
+    --Chart-hist-m__color: #cf5062;
+    --Chart-hist-r__color: #b5a4dc;
+    --KeyboardKey-pointer__color: #8bc4d9;
+    --KeyboardKey-symbol__color: #0c1118;
+    --pinky-zone-color: #84c9a1;
+    --ring-zone-color: #8bc4d9;
+    --middle-zone-color: #e6c88a;
+    --left-index-zone-color: #8ab4e8;
+    --right-index-zone-color: #cf5062;
+    --thumb-zone-color: #b5a4dc;
+    --effort-0-color: #0c1118;
+    --effort-1-color: #0c1118;
+    --effort-2-color: #8bc4d9;
+    --effort-3-color: #8bc4d9;
+    --Value--more__color: #84c9a1;
+    --Value--less__color: #d96373;
+    --KeyboardKey-button--depressed__color: #8bc4d9;
+    --LessonKey--included__color: #0c1118;
+    --LessonKey--uncalibrated__background-color: #202b3a;
+    --LessonKey--excluded__background-color: #202b3a;
+    --LessonKey--excluded__color: #55687b;
+    --DailyGoal-bar__color: #8bc4d9;
+    --KeyboardKey-button__color: #8bc4d9;
+    --textinput__color: #dce6ee;
+    --textinput--special__color: #c2d0dc;
+    --textinput--hit__color: #92a7ba;
+    --textinput--miss__color: #d96373;
+    --syntax-keyword: #b5a4dc;
+    --syntax-string: #84c9a1;
+    --syntax-number: #df9162;
+    --syntax-comment: #7b90a3;
+    --MenuItem__background-color: #10161f;
+    --MenuItem__color: #dce6ee;
+    --MenuItem--hover__background-color: #202b3a;
+    --MenuItem--hover__color: #dce6ee;
+    --KeyboardKey-symbol--dead__color: #d96373;
+    --KeyboardKey-symbol--ligature__color: #8ab4e8;
+    --Name-color: #92a7ba;
+    --Value-color: #8bc4d9;
+    --effort-color: #8bc4d9;
+  }
+  html[data-color="light"] ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  html[data-color="light"] input::placeholder,
+  html[data-color="light"] textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  @media (prefers-color-scheme: light) {
+    html[data-color="system"] {
+      color-scheme: dark;
+      --primary-d2: #55687b;
+      --primary-d1: #55687b;
+      --primary: #17202c;
+      --primary-l1: #0c1118;
+      --primary-l2: #10161f;
+      --secondary-d1: #92a7ba;
+      --secondary: #dce6ee;
+      --secondary-l1: #92a7ba;
+      --secondary-l2: #8bc4d9;
+      --secondary-f1: #92a7ba;
+      --secondary-f2: #92a7ba;
+      --accent-d2: #8bc4d9;
+      --accent-d1: #8bc4d9;
+      --accent: #8bc4d9;
+      --accent-l1: #8bc4d9;
+      --accent-l2: #8bc4d9;
+      --error-d1: #d96373;
+      --error: #d96373;
+      --error-l1: #d96373;
+      --shadow-color: rgba(12, 17, 24, 0.88);
+      --slow-key-color: #d96373;
+      --fast-key-color: #84c9a1;
+      --Chart-speed__color: #84c9a1;
+      --Chart-accuracy__color: #df9162;
+      --Chart-complexity__color: #e3a8c4;
+      --Chart-threshold__color: #cf5062;
+      --Chart-hist-h__color: #b4c3eb;
+      --Chart-hist-m__color: #cf5062;
+      --Chart-hist-r__color: #b5a4dc;
+      --KeyboardKey-pointer__color: #8bc4d9;
+      --KeyboardKey-symbol__color: #0c1118;
+      --pinky-zone-color: #84c9a1;
+      --ring-zone-color: #8bc4d9;
+      --middle-zone-color: #e6c88a;
+      --left-index-zone-color: #8ab4e8;
+      --right-index-zone-color: #cf5062;
+      --thumb-zone-color: #b5a4dc;
+      --effort-0-color: #0c1118;
+      --effort-1-color: #0c1118;
+      --effort-2-color: #8bc4d9;
+      --effort-3-color: #8bc4d9;
+      --Value--more__color: #84c9a1;
+      --Value--less__color: #d96373;
+      --KeyboardKey-button--depressed__color: #8bc4d9;
+      --LessonKey--included__color: #0c1118;
+      --LessonKey--uncalibrated__background-color: #202b3a;
+      --LessonKey--excluded__background-color: #202b3a;
+      --LessonKey--excluded__color: #55687b;
+      --DailyGoal-bar__color: #8bc4d9;
+      --KeyboardKey-button__color: #8bc4d9;
+      --textinput__color: #dce6ee;
+      --textinput--special__color: #c2d0dc;
+      --textinput--hit__color: #92a7ba;
+      --textinput--miss__color: #d96373;
+      --syntax-keyword: #b5a4dc;
+      --syntax-string: #84c9a1;
+      --syntax-number: #df9162;
+      --syntax-comment: #7b90a3;
+      --MenuItem__background-color: #10161f;
+      --MenuItem__color: #dce6ee;
+      --MenuItem--hover__background-color: #202b3a;
+      --MenuItem--hover__color: #dce6ee;
+      --KeyboardKey-symbol--dead__color: #d96373;
+      --KeyboardKey-symbol--ligature__color: #8ab4e8;
+      --Name-color: #92a7ba;
+      --Value-color: #8bc4d9;
+      --effort-color: #8bc4d9;
+    }
+    html[data-color="system"] ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    html[data-color="system"] input::placeholder,
+    html[data-color="system"] textarea::placeholder {
+      color: #92a7ba !important;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    html[data-color="system"] {
+      color-scheme: dark;
+      --primary-d2: #55687b;
+      --primary-d1: #55687b;
+      --primary: #17202c;
+      --primary-l1: #0c1118;
+      --primary-l2: #10161f;
+      --secondary-d1: #92a7ba;
+      --secondary: #dce6ee;
+      --secondary-l1: #92a7ba;
+      --secondary-l2: #8bc4d9;
+      --secondary-f1: #92a7ba;
+      --secondary-f2: #92a7ba;
+      --accent-d2: #8bc4d9;
+      --accent-d1: #8bc4d9;
+      --accent: #8bc4d9;
+      --accent-l1: #8bc4d9;
+      --accent-l2: #8bc4d9;
+      --error-d1: #d96373;
+      --error: #d96373;
+      --error-l1: #d96373;
+      --shadow-color: rgba(12, 17, 24, 0.88);
+      --slow-key-color: #d96373;
+      --fast-key-color: #84c9a1;
+      --Chart-speed__color: #84c9a1;
+      --Chart-accuracy__color: #df9162;
+      --Chart-complexity__color: #e3a8c4;
+      --Chart-threshold__color: #cf5062;
+      --Chart-hist-h__color: #b4c3eb;
+      --Chart-hist-m__color: #cf5062;
+      --Chart-hist-r__color: #b5a4dc;
+      --KeyboardKey-pointer__color: #8bc4d9;
+      --KeyboardKey-symbol__color: #0c1118;
+      --pinky-zone-color: #84c9a1;
+      --ring-zone-color: #8bc4d9;
+      --middle-zone-color: #e6c88a;
+      --left-index-zone-color: #8ab4e8;
+      --right-index-zone-color: #cf5062;
+      --thumb-zone-color: #b5a4dc;
+      --effort-0-color: #0c1118;
+      --effort-1-color: #0c1118;
+      --effort-2-color: #8bc4d9;
+      --effort-3-color: #8bc4d9;
+      --Value--more__color: #84c9a1;
+      --Value--less__color: #d96373;
+      --KeyboardKey-button--depressed__color: #8bc4d9;
+      --LessonKey--included__color: #0c1118;
+      --LessonKey--uncalibrated__background-color: #202b3a;
+      --LessonKey--excluded__background-color: #202b3a;
+      --LessonKey--excluded__color: #55687b;
+      --DailyGoal-bar__color: #8bc4d9;
+      --KeyboardKey-button__color: #8bc4d9;
+      --textinput__color: #dce6ee;
+      --textinput--special__color: #c2d0dc;
+      --textinput--hit__color: #92a7ba;
+      --textinput--miss__color: #d96373;
+      --syntax-keyword: #b5a4dc;
+      --syntax-string: #84c9a1;
+      --syntax-number: #df9162;
+      --syntax-comment: #7b90a3;
+      --MenuItem__background-color: #10161f;
+      --MenuItem__color: #dce6ee;
+      --MenuItem--hover__background-color: #202b3a;
+      --MenuItem--hover__color: #dce6ee;
+      --KeyboardKey-symbol--dead__color: #d96373;
+      --KeyboardKey-symbol--ligature__color: #8ab4e8;
+      --Name-color: #92a7ba;
+      --Value-color: #8bc4d9;
+      --effort-color: #8bc4d9;
+    }
+    html[data-color="system"] ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    html[data-color="system"] input::placeholder,
+    html[data-color="system"] textarea::placeholder {
+      color: #92a7ba !important;
+    }
+  }

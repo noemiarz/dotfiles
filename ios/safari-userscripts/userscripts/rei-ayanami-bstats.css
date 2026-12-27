@@ -1,0 +1,1352 @@
+/* ==UserStyle==
+@name        Rei Ayanami - bStats
+@description Cold clinical slate & ice-blue Rei Ayanami theme for bStats
+@version     1.0.0
+@match       *://*.bstats.org/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: light) {
+    :root {
+      color-scheme: dark;
+      /* slide out nav text & icons */
+      /* code box */
+      /* discord logo on homepage */
+      /* checkbox */
+      /* table hover */
+      /* nav hover */
+      /* search unfocused */
+      /* search focused */
+      /* valid input */
+      /* modals found in custom chart settings */
+      /* custom chart dropdown menu */
+      /* custom chart lever */
+      /* custom chart filter data */
+      /* HIGHCHARTS "let's hope this does'nt break"-section */
+      /* all the charts */
+      /* "shadow" area below graph in time navigator */
+      /* charts background */
+      /* map blends in with background on latte flavor */
+      /* graph chart grid */
+      /* bottom timeline line */
+      /* bottom timeline & y axis text text */
+      /* vertical line on graph hover */
+      /* circle marker on graph */
+      /* time navigator on bottom */
+      /* active time span */
+      /* navigator handles on the left & right */
+      /* vertical timestamp lines */
+      /* time navigator timestamp text */
+      /* scrollbar */
+      /* buttons */
+      /* normal state */
+      /* hover state */
+      /* pressed state */
+      /* disabled state */
+      /* "Load full data" button */
+      /* pie text "shadow" */
+      /* pie text */
+      /* drilldown pie text */
+      /* pie subtitle */
+      /* pie hover text */
+      /* hover text */
+      /* hover text red dot */
+      /* map hover text */
+      /* "No data to display" */
+      /* axis label */
+      /* hover text background */
+      /* legend */
+      /* legend title */
+      /* legend labels */
+      /* vertical lines */
+      /* background only for bar chart legend */
+      /* bar chart entries */
+      /* bar chart circle outline */
+      /* disabled bar chart circle */
+      /* bar & pie chart colors */
+      /* color 0 */
+      /* color 1 */
+      /* color 2 */
+      /* color 3 */
+      /* color 4 */
+      /* color 5 */
+      /* color 6 */
+      /* color 7 */
+      /* color 8 */
+      /* color 9 */
+      /* color 10 */
+    }
+    :root ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root body,
+    :root .collection-header,
+    :root .collection-item,
+    :root .grey.lighten-4,
+    :root .page-footer .footer-copyright {
+      background: #17202c !important;
+    }
+    :root .teal.darken-3,
+    :root .teal.darken-2,
+    :root .dropdown-content,
+    :root .side-nav {
+      background-color: #10161f !important;
+    }
+    :root .teal {
+      background-color: #202b3a !important;
+    }
+    :root .subheader,
+    :root .left {
+      color: #dce6ee !important;
+    }
+    :root .collection {
+      border-color: #202b3a;
+    }
+    :root .collection.with-header .collection-header,
+    :root .collection .collection-item {
+      border-bottom-color: #202b3a;
+    }
+    :root .collapsible {
+      border-top-color: #29374a;
+      border-right-color: #29374a;
+      border-left-color: #29374a;
+    }
+    :root .collapsible-body {
+      border-bottom-color: #29374a;
+    }
+    :root .collapsible-header {
+      background-color: #202b3a !important;
+      border-bottom-color: #29374a;
+    }
+    :root blockquote {
+      border-left-color: #cf5062;
+    }
+    :root .prettyprint,
+    :root .withBox,
+    :root .prettyprinted {
+      background-color: #10161f !important;
+      outline-color: #10161f;
+      color: #7b90a3;
+    }
+    :root .tag,
+    :root .boolean {
+      color: #8ab4e8;
+    }
+    :root .pln {
+      color: #dce6ee;
+    }
+    :root .com {
+      color: #55687b;
+    }
+    :root .key {
+      color: #d96373;
+    }
+    :root .clo,
+    :root .opn,
+    :root .pun {
+      color: #e6c88a;
+    }
+    :root .str,
+    :root .string,
+    :root .atv {
+      color: #84c9a1;
+    }
+    :root .atn {
+      color: #b5a4dc;
+    }
+    :root .number {
+      color: #df9162;
+    }
+    :root p,
+    :root h5,
+    :root b,
+    :root table,
+    :root th,
+    :root td,
+    :root .white-text,
+    :root nav .brand-logo,
+    :root nav a,
+    :root div.material-table .table-title,
+    :root div.material-table table th,
+    :root .card-title,
+    :root .card-content,
+    :root .container,
+    :root .center {
+      color: #dce6ee !important;
+    }
+    :root html,
+    :root div.material-table table tr td,
+    :root .grey-text.text-lighten-4,
+    :root .page-footer .footer-copyright {
+      color: #c2d0dc !important;
+    }
+    :root .grey-text,
+    :root .grey-text.text-darken-2,
+    :root .input-field label,
+    :root div.material-table .table-footer label,
+    :root div.material-table .table-footer,
+    :root label {
+      color: #92a7ba !important;
+    }
+    :root .blue-text {
+      color: #8ab4e8 !important;
+    }
+    :root .red-text {
+      color: #d96373 !important;
+    }
+    :root .red {
+      background-color: #d96373;
+    }
+    :root img[src="/images/discord.svg"] {
+      filter: saturate(38%) hue-rotate(-25deg) brightness(153%) sepia(6%);
+    }
+    :root [type="checkbox"] + label::before,
+    :root [type="checkbox"]:not(.filled-in) + label::after {
+      border-color: #92a7ba;
+    }
+    :root [type="checkbox"]:checked + label::before {
+      border-color: rgba(0, 0, 0, 0);
+      border-right-color: #84c9a1;
+      border-bottom-color: #84c9a1;
+    }
+    :root div.material-table table tbody tr:hover {
+      background-color: rgba(53, 70, 92, 0.4);
+    }
+    :root nav ul a:hover {
+      background-color: rgba(53, 70, 92, 0.4);
+    }
+    :root .dropdown-content li:hover,
+    :root .dropdown-content li.active,
+    :root .dropdown-content li.selected {
+      background-color: rgba(53, 70, 92, 0.05);
+    }
+    :root .input-field label {
+      color: #8bc4d9 !important;
+    }
+    :root input:not([type]),
+    :root input[type="text"],
+    :root input[type="password"],
+    :root input[type="email"],
+    :root input[type="url"],
+    :root input[type="time"],
+    :root input[type="date"],
+    :root input[type="datetime"],
+    :root input[type="datetime-local"],
+    :root input[type="tel"],
+    :root input[type="number"],
+    :root input[type="search"],
+    :root textarea.materialize-textarea {
+      border-bottom-color: #92a7ba;
+      box-shadow: 1 1px 0 0 #92a7ba;
+    }
+    :root input:not([type]):focus:not([readonly]),
+    :root input[type="text"]:focus:not([readonly]),
+    :root input[type="password"]:focus:not([readonly]),
+    :root input[type="email"]:focus:not([readonly]),
+    :root input[type="url"]:focus:not([readonly]),
+    :root input[type="time"]:focus:not([readonly]),
+    :root input[type="date"]:focus:not([readonly]),
+    :root input[type="datetime"]:focus:not([readonly]),
+    :root input[type="datetime-local"]:focus:not([readonly]),
+    :root input[type="tel"]:focus:not([readonly]),
+    :root input[type="number"]:focus:not([readonly]),
+    :root input[type="search"]:focus:not([readonly]),
+    :root textarea.materialize-textarea:focus:not([readonly]) {
+      border-bottom-color: #8bc4d9;
+      box-shadow: 0 1px 0 0 #8bc4d9;
+    }
+    :root input:not([type]).valid,
+    :root input:not([type]):focus.valid,
+    :root input[type="text"].valid,
+    :root input[type="text"]:focus.valid,
+    :root input[type="password"].valid,
+    :root input[type="password"]:focus.valid,
+    :root input[type="email"].valid,
+    :root input[type="email"]:focus.valid,
+    :root input[type="url"].valid,
+    :root input[type="url"]:focus.valid,
+    :root input[type="time"].valid,
+    :root input[type="time"]:focus.valid,
+    :root input[type="date"].valid,
+    :root input[type="date"]:focus.valid,
+    :root input[type="datetime"].valid,
+    :root input[type="datetime"]:focus.valid,
+    :root input[type="datetime-local"].valid,
+    :root input[type="datetime-local"]:focus.valid,
+    :root input[type="tel"].valid,
+    :root input[type="tel"]:focus.valid,
+    :root input[type="number"].valid,
+    :root input[type="number"]:focus.valid,
+    :root input[type="search"].valid,
+    :root input[type="search"]:focus.valid,
+    :root textarea.materialize-textarea.valid,
+    :root textarea.materialize-textarea:focus.valid {
+      border-bottom-color: #84c9a1;
+      box-shadow: 0 1px 0 0 #84c9a1;
+    }
+    :root .teal-text,
+    :root .teal-text.text-darken-2,
+    :root .teal-text.text-lighten-3,
+    :root a {
+      color: #8bc4d9 !important;
+    }
+    :root .btn,
+    :root .btn-large {
+      color: #dce6ee !important;
+    }
+    :root .btn.disabled,
+    :root .disabled.btn-large,
+    :root .btn-floating.disabled,
+    :root .btn-large.disabled,
+    :root .btn-flat.disabled,
+    :root .btn:disabled,
+    :root .btn-floating:disabled,
+    :root .btn-large:disabled,
+    :root .btn-flat:disabled,
+    :root .btn[disabled],
+    :root [disabled].btn-large,
+    :root .btn-floating[disabled],
+    :root .btn-large[disabled],
+    :root .btn-flat[disabled],
+    :root .btn-large.red[disabled],
+    :root .btn-large.red.disabled[id="delete_button"] {
+      background-color: #10161f !important;
+      color: #92a7ba !important;
+    }
+    :root .btn-large.red[id="delete_button"] {
+      color: #10161f !important;
+      background-color: #d96373 !important;
+    }
+    :root .card {
+      background-color: #17202c;
+      border-color: #202b3a;
+    }
+    :root thead,
+    :root div.material-table table tr td,
+    :root div.material-table .table-header {
+      border-bottom-color: #202b3a;
+    }
+    :root .modal .modal-content,
+    :root .modal .modal-footer {
+      background-color: #202b3a;
+    }
+    :root .select-wrapper input.select-dropdown {
+      border-bottom-color: #92a7ba;
+    }
+    :root .select-dropdown li.optgroup {
+      border-top-color: #29374a;
+    }
+    :root .select-dropdown li.disabled,
+    :root .select-dropdown li.disabled > span,
+    :root .select-dropdown li.optgroup {
+      color: #dce6ee;
+    }
+    :root .select-dropdown li.optgroup > span {
+      color: #c2d0dc;
+    }
+    :root .dropdown-content li > a,
+    :root .dropdown-content li > span {
+      color: #8bc4d9;
+    }
+    :root .divider {
+      background-color: #29374a;
+    }
+    :root .caret {
+      color: #667a8d !important;
+    }
+    :root .switch label .lever {
+      background-color: #55687b;
+    }
+    :root .switch label .lever::after {
+      background-color: #7b90a3;
+    }
+    :root .switch label input[type="checkbox"]:checked + .lever {
+      background-color: #727373;
+    }
+    :root .switch label input[type="checkbox"]:checked + .lever::after {
+      background-color: #8bc4d9;
+    }
+    :root .chip {
+      color: #dce6ee;
+      background-color: #29374a;
+    }
+    :root .chips .chip.selected {
+      background-color: #8bc4d9;
+      color: #17202c;
+    }
+    :root .chips.focus {
+      border-bottom-color: #8bc4d9;
+      box-shadow: 0 1px 0 0 #8bc4d9;
+    }
+    :root .chips .input {
+      color: #dce6ee;
+    }
+    :root input[placeholder="Add an other value"] {
+      border-bottom-color: #7b90a3;
+    }
+    :root .highcharts-graph {
+      stroke: #d96373;
+    }
+    :root .highcharts-area {
+      fill: rgba(217, 99, 115, 0.05) !important;
+    }
+    :root .highcharts-container {
+      background: #17202c !important;
+    }
+    :root .highcharts-map-series .highcharts-point {
+      stroke: #17202c !important;
+    }
+    :root .highcharts-grid.highcharts-yaxis-grid .highcharts-grid-line {
+      stroke: #202b3a;
+    }
+    :root .highcharts-tick,
+    :root .highcharts-xaxis .highcharts-axis-line {
+      stroke: #29374a;
+    }
+    :root .highcharts-axis-labels.highcharts-xaxis-labels text,
+    :root .highcharts-axis-labels.highcharts-yaxis-labels text {
+      fill: #c2d0dc !important;
+    }
+    :root .highcharts-crosshair,
+    :root .highcharts-crosshair-thin {
+      stroke: #7b90a3;
+    }
+    :root .highcharts-markers .highcharts-halo.highcharts-color-0 {
+      fill: #d96373 !important;
+      stroke: none !important;
+    }
+    :root .highcharts-markers path {
+      fill: #d96373 !important;
+      stroke: #17202c !important;
+    }
+    :root .highcharts-navigator,
+    :root .highcharts-navigator-mask-inside {
+      fill: rgba(41, 55, 74, 0.33);
+    }
+    :root .highcharts-navigator .highcharts-navigator-outline {
+      stroke: #29374a;
+    }
+    :root .highcharts-navigator .highcharts-navigator-handle {
+      fill: #202b3a;
+      stroke: #667a8d;
+    }
+    :root .highcharts-grid.highcharts-xaxis-grid.highcharts-navigator-xaxis .highcharts-grid-line {
+      stroke: #29374a;
+    }
+    :root .highcharts-xaxis-labels.highcharts-navigator-xaxis tspan {
+      fill: #92a7ba !important;
+    }
+    :root .highcharts-scrollbar,
+    :root .highcharts-scrollbar-track {
+      fill: #202b3a;
+      stroke: #29374a;
+    }
+    :root .highcharts-scrollbar,
+    :root .highcharts-scrollbar-thumb {
+      fill: #667a8d;
+      stroke: #667a8d;
+    }
+    :root .highcharts-scrollbar .highcharts-scrollbar-rifles {
+      stroke: #10161f;
+    }
+    :root .highcharts-scrollbar-button {
+      fill: #667a8d;
+      stroke: #667a8d;
+    }
+    :root .highcharts-scrollbar-arrow {
+      fill: #10161f;
+    }
+    :root .highcharts-button text {
+      fill: #c2d0dc !important;
+    }
+    :root .highcharts-button-box {
+      fill: #202b3a !important;
+      stroke: #202b3a !important;
+    }
+    :root .highcharts-button-symbol {
+      fill: #92a7ba !important;
+      stroke: #92a7ba !important;
+    }
+    :root .highcharts-button.highcharts-button-normal text {
+      fill: #c2d0dc !important;
+    }
+    :root .highcharts-button.highcharts-button-normal .highcharts-button-box {
+      fill: #202b3a !important;
+      stroke: #202b3a !important;
+    }
+    :root .highcharts-button.highcharts-button-hover text {
+      fill: #dce6ee !important;
+    }
+    :root .highcharts-button.highcharts-button-hover .highcharts-button-box {
+      fill: #35465c !important;
+      stroke: #35465c !important;
+    }
+    :root .highcharts-button.highcharts-button-pressed text {
+      fill: #dce6ee !important;
+    }
+    :root .highcharts-button.highcharts-button-pressed .highcharts-button-box {
+      fill: #35465c !important;
+      stroke: #35465c !important;
+    }
+    :root .highcharts-button.highcharts-button-disabled text {
+      fill: #55687b !important;
+    }
+    :root .highcharts-button.highcharts-button-disabled .highcharts-button-box {
+      fill: #17202c !important;
+      stroke: #202b3a !important;
+    }
+    :root .highcharts-menu {
+      background: #202b3a !important;
+      border-color: #29374a !important;
+      box-shadow: #10161f 3px 3px 10px !important;
+    }
+    :root .highcharts-menu-item {
+      color: #dce6ee !important;
+    }
+    :root .highcharts-menu-item:hover {
+      color: #17202c !important;
+      background: #8bc4d9 !important;
+    }
+    :root .highcharts-text-outline {
+      stroke: #10161f;
+      stroke-width: 2px;
+    }
+    :root .highcharts-label.highcharts-data-label tspan {
+      fill: #c2d0dc;
+    }
+    :root .highcharts-label.highcharts-data-label.highcharts-drilldown-data-label tspan {
+      fill: #8ab4e8;
+    }
+    :root .highcharts-label.highcharts-data-label.highcharts-drilldown-data-label text {
+      fill: #8ab4e8 !important;
+      color: #8ab4e8 !important;
+    }
+    :root .highcharts-subtitle tspan {
+      fill: #92a7ba;
+    }
+    :root .highcharts-label.highcharts-tooltip text {
+      fill: #c2d0dc !important;
+      color: #c2d0dc !important;
+    }
+    :root .highcharts-label.highcharts-tooltip-box tspan {
+      fill: #c2d0dc;
+    }
+    :root .highcharts-label.highcharts-tooltip-box tspan[style="fill:#F44336"] {
+      fill: #d96373 !important;
+    }
+    :root .highcharts-label.highcharts-tooltip span:not(div.highcharts-label > span:nth-child(1) > span:nth-child(1)) {
+      color: #c2d0dc !important;
+    }
+    :root .highcharts-label.highcharts-no-data tspan {
+      fill: #c2d0dc;
+    }
+    :root .highcharts-axis-title tspan {
+      fill: #c2d0dc;
+    }
+    :root .highcharts-label-box,
+    :root .highcharts-tooltip-box {
+      fill: #202b3a;
+    }
+    :root .highcharts-label.highcharts-legend-title text {
+      fill: #c2d0dc !important;
+    }
+    :root .highcharts-axis-labels,
+    :root .highcharts-coloraxis-labels text {
+      fill: #92a7ba !important;
+    }
+    :root .highcharts-legend-item .highcharts-grid.highcharts-coloraxis-grid .highcharts-grid-line {
+      stroke: #17202c;
+    }
+    :root .highcharts-legend .highcharts-legend-box[fill="#FFFFFF"][stroke="#999999"] {
+      fill: #202b3a !important;
+      stroke: #29374a !important;
+    }
+    :root .highcharts-legend .highcharts-legend-item.highcharts-bar-series tspan {
+      fill: #c2d0dc !important;
+    }
+    :root .highcharts-legend .highcharts-legend-item.highcharts-bar-series tspan:hover {
+      fill: #dce6ee !important;
+    }
+    :root .highcharts-legend .highcharts-legend-item.highcharts-bar-series.highcharts-legend-item-hidden tspan {
+      fill: #7b90a3 !important;
+    }
+    :root .highcharts-legend .highcharts-legend-item.highcharts-bar-series.highcharts-legend-item-hidden tspan:hover {
+      fill: #92a7ba !important;
+    }
+    :root .highcharts-point {
+      stroke: #17202c !important;
+    }
+    :root .highcharts-legend .highcharts-legend-item.highcharts-bar-series rect {
+      stroke: none !important;
+    }
+    :root .highcharts-legend .highcharts-legend-item.highcharts-bar-series.highcharts-legend-item-hidden rect {
+      fill: #55687b !important;
+      stroke: none !important;
+    }
+    :root .highcharts-point.highcharts-color-0,
+    :root .highcharts-halo.highcharts-color-0,
+    :root .highcharts-legend-item.highcharts-bar-series.highcharts-color-0 rect {
+      fill: #d96373 !important;
+    }
+    :root .highcharts-data-label-connector.highcharts-color-0 {
+      stroke: #d96373 !important;
+    }
+    :root .highcharts-point.highcharts-color-1,
+    :root .highcharts-halo.highcharts-color-1,
+    :root .highcharts-legend-item.highcharts-bar-series.highcharts-color-1 rect {
+      fill: #84c9a1 !important;
+    }
+    :root .highcharts-data-label-connector.highcharts-color-1 {
+      stroke: #84c9a1 !important;
+    }
+    :root .highcharts-point.highcharts-color-2,
+    :root .highcharts-halo.highcharts-color-2,
+    :root .highcharts-legend-item.highcharts-bar-series.highcharts-color-2 rect {
+      fill: #82cde0 !important;
+    }
+    :root .highcharts-data-label-connector.highcharts-color-2 {
+      stroke: #82cde0 !important;
+    }
+    :root .highcharts-point.highcharts-color-3,
+    :root .highcharts-halo.highcharts-color-3,
+    :root .highcharts-legend-item.highcharts-bar-series.highcharts-color-3 rect {
+      fill: #df9162 !important;
+    }
+    :root .highcharts-data-label-connector.highcharts-color-3 {
+      stroke: #df9162 !important;
+    }
+    :root .highcharts-point.highcharts-color-4,
+    :root .highcharts-halo.highcharts-color-4,
+    :root .highcharts-legend-item.highcharts-bar-series.highcharts-color-4 rect {
+      fill: #e6c88a !important;
+    }
+    :root .highcharts-data-label-connector.highcharts-color-4 {
+      stroke: #e6c88a !important;
+    }
+    :root .highcharts-point.highcharts-color-5,
+    :root .highcharts-halo.highcharts-color-5,
+    :root .highcharts-legend-item.highcharts-bar-series.highcharts-color-5 rect {
+      fill: #8bc4d9 !important;
+    }
+    :root .highcharts-data-label-connector.highcharts-color-5 {
+      stroke: #8bc4d9 !important;
+    }
+    :root .highcharts-point.highcharts-color-6,
+    :root .highcharts-halo.highcharts-color-6,
+    :root .highcharts-legend-item.highcharts-bar-series.highcharts-color-6 rect {
+      fill: #e3a8c4 !important;
+    }
+    :root .highcharts-data-label-connector.highcharts-color-6 {
+      stroke: #e3a8c4 !important;
+    }
+    :root .highcharts-point.highcharts-color-7,
+    :root .highcharts-halo.highcharts-color-7,
+    :root .highcharts-legend-item.highcharts-bar-series.highcharts-color-7 rect {
+      fill: #dfc0c8 !important;
+    }
+    :root .highcharts-data-label-connector.highcharts-color-7 {
+      stroke: #dfc0c8 !important;
+    }
+    :root .highcharts-point.highcharts-color-8,
+    :root .highcharts-halo.highcharts-color-8,
+    :root .highcharts-legend-item.highcharts-bar-series.highcharts-color-8 rect {
+      fill: #92a7ba !important;
+    }
+    :root .highcharts-data-label-connector.highcharts-color-8 {
+      stroke: #92a7ba !important;
+    }
+    :root .highcharts-point.highcharts-color-9,
+    :root .highcharts-halo.highcharts-color-9,
+    :root .highcharts-legend-item.highcharts-bar-series.highcharts-color-9 rect {
+      fill: #8ab4e8 !important;
+    }
+    :root .highcharts-data-label-connector.highcharts-color-9 {
+      stroke: #8ab4e8 !important;
+    }
+    :root .highcharts-point.highcharts-color-10,
+    :root .highcharts-halo.highcharts-color-10,
+    :root .highcharts-legend-item.highcharts-bar-series.highcharts-color-10 rect {
+      fill: #b5a4dc !important;
+    }
+    :root .highcharts-data-label-connector.highcharts-color-10 {
+      stroke: #b5a4dc !important;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      /* slide out nav text & icons */
+      /* code box */
+      /* discord logo on homepage */
+      /* checkbox */
+      /* table hover */
+      /* nav hover */
+      /* search unfocused */
+      /* search focused */
+      /* valid input */
+      /* modals found in custom chart settings */
+      /* custom chart dropdown menu */
+      /* custom chart lever */
+      /* custom chart filter data */
+      /* HIGHCHARTS "let's hope this does'nt break"-section */
+      /* all the charts */
+      /* "shadow" area below graph in time navigator */
+      /* charts background */
+      /* map blends in with background on latte flavor */
+      /* graph chart grid */
+      /* bottom timeline line */
+      /* bottom timeline & y axis text text */
+      /* vertical line on graph hover */
+      /* circle marker on graph */
+      /* time navigator on bottom */
+      /* active time span */
+      /* navigator handles on the left & right */
+      /* vertical timestamp lines */
+      /* time navigator timestamp text */
+      /* scrollbar */
+      /* buttons */
+      /* normal state */
+      /* hover state */
+      /* pressed state */
+      /* disabled state */
+      /* "Load full data" button */
+      /* pie text "shadow" */
+      /* pie text */
+      /* drilldown pie text */
+      /* pie subtitle */
+      /* pie hover text */
+      /* hover text */
+      /* hover text red dot */
+      /* map hover text */
+      /* "No data to display" */
+      /* axis label */
+      /* hover text background */
+      /* legend */
+      /* legend title */
+      /* legend labels */
+      /* vertical lines */
+      /* background only for bar chart legend */
+      /* bar chart entries */
+      /* bar chart circle outline */
+      /* disabled bar chart circle */
+      /* bar & pie chart colors */
+      /* color 0 */
+      /* color 1 */
+      /* color 2 */
+      /* color 3 */
+      /* color 4 */
+      /* color 5 */
+      /* color 6 */
+      /* color 7 */
+      /* color 8 */
+      /* color 9 */
+      /* color 10 */
+    }
+    :root ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root body,
+    :root .collection-header,
+    :root .collection-item,
+    :root .grey.lighten-4,
+    :root .page-footer .footer-copyright {
+      background: #17202c !important;
+    }
+    :root .teal.darken-3,
+    :root .teal.darken-2,
+    :root .dropdown-content,
+    :root .side-nav {
+      background-color: #10161f !important;
+    }
+    :root .teal {
+      background-color: #202b3a !important;
+    }
+    :root .subheader,
+    :root .left {
+      color: #dce6ee !important;
+    }
+    :root .collection {
+      border-color: #202b3a;
+    }
+    :root .collection.with-header .collection-header,
+    :root .collection .collection-item {
+      border-bottom-color: #202b3a;
+    }
+    :root .collapsible {
+      border-top-color: #29374a;
+      border-right-color: #29374a;
+      border-left-color: #29374a;
+    }
+    :root .collapsible-body {
+      border-bottom-color: #29374a;
+    }
+    :root .collapsible-header {
+      background-color: #202b3a !important;
+      border-bottom-color: #29374a;
+    }
+    :root blockquote {
+      border-left-color: #cf5062;
+    }
+    :root .prettyprint,
+    :root .withBox,
+    :root .prettyprinted {
+      background-color: #10161f !important;
+      outline-color: #10161f;
+      color: #7b90a3;
+    }
+    :root .tag,
+    :root .boolean {
+      color: #8ab4e8;
+    }
+    :root .pln {
+      color: #dce6ee;
+    }
+    :root .com {
+      color: #55687b;
+    }
+    :root .key {
+      color: #d96373;
+    }
+    :root .clo,
+    :root .opn,
+    :root .pun {
+      color: #e6c88a;
+    }
+    :root .str,
+    :root .string,
+    :root .atv {
+      color: #84c9a1;
+    }
+    :root .atn {
+      color: #b5a4dc;
+    }
+    :root .number {
+      color: #df9162;
+    }
+    :root p,
+    :root h5,
+    :root b,
+    :root table,
+    :root th,
+    :root td,
+    :root .white-text,
+    :root nav .brand-logo,
+    :root nav a,
+    :root div.material-table .table-title,
+    :root div.material-table table th,
+    :root .card-title,
+    :root .card-content,
+    :root .container,
+    :root .center {
+      color: #dce6ee !important;
+    }
+    :root html,
+    :root div.material-table table tr td,
+    :root .grey-text.text-lighten-4,
+    :root .page-footer .footer-copyright {
+      color: #c2d0dc !important;
+    }
+    :root .grey-text,
+    :root .grey-text.text-darken-2,
+    :root .input-field label,
+    :root div.material-table .table-footer label,
+    :root div.material-table .table-footer,
+    :root label {
+      color: #92a7ba !important;
+    }
+    :root .blue-text {
+      color: #8ab4e8 !important;
+    }
+    :root .red-text {
+      color: #d96373 !important;
+    }
+    :root .red {
+      background-color: #d96373;
+    }
+    :root img[src="/images/discord.svg"] {
+      filter: saturate(38%) hue-rotate(-25deg) brightness(153%) sepia(6%);
+    }
+    :root [type="checkbox"] + label::before,
+    :root [type="checkbox"]:not(.filled-in) + label::after {
+      border-color: #92a7ba;
+    }
+    :root [type="checkbox"]:checked + label::before {
+      border-color: rgba(0, 0, 0, 0);
+      border-right-color: #84c9a1;
+      border-bottom-color: #84c9a1;
+    }
+    :root div.material-table table tbody tr:hover {
+      background-color: rgba(53, 70, 92, 0.4);
+    }
+    :root nav ul a:hover {
+      background-color: rgba(53, 70, 92, 0.4);
+    }
+    :root .dropdown-content li:hover,
+    :root .dropdown-content li.active,
+    :root .dropdown-content li.selected {
+      background-color: rgba(53, 70, 92, 0.05);
+    }
+    :root .input-field label {
+      color: #8bc4d9 !important;
+    }
+    :root input:not([type]),
+    :root input[type="text"],
+    :root input[type="password"],
+    :root input[type="email"],
+    :root input[type="url"],
+    :root input[type="time"],
+    :root input[type="date"],
+    :root input[type="datetime"],
+    :root input[type="datetime-local"],
+    :root input[type="tel"],
+    :root input[type="number"],
+    :root input[type="search"],
+    :root textarea.materialize-textarea {
+      border-bottom-color: #92a7ba;
+      box-shadow: 1 1px 0 0 #92a7ba;
+    }
+    :root input:not([type]):focus:not([readonly]),
+    :root input[type="text"]:focus:not([readonly]),
+    :root input[type="password"]:focus:not([readonly]),
+    :root input[type="email"]:focus:not([readonly]),
+    :root input[type="url"]:focus:not([readonly]),
+    :root input[type="time"]:focus:not([readonly]),
+    :root input[type="date"]:focus:not([readonly]),
+    :root input[type="datetime"]:focus:not([readonly]),
+    :root input[type="datetime-local"]:focus:not([readonly]),
+    :root input[type="tel"]:focus:not([readonly]),
+    :root input[type="number"]:focus:not([readonly]),
+    :root input[type="search"]:focus:not([readonly]),
+    :root textarea.materialize-textarea:focus:not([readonly]) {
+      border-bottom-color: #8bc4d9;
+      box-shadow: 0 1px 0 0 #8bc4d9;
+    }
+    :root input:not([type]).valid,
+    :root input:not([type]):focus.valid,
+    :root input[type="text"].valid,
+    :root input[type="text"]:focus.valid,
+    :root input[type="password"].valid,
+    :root input[type="password"]:focus.valid,
+    :root input[type="email"].valid,
+    :root input[type="email"]:focus.valid,
+    :root input[type="url"].valid,
+    :root input[type="url"]:focus.valid,
+    :root input[type="time"].valid,
+    :root input[type="time"]:focus.valid,
+    :root input[type="date"].valid,
+    :root input[type="date"]:focus.valid,
+    :root input[type="datetime"].valid,
+    :root input[type="datetime"]:focus.valid,
+    :root input[type="datetime-local"].valid,
+    :root input[type="datetime-local"]:focus.valid,
+    :root input[type="tel"].valid,
+    :root input[type="tel"]:focus.valid,
+    :root input[type="number"].valid,
+    :root input[type="number"]:focus.valid,
+    :root input[type="search"].valid,
+    :root input[type="search"]:focus.valid,
+    :root textarea.materialize-textarea.valid,
+    :root textarea.materialize-textarea:focus.valid {
+      border-bottom-color: #84c9a1;
+      box-shadow: 0 1px 0 0 #84c9a1;
+    }
+    :root .teal-text,
+    :root .teal-text.text-darken-2,
+    :root .teal-text.text-lighten-3,
+    :root a {
+      color: #8bc4d9 !important;
+    }
+    :root .btn,
+    :root .btn-large {
+      color: #dce6ee !important;
+    }
+    :root .btn.disabled,
+    :root .disabled.btn-large,
+    :root .btn-floating.disabled,
+    :root .btn-large.disabled,
+    :root .btn-flat.disabled,
+    :root .btn:disabled,
+    :root .btn-floating:disabled,
+    :root .btn-large:disabled,
+    :root .btn-flat:disabled,
+    :root .btn[disabled],
+    :root [disabled].btn-large,
+    :root .btn-floating[disabled],
+    :root .btn-large[disabled],
+    :root .btn-flat[disabled],
+    :root .btn-large.red[disabled],
+    :root .btn-large.red.disabled[id="delete_button"] {
+      background-color: #10161f !important;
+      color: #92a7ba !important;
+    }
+    :root .btn-large.red[id="delete_button"] {
+      color: #10161f !important;
+      background-color: #d96373 !important;
+    }
+    :root .card {
+      background-color: #17202c;
+      border-color: #202b3a;
+    }
+    :root thead,
+    :root div.material-table table tr td,
+    :root div.material-table .table-header {
+      border-bottom-color: #202b3a;
+    }
+    :root .modal .modal-content,
+    :root .modal .modal-footer {
+      background-color: #202b3a;
+    }
+    :root .select-wrapper input.select-dropdown {
+      border-bottom-color: #92a7ba;
+    }
+    :root .select-dropdown li.optgroup {
+      border-top-color: #29374a;
+    }
+    :root .select-dropdown li.disabled,
+    :root .select-dropdown li.disabled > span,
+    :root .select-dropdown li.optgroup {
+      color: #dce6ee;
+    }
+    :root .select-dropdown li.optgroup > span {
+      color: #c2d0dc;
+    }
+    :root .dropdown-content li > a,
+    :root .dropdown-content li > span {
+      color: #8bc4d9;
+    }
+    :root .divider {
+      background-color: #29374a;
+    }
+    :root .caret {
+      color: #667a8d !important;
+    }
+    :root .switch label .lever {
+      background-color: #55687b;
+    }
+    :root .switch label .lever::after {
+      background-color: #7b90a3;
+    }
+    :root .switch label input[type="checkbox"]:checked + .lever {
+      background-color: #727373;
+    }
+    :root .switch label input[type="checkbox"]:checked + .lever::after {
+      background-color: #8bc4d9;
+    }
+    :root .chip {
+      color: #dce6ee;
+      background-color: #29374a;
+    }
+    :root .chips .chip.selected {
+      background-color: #8bc4d9;
+      color: #17202c;
+    }
+    :root .chips.focus {
+      border-bottom-color: #8bc4d9;
+      box-shadow: 0 1px 0 0 #8bc4d9;
+    }
+    :root .chips .input {
+      color: #dce6ee;
+    }
+    :root input[placeholder="Add an other value"] {
+      border-bottom-color: #7b90a3;
+    }
+    :root .highcharts-graph {
+      stroke: #d96373;
+    }
+    :root .highcharts-area {
+      fill: rgba(217, 99, 115, 0.05) !important;
+    }
+    :root .highcharts-container {
+      background: #17202c !important;
+    }
+    :root .highcharts-map-series .highcharts-point {
+      stroke: #17202c !important;
+    }
+    :root .highcharts-grid.highcharts-yaxis-grid .highcharts-grid-line {
+      stroke: #202b3a;
+    }
+    :root .highcharts-tick,
+    :root .highcharts-xaxis .highcharts-axis-line {
+      stroke: #29374a;
+    }
+    :root .highcharts-axis-labels.highcharts-xaxis-labels text,
+    :root .highcharts-axis-labels.highcharts-yaxis-labels text {
+      fill: #c2d0dc !important;
+    }
+    :root .highcharts-crosshair,
+    :root .highcharts-crosshair-thin {
+      stroke: #7b90a3;
+    }
+    :root .highcharts-markers .highcharts-halo.highcharts-color-0 {
+      fill: #d96373 !important;
+      stroke: none !important;
+    }
+    :root .highcharts-markers path {
+      fill: #d96373 !important;
+      stroke: #17202c !important;
+    }
+    :root .highcharts-navigator,
+    :root .highcharts-navigator-mask-inside {
+      fill: rgba(41, 55, 74, 0.33);
+    }
+    :root .highcharts-navigator .highcharts-navigator-outline {
+      stroke: #29374a;
+    }
+    :root .highcharts-navigator .highcharts-navigator-handle {
+      fill: #202b3a;
+      stroke: #667a8d;
+    }
+    :root .highcharts-grid.highcharts-xaxis-grid.highcharts-navigator-xaxis .highcharts-grid-line {
+      stroke: #29374a;
+    }
+    :root .highcharts-xaxis-labels.highcharts-navigator-xaxis tspan {
+      fill: #92a7ba !important;
+    }
+    :root .highcharts-scrollbar,
+    :root .highcharts-scrollbar-track {
+      fill: #202b3a;
+      stroke: #29374a;
+    }
+    :root .highcharts-scrollbar,
+    :root .highcharts-scrollbar-thumb {
+      fill: #667a8d;
+      stroke: #667a8d;
+    }
+    :root .highcharts-scrollbar .highcharts-scrollbar-rifles {
+      stroke: #10161f;
+    }
+    :root .highcharts-scrollbar-button {
+      fill: #667a8d;
+      stroke: #667a8d;
+    }
+    :root .highcharts-scrollbar-arrow {
+      fill: #10161f;
+    }
+    :root .highcharts-button text {
+      fill: #c2d0dc !important;
+    }
+    :root .highcharts-button-box {
+      fill: #202b3a !important;
+      stroke: #202b3a !important;
+    }
+    :root .highcharts-button-symbol {
+      fill: #92a7ba !important;
+      stroke: #92a7ba !important;
+    }
+    :root .highcharts-button.highcharts-button-normal text {
+      fill: #c2d0dc !important;
+    }
+    :root .highcharts-button.highcharts-button-normal .highcharts-button-box {
+      fill: #202b3a !important;
+      stroke: #202b3a !important;
+    }
+    :root .highcharts-button.highcharts-button-hover text {
+      fill: #dce6ee !important;
+    }
+    :root .highcharts-button.highcharts-button-hover .highcharts-button-box {
+      fill: #35465c !important;
+      stroke: #35465c !important;
+    }
+    :root .highcharts-button.highcharts-button-pressed text {
+      fill: #dce6ee !important;
+    }
+    :root .highcharts-button.highcharts-button-pressed .highcharts-button-box {
+      fill: #35465c !important;
+      stroke: #35465c !important;
+    }
+    :root .highcharts-button.highcharts-button-disabled text {
+      fill: #55687b !important;
+    }
+    :root .highcharts-button.highcharts-button-disabled .highcharts-button-box {
+      fill: #17202c !important;
+      stroke: #202b3a !important;
+    }
+    :root .highcharts-menu {
+      background: #202b3a !important;
+      border-color: #29374a !important;
+      box-shadow: #10161f 3px 3px 10px !important;
+    }
+    :root .highcharts-menu-item {
+      color: #dce6ee !important;
+    }
+    :root .highcharts-menu-item:hover {
+      color: #17202c !important;
+      background: #8bc4d9 !important;
+    }
+    :root .highcharts-text-outline {
+      stroke: #10161f;
+      stroke-width: 2px;
+    }
+    :root .highcharts-label.highcharts-data-label tspan {
+      fill: #c2d0dc;
+    }
+    :root .highcharts-label.highcharts-data-label.highcharts-drilldown-data-label tspan {
+      fill: #8ab4e8;
+    }
+    :root .highcharts-label.highcharts-data-label.highcharts-drilldown-data-label text {
+      fill: #8ab4e8 !important;
+      color: #8ab4e8 !important;
+    }
+    :root .highcharts-subtitle tspan {
+      fill: #92a7ba;
+    }
+    :root .highcharts-label.highcharts-tooltip text {
+      fill: #c2d0dc !important;
+      color: #c2d0dc !important;
+    }
+    :root .highcharts-label.highcharts-tooltip-box tspan {
+      fill: #c2d0dc;
+    }
+    :root .highcharts-label.highcharts-tooltip-box tspan[style="fill:#F44336"] {
+      fill: #d96373 !important;
+    }
+    :root .highcharts-label.highcharts-tooltip span:not(div.highcharts-label > span:nth-child(1) > span:nth-child(1)) {
+      color: #c2d0dc !important;
+    }
+    :root .highcharts-label.highcharts-no-data tspan {
+      fill: #c2d0dc;
+    }
+    :root .highcharts-axis-title tspan {
+      fill: #c2d0dc;
+    }
+    :root .highcharts-label-box,
+    :root .highcharts-tooltip-box {
+      fill: #202b3a;
+    }
+    :root .highcharts-label.highcharts-legend-title text {
+      fill: #c2d0dc !important;
+    }
+    :root .highcharts-axis-labels,
+    :root .highcharts-coloraxis-labels text {
+      fill: #92a7ba !important;
+    }
+    :root .highcharts-legend-item .highcharts-grid.highcharts-coloraxis-grid .highcharts-grid-line {
+      stroke: #17202c;
+    }
+    :root .highcharts-legend .highcharts-legend-box[fill="#FFFFFF"][stroke="#999999"] {
+      fill: #202b3a !important;
+      stroke: #29374a !important;
+    }
+    :root .highcharts-legend .highcharts-legend-item.highcharts-bar-series tspan {
+      fill: #c2d0dc !important;
+    }
+    :root .highcharts-legend .highcharts-legend-item.highcharts-bar-series tspan:hover {
+      fill: #dce6ee !important;
+    }
+    :root .highcharts-legend .highcharts-legend-item.highcharts-bar-series.highcharts-legend-item-hidden tspan {
+      fill: #7b90a3 !important;
+    }
+    :root .highcharts-legend .highcharts-legend-item.highcharts-bar-series.highcharts-legend-item-hidden tspan:hover {
+      fill: #92a7ba !important;
+    }
+    :root .highcharts-point {
+      stroke: #17202c !important;
+    }
+    :root .highcharts-legend .highcharts-legend-item.highcharts-bar-series rect {
+      stroke: none !important;
+    }
+    :root .highcharts-legend .highcharts-legend-item.highcharts-bar-series.highcharts-legend-item-hidden rect {
+      fill: #55687b !important;
+      stroke: none !important;
+    }
+    :root .highcharts-point.highcharts-color-0,
+    :root .highcharts-halo.highcharts-color-0,
+    :root .highcharts-legend-item.highcharts-bar-series.highcharts-color-0 rect {
+      fill: #d96373 !important;
+    }
+    :root .highcharts-data-label-connector.highcharts-color-0 {
+      stroke: #d96373 !important;
+    }
+    :root .highcharts-point.highcharts-color-1,
+    :root .highcharts-halo.highcharts-color-1,
+    :root .highcharts-legend-item.highcharts-bar-series.highcharts-color-1 rect {
+      fill: #84c9a1 !important;
+    }
+    :root .highcharts-data-label-connector.highcharts-color-1 {
+      stroke: #84c9a1 !important;
+    }
+    :root .highcharts-point.highcharts-color-2,
+    :root .highcharts-halo.highcharts-color-2,
+    :root .highcharts-legend-item.highcharts-bar-series.highcharts-color-2 rect {
+      fill: #82cde0 !important;
+    }
+    :root .highcharts-data-label-connector.highcharts-color-2 {
+      stroke: #82cde0 !important;
+    }
+    :root .highcharts-point.highcharts-color-3,
+    :root .highcharts-halo.highcharts-color-3,
+    :root .highcharts-legend-item.highcharts-bar-series.highcharts-color-3 rect {
+      fill: #df9162 !important;
+    }
+    :root .highcharts-data-label-connector.highcharts-color-3 {
+      stroke: #df9162 !important;
+    }
+    :root .highcharts-point.highcharts-color-4,
+    :root .highcharts-halo.highcharts-color-4,
+    :root .highcharts-legend-item.highcharts-bar-series.highcharts-color-4 rect {
+      fill: #e6c88a !important;
+    }
+    :root .highcharts-data-label-connector.highcharts-color-4 {
+      stroke: #e6c88a !important;
+    }
+    :root .highcharts-point.highcharts-color-5,
+    :root .highcharts-halo.highcharts-color-5,
+    :root .highcharts-legend-item.highcharts-bar-series.highcharts-color-5 rect {
+      fill: #8bc4d9 !important;
+    }
+    :root .highcharts-data-label-connector.highcharts-color-5 {
+      stroke: #8bc4d9 !important;
+    }
+    :root .highcharts-point.highcharts-color-6,
+    :root .highcharts-halo.highcharts-color-6,
+    :root .highcharts-legend-item.highcharts-bar-series.highcharts-color-6 rect {
+      fill: #e3a8c4 !important;
+    }
+    :root .highcharts-data-label-connector.highcharts-color-6 {
+      stroke: #e3a8c4 !important;
+    }
+    :root .highcharts-point.highcharts-color-7,
+    :root .highcharts-halo.highcharts-color-7,
+    :root .highcharts-legend-item.highcharts-bar-series.highcharts-color-7 rect {
+      fill: #dfc0c8 !important;
+    }
+    :root .highcharts-data-label-connector.highcharts-color-7 {
+      stroke: #dfc0c8 !important;
+    }
+    :root .highcharts-point.highcharts-color-8,
+    :root .highcharts-halo.highcharts-color-8,
+    :root .highcharts-legend-item.highcharts-bar-series.highcharts-color-8 rect {
+      fill: #92a7ba !important;
+    }
+    :root .highcharts-data-label-connector.highcharts-color-8 {
+      stroke: #92a7ba !important;
+    }
+    :root .highcharts-point.highcharts-color-9,
+    :root .highcharts-halo.highcharts-color-9,
+    :root .highcharts-legend-item.highcharts-bar-series.highcharts-color-9 rect {
+      fill: #8ab4e8 !important;
+    }
+    :root .highcharts-data-label-connector.highcharts-color-9 {
+      stroke: #8ab4e8 !important;
+    }
+    :root .highcharts-point.highcharts-color-10,
+    :root .highcharts-halo.highcharts-color-10,
+    :root .highcharts-legend-item.highcharts-bar-series.highcharts-color-10 rect {
+      fill: #b5a4dc !important;
+    }
+    :root .highcharts-data-label-connector.highcharts-color-10 {
+      stroke: #b5a4dc !important;
+    }
+  }

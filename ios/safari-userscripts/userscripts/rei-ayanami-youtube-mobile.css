@@ -1,0 +1,136 @@
+/* ==UserStyle==
+@name        Rei Ayanami - YouTube (Mobile)
+@description Cold clinical slate & ice-blue Rei Ayanami theme for YouTube (Mobile)
+@version     1.0.0
+@match       *://*.m.youtube.com/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+html[darker-dark-theme] {
+    background-color: #17202c !important;
+    color: #dce6ee !important;
+    /* Ambient mode */
+    /* Comment box */
+    /* Bottom bar */
+    /* Chips */
+    /* Buttons */
+  }
+  html[darker-dark-theme] #cinematics {
+    mix-blend-mode: lighten;
+  }
+  html[darker-dark-theme] .mobile-topbar-header[data-mode="watch"],
+  html[darker-dark-theme] ytm-mobile-topbar-renderer:not([ambient-topbar]) {
+    background: #17202c;
+  }
+  html[darker-dark-theme] .mobile-topbar-header[data-mode="watch"] .mobile-topbar-logo,
+  html[darker-dark-theme] .mobile-topbar-header[data-mode="watch"] .mobile-topbar-title,
+  html[darker-dark-theme] .mobile-topbar-header[data-mode="watch"] .mobile-topbar-header-content {
+    color: #dce6ee;
+  }
+  html[darker-dark-theme] .yt-spec-bottom-sheet-layout__bottom-sheet-renderer-container,
+  html[darker-dark-theme] .modern-styling {
+    background: #202b3a;
+  }
+  html[darker-dark-theme] .yt-spec-bottom-sheet-layout__bottom-sheet-layout-header-wrapper {
+    border-bottom-color: #202b3a;
+  }
+  html[darker-dark-theme] .yt-spec-bottom-sheet-layout__bottom-sheet-content {
+    color: #dce6ee;
+  }
+  html[darker-dark-theme] .engagement-panel-container {
+    background: #10161f;
+  }
+  html[darker-dark-theme] ytm-pivot-bar-renderer {
+    background: #10161f;
+    color: #dce6ee;
+    border-top-color: #202b3a;
+  }
+  html[darker-dark-theme] .chip-bar {
+    background-color: #17202c;
+  }
+  html[darker-dark-theme] [chip-style*="STYLE_"] .chip-container {
+    color: #dce6ee;
+    background-color: #202b3a;
+  }
+  html[darker-dark-theme] [chip-style*="STYLE_"].selected .chip-container {
+    color: #17202c;
+    background-color: #8bc4d9;
+  }
+  html[darker-dark-theme] .yt-spec-touch-feedback-shape--touch-response .yt-spec-touch-feedback-shape__fill {
+    background-color: #dce6ee;
+  }
+  html[darker-dark-theme] .yt-spec-touch-feedback-shape--touch-response .yt-spec-touch-feedback-shape__stroke {
+    border-color: #29374a;
+  }
+  html[darker-dark-theme] .yt-spec-touch-feedback-shape--overlay-touch-response-inverse .yt-spec-touch-feedback-shape__fill {
+    background-color: #8bc4d9;
+  }
+  html[darker-dark-theme] .yt-spec-touch-feedback-shape--overlay-touch-response .yt-spec-touch-feedback-shape__fill {
+    background-color: #dce6ee;
+  }
+  html {
+    background-color: #17202c !important;
+    color: #dce6ee !important;
+    /* Ambient mode */
+    /* Comment box */
+    /* Bottom bar */
+    /* Chips */
+    /* Buttons */
+  }
+  html #cinematics {
+    mix-blend-mode: lighten;
+  }
+  html .mobile-topbar-header[data-mode="watch"],
+  html ytm-mobile-topbar-renderer:not([ambient-topbar]) {
+    background: #17202c;
+  }
+  html .mobile-topbar-header[data-mode="watch"] .mobile-topbar-logo,
+  html .mobile-topbar-header[data-mode="watch"] .mobile-topbar-title,
+  html .mobile-topbar-header[data-mode="watch"] .mobile-topbar-header-content {
+    color: #dce6ee;
+  }
+  html .yt-spec-bottom-sheet-layout__bottom-sheet-renderer-container,
+  html .modern-styling {
+    background: #202b3a;
+  }
+  html .yt-spec-bottom-sheet-layout__bottom-sheet-layout-header-wrapper {
+    border-bottom-color: #202b3a;
+  }
+  html .yt-spec-bottom-sheet-layout__bottom-sheet-content {
+    color: #dce6ee;
+  }
+  html .engagement-panel-container {
+    background: #10161f;
+  }
+  html ytm-pivot-bar-renderer {
+    background: #10161f;
+    color: #dce6ee;
+    border-top-color: #202b3a;
+  }
+  html .chip-bar {
+    background-color: #17202c;
+  }
+  html [chip-style*="STYLE_"] .chip-container {
+    color: #dce6ee;
+    background-color: #202b3a;
+  }
+  html [chip-style*="STYLE_"].selected .chip-container {
+    color: #17202c;
+    background-color: #8bc4d9;
+  }
+  html .yt-spec-touch-feedback-shape--touch-response .yt-spec-touch-feedback-shape__fill {
+    background-color: #dce6ee;
+  }
+  html .yt-spec-touch-feedback-shape--touch-response .yt-spec-touch-feedback-shape__stroke {
+    border-color: #29374a;
+  }
+  html .yt-spec-touch-feedback-shape--overlay-touch-response-inverse .yt-spec-touch-feedback-shape__fill {
+    background-color: #8bc4d9;
+  }
+  html .yt-spec-touch-feedback-shape--overlay-touch-response .yt-spec-touch-feedback-shape__fill {
+    background-color: #dce6ee;
+  }

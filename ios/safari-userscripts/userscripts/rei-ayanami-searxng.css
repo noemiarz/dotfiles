@@ -1,0 +1,461 @@
+/* ==UserStyle==
+@name        Rei Ayanami - SearXNG
+@description Cold clinical slate & ice-blue Rei Ayanami theme for SearXNG
+@version     1.0.0
+@match       *://*.search.bus-hit.me/*
+@match       *://*.search.inetol.net/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: light) {
+    :root.theme-auto {
+      color-scheme: dark;
+      --color-base-font: #dce6ee;
+      --color-base-background: #17202c;
+      --color-base-background-mobile: #17202c;
+      --color-url-font: #8ab4e8;
+      --color-url-visited-font: #b4c3eb;
+      --color-header-background: #10161f;
+      --color-header-border: #10161f;
+      --color-footer-background: #10161f;
+      --color-footer-border: #10161f;
+      --color-sidebar-border: #17202c;
+      --color-sidebar-font: #dce6ee;
+      --color-sidebar-background: #17202c;
+      --color-backtotop-font: #c2d0dc;
+      --color-backtotop-border: #202b3a;
+      --color-backtotop-background: #202b3a;
+      --color-btn-background: #8bc4d9;
+      --color-btn-font: #17202c;
+      --color-show-btn-background: #8bc4d9;
+      --color-show-btn-font: #17202c;
+      --color-search-border: #202b3a;
+      --color-search-shadow: 0 2px 8px #0c1118;
+      --color-search-background: #202b3a;
+      --color-search-font: #dce6ee;
+      --color-search-background-hover: #8bc4d9;
+      --color-error: #d96373;
+      --color-error-background: #202b3a;
+      --color-warning: #e6c88a;
+      --color-warning-background: #202b3a;
+      --color-success: #84c9a1;
+      --color-success-background: #202b3a;
+      --color-categories-item-selected-font: #dce6ee;
+      --color-categories-item-border-selected: #8bc4d9;
+      --color-autocomplete-font: #c2d0dc;
+      --color-autocomplete-border: #202b3a;
+      --color-autocomplete-shadow: 0 2px 8px #0c1118;
+      --color-autocomplete-background: #202b3a;
+      --color-autocomplete-background-hover: #29374a;
+      --color-answer-font: #dce6ee;
+      --color-answer-background: #10161f;
+      --color-result-background: #10161f;
+      --color-result-border: #17202c;
+      --color-result-url-font: #c2d0dc;
+      --color-result-vim-selected: #202b3a;
+      --color-result-vim-arrow: #8bc4d9;
+      --color-result-description-highlight-font: #dce6ee;
+      --color-result-link-font: #8ab4e8;
+      --color-result-link-font-highlight: #8ab4e8;
+      --color-result-link-visited-font: #b4c3eb;
+      --color-result-publishdate-font: #35465c;
+      --color-result-engines-font: #35465c;
+      --color-result-search-url-border: #35465c;
+      --color-result-search-url-font: #dce6ee;
+      --color-result-detail-font: #dce6ee;
+      --color-result-detail-label-font: #92a7ba;
+      --color-result-detail-background: #17202c;
+      --color-result-detail-hr: #17202c;
+      --color-result-detail-link: #8ab4e8;
+      --color-result-detail-loader-border: rgba(255, 255, 255, 0.2);
+      --color-result-detail-loader-borderleft: #0c1118;
+      --color-result-image-span-font: #dce6ee;
+      --color-result-image-span-font-selected: #17202c;
+      --color-result-image-background: #10161f;
+      --color-settings-tr-hover: #202b3a;
+      --color-settings-engine-description-font: #dce6ee;
+      --color-settings-engine-group-background: #202b3a;
+      --color-toolkit-badge-font: #dce6ee;
+      --color-toolkit-badge-background: #202b3a;
+      --color-toolkit-kbd-font: #dce6ee;
+      --color-toolkit-kbd-background: #10161f;
+      --color-toolkit-dialog-border: #10161f;
+      --color-toolkit-dialog-background: #10161f;
+      --color-toolkit-tabs-label-border: #17202c;
+      --color-toolkit-tabs-section-border: #17202c;
+      --color-toolkit-select-background: #202b3a;
+      --color-toolkit-select-border: #202b3a;
+      --color-toolkit-select-background-hover: #29374a;
+      --color-toolkit-input-text-font: #dce6ee;
+      --color-toolkit-checkbox-onoff-off-background: #202b3a;
+      --color-toolkit-checkbox-onoff-on-background: #202b3a;
+      --color-toolkit-checkbox-onoff-on-mark-background: #84c9a1;
+      --color-toolkit-checkbox-onoff-on-mark-color: #10161f;
+      --color-toolkit-checkbox-onoff-off-mark-background: #d96373;
+      --color-toolkit-checkbox-onoff-off-mark-color: #10161f;
+      --color-toolkit-checkbox-label-background: #17202c;
+      --color-toolkit-checkbox-label-border: #10161f;
+      --color-toolkit-checkbox-input-border: #8bc4d9;
+      --color-toolkit-engine-tooltip-border: #202b3a;
+      --color-toolkit-engine-tooltip-background: #202b3a;
+      --color-toolkit-loader-border: rgba(255, 255, 255, 0.2);
+      --color-toolkit-loader-borderleft: #0c1118;
+      --color-doc-code: #e8d4d8;
+      --color-doc-code-background: #10161f;
+    }
+    :root.theme-auto ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root.theme-auto input::placeholder,
+    :root.theme-auto textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root.theme-auto #search_logo svg :not([fill="none"]) {
+      fill: #8bc4d9;
+    }
+    :root.theme-auto #search_logo svg :not([stroke="none"]) {
+      stroke: #8bc4d9;
+    }
+    :root.theme-auto .index .title {
+      filter: brightness(0) saturate(100%) invert(84%) sepia(11%) saturate(1400%) hue-rotate(166deg) brightness(88%) contrast(93%);
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root.theme-auto {
+      color-scheme: dark;
+      --color-base-font: #dce6ee;
+      --color-base-background: #17202c;
+      --color-base-background-mobile: #17202c;
+      --color-url-font: #8ab4e8;
+      --color-url-visited-font: #b4c3eb;
+      --color-header-background: #10161f;
+      --color-header-border: #10161f;
+      --color-footer-background: #10161f;
+      --color-footer-border: #10161f;
+      --color-sidebar-border: #17202c;
+      --color-sidebar-font: #dce6ee;
+      --color-sidebar-background: #17202c;
+      --color-backtotop-font: #c2d0dc;
+      --color-backtotop-border: #202b3a;
+      --color-backtotop-background: #202b3a;
+      --color-btn-background: #8bc4d9;
+      --color-btn-font: #17202c;
+      --color-show-btn-background: #8bc4d9;
+      --color-show-btn-font: #17202c;
+      --color-search-border: #202b3a;
+      --color-search-shadow: 0 2px 8px #0c1118;
+      --color-search-background: #202b3a;
+      --color-search-font: #dce6ee;
+      --color-search-background-hover: #8bc4d9;
+      --color-error: #d96373;
+      --color-error-background: #202b3a;
+      --color-warning: #e6c88a;
+      --color-warning-background: #202b3a;
+      --color-success: #84c9a1;
+      --color-success-background: #202b3a;
+      --color-categories-item-selected-font: #dce6ee;
+      --color-categories-item-border-selected: #8bc4d9;
+      --color-autocomplete-font: #c2d0dc;
+      --color-autocomplete-border: #202b3a;
+      --color-autocomplete-shadow: 0 2px 8px #0c1118;
+      --color-autocomplete-background: #202b3a;
+      --color-autocomplete-background-hover: #29374a;
+      --color-answer-font: #dce6ee;
+      --color-answer-background: #10161f;
+      --color-result-background: #10161f;
+      --color-result-border: #17202c;
+      --color-result-url-font: #c2d0dc;
+      --color-result-vim-selected: #202b3a;
+      --color-result-vim-arrow: #8bc4d9;
+      --color-result-description-highlight-font: #dce6ee;
+      --color-result-link-font: #8ab4e8;
+      --color-result-link-font-highlight: #8ab4e8;
+      --color-result-link-visited-font: #b4c3eb;
+      --color-result-publishdate-font: #35465c;
+      --color-result-engines-font: #35465c;
+      --color-result-search-url-border: #35465c;
+      --color-result-search-url-font: #dce6ee;
+      --color-result-detail-font: #dce6ee;
+      --color-result-detail-label-font: #92a7ba;
+      --color-result-detail-background: #17202c;
+      --color-result-detail-hr: #17202c;
+      --color-result-detail-link: #8ab4e8;
+      --color-result-detail-loader-border: rgba(255, 255, 255, 0.2);
+      --color-result-detail-loader-borderleft: #0c1118;
+      --color-result-image-span-font: #dce6ee;
+      --color-result-image-span-font-selected: #17202c;
+      --color-result-image-background: #10161f;
+      --color-settings-tr-hover: #202b3a;
+      --color-settings-engine-description-font: #dce6ee;
+      --color-settings-engine-group-background: #202b3a;
+      --color-toolkit-badge-font: #dce6ee;
+      --color-toolkit-badge-background: #202b3a;
+      --color-toolkit-kbd-font: #dce6ee;
+      --color-toolkit-kbd-background: #10161f;
+      --color-toolkit-dialog-border: #10161f;
+      --color-toolkit-dialog-background: #10161f;
+      --color-toolkit-tabs-label-border: #17202c;
+      --color-toolkit-tabs-section-border: #17202c;
+      --color-toolkit-select-background: #202b3a;
+      --color-toolkit-select-border: #202b3a;
+      --color-toolkit-select-background-hover: #29374a;
+      --color-toolkit-input-text-font: #dce6ee;
+      --color-toolkit-checkbox-onoff-off-background: #202b3a;
+      --color-toolkit-checkbox-onoff-on-background: #202b3a;
+      --color-toolkit-checkbox-onoff-on-mark-background: #84c9a1;
+      --color-toolkit-checkbox-onoff-on-mark-color: #10161f;
+      --color-toolkit-checkbox-onoff-off-mark-background: #d96373;
+      --color-toolkit-checkbox-onoff-off-mark-color: #10161f;
+      --color-toolkit-checkbox-label-background: #17202c;
+      --color-toolkit-checkbox-label-border: #10161f;
+      --color-toolkit-checkbox-input-border: #8bc4d9;
+      --color-toolkit-engine-tooltip-border: #202b3a;
+      --color-toolkit-engine-tooltip-background: #202b3a;
+      --color-toolkit-loader-border: rgba(255, 255, 255, 0.2);
+      --color-toolkit-loader-borderleft: #0c1118;
+      --color-doc-code: #e8d4d8;
+      --color-doc-code-background: #10161f;
+    }
+    :root.theme-auto ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root.theme-auto input::placeholder,
+    :root.theme-auto textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root.theme-auto #search_logo svg :not([fill="none"]) {
+      fill: #8bc4d9;
+    }
+    :root.theme-auto #search_logo svg :not([stroke="none"]) {
+      stroke: #8bc4d9;
+    }
+    :root.theme-auto .index .title {
+      filter: brightness(0) saturate(100%) invert(84%) sepia(11%) saturate(1400%) hue-rotate(166deg) brightness(88%) contrast(93%);
+    }
+  }
+  :root.theme-dark {
+    color-scheme: dark;
+    --color-base-font: #dce6ee;
+    --color-base-background: #17202c;
+    --color-base-background-mobile: #17202c;
+    --color-url-font: #8ab4e8;
+    --color-url-visited-font: #b4c3eb;
+    --color-header-background: #10161f;
+    --color-header-border: #10161f;
+    --color-footer-background: #10161f;
+    --color-footer-border: #10161f;
+    --color-sidebar-border: #17202c;
+    --color-sidebar-font: #dce6ee;
+    --color-sidebar-background: #17202c;
+    --color-backtotop-font: #c2d0dc;
+    --color-backtotop-border: #202b3a;
+    --color-backtotop-background: #202b3a;
+    --color-btn-background: #8bc4d9;
+    --color-btn-font: #17202c;
+    --color-show-btn-background: #8bc4d9;
+    --color-show-btn-font: #17202c;
+    --color-search-border: #202b3a;
+    --color-search-shadow: 0 2px 8px #0c1118;
+    --color-search-background: #202b3a;
+    --color-search-font: #dce6ee;
+    --color-search-background-hover: #8bc4d9;
+    --color-error: #d96373;
+    --color-error-background: #202b3a;
+    --color-warning: #e6c88a;
+    --color-warning-background: #202b3a;
+    --color-success: #84c9a1;
+    --color-success-background: #202b3a;
+    --color-categories-item-selected-font: #dce6ee;
+    --color-categories-item-border-selected: #8bc4d9;
+    --color-autocomplete-font: #c2d0dc;
+    --color-autocomplete-border: #202b3a;
+    --color-autocomplete-shadow: 0 2px 8px #0c1118;
+    --color-autocomplete-background: #202b3a;
+    --color-autocomplete-background-hover: #29374a;
+    --color-answer-font: #dce6ee;
+    --color-answer-background: #10161f;
+    --color-result-background: #10161f;
+    --color-result-border: #17202c;
+    --color-result-url-font: #c2d0dc;
+    --color-result-vim-selected: #202b3a;
+    --color-result-vim-arrow: #8bc4d9;
+    --color-result-description-highlight-font: #dce6ee;
+    --color-result-link-font: #8ab4e8;
+    --color-result-link-font-highlight: #8ab4e8;
+    --color-result-link-visited-font: #b4c3eb;
+    --color-result-publishdate-font: #35465c;
+    --color-result-engines-font: #35465c;
+    --color-result-search-url-border: #35465c;
+    --color-result-search-url-font: #dce6ee;
+    --color-result-detail-font: #dce6ee;
+    --color-result-detail-label-font: #92a7ba;
+    --color-result-detail-background: #17202c;
+    --color-result-detail-hr: #17202c;
+    --color-result-detail-link: #8ab4e8;
+    --color-result-detail-loader-border: rgba(255, 255, 255, 0.2);
+    --color-result-detail-loader-borderleft: #0c1118;
+    --color-result-image-span-font: #dce6ee;
+    --color-result-image-span-font-selected: #17202c;
+    --color-result-image-background: #10161f;
+    --color-settings-tr-hover: #202b3a;
+    --color-settings-engine-description-font: #dce6ee;
+    --color-settings-engine-group-background: #202b3a;
+    --color-toolkit-badge-font: #dce6ee;
+    --color-toolkit-badge-background: #202b3a;
+    --color-toolkit-kbd-font: #dce6ee;
+    --color-toolkit-kbd-background: #10161f;
+    --color-toolkit-dialog-border: #10161f;
+    --color-toolkit-dialog-background: #10161f;
+    --color-toolkit-tabs-label-border: #17202c;
+    --color-toolkit-tabs-section-border: #17202c;
+    --color-toolkit-select-background: #202b3a;
+    --color-toolkit-select-border: #202b3a;
+    --color-toolkit-select-background-hover: #29374a;
+    --color-toolkit-input-text-font: #dce6ee;
+    --color-toolkit-checkbox-onoff-off-background: #202b3a;
+    --color-toolkit-checkbox-onoff-on-background: #202b3a;
+    --color-toolkit-checkbox-onoff-on-mark-background: #84c9a1;
+    --color-toolkit-checkbox-onoff-on-mark-color: #10161f;
+    --color-toolkit-checkbox-onoff-off-mark-background: #d96373;
+    --color-toolkit-checkbox-onoff-off-mark-color: #10161f;
+    --color-toolkit-checkbox-label-background: #17202c;
+    --color-toolkit-checkbox-label-border: #10161f;
+    --color-toolkit-checkbox-input-border: #8bc4d9;
+    --color-toolkit-engine-tooltip-border: #202b3a;
+    --color-toolkit-engine-tooltip-background: #202b3a;
+    --color-toolkit-loader-border: rgba(255, 255, 255, 0.2);
+    --color-toolkit-loader-borderleft: #0c1118;
+    --color-doc-code: #e8d4d8;
+    --color-doc-code-background: #10161f;
+  }
+  :root.theme-dark ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  :root.theme-dark input::placeholder,
+  :root.theme-dark textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  :root.theme-dark #search_logo svg :not([fill="none"]) {
+    fill: #8bc4d9;
+  }
+  :root.theme-dark #search_logo svg :not([stroke="none"]) {
+    stroke: #8bc4d9;
+  }
+  :root.theme-dark .index .title {
+    filter: brightness(0) saturate(100%) invert(84%) sepia(11%) saturate(1400%) hue-rotate(166deg) brightness(88%) contrast(93%);
+  }
+  :root.theme-light {
+    color-scheme: dark;
+    --color-base-font: #dce6ee;
+    --color-base-background: #17202c;
+    --color-base-background-mobile: #17202c;
+    --color-url-font: #8ab4e8;
+    --color-url-visited-font: #b4c3eb;
+    --color-header-background: #10161f;
+    --color-header-border: #10161f;
+    --color-footer-background: #10161f;
+    --color-footer-border: #10161f;
+    --color-sidebar-border: #17202c;
+    --color-sidebar-font: #dce6ee;
+    --color-sidebar-background: #17202c;
+    --color-backtotop-font: #c2d0dc;
+    --color-backtotop-border: #202b3a;
+    --color-backtotop-background: #202b3a;
+    --color-btn-background: #8bc4d9;
+    --color-btn-font: #17202c;
+    --color-show-btn-background: #8bc4d9;
+    --color-show-btn-font: #17202c;
+    --color-search-border: #202b3a;
+    --color-search-shadow: 0 2px 8px #0c1118;
+    --color-search-background: #202b3a;
+    --color-search-font: #dce6ee;
+    --color-search-background-hover: #8bc4d9;
+    --color-error: #d96373;
+    --color-error-background: #202b3a;
+    --color-warning: #e6c88a;
+    --color-warning-background: #202b3a;
+    --color-success: #84c9a1;
+    --color-success-background: #202b3a;
+    --color-categories-item-selected-font: #dce6ee;
+    --color-categories-item-border-selected: #8bc4d9;
+    --color-autocomplete-font: #c2d0dc;
+    --color-autocomplete-border: #202b3a;
+    --color-autocomplete-shadow: 0 2px 8px #0c1118;
+    --color-autocomplete-background: #202b3a;
+    --color-autocomplete-background-hover: #29374a;
+    --color-answer-font: #dce6ee;
+    --color-answer-background: #10161f;
+    --color-result-background: #10161f;
+    --color-result-border: #17202c;
+    --color-result-url-font: #c2d0dc;
+    --color-result-vim-selected: #202b3a;
+    --color-result-vim-arrow: #8bc4d9;
+    --color-result-description-highlight-font: #dce6ee;
+    --color-result-link-font: #8ab4e8;
+    --color-result-link-font-highlight: #8ab4e8;
+    --color-result-link-visited-font: #b4c3eb;
+    --color-result-publishdate-font: #35465c;
+    --color-result-engines-font: #35465c;
+    --color-result-search-url-border: #35465c;
+    --color-result-search-url-font: #dce6ee;
+    --color-result-detail-font: #dce6ee;
+    --color-result-detail-label-font: #92a7ba;
+    --color-result-detail-background: #17202c;
+    --color-result-detail-hr: #17202c;
+    --color-result-detail-link: #8ab4e8;
+    --color-result-detail-loader-border: rgba(255, 255, 255, 0.2);
+    --color-result-detail-loader-borderleft: #0c1118;
+    --color-result-image-span-font: #dce6ee;
+    --color-result-image-span-font-selected: #17202c;
+    --color-result-image-background: #10161f;
+    --color-settings-tr-hover: #202b3a;
+    --color-settings-engine-description-font: #dce6ee;
+    --color-settings-engine-group-background: #202b3a;
+    --color-toolkit-badge-font: #dce6ee;
+    --color-toolkit-badge-background: #202b3a;
+    --color-toolkit-kbd-font: #dce6ee;
+    --color-toolkit-kbd-background: #10161f;
+    --color-toolkit-dialog-border: #10161f;
+    --color-toolkit-dialog-background: #10161f;
+    --color-toolkit-tabs-label-border: #17202c;
+    --color-toolkit-tabs-section-border: #17202c;
+    --color-toolkit-select-background: #202b3a;
+    --color-toolkit-select-border: #202b3a;
+    --color-toolkit-select-background-hover: #29374a;
+    --color-toolkit-input-text-font: #dce6ee;
+    --color-toolkit-checkbox-onoff-off-background: #202b3a;
+    --color-toolkit-checkbox-onoff-on-background: #202b3a;
+    --color-toolkit-checkbox-onoff-on-mark-background: #84c9a1;
+    --color-toolkit-checkbox-onoff-on-mark-color: #10161f;
+    --color-toolkit-checkbox-onoff-off-mark-background: #d96373;
+    --color-toolkit-checkbox-onoff-off-mark-color: #10161f;
+    --color-toolkit-checkbox-label-background: #17202c;
+    --color-toolkit-checkbox-label-border: #10161f;
+    --color-toolkit-checkbox-input-border: #8bc4d9;
+    --color-toolkit-engine-tooltip-border: #202b3a;
+    --color-toolkit-engine-tooltip-background: #202b3a;
+    --color-toolkit-loader-border: rgba(255, 255, 255, 0.2);
+    --color-toolkit-loader-borderleft: #0c1118;
+    --color-doc-code: #e8d4d8;
+    --color-doc-code-background: #10161f;
+  }
+  :root.theme-light ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  :root.theme-light input::placeholder,
+  :root.theme-light textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  :root.theme-light #search_logo svg :not([fill="none"]) {
+    fill: #8bc4d9;
+  }
+  :root.theme-light #search_logo svg :not([stroke="none"]) {
+    stroke: #8bc4d9;
+  }
+  :root.theme-light .index .title {
+    filter: brightness(0) saturate(100%) invert(84%) sepia(11%) saturate(1400%) hue-rotate(166deg) brightness(88%) contrast(93%);
+  }

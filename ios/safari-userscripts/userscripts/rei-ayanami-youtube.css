@@ -1,0 +1,2074 @@
+/* ==UserStyle==
+@name        Rei Ayanami - YouTube
+@description Cold clinical slate & ice-blue Rei Ayanami theme for YouTube
+@version     1.0.0
+@match       *://*.youtube.com/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+:root[dark] {
+    color-scheme: dark;
+    color: #dce6ee;
+    background: #17202c;
+    /* Misc */
+    /* Selected chapter */
+    /* Skeleton */
+    /* Ambient mode */
+    /* Icons */
+    /* Notifications Bell and Indicator */
+    /* Buttons */
+    /* Search box */
+    /* Video description */
+    /* Links */
+    /* Course Playlist (e.g. https://www.youtube.com/playlist?list=PLZHQObOWTQDNPOjrT6KVlfJuKtYTftqH6) */
+    /* Thumbnails */
+    /* Panels, popups, tooltips */
+    /* Video player */
+    /* Video highlight */
+    /* Video previews */
+    /* Shorts titles and views on homepage */
+    /* Buy super thanks bar */
+    /* Avatar */
+    /* Channel pages */
+    /* Components */
+    /* Menus and context sheets */
+    /* Dialogs */
+    /* Dropdowns */
+    /* Toggles/Switches */
+    /* Textareas */
+    /* Comments */
+    /* Profile Card */
+    /* Live chat replay */
+    /* Category tag pills */
+  }
+  :root[dark] ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  :root[dark] input::placeholder,
+  :root[dark] textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  :root[dark],
+  :root[dark] [dark],
+  :root[dark] [system-icons],
+  :root[dark] [darker-dark-theme],
+  :root[dark][dark],
+  :root[dark][system-icons],
+  :root[dark][darker-dark-theme] {
+    --efyt-control-bar-background-color: #10161f !important;
+    --dimmer-text: #dce6ee !important;
+    /* Newest Variables */
+    --yt-sys-color-baseline--base-background: #17202c !important;
+    --yt-sys-color-baseline--menu-background: #10161f !important;
+    --yt-sys-color-baseline--raised-background: #202b3a !important;
+    --yt-sys-color-baseline--additive-background: #202b3a !important;
+    --yt-sys-color-baseline--wordmark-text: #dce6ee !important;
+    --yt-sys-color-baseline--text-primary: #dce6ee !important;
+    --yt-sys-color-baseline--text-secondary: #92a7ba !important;
+    --yt-sys-color-baseline--call-to-action: #8bc4d9 !important;
+    --yt-sys-color-baseline--suggested-action: #3a5160 !important;
+    --yt-sys-color-baseline--outline: #202b3a !important;
+    --yt-sys-color-baseline--outline-opaque: #29374a !important;
+    --yt-sys-color-baseline--outline-inverse-opaque: #55687b !important;
+    --yt-sys-color-baseline--overlay-background-medium-light: rgba(23, 32, 44, 0.6) !important;
+    --yt-sys-color-baseline--overlay-background-heavy: rgba(23, 32, 44, 0.8) !important;
+    --yt-sys-color-baseline--overlay-background-solid: #0c1118 !important;
+    --yt-sys-color-baseline--overlay-text-primary: #dce6ee !important;
+    --yt-spec-white-1: #dce6ee !important;
+    --yt-spec-white-2: #92a7ba !important;
+    --yt-spec-white-3: #c2d0dc !important;
+    --yt-spec-white-4: #b2c4d3 !important;
+    --yt-spec-black-1: #667a8d !important;
+    --yt-spec-black-2: #55687b !important;
+    --yt-spec-black-3: #35465c !important;
+    --yt-spec-black-4: #29374a !important;
+    --yt-spec-black-pure: #202b3a !important;
+    --yt-spec-grey-1: #dce6ee !important;
+    --yt-spec-grey-2: #92a7ba !important;
+    --yt-spec-grey-3: #c2d0dc !important;
+    --yt-spec-grey-4: #7b90a3 !important;
+    --yt-spec-grey-5: #667a8d !important;
+    --yt-brand-youtube-red: #8bc4d9 !important;
+    --yt-brand-medium-red: #8bc4d9 !important;
+    --yt-brand-light-red: #8bc4d9 !important;
+    --yt-spec-red-30: #df9162 !important;
+    --yt-spec-red-70: #d96373 !important;
+    --yt-spec-red-indicator: #8bc4d9 !important;
+    --yt-spec-pale-blue: #82cde0 !important;
+    --yt-spec-light-blue: #82cde0 !important;
+    --yt-spec-dark-blue: #7bb6d8 !important;
+    --yt-spec-navy-blue: #8bc4d9 !important;
+    --yt-spec-light-green: #84c9a1 !important;
+    --yt-spec-dark-green: #84c9a1 !important;
+    --yt-spec-yellow: #df9162 !important;
+    --yt-spec-black-pure-alpha-5: #92a7ba !important;
+    --yt-spec-black-pure-alpha-10: #7b90a3 !important;
+    --yt-spec-black-pure-alpha-15: rgba(12, 17, 24, 0.85) !important;
+    --yt-spec-black-pure-alpha-30: rgba(12, 17, 24, 0.7) !important;
+    --yt-spec-black-pure-alpha-60: rgba(12, 17, 24, 0.4) !important;
+    --yt-spec-black-pure-alpha-80: rgba(12, 17, 24, 0.2) !important;
+    --yt-spec-black-1-alpha-98: rgba(12, 17, 24, 0.02) !important;
+    --yt-spec-black-1-alpha-95: rgba(12, 17, 24, 0.05) !important;
+    --yt-spec-white-1-alpha-10: rgba(220, 230, 238, 0.9) !important;
+    --yt-spec-white-1-alpha-20: rgba(220, 230, 238, 0.8) !important;
+    --yt-spec-white-1-alpha-25: rgba(220, 230, 238, 0.75) !important;
+    --yt-spec-white-1-alpha-30: rgba(220, 230, 238, 0.7) !important;
+    --yt-spec-white-1-alpha-70: rgba(220, 230, 238, 0.3) !important;
+    --yt-spec-white-1-alpha-95: rgba(220, 230, 238, 0.05) !important;
+    --yt-spec-white-1-alpha-98: rgba(220, 230, 238, 0.02) !important;
+    --yt-brand-medium-red-alpha-90: rgba(139, 196, 217, 0.1) !important;
+    --yt-brand-medium-red-alpha-30: rgba(139, 196, 217, 0.7) !important;
+    --yt-brand-light-red-alpha-30: rgba(139, 196, 217, 0.7) !important;
+    --yt-spec-light-blue-alpha-30: rgba(123, 182, 216, 0.7) !important;
+    --yt-spec-dark-blue-alpha-30: rgba(123, 182, 216, 0.7) !important;
+    --yt-spec-base-background: #17202c !important;
+    --yt-spec-raised-background: #202b3a !important;
+    --yt-spec-menu-background: #10161f !important;
+    --yt-spec-inverted-background: #dce6ee !important;
+    --yt-spec-additive-background: #202b3a !important;
+    --yt-spec-outline: #202b3a !important;
+    --yt-spec-shadow: rgba(12, 17, 24, 0.75) !important;
+    --yt-spec-text-primary: #dce6ee !important;
+    --yt-spec-text-secondary: #92a7ba !important;
+    --yt-spec-text-disabled: #c2d0dc !important;
+    --yt-spec-text-primary-inverse: #0c1118 !important;
+    --yt-spec-call-to-action: #8bc4d9 !important;
+    --yt-spec-call-to-action-inverse: #8bc4d9 !important;
+    --yt-spec-suggested-action: rgba(139, 196, 217, 0.2) !important;
+    --yt-spec-suggested-action-inverse: #dce6ee !important;
+    --yt-spec-icon-active-other: #dce6ee !important;
+    --yt-spec-button-chip-background-hover: #29374a !important;
+    --yt-spec-touch-response: #202b3a !important;
+    --yt-spec-touch-response-inverse: #8bc4d9 !important;
+    --yt-spec-brand-icon-active: #8bc4d9 !important;
+    --yt-spec-brand-button-background: #8bc4d9 !important;
+    --yt-spec-brand-link-text: #7bb6d8 !important;
+    --yt-spec-wordmark-text: #dce6ee !important;
+    --yt-spec-error-indicator: #d96373 !important;
+    --yt-spec-themed-blue: #8bc4d9 !important;
+    --yt-spec-themed-green: #84c9a1 !important;
+    --yt-spec-ad-indicator: #8bc4d9 !important;
+    --yt-spec-themed-overlay-background: rgba(12, 17, 24, 0.8) !important;
+    --yt-spec-commerce-badge-background: #84c9a1 !important;
+    --yt-spec-static-brand-red: #8bc4d9 !important;
+    --yt-spec-static-brand-white: #dce6ee !important;
+    --yt-spec-static-brand-black: #17202c !important;
+    --yt-spec-static-clear-color: #0c1118 !important;
+    --yt-spec-static-clear-black: #17202c !important;
+    --yt-spec-static-ad-yellow: #df9162 !important;
+    --yt-spec-static-grey: #92a7ba !important;
+    --yt-spec-static-overlay-background-solid: #0c1118 !important;
+    --yt-spec-static-overlay-background-heavy: #0c1118 !important;
+    --yt-spec-static-overlay-background-medium: rgba(12, 17, 24, 0.5) !important;
+    --yt-spec-static-overlay-background-light: rgba(12, 17, 24, 0.9) !important;
+    --yt-spec-static-overlay-text-primary: #dce6ee !important;
+    --yt-spec-static-overlay-text-secondary: rgba(146, 167, 186, 0.3) !important;
+    --yt-spec-static-overlay-text-disabled: rgba(146, 167, 186, 0.7) !important;
+    --yt-spec-static-overlay-call-to-action: #8bc4d9 !important;
+    --yt-spec-static-overlay-icon-active-other: #0c1118 !important;
+    --yt-spec-static-overlay-icon-inactive: #29374a !important;
+    --yt-spec-static-overlay-icon-disabled: #35465c !important;
+    --yt-spec-static-overlay-button-primary: #8bc4d9 !important;
+    --yt-spec-static-overlay-touch-response: #667a8d !important;
+    --yt-spec-static-overlay-touch-response-inverse: #29374a !important;
+    --yt-spec-static-overlay-background-brand: #8bc4d9 !important;
+    --yt-spec-assistive-feed-themed-gradient-1: #92a7ba !important;
+    --yt-spec-assistive-feed-themed-gradient-2: #b4c3eb !important;
+    --yt-spec-assistive-feed-themed-gradient-3: #d96373 !important;
+    --yt-spec-brand-background-solid: #17202c !important;
+    --yt-spec-brand-background-primary: #17202c !important;
+    --yt-spec-brand-background-secondary: #10161f !important;
+    --yt-spec-general-background-a: #17202c !important;
+    --yt-spec-general-background-b: #17202c !important;
+    --yt-spec-general-background-c: #0c1118 !important;
+    --yt-spec-error-background: #17202c !important;
+    --yt-spec-10-percent-layer: #29374a !important;
+    --yt-spec-snackbar-background: #10161f !important;
+    --yt-spec-snackbar-background-updated: #10161f !important;
+    --yt-spec-badge-chip-background: #202b3a !important;
+    --yt-spec-verified-badge-background: #55687b !important;
+    --yt-spec-call-to-action-fadeoutd: rgba(123, 182, 216, 0.7) !important;
+    --yt-spec-call-to-action-hover: #8bc4d9 !important;
+    --yt-spec-brand-button-background-hover: #8bc4d9 !important;
+    --yt-spec-brand-link-text-fadeoutd: rgba(139, 196, 217, 0.7) !important;
+    --yt-spec-filled-button-focus-outline: #202b3a !important;
+    --yt-spec-static-overlay-button-hover: #29374a !important;
+    --yt-spec-mono-filled-hover: #29374a !important;
+    --yt-spec-commerce-filled-hover: #8bc4d9 !important;
+    --yt-spec-mono-tonal-hover: #29374a !important;
+    --yt-spec-commerce-tonal-hover: #35465c !important;
+    --yt-spec-static-overlay-filled-hover: #667a8d !important;
+    --yt-spec-static-overlay-tonal-hover: #29374a !important;
+    --yt-spec-paper-tab-ink: rgba(220, 230, 238, 0.7) !important;
+    --yt-spec-filled-button-text: #dce6ee !important;
+    --yt-spec-selected-nav-text: #dce6ee !important;
+    --iron-icon-fill-color: #dce6ee !important;
+    --yt-spec-overlay-text-primary: #dce6ee !important;
+    --yt-spec-overlay-background-medium-light: rgba(23, 32, 44, 0.6) !important;
+    --yt-spec-overlay-background-heavy: rgba(23, 32, 44, 0.8) !important;
+    --yt-spec-overlay-background-solid: #17202c !important;
+    /* Search bar */
+    --ytd-searchbox-border-color: #202b3a !important;
+    --ytd-searchbox-legacy-border-color: #202b3a !important;
+    --ytd-searchbox-legacy-border-shadow-color: #0c1118 !important;
+    --ytd-searchbox-legacy-button-color: #10161f !important;
+    --ytd-searchbox-legacy-button-border-color: #202b3a !important;
+    --ytd-searchbox-legacy-button-focus-color: #8bc4d9 !important;
+    --ytd-searchbox-legacy-button-hover-color: #10161f !important;
+    --ytd-searchbox-legacy-button-hover-border-color: #202b3a !important;
+    --ytd-searchbox-legacy-button-icon-color: #8bc4d9 !important;
+    --ytd-searchbox-background: #17202c !important;
+    --ytd-searchbox-text-color: #dce6ee !important;
+    /* System icons */
+    --yt-spec-icon-inactive: #dce6ee !important;
+    --yt-spec-icon-disabled: #667a8d !important;
+    --yt-spec-brand-icon-inactive: #7b90a3 !important;
+    /* Live chat */
+    --yt-live-chat-background-color: #17202c !important;
+    --yt-live-chat-primary-text-color: #dce6ee !important;
+    --yt-live-chat-action-panel-background-color: #17202c !important;
+    --yt-live-chat-secondary-background-color: #29374a !important;
+    --yt-live-chat-toast-background-color: #35465c !important;
+    --yt-live-chat-mode-change-background-color: #17202c !important;
+    --yt-live-chat-secondary-text-color: #92a7ba !important;
+    --yt-live-chat-tertiary-text-color: rgba(220, 230, 238, 0.46) !important;
+    --yt-live-chat-text-input-field-inactive-underline-color: #92a7ba !important;
+    --yt-live-chat-text-input-field-placeholder-color: #92a7ba !important;
+    --yt-live-chat-enabled-send-button-color: #dce6ee !important;
+    --yt-live-chat-disabled-icon-button-color: #c2d0dc !important;
+    --yt-live-chat-picker-button-hover-color: #8bc4d9 !important;
+    --yt-live-chat-mention-background-color: #8bc4d9 !important;
+    --yt-live-chat-mention-text-color: #dce6ee !important;
+    --yt-live-chat-deleted-message-color: #92a7ba !important;
+    --yt-live-chat-deleted-message-bar-color: #c2d0dc !important;
+    --yt-live-chat-reconnect-message-color: #dce6ee !important;
+    --yt-live-chat-disabled-button-background-color: #55687b !important;
+    --yt-live-chat-sub-panel-background-color: #17202c !important;
+    --yt-live-chat-sub-panel-background-color-transparent: #10161f !important;
+    --yt-live-chat-moderator-color: #b4c3eb !important;
+    --yt-live-chat-owner-color: #df9162 !important;
+    --yt-live-chat-message-highlight-background-color: #17202c !important;
+    --yt-live-chat-sponsor-color: #84c9a1 !important;
+    --yt-live-chat-overlay-color: rgba(16, 22, 31, 0.5) !important;
+    --yt-live-chat-dialog-background-color: #17202c !important;
+    --yt-emoji-picker-variant-selector-bg-color: #17202c !important;
+    --yt-live-chat-moderation-mode-hover-background-color: rgba(16, 22, 31, 0.7) !important;
+    --yt-grey: #92a7ba !important;
+    --yt-live-chat-text-input-field-suggestion-background-color: #92a7ba !important;
+    --yt-live-chat-text-input-field-suggestion-background-color-hover: #c2d0dc !important;
+    --yt-emoji-picker-search-background-color: #202b3a !important;
+    --yt-emoji-picker-search-color: #dce6ee !important;
+    --yt-emoji-picker-search-placeholder-color: #8bc4d9 !important;
+    --yt-live-chat-slider-active-color: #8bc4d9 !important;
+    --yt-live-chat-slider-container-color: #202b3a !important;
+    --yt-live-chat-slider-markers-color: #dce6ee !important;
+    --yt-live-chat-banner-gradient-scrim: linear-gradient(#10161f, transparent) !important;
+    --yt-live-chat-action-panel-gradient-scrim: linear-gradient(to top, #10161f, transparent) !important;
+    --yt-live-chat-automod-button-background-color-hover: rgba(12, 17, 24, 0.5) !important;
+    --yt-live-chat-automod-button-explanation-color: rgba(139, 196, 217, 0.3) !important;
+    --yt-live-chat-shimmer-background-color: rgba(12, 17, 24, 0.6) !important;
+    --yt-live-chat-shimmer-linear-gradient: linear-gradient(0deg, rgba(220, 230, 238, 0.9) 40%, rgba(23, 32, 44, 0.7) 50%, rgba(220, 230, 238, 0.9) 60%) !important;
+    --yt-live-chat-vem-background-color: #10161f !important;
+    --yt-live-chat-product-picker-icon-color: rgba(220, 230, 238, 0.5) !important;
+    --yt-live-chat-product-picker-hover-color: #55687b !important;
+    --yt-live-chat-product-picker-disabled-icon-color: rgba(220, 230, 238, 0.7) !important;
+    --yt-live-chat-action-panel-background-color-transparent: (null) !important;
+    --paper-tooltip-background: #35465c !important;
+    --paper-tooltip-text-color: #dce6ee !important;
+    /* Links */
+    --yt-endpoint-color: #dce6ee !important;
+    --yt-endpoint-visited-color: #dce6ee !important;
+    --yt-endpoint-hover-color: #8bc4d9 !important;
+    --sb-dark-red-outline: #8bc4d9 !important;
+    --sb-main-bg-color: #17202c !important;
+    --sb-main-fg-color: #dce6ee !important;
+    --sb-grey-bg-color: #17202c !important;
+    --sb-grey-fg-color: #92a7ba !important;
+    --sb-red-bg-color: #8bc4d9 !important;
+    --sb-category-sponsor: #84c9a1 !important;
+    --sb-category-selfpromo: #e6c88a !important;
+    --sb-category-exclusive_access: #8bc4d9 !important;
+    --sb-category-interaction: #b5a4dc !important;
+    --sb-category-poi_highlight: #e3a8c4 !important;
+    --sb-category-intro: #82cde0 !important;
+    --sb-category-outro: #8ab4e8 !important;
+    --sb-category-preview: #7bb6d8 !important;
+    --sb-category-filler: #b4c3eb !important;
+    --sb-category-music_offtopic: #df9162 !important;
+  }
+  :root[dark] .ytTooltipContainerDefaultTooltipContent,
+  :root[dark] [dark] .ytTooltipContainerDefaultTooltipContent,
+  :root[dark] [system-icons] .ytTooltipContainerDefaultTooltipContent,
+  :root[dark] [darker-dark-theme] .ytTooltipContainerDefaultTooltipContent,
+  :root[dark][dark] .ytTooltipContainerDefaultTooltipContent,
+  :root[dark][system-icons] .ytTooltipContainerDefaultTooltipContent,
+  :root[dark][darker-dark-theme] .ytTooltipContainerDefaultTooltipContent {
+    background: var(--paper-tooltip-background) !important;
+    color: var(--paper-tooltip-text-color) !important;
+  }
+  :root[dark]:not(.style-scope) {
+    --primary-text-color: #dce6ee !important;
+    --primary-background-color: #17202c !important;
+    --secondary-text-color: #92a7ba !important;
+    --disabled-text-color: #c2d0dc !important;
+    --divider-color: #55687b !important;
+    --error-color: #d96373 !important;
+    --primary-color: #8bc4d9 !important;
+    --light-primary-color: #8bc4d9 !important;
+    --dark-primary-color: #8ab4e8 !important;
+    --accent-color: #8bc4d9 !important;
+    --light-accent-color: #8bc4d9 !important;
+    --dark-accent-color: #8bc4d9 !important;
+    --light-theme-background-color: #17202c !important;
+    --light-theme-base-color: #dce6ee !important;
+    --light-theme-text-color: #dce6ee !important;
+    --light-theme-secondary-color: #92a7ba !important;
+    --light-theme-disabled-color: #c2d0dc !important;
+    --light-theme-divider-color: #55687b !important;
+    --dark-theme-background-color: #17202c !important;
+    --dark-theme-base-color: #dce6ee !important;
+    --dark-theme-text-color: #dce6ee !important;
+    --dark-theme-secondary-color: #92a7ba !important;
+    --dark-theme-disabled-color: #c2d0dc !important;
+    --dark-theme-divider-color: #55687b !important;
+  }
+  :root[dark] #progress.yt-page-navigation-progress {
+    background: #8bc4d9;
+  }
+  :root[dark] ytd-macro-markers-list-item-renderer {
+    --ytd-macro-markers-list-item-background-color: #202b3a;
+    --ytd-macro-markers-list-item-title-color: #dce6ee;
+    --ytd-macro-markers-list-item-secondary-color: #c2d0dc;
+    --ytd-macro-markers-list-item-timestamp-background-color: #29374a;
+  }
+  :root[dark] ytd-playlist-panel-video-renderer {
+    --yt-lightsource-section2-color: #29374a;
+    --yt-lightsource-section4-color: #35465c;
+    --yt-lightsource-primary-title-color: #dce6ee;
+    --yt-lightsource-secondary-title-color: #dce6ee;
+    --yt-active-playlist-panel-background-color: #202b3a;
+  }
+  :root[dark] ytd-playlist-panel-renderer[collapsible][collapsed][use-color-palette] .header.ytd-playlist-panel-renderer {
+    --iron-icon-fill-color: #dce6ee;
+    background-color: #17202c;
+  }
+  :root[dark] #container.ytd-masthead {
+    --iron-icon-fill-color: #dce6ee;
+  }
+  :root[dark] #background.ytd-masthead,
+  :root[dark] #frosted-glass {
+    --yt-frosted-glass-desktop: #17202c;
+    --yt-spec-frosted-glass-desktop: #17202c;
+  }
+  :root[dark] ytd-feed-filter-chip-bar-renderer[expand-instead-of-scroll] #chips-wrapper.ytd-feed-filter-chip-bar-renderer {
+    --iron-icon-fill-color: #dce6ee;
+    background-color: #17202c;
+  }
+  :root[dark] .ytp-progress-list {
+    background: rgba(32, 43, 58, 0.8);
+  }
+  :root[dark] .ytp-load-progress {
+    background: #55687b;
+  }
+  :root[dark] ytd-expandable-metadata-renderer {
+    --yt-lightsource-section1-color: #17202c;
+    --yt-lightsource-section2-color: #202b3a;
+    --yt-lightsource-section3-color: #29374a;
+    --yt-lightsource-section4-color: #35465c;
+    --yt-lightsource-primary-title-color: #dce6ee;
+    --yt-lightsource-secondary-title-color: #92a7ba;
+  }
+  :root[dark] yt-live-chat-renderer {
+    --yt-button-default-text-color: #dce6ee;
+    --yt-button-default-background-color: #17202c;
+    --yt-button-dark-text-color: #17202c;
+    --yt-button-dark-background-color: #8bc4d9;
+    --yt-button-payment-background-color: #8bc4d9;
+  }
+  :root[dark] yt-icon-button.yt-live-chat-item-list-renderer {
+    background-color: #8bc4d9;
+    color: #17202c;
+  }
+  :root[dark] yt-icon-button.yt-live-chat-item-list-renderer:hover {
+    background-color: #78bad3;
+  }
+  :root[dark] #guide-skeleton,
+  :root[dark] #home-container-skeleton,
+  :root[dark] #home-chips {
+    background-color: #17202c;
+    z-index: -1;
+  }
+  :root[dark] ytd-app[is-shorts-page] {
+    background: var(--yt-spec-base-background);
+  }
+  :root[dark] #guide-skeleton .guide-ghost-icon,
+  :root[dark] #guide-skeleton .guide-ghost-text,
+  :root[dark] .masthead-skeleton-icon,
+  :root[dark] #home-page-skeleton .skeleton-bg-color,
+  :root[dark] .watch-skeleton .skeleton-bg-color {
+    background-color: #29374a;
+  }
+  :root[dark] #cinematics,
+  :root[dark] #cinematic-container {
+    display: none;
+  }
+  :root[dark] .ytp-settings-button.ytp-hd-quality-badge::after,
+  :root[dark] .ytp-settings-button.ytp-hdr-quality-badge::after,
+  :root[dark] .ytp-settings-button.ytp-4k-quality-badge::after,
+  :root[dark] .ytp-settings-button.ytp-5k-quality-badge::after,
+  :root[dark] .ytp-settings-button.ytp-8k-quality-badge::after,
+  :root[dark] .ytp-settings-button.ytp-3d-badge-grey::after,
+  :root[dark] .ytp-settings-button.ytp-3d-badge::after {
+    background-color: #8bc4d9;
+  }
+  :root[dark] [fill="red"],
+  :root[dark] [fill="#F00"],
+  :root[dark] [fill="#FF0000"],
+  :root[dark] [fill="#f03"],
+  :root[dark] [fill="#FF0033"] {
+    fill: #8bc4d9;
+  }
+  :root[dark] [fill="white"] {
+    fill: #dce6ee;
+  }
+  :root[dark] yt-icon.ytd-logo [fill="white"] {
+    fill: #0c1118;
+  }
+  :root[dark] .yt-spec-icon-shape [fill="#FAFAFA"],
+  :root[dark] .yt-spec-icon-shape [fill="#000"],
+  :root[dark] .yt-spec-icon-shape [fill="#fff"],
+  :root[dark] .yt-spec-icon-shape [fill="#FFF"],
+  :root[dark] .yt-spec-icon-shape [fill="#FFFFFF"] {
+    fill: #0c1118;
+  }
+  :root[dark] .ytSpecIconBadgeShapeStyleOverlay .ytSpecIconBadgeShapeIcon,
+  :root[dark] .ytSpecIconBadgeShapeBadge {
+    color: #dce6ee;
+  }
+  :root[dark] .ytSpecIconBadgeShapeTypeNotification .ytSpecIconBadgeShapeBadge {
+    background-color: #8bc4d9;
+    color: #17202c;
+  }
+  :root[dark] .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--tonal {
+    color: #dce6ee;
+    background-color: #202b3a;
+    /* Accent for filled-in thumbs up (like button) */
+  }
+  :root[dark] .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--tonal [fill="rgb(3,3,3)"],
+  :root[dark] .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--tonal [fill="rgb(0,0,0)"],
+  :root[dark] .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--tonal [fill="rgb(255,255,255)"] {
+    fill: #dce6ee;
+  }
+  :root[dark] .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--tonal [stroke="rgb(0,0,0)"],
+  :root[dark] .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--tonal [stroke="rgb(255,255,255)"] {
+    stroke: #dce6ee;
+  }
+  :root[dark] .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--tonal [animated-icon-type="LIKE"] g path[fill] {
+    fill: #8bc4d9;
+  }
+  :root[dark] .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--tonal [animated-icon-type="LIKE"] g path[fill] + [stroke] {
+    stroke: #8bc4d9;
+  }
+  :root[dark] .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--tonal:hover {
+    background-color: #29374a;
+  }
+  :root[dark] .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--outline {
+    color: #dce6ee;
+    border-color: #35465c;
+  }
+  :root[dark] .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--outline:hover {
+    background-color: #35465c;
+  }
+  :root[dark] .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--text {
+    color: #dce6ee;
+    /* Accent for filled-in thumbs up (like button) */
+  }
+  :root[dark] .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--text path[d="M3,11h3v10H3V11z M18.77,11h-4.23l1.52-4.94C16.38,5.03,15.54,4,14.38,4c-0.58,0-1.14,0.24-1.52,0.65L7,11v10h10.43 c1.06,0,1.98-0.67,2.19-1.61l1.34-6C21.23,12.15,20.18,11,18.77,11z"] {
+    fill: #8bc4d9;
+  }
+  :root[dark] .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--text:hover {
+    background-color: #29374a;
+  }
+  :root[dark] .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--filled {
+    color: #17202c;
+    background-color: #8bc4d9;
+  }
+  :root[dark] .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--filled:hover {
+    background-color: #78bad3;
+  }
+  :root[dark] .yt-spec-button-shape-next--disabled {
+    color: #667a8d;
+  }
+  :root[dark] .yt-spec-button-shape-next--overlay.yt-spec-button-shape-next--tonal {
+    color: #dce6ee;
+    background-color: #202b3a;
+  }
+  :root[dark] .yt-spec-button-shape-next--overlay.yt-spec-button-shape-next--tonal:hover {
+    background-color: #29374a;
+  }
+  :root[dark] .yt-spec-button-shape-next--overlay.yt-spec-button-shape-next--text {
+    color: #dce6ee;
+  }
+  :root[dark] .yt-spec-button-shape-next--overlay.yt-spec-button-shape-next--text:hover {
+    background-color: #202b3a;
+  }
+  :root[dark] .yt-spec-button-shape-next--overlay.yt-spec-button-shape-next--filled {
+    color: #17202c;
+    background-color: #8bc4d9;
+  }
+  :root[dark] .yt-spec-button-shape-next--overlay.yt-spec-button-shape-next--outline {
+    color: #dce6ee;
+    border-color: #29374a;
+  }
+  :root[dark] .yt-spec-button-shape-next--overlay.yt-spec-button-shape-next--outline:hover {
+    background: #202b3a;
+  }
+  :root[dark] .yt-spec-button-shape-next--call-to-action.yt-spec-button-shape-next--outline {
+    color: #8bc4d9;
+    border-color: #35465c;
+  }
+  :root[dark] .yt-spec-button-shape-next--call-to-action.yt-spec-button-shape-next--outline:hover {
+    background-color: rgba(139, 196, 217, 0.3);
+    color: #8bc4d9;
+  }
+  :root[dark] .yt-spec-button-shape-next--call-to-action.yt-spec-button-shape-next--text {
+    color: #8bc4d9;
+  }
+  :root[dark] .yt-spec-button-shape-next--call-to-action.yt-spec-button-shape-next--text:hover {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  :root[dark] .yt-spec-button-shape-next--call-to-action.yt-spec-button-shape-next--filled {
+    color: #17202c;
+    background-color: #8bc4d9;
+  }
+  :root[dark] .yt-spec-button-shape-next--call-to-action.yt-spec-button-shape-next--filled:hover {
+    background-color: #9ecedf;
+  }
+  :root[dark] .yt-spec-button-shape-next--disabled.yt-spec-button-shape-next--filled {
+    color: #92a7ba;
+    background-color: rgba(41, 55, 74, 0.7);
+  }
+  :root[dark] .ytSearchboxComponentInputBox,
+  :root[dark] .ytSearchboxComponentInputBoxDark {
+    background: var(--ytd-searchbox-background);
+    color: var(--ytd-searchbox-text-color);
+    border-color: var(--ytd-searchbox-border-color);
+    box-shadow: none;
+  }
+  :root[dark] .ytSearchboxComponentInputBoxHasFocus,
+  :root[dark] .ytSearchboxComponentInputBoxHasFocusDark {
+    border-color: #8bc4d9;
+  }
+  :root[dark] .ytSuggestionComponentPersonalizedSuggestion {
+    color: #dce6ee;
+  }
+  :root[dark] .ytSuggestionComponentHighlighted {
+    background: #29374a;
+  }
+  :root[dark] .ytSuggestionComponentLargerRemovedText {
+    color: #667a8d;
+  }
+  :root[dark] .ytSearchboxComponentSuggestionsContainer,
+  :root[dark] .ytSearchboxComponentSuggestionsContainerDark {
+    background: var(--yt-spec-raised-background);
+    border-color: var(--yt-spec-raised-background);
+  }
+  :root[dark] .ytSuggestionComponentSuggestion,
+  :root[dark] .ytSuggestionComponentSuggestionDark {
+    color: var(--ytd-searchbox-text-color);
+  }
+  :root[dark] .ytSearchboxComponentSearchButton,
+  :root[dark] .ytSearchboxComponentSearchButtonDark {
+    color: var(--ytd-searchbox-text-color);
+    background: var(--yt-spec-raised-background);
+    border-color: var(--ytd-searchbox-border-color);
+  }
+  :root[dark] .ytSearchboxComponentClearButtonIcon,
+  :root[dark] .ytSearchboxComponentClearButtonIconDark {
+    color: var(--ytd-searchbox-text-color);
+  }
+  :root[dark] ytd-watch-metadata {
+    --yt-saturated-raised-background: #29374a !important;
+    --yt-saturated-text-primary: #dce6ee !important;
+    --yt-saturated-text-secondary: #c2d0dc !important;
+  }
+  :root[dark] ytd-text-inline-expander .ytAttributedStringLinkInheritColor:not(
+        .ytAttributedStringLink
+      ) {
+    color: #dce6ee !important;
+  }
+  :root[dark] .ytAttributedStringHighlightTextDecorator {
+    background-color: #35465c !important;
+  }
+  :root[dark] .ytAttributedStringLinkCallToActionColor {
+    color: #8bc4d9;
+  }
+  :root[dark] .ytwCourseProgressViewModelHostProgressTitle,
+  :root[dark] .ytwCourseProgressViewModelHostProgressSubtitle {
+    color: #dce6ee;
+  }
+  :root[dark] .ytwCourseProgressViewModelHostProgressBar {
+    background-color: rgba(220, 230, 238, 0.2);
+  }
+  :root[dark] .ytwCourseProgressViewModelHostProgressBar .ytwCourseProgressViewModelHostProgressBarFill {
+    background-color: #dce6ee;
+  }
+  :root[dark] .ytwHowThisWasMadeSectionViewModelSectionTitle,
+  :root[dark] .ytwHowThisWasMadeSectionViewModelBodyHeader {
+    color: #dce6ee;
+  }
+  :root[dark] .ytwHowThisWasMadeSectionViewModelBodyText {
+    color: #92a7ba;
+  }
+  :root[dark] .ytVideoDescriptionYouchatSectionViewModelSectionTitle {
+    color: #dce6ee;
+  }
+  :root[dark] .ytVideoDescriptionYouchatSectionViewModelSubHeaderText {
+    color: #92a7ba;
+  }
+  :root[dark] .ytwYouChatItemViewModelHost {
+    color: #dce6ee;
+  }
+  :root[dark] .ytwYouChatChipsDataChip {
+    color: #dce6ee;
+    border-color: #35465c;
+  }
+  :root[dark] .ytwYouChatChipsDataChip:hover {
+    background-color: #29374a;
+  }
+  :root[dark] .chatInputViewModelChatDisclaimer {
+    color: #92a7ba;
+  }
+  :root[dark] .ytwTimelineChapterViewModelTitle,
+  :root[dark] .ytShelfHeaderLayoutTitle {
+    color: #dce6ee;
+  }
+  :root[dark] .ytwTranscriptSegmentViewModelHost {
+    color: #92a7ba;
+  }
+  :root[dark] .ytwTranscriptSegmentViewModelTimestamp {
+    background-color: #35465c;
+    color: #c2d0dc;
+  }
+  :root[dark] .ytwTranscriptSegmentViewModelTimestampActive {
+    background-color: #55687b;
+    color: #dce6ee;
+  }
+  :root[dark] .videoAttributesSectionViewModelTitle,
+  :root[dark] .ytVideoAttributeViewModelTitle {
+    color: #dce6ee;
+  }
+  :root[dark] .ytVideoAttributeViewModelSubtitle,
+  :root[dark] .ytVideoAttributeViewModelSecondarySubtitle {
+    color: #c2d0dc;
+  }
+  :root[dark] .ytp-sb-unsubscribe {
+    background-color: #35465c;
+    color: #dce6ee;
+  }
+  :root[dark] .ytp-sb-subscribe {
+    background-color: #8bc4d9;
+    color: #17202c;
+  }
+  :root[dark] .ytThumbnailOverlayProgressBarHostWatchedProgressBar {
+    background-color: #35465c;
+  }
+  :root[dark] .ytThumbnailOverlayProgressBarHostWatchedProgressBarSegment {
+    background: #8bc4d9;
+  }
+  :root[dark] ytd-thumbnail-overlay-resume-playback-renderer {
+    background-color: #35465c;
+  }
+  :root[dark] ytd-thumbnail-overlay-resume-playback-renderer #progress.ytd-thumbnail-overlay-resume-playback-renderer {
+    background: #8bc4d9;
+  }
+  :root[dark] .ytp-tooltip-bottom-text {
+    background: rgba(32, 43, 58, 0.9);
+    color: #dce6ee;
+    text-shadow: none;
+  }
+  :root[dark] .ytp-popup {
+    background: rgba(32, 43, 58, 0.9);
+    text-shadow: none;
+  }
+  :root[dark] .ytp-panel-menu,
+  :root[dark] .ytp-panel-header,
+  :root[dark] .ytp-panel-footer,
+  :root[dark] .ytp-menuitem-label,
+  :root[dark] .ytp-premium-label,
+  :root[dark] .ytp-menuitem-content,
+  :root[dark] .ytp-menuitem-label-count,
+  :root[dark] .ytp-menu-label-secondary,
+  :root[dark] .ytd-menu-title-renderer {
+    color: #dce6ee;
+  }
+  :root[dark] .ytp-panel-footer-content-link {
+    color: #8bc4d9;
+  }
+  :root[dark] .ytp-panel-back-button {
+    background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22100%25%22%20height%3D%22100%25%22%20viewBox%3D%220%200%2032%2032%22%20version%3D%221.1%22%3E%3Cpath%20d%3D%22m19.41%2020.09-4.58-4.59%204.58-4.59L18%209.5l-6%206%206%206z%22%20fill%3D%22%23dce6ee%22/%3E%3C/svg%3E");
+  }
+  :root[dark] .ytp-menuitem[aria-checked="false"] .ytp-menuitem-toggle-checkbox::after {
+    background-color: #667a8d;
+  }
+  :root[dark] .ytp-menuitem[aria-checked="true"] .ytp-menuitem-toggle-checkbox {
+    background-color: #35465c;
+  }
+  :root[dark] .ytp-menuitem[aria-checked="true"] .ytp-menuitem-toggle-checkbox::after {
+    background-color: #dce6ee;
+  }
+  :root[dark] .ytp-menuitem:not([aria-disabled="true"]):hover {
+    background-color: #29374a;
+  }
+  :root[dark] yt-progress-bar .ytProgressBarLineProgressBarPlayed,
+  :root[dark] yt-progress-bar .ytProgressBarPlayheadProgressBarPlayheadDot {
+    background: #8bc4d9;
+  }
+  :root[dark] yt-progress-bar .ytProgressBarLineProgressBarHovered,
+  :root[dark] yt-progress-bar .ytProgressBarLineProgressBarBackground {
+    background: #dce6ee;
+  }
+  :root[dark] .ytp-cards-button .ytp-cards-button-icon use {
+    fill: #17202c;
+  }
+  :root[dark] .ytp-cards-button .ytp-cards-button-icon path {
+    fill: #dce6ee;
+  }
+  :root[dark] .ytp-cards-teaser .ytp-cards-teaser-box {
+    background-color: #35465c;
+    border-bottom-color: #35465c;
+  }
+  :root[dark] .ytp-cards-teaser .ytp-cards-teaser-text {
+    color: #dce6ee;
+  }
+  :root[dark] .html5-video-player {
+    color: #dce6ee;
+    background-color: #0c1118;
+    /* stats for nerds */
+  }
+  :root[dark] .html5-video-player .ytp-swatch-background-color,
+  :root[dark] .html5-video-player .ytp-play-progress {
+    background: #8bc4d9;
+  }
+  :root[dark] .html5-video-player .ytp-svg-fill,
+  :root[dark] .html5-video-player [fill="#fff"] {
+    fill: #dce6ee;
+  }
+  :root[dark] .html5-video-player .ytp-volume-slider-handle,
+  :root[dark] .html5-video-player .ytp-volume-slider-handle::before {
+    background-color: #dce6ee;
+  }
+  :root[dark] .html5-video-player .ytp-volume-slider-handle::after {
+    background-color: rgba(220, 230, 238, 0.2);
+  }
+  :root[dark] .html5-video-player .ytp-time-current,
+  :root[dark] .html5-video-player .ytp-time-separator,
+  :root[dark] .html5-video-player .ytp-time-duration {
+    color: #dce6ee;
+  }
+  :root[dark] .html5-video-player .ytp-live-badge[disabled]::before {
+    background: #8bc4d9;
+  }
+  :root[dark] .html5-video-player .ytp-live-badge::before {
+    background: #55687b;
+  }
+  :root[dark] .html5-video-player .ytp-button[aria-pressed]::after,
+  :root[dark] .html5-video-player .ytp-subtitles-button[aria-pressed]::after {
+    background-color: #8bc4d9;
+  }
+  :root[dark] .html5-video-player .ytp-sfn {
+    background: rgba(23, 32, 44, 0.8);
+    color: #dce6ee;
+  }
+  :root[dark] .html5-video-player .ytp-autonav-toggle-button {
+    background-color: #35465c;
+  }
+  :root[dark] .html5-video-player .ytp-autonav-toggle-button::after {
+    background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2236%22%20height%3D%2236%22%20viewBox%3D%220%200%2036%2036%22%20fill%3D%22none%22%3E%3Cpath%20d%3D%22M12.75%204.5h-3c-.6%200-1.17.23-1.6.65-.42.43-.65%201-.65%201.6v22.5c0%20.59.23%201.16.65%201.59.43.42%201%20.66%201.6.66h3c.59%200%201.16-.24%201.59-.66.42-.43.66-1%20.66-1.59V6.75c0-.6-.24-1.17-.66-1.6-.43-.42-1-.65-1.59-.65m13.5%200h-3c-.6%200-1.17.23-1.6.65-.42.43-.65%201-.65%201.6v22.5c0%20.59.23%201.16.65%201.59.43.42%201%20.66%201.6.66h3c.59%200%201.16-.24%201.59-.66.42-.43.66-1%20.66-1.59V6.75c0-.6-.24-1.17-.66-1.6-.43-.42-1-.65-1.59-.65%22%20fill%3D%22%23dce6ee%22/%3E%3C/svg%3E");
+    background-color: #667a8d;
+  }
+  :root[dark] .html5-video-player .ytp-autonav-toggle-button[aria-checked="true"]::after {
+    background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2236%22%20height%3D%2236%22%20viewBox%3D%220%200%2036%2036%22%20fill%3D%22none%22%3E%3Cpath%20d%3D%22m17%208.6-6.11-3.61c-1.5-.88-3.39.2-3.39%201.94v22.13c0%201.74%201.89%202.82%203.39%201.94L17%2027.4zm0%200v18.8L33%2018z%22%20fill%3D%22%2317202c%22/%3E%3C/svg%3E");
+    background-color: #dce6ee;
+  }
+  :root[dark] ytd-rich-item-renderer.ytd-rich-item-renderer-highlight {
+    background-color: rgba(139, 196, 217, 0.1);
+    box-shadow: rgba(139, 196, 217, 0.1) 0 0 0 10px;
+  }
+  :root[dark] #shorts-container {
+    --yt-spec-static-overlay-text-primary: #dce6ee;
+    /* Buy super thanks button */
+  }
+  :root[dark] #shorts-container .YtwFactoidRendererLabel {
+    color: #92a7ba;
+  }
+  :root[dark] #shorts-container .YtwFactoidRendererValue {
+    color: #dce6ee;
+  }
+  :root[dark] #shorts-container ytd-reel-video-renderer:not([is-watch-while-mode]) .ytSpecButtonShapeWithLabelLabel {
+    color: #c2d0dc;
+  }
+  :root[dark] #shorts-container ytd-reel-video-renderer[is-watch-while-mode] .ytSpecButtonShapeWithLabelLabel {
+    color: #dce6ee;
+  }
+  :root[dark] #shorts-container .ytdVolumeControlsMuteIcon {
+    color: #dce6ee;
+  }
+  :root[dark] #shorts-container .YtdShortsSuggestedActionStaticHostContainer {
+    background-color: rgba(23, 32, 44, 0.6);
+  }
+  :root[dark] #shorts-container .YtdShortsSuggestedActionStaticHostContainer .YtdShortsSuggestedActionStaticHostLeadingIcon,
+  :root[dark] #shorts-container .YtdShortsSuggestedActionStaticHostContainer .YtdShortsSuggestedActionStaticHostPrimaryText {
+    color: #dce6ee;
+  }
+  :root[dark] .ytBadgeShapeThumbnailDefaultRedesign,
+  :root[dark] .yt-spec-button-shape-next--overlay-dark.yt-spec-button-shape-next--tonal[style="background-color: rgba(0, 0, 0, 0.3);"],
+  :root[dark] .ytdVolumeControlsBackgroundScrim,
+  :root[dark] .ytInlinePlayerControlsTopRightControlsCircleButton {
+    background: rgba(23, 32, 44, 0.6) !important;
+    color: #dce6ee;
+  }
+  :root[dark] .yt-spec-button-shape-next--overlay-dark.yt-spec-button-shape-next--filled {
+    background: #8bc4d9;
+    color: #17202c;
+  }
+  :root[dark] .ytSpecTouchFeedbackShapeHoverEffect {
+    background-color: #202b3a !important;
+  }
+  :root[dark] .ytLockupMetadataViewModelTitle {
+    color: #dce6ee !important;
+  }
+  :root[dark] .ytLockupMetadataViewModelMetadata {
+    color: #92a7ba !important;
+  }
+  :root[dark] .ytBadgeShapeDefault {
+    color: #92a7ba;
+    background: #29374a;
+  }
+  :root[dark] .ytBadgeShapeDefault.ytBadgeShapeModern {
+    background: none;
+  }
+  :root[dark] .ytBadgeShapeCommerce {
+    color: #84c9a1;
+  }
+  :root[dark] .ytBadgeShapeThumbnailLive {
+    background: #8bc4d9;
+    color: #17202c;
+  }
+  :root[dark] .shortsLockupViewModelHostOutsideMetadataEndpoint {
+    color: #dce6ee;
+  }
+  :root[dark] .shortsLockupViewModelHostOutsideMetadataSubhead {
+    color: #92a7ba;
+  }
+  :root[dark] #progressContainer.tp-yt-paper-progress {
+    background-color: #10161f;
+  }
+  :root[dark] #comment-chip-container.yt-pdg-comment-chip-renderer,
+  :root[dark] .slider-knob-inner.tp-yt-paper-slider {
+    background: #8bc4d9;
+  }
+  :root[dark] #primaryProgress.tp-yt-paper-progress {
+    background: linear-gradient(139deg, #df9162, #cf5062, #d96373, #e3a8c4);
+  }
+  :root[dark] #container.ytd-pdg-comment-preview-renderer {
+    background-color: #10161f;
+  }
+  :root[dark] #comment-chip-price.yt-pdg-comment-chip-renderer,
+  :root[dark] yt-icon.yt-pdg-comment-chip-renderer {
+    color: #0c1118;
+  }
+  :root[dark] .ytSpecAvatarShapeLiveRing::after {
+    background: #8bc4d9 !important;
+  }
+  :root[dark] .ytSpecAvatarShapeLiveBadge {
+    background-color: #8bc4d9;
+  }
+  :root[dark] .ytSpecAvatarShapeLiveBadgeText {
+    color: #17202c;
+  }
+  :root[dark] .ytPageHeaderViewModelHost .ytPageHeaderViewModelTitle {
+    color: #dce6ee;
+  }
+  :root[dark] .ytPageHeaderViewModelHost .ytPageHeaderViewModelContentMetadata {
+    color: #92a7ba;
+  }
+  :root[dark] .ytPageHeaderViewModelHost [style$="color: rgb(255, 255, 255);"] {
+    color: #dce6ee !important;
+  }
+  :root[dark] .ytTruncatedTextHost {
+    color: #92a7ba;
+  }
+  :root[dark] .ytAttributionViewModelSuffix .ytAttributedStringLinkCallToActionColor,
+  :root[dark] .ytTruncatedTextAbsoluteButton {
+    color: #dce6ee;
+  }
+  :root[dark] .ytTabShapeTab {
+    color: #c2d0dc;
+  }
+  :root[dark] .ytTabShapeTabSelected {
+    color: #dce6ee;
+  }
+  :root[dark] .tabGroupShapeSlider {
+    background-color: #dce6ee;
+  }
+  :root[dark] .ytTabShapeHost:hover .ytTabShapeTabBar {
+    background-color: #c2d0dc;
+  }
+  :root[dark] .ytContextualSheetLayoutHost,
+  :root[dark] ytd-menu-popup-renderer {
+    background-color: #10161f;
+  }
+  :root[dark] .ytListItemViewModelTappable:hover {
+    background-color: #202b3a;
+  }
+  :root[dark] .ytPanelHeaderViewModelTitle,
+  :root[dark] .ytListItemViewModelTitle,
+  :root[dark] .ytListItemViewModelAccessory {
+    color: #dce6ee;
+  }
+  :root[dark] .ytListItemViewModelSubtitle {
+    color: #c2d0dc;
+  }
+  :root[dark] .ytSpecDialogLayoutHost {
+    background-color: #10161f;
+  }
+  :root[dark] .ytSpecDialogLayoutHost .ytDialogHeaderViewModelText {
+    color: #dce6ee;
+  }
+  :root[dark] .ytDropdownViewModelTitle {
+    color: #dce6ee;
+  }
+  :root[dark] .ytDropdownViewModelLabel {
+    color: #92a7ba;
+  }
+  :root[dark] .ytDropdownViewModelSupportError {
+    color: #d96373;
+  }
+  :root[dark] .ytDropdownViewModelDropdownContainerErrorBorder {
+    border-color: #d96373;
+  }
+  :root[dark] .ytStandardsTextareaShapeTextareaContainerOutline:focus-within {
+    border-color: #dce6ee;
+  }
+  :root[dark] .ytSwitchShapeTrack {
+    background-color: #35465c;
+  }
+  :root[dark] .ytSwitchShapeKnob {
+    background-color: #10161f;
+  }
+  :root[dark] .ytSwitchShapeTrackActive {
+    background-color: #8bc4d9;
+  }
+  :root[dark] .ytStandardsTextareaShapeTextarea {
+    color: #dce6ee;
+  }
+  :root[dark] .ytStandardsTextareaShapePlaceholder {
+    color: #92a7ba;
+  }
+  :root[dark] .ytStandardsTextareaShapeTextarea::placeholder {
+    color: transparent !important;
+  }
+  :root[dark] .ytSubThreadConnection,
+  :root[dark] .ytSubThreadContinuation {
+    border-left-color: #29374a;
+  }
+  :root[dark] .ytSubThreadConnection {
+    border-bottom-color: #29374a;
+  }
+  :root[dark] .ytSubThreadHovered > .ytSubThreadThreadline .ytSubThreadConnection,
+  :root[dark] .ytSubThreadHovered > .ytSubThreadThreadline .ytSubThreadContinuation {
+    border-left-color: #55687b;
+  }
+  :root[dark] .ytSubThreadHovered > .ytSubThreadThreadline .ytSubThreadConnection {
+    border-bottom-color: #55687b;
+  }
+  :root[dark] .ytProfileCardViewModelHost {
+    background-color: #10161f;
+  }
+  :root[dark] .ytProfileCardViewModelHost .ytProfileIdentityInfoViewModelChannelName,
+  :root[dark] .ytProfileCardViewModelHost .ytProfileIdentityInfoViewModelMetadataHandleWithBoldFont {
+    color: #dce6ee;
+  }
+  :root[dark] .ytProfileCardViewModelHost .ytProfileIdentityInfoViewModelBadge {
+    filter: brightness(0) saturate(100%) invert(90%) sepia(30%) saturate(99%) hue-rotate(178deg) brightness(95%) contrast(97%);
+  }
+  :root[dark] .ytProfileCardViewModelHost .ytProfileIdentityInfoViewModelMetadataContent {
+    color: #92a7ba;
+  }
+  :root[dark] .ytProfileCardViewModelHost .ytProfileInfoViewModelSectionTitle {
+    color: #dce6ee;
+  }
+  :root[dark] .ytProfileCardViewModelHost .ytProfileInfoViewModelSectionSubtitle {
+    color: #c2d0dc;
+  }
+  :root[dark] .ytProfileCardViewModelHost .ytProfileInfoViewModelSectionHeartIcon {
+    filter: brightness(0) saturate(100%) invert(81%) sepia(42%) saturate(77%) hue-rotate(166deg) brightness(95%) contrast(91%);
+  }
+  :root[dark] .ytProfileCardViewModelHost .ytCommentInteractionViewModelVideoTitle {
+    color: #dce6ee;
+  }
+  :root[dark] .ytProfileCardViewModelHost .ytCommentInteractionViewModelCommentContent {
+    color: #c2d0dc;
+  }
+  :root[dark] .ytVideoMetadataCarouselViewModelHost,
+  :root[dark] .YtVideoMetadataCarouselViewModelHost {
+    background-color: #202b3a;
+  }
+  :root[dark] .ytVideoMetadataCarouselViewModelHost .ytCarouselTitleViewModelTitle,
+  :root[dark] .YtVideoMetadataCarouselViewModelHost .ytCarouselTitleViewModelTitle,
+  :root[dark] .ytVideoMetadataCarouselViewModelHost .YtCarouselTitleViewModelTitle,
+  :root[dark] .YtVideoMetadataCarouselViewModelHost .YtCarouselTitleViewModelTitle,
+  :root[dark] .ytVideoMetadataCarouselViewModelHost .yt-core-attributed-string,
+  :root[dark] .YtVideoMetadataCarouselViewModelHost .yt-core-attributed-string,
+  :root[dark] .ytVideoMetadataCarouselViewModelHost .yt-icon-shape,
+  :root[dark] .YtVideoMetadataCarouselViewModelHost .yt-icon-shape {
+    color: #dce6ee;
+  }
+  :root[dark] .ytVideoMetadataCarouselViewModelHost .ytTextCarouselItemViewModelHost,
+  :root[dark] .YtVideoMetadataCarouselViewModelHost .ytTextCarouselItemViewModelHost {
+    color: #c2d0dc;
+  }
+  :root[dark] .ytChipShapeInactive {
+    background-color: #202b3a;
+    color: #dce6ee;
+  }
+  :root[dark] .ytChipShapeActive {
+    background-color: #8bc4d9;
+    color: #17202c;
+  }
+  :root:not([dark]) {
+    color-scheme: dark;
+    color: #dce6ee;
+    background: #17202c;
+    /* Misc */
+    /* Selected chapter */
+    /* Skeleton */
+    /* Ambient mode */
+    /* Icons */
+    /* Notifications Bell and Indicator */
+    /* Buttons */
+    /* Search box */
+    /* Video description */
+    /* Links */
+    /* Course Playlist (e.g. https://www.youtube.com/playlist?list=PLZHQObOWTQDNPOjrT6KVlfJuKtYTftqH6) */
+    /* Thumbnails */
+    /* Panels, popups, tooltips */
+    /* Video player */
+    /* Video highlight */
+    /* Video previews */
+    /* Shorts titles and views on homepage */
+    /* Buy super thanks bar */
+    /* Avatar */
+    /* Channel pages */
+    /* Components */
+    /* Menus and context sheets */
+    /* Dialogs */
+    /* Dropdowns */
+    /* Toggles/Switches */
+    /* Textareas */
+    /* Comments */
+    /* Profile Card */
+    /* Live chat replay */
+    /* Category tag pills */
+  }
+  :root:not([dark]) ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  :root:not([dark]) input::placeholder,
+  :root:not([dark]) textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  :root:not([dark]),
+  :root:not([dark]) [dark],
+  :root:not([dark]) [system-icons],
+  :root:not([dark]) [darker-dark-theme],
+  :root:not([dark])[dark],
+  :root:not([dark])[system-icons],
+  :root:not([dark])[darker-dark-theme] {
+    --efyt-control-bar-background-color: #10161f !important;
+    --dimmer-text: #dce6ee !important;
+    /* Newest Variables */
+    --yt-sys-color-baseline--base-background: #17202c !important;
+    --yt-sys-color-baseline--menu-background: #10161f !important;
+    --yt-sys-color-baseline--raised-background: #202b3a !important;
+    --yt-sys-color-baseline--additive-background: #202b3a !important;
+    --yt-sys-color-baseline--wordmark-text: #dce6ee !important;
+    --yt-sys-color-baseline--text-primary: #dce6ee !important;
+    --yt-sys-color-baseline--text-secondary: #92a7ba !important;
+    --yt-sys-color-baseline--call-to-action: #8bc4d9 !important;
+    --yt-sys-color-baseline--suggested-action: #3a5160 !important;
+    --yt-sys-color-baseline--outline: #202b3a !important;
+    --yt-sys-color-baseline--outline-opaque: #29374a !important;
+    --yt-sys-color-baseline--outline-inverse-opaque: #55687b !important;
+    --yt-sys-color-baseline--overlay-background-medium-light: rgba(23, 32, 44, 0.6) !important;
+    --yt-sys-color-baseline--overlay-background-heavy: rgba(23, 32, 44, 0.8) !important;
+    --yt-sys-color-baseline--overlay-background-solid: #0c1118 !important;
+    --yt-sys-color-baseline--overlay-text-primary: #dce6ee !important;
+    --yt-spec-white-1: #dce6ee !important;
+    --yt-spec-white-2: #92a7ba !important;
+    --yt-spec-white-3: #c2d0dc !important;
+    --yt-spec-white-4: #b2c4d3 !important;
+    --yt-spec-black-1: #667a8d !important;
+    --yt-spec-black-2: #55687b !important;
+    --yt-spec-black-3: #35465c !important;
+    --yt-spec-black-4: #29374a !important;
+    --yt-spec-black-pure: #202b3a !important;
+    --yt-spec-grey-1: #dce6ee !important;
+    --yt-spec-grey-2: #92a7ba !important;
+    --yt-spec-grey-3: #c2d0dc !important;
+    --yt-spec-grey-4: #7b90a3 !important;
+    --yt-spec-grey-5: #667a8d !important;
+    --yt-brand-youtube-red: #8bc4d9 !important;
+    --yt-brand-medium-red: #8bc4d9 !important;
+    --yt-brand-light-red: #8bc4d9 !important;
+    --yt-spec-red-30: #df9162 !important;
+    --yt-spec-red-70: #d96373 !important;
+    --yt-spec-red-indicator: #8bc4d9 !important;
+    --yt-spec-pale-blue: #82cde0 !important;
+    --yt-spec-light-blue: #82cde0 !important;
+    --yt-spec-dark-blue: #7bb6d8 !important;
+    --yt-spec-navy-blue: #8bc4d9 !important;
+    --yt-spec-light-green: #84c9a1 !important;
+    --yt-spec-dark-green: #84c9a1 !important;
+    --yt-spec-yellow: #df9162 !important;
+    --yt-spec-black-pure-alpha-5: #92a7ba !important;
+    --yt-spec-black-pure-alpha-10: #7b90a3 !important;
+    --yt-spec-black-pure-alpha-15: rgba(12, 17, 24, 0.85) !important;
+    --yt-spec-black-pure-alpha-30: rgba(12, 17, 24, 0.7) !important;
+    --yt-spec-black-pure-alpha-60: rgba(12, 17, 24, 0.4) !important;
+    --yt-spec-black-pure-alpha-80: rgba(12, 17, 24, 0.2) !important;
+    --yt-spec-black-1-alpha-98: rgba(12, 17, 24, 0.02) !important;
+    --yt-spec-black-1-alpha-95: rgba(12, 17, 24, 0.05) !important;
+    --yt-spec-white-1-alpha-10: rgba(220, 230, 238, 0.9) !important;
+    --yt-spec-white-1-alpha-20: rgba(220, 230, 238, 0.8) !important;
+    --yt-spec-white-1-alpha-25: rgba(220, 230, 238, 0.75) !important;
+    --yt-spec-white-1-alpha-30: rgba(220, 230, 238, 0.7) !important;
+    --yt-spec-white-1-alpha-70: rgba(220, 230, 238, 0.3) !important;
+    --yt-spec-white-1-alpha-95: rgba(220, 230, 238, 0.05) !important;
+    --yt-spec-white-1-alpha-98: rgba(220, 230, 238, 0.02) !important;
+    --yt-brand-medium-red-alpha-90: rgba(139, 196, 217, 0.1) !important;
+    --yt-brand-medium-red-alpha-30: rgba(139, 196, 217, 0.7) !important;
+    --yt-brand-light-red-alpha-30: rgba(139, 196, 217, 0.7) !important;
+    --yt-spec-light-blue-alpha-30: rgba(123, 182, 216, 0.7) !important;
+    --yt-spec-dark-blue-alpha-30: rgba(123, 182, 216, 0.7) !important;
+    --yt-spec-base-background: #17202c !important;
+    --yt-spec-raised-background: #202b3a !important;
+    --yt-spec-menu-background: #10161f !important;
+    --yt-spec-inverted-background: #dce6ee !important;
+    --yt-spec-additive-background: #202b3a !important;
+    --yt-spec-outline: #202b3a !important;
+    --yt-spec-shadow: rgba(12, 17, 24, 0.75) !important;
+    --yt-spec-text-primary: #dce6ee !important;
+    --yt-spec-text-secondary: #92a7ba !important;
+    --yt-spec-text-disabled: #c2d0dc !important;
+    --yt-spec-text-primary-inverse: #0c1118 !important;
+    --yt-spec-call-to-action: #8bc4d9 !important;
+    --yt-spec-call-to-action-inverse: #8bc4d9 !important;
+    --yt-spec-suggested-action: rgba(139, 196, 217, 0.2) !important;
+    --yt-spec-suggested-action-inverse: #dce6ee !important;
+    --yt-spec-icon-active-other: #dce6ee !important;
+    --yt-spec-button-chip-background-hover: #29374a !important;
+    --yt-spec-touch-response: #202b3a !important;
+    --yt-spec-touch-response-inverse: #8bc4d9 !important;
+    --yt-spec-brand-icon-active: #8bc4d9 !important;
+    --yt-spec-brand-button-background: #8bc4d9 !important;
+    --yt-spec-brand-link-text: #7bb6d8 !important;
+    --yt-spec-wordmark-text: #dce6ee !important;
+    --yt-spec-error-indicator: #d96373 !important;
+    --yt-spec-themed-blue: #8bc4d9 !important;
+    --yt-spec-themed-green: #84c9a1 !important;
+    --yt-spec-ad-indicator: #8bc4d9 !important;
+    --yt-spec-themed-overlay-background: rgba(12, 17, 24, 0.8) !important;
+    --yt-spec-commerce-badge-background: #84c9a1 !important;
+    --yt-spec-static-brand-red: #8bc4d9 !important;
+    --yt-spec-static-brand-white: #dce6ee !important;
+    --yt-spec-static-brand-black: #17202c !important;
+    --yt-spec-static-clear-color: #0c1118 !important;
+    --yt-spec-static-clear-black: #17202c !important;
+    --yt-spec-static-ad-yellow: #df9162 !important;
+    --yt-spec-static-grey: #92a7ba !important;
+    --yt-spec-static-overlay-background-solid: #0c1118 !important;
+    --yt-spec-static-overlay-background-heavy: #0c1118 !important;
+    --yt-spec-static-overlay-background-medium: rgba(12, 17, 24, 0.5) !important;
+    --yt-spec-static-overlay-background-light: rgba(12, 17, 24, 0.9) !important;
+    --yt-spec-static-overlay-text-primary: #dce6ee !important;
+    --yt-spec-static-overlay-text-secondary: rgba(146, 167, 186, 0.3) !important;
+    --yt-spec-static-overlay-text-disabled: rgba(146, 167, 186, 0.7) !important;
+    --yt-spec-static-overlay-call-to-action: #8bc4d9 !important;
+    --yt-spec-static-overlay-icon-active-other: #0c1118 !important;
+    --yt-spec-static-overlay-icon-inactive: #29374a !important;
+    --yt-spec-static-overlay-icon-disabled: #35465c !important;
+    --yt-spec-static-overlay-button-primary: #8bc4d9 !important;
+    --yt-spec-static-overlay-touch-response: #667a8d !important;
+    --yt-spec-static-overlay-touch-response-inverse: #29374a !important;
+    --yt-spec-static-overlay-background-brand: #8bc4d9 !important;
+    --yt-spec-assistive-feed-themed-gradient-1: #92a7ba !important;
+    --yt-spec-assistive-feed-themed-gradient-2: #b4c3eb !important;
+    --yt-spec-assistive-feed-themed-gradient-3: #d96373 !important;
+    --yt-spec-brand-background-solid: #17202c !important;
+    --yt-spec-brand-background-primary: #17202c !important;
+    --yt-spec-brand-background-secondary: #10161f !important;
+    --yt-spec-general-background-a: #17202c !important;
+    --yt-spec-general-background-b: #17202c !important;
+    --yt-spec-general-background-c: #0c1118 !important;
+    --yt-spec-error-background: #17202c !important;
+    --yt-spec-10-percent-layer: #29374a !important;
+    --yt-spec-snackbar-background: #10161f !important;
+    --yt-spec-snackbar-background-updated: #10161f !important;
+    --yt-spec-badge-chip-background: #202b3a !important;
+    --yt-spec-verified-badge-background: #55687b !important;
+    --yt-spec-call-to-action-fadeoutd: rgba(123, 182, 216, 0.7) !important;
+    --yt-spec-call-to-action-hover: #8bc4d9 !important;
+    --yt-spec-brand-button-background-hover: #8bc4d9 !important;
+    --yt-spec-brand-link-text-fadeoutd: rgba(139, 196, 217, 0.7) !important;
+    --yt-spec-filled-button-focus-outline: #202b3a !important;
+    --yt-spec-static-overlay-button-hover: #29374a !important;
+    --yt-spec-mono-filled-hover: #29374a !important;
+    --yt-spec-commerce-filled-hover: #8bc4d9 !important;
+    --yt-spec-mono-tonal-hover: #29374a !important;
+    --yt-spec-commerce-tonal-hover: #35465c !important;
+    --yt-spec-static-overlay-filled-hover: #667a8d !important;
+    --yt-spec-static-overlay-tonal-hover: #29374a !important;
+    --yt-spec-paper-tab-ink: rgba(220, 230, 238, 0.7) !important;
+    --yt-spec-filled-button-text: #dce6ee !important;
+    --yt-spec-selected-nav-text: #dce6ee !important;
+    --iron-icon-fill-color: #dce6ee !important;
+    --yt-spec-overlay-text-primary: #dce6ee !important;
+    --yt-spec-overlay-background-medium-light: rgba(23, 32, 44, 0.6) !important;
+    --yt-spec-overlay-background-heavy: rgba(23, 32, 44, 0.8) !important;
+    --yt-spec-overlay-background-solid: #17202c !important;
+    /* Search bar */
+    --ytd-searchbox-border-color: #202b3a !important;
+    --ytd-searchbox-legacy-border-color: #202b3a !important;
+    --ytd-searchbox-legacy-border-shadow-color: #0c1118 !important;
+    --ytd-searchbox-legacy-button-color: #10161f !important;
+    --ytd-searchbox-legacy-button-border-color: #202b3a !important;
+    --ytd-searchbox-legacy-button-focus-color: #8bc4d9 !important;
+    --ytd-searchbox-legacy-button-hover-color: #10161f !important;
+    --ytd-searchbox-legacy-button-hover-border-color: #202b3a !important;
+    --ytd-searchbox-legacy-button-icon-color: #8bc4d9 !important;
+    --ytd-searchbox-background: #17202c !important;
+    --ytd-searchbox-text-color: #dce6ee !important;
+    /* System icons */
+    --yt-spec-icon-inactive: #dce6ee !important;
+    --yt-spec-icon-disabled: #667a8d !important;
+    --yt-spec-brand-icon-inactive: #7b90a3 !important;
+    /* Live chat */
+    --yt-live-chat-background-color: #17202c !important;
+    --yt-live-chat-primary-text-color: #dce6ee !important;
+    --yt-live-chat-action-panel-background-color: #17202c !important;
+    --yt-live-chat-secondary-background-color: #29374a !important;
+    --yt-live-chat-toast-background-color: #35465c !important;
+    --yt-live-chat-mode-change-background-color: #17202c !important;
+    --yt-live-chat-secondary-text-color: #92a7ba !important;
+    --yt-live-chat-tertiary-text-color: rgba(220, 230, 238, 0.46) !important;
+    --yt-live-chat-text-input-field-inactive-underline-color: #92a7ba !important;
+    --yt-live-chat-text-input-field-placeholder-color: #92a7ba !important;
+    --yt-live-chat-enabled-send-button-color: #dce6ee !important;
+    --yt-live-chat-disabled-icon-button-color: #c2d0dc !important;
+    --yt-live-chat-picker-button-hover-color: #8bc4d9 !important;
+    --yt-live-chat-mention-background-color: #8bc4d9 !important;
+    --yt-live-chat-mention-text-color: #dce6ee !important;
+    --yt-live-chat-deleted-message-color: #92a7ba !important;
+    --yt-live-chat-deleted-message-bar-color: #c2d0dc !important;
+    --yt-live-chat-reconnect-message-color: #dce6ee !important;
+    --yt-live-chat-disabled-button-background-color: #55687b !important;
+    --yt-live-chat-sub-panel-background-color: #17202c !important;
+    --yt-live-chat-sub-panel-background-color-transparent: #10161f !important;
+    --yt-live-chat-moderator-color: #b4c3eb !important;
+    --yt-live-chat-owner-color: #df9162 !important;
+    --yt-live-chat-message-highlight-background-color: #17202c !important;
+    --yt-live-chat-sponsor-color: #84c9a1 !important;
+    --yt-live-chat-overlay-color: rgba(16, 22, 31, 0.5) !important;
+    --yt-live-chat-dialog-background-color: #17202c !important;
+    --yt-emoji-picker-variant-selector-bg-color: #17202c !important;
+    --yt-live-chat-moderation-mode-hover-background-color: rgba(16, 22, 31, 0.7) !important;
+    --yt-grey: #92a7ba !important;
+    --yt-live-chat-text-input-field-suggestion-background-color: #92a7ba !important;
+    --yt-live-chat-text-input-field-suggestion-background-color-hover: #c2d0dc !important;
+    --yt-emoji-picker-search-background-color: #202b3a !important;
+    --yt-emoji-picker-search-color: #dce6ee !important;
+    --yt-emoji-picker-search-placeholder-color: #8bc4d9 !important;
+    --yt-live-chat-slider-active-color: #8bc4d9 !important;
+    --yt-live-chat-slider-container-color: #202b3a !important;
+    --yt-live-chat-slider-markers-color: #dce6ee !important;
+    --yt-live-chat-banner-gradient-scrim: linear-gradient(#10161f, transparent) !important;
+    --yt-live-chat-action-panel-gradient-scrim: linear-gradient(to top, #10161f, transparent) !important;
+    --yt-live-chat-automod-button-background-color-hover: rgba(12, 17, 24, 0.5) !important;
+    --yt-live-chat-automod-button-explanation-color: rgba(139, 196, 217, 0.3) !important;
+    --yt-live-chat-shimmer-background-color: rgba(12, 17, 24, 0.6) !important;
+    --yt-live-chat-shimmer-linear-gradient: linear-gradient(0deg, rgba(220, 230, 238, 0.9) 40%, rgba(23, 32, 44, 0.7) 50%, rgba(220, 230, 238, 0.9) 60%) !important;
+    --yt-live-chat-vem-background-color: #10161f !important;
+    --yt-live-chat-product-picker-icon-color: rgba(220, 230, 238, 0.5) !important;
+    --yt-live-chat-product-picker-hover-color: #55687b !important;
+    --yt-live-chat-product-picker-disabled-icon-color: rgba(220, 230, 238, 0.7) !important;
+    --yt-live-chat-action-panel-background-color-transparent: (null) !important;
+    --paper-tooltip-background: #35465c !important;
+    --paper-tooltip-text-color: #dce6ee !important;
+    /* Links */
+    --yt-endpoint-color: #dce6ee !important;
+    --yt-endpoint-visited-color: #dce6ee !important;
+    --yt-endpoint-hover-color: #8bc4d9 !important;
+    --sb-dark-red-outline: #8bc4d9 !important;
+    --sb-main-bg-color: #17202c !important;
+    --sb-main-fg-color: #dce6ee !important;
+    --sb-grey-bg-color: #17202c !important;
+    --sb-grey-fg-color: #92a7ba !important;
+    --sb-red-bg-color: #8bc4d9 !important;
+    --sb-category-sponsor: #84c9a1 !important;
+    --sb-category-selfpromo: #e6c88a !important;
+    --sb-category-exclusive_access: #8bc4d9 !important;
+    --sb-category-interaction: #b5a4dc !important;
+    --sb-category-poi_highlight: #e3a8c4 !important;
+    --sb-category-intro: #82cde0 !important;
+    --sb-category-outro: #8ab4e8 !important;
+    --sb-category-preview: #7bb6d8 !important;
+    --sb-category-filler: #b4c3eb !important;
+    --sb-category-music_offtopic: #df9162 !important;
+  }
+  :root:not([dark]) .ytTooltipContainerDefaultTooltipContent,
+  :root:not([dark]) [dark] .ytTooltipContainerDefaultTooltipContent,
+  :root:not([dark]) [system-icons] .ytTooltipContainerDefaultTooltipContent,
+  :root:not([dark]) [darker-dark-theme] .ytTooltipContainerDefaultTooltipContent,
+  :root:not([dark])[dark] .ytTooltipContainerDefaultTooltipContent,
+  :root:not([dark])[system-icons] .ytTooltipContainerDefaultTooltipContent,
+  :root:not([dark])[darker-dark-theme] .ytTooltipContainerDefaultTooltipContent {
+    background: var(--paper-tooltip-background) !important;
+    color: var(--paper-tooltip-text-color) !important;
+  }
+  :root:not([dark]):not(.style-scope) {
+    --primary-text-color: #dce6ee !important;
+    --primary-background-color: #17202c !important;
+    --secondary-text-color: #92a7ba !important;
+    --disabled-text-color: #c2d0dc !important;
+    --divider-color: #55687b !important;
+    --error-color: #d96373 !important;
+    --primary-color: #8bc4d9 !important;
+    --light-primary-color: #8bc4d9 !important;
+    --dark-primary-color: #8ab4e8 !important;
+    --accent-color: #8bc4d9 !important;
+    --light-accent-color: #8bc4d9 !important;
+    --dark-accent-color: #8bc4d9 !important;
+    --light-theme-background-color: #17202c !important;
+    --light-theme-base-color: #dce6ee !important;
+    --light-theme-text-color: #dce6ee !important;
+    --light-theme-secondary-color: #92a7ba !important;
+    --light-theme-disabled-color: #c2d0dc !important;
+    --light-theme-divider-color: #55687b !important;
+    --dark-theme-background-color: #17202c !important;
+    --dark-theme-base-color: #dce6ee !important;
+    --dark-theme-text-color: #dce6ee !important;
+    --dark-theme-secondary-color: #92a7ba !important;
+    --dark-theme-disabled-color: #c2d0dc !important;
+    --dark-theme-divider-color: #55687b !important;
+  }
+  :root:not([dark]) #progress.yt-page-navigation-progress {
+    background: #8bc4d9;
+  }
+  :root:not([dark]) ytd-macro-markers-list-item-renderer {
+    --ytd-macro-markers-list-item-background-color: #202b3a;
+    --ytd-macro-markers-list-item-title-color: #dce6ee;
+    --ytd-macro-markers-list-item-secondary-color: #c2d0dc;
+    --ytd-macro-markers-list-item-timestamp-background-color: #29374a;
+  }
+  :root:not([dark]) ytd-playlist-panel-video-renderer {
+    --yt-lightsource-section2-color: #29374a;
+    --yt-lightsource-section4-color: #35465c;
+    --yt-lightsource-primary-title-color: #dce6ee;
+    --yt-lightsource-secondary-title-color: #dce6ee;
+    --yt-active-playlist-panel-background-color: #202b3a;
+  }
+  :root:not([dark]) ytd-playlist-panel-renderer[collapsible][collapsed][use-color-palette] .header.ytd-playlist-panel-renderer {
+    --iron-icon-fill-color: #dce6ee;
+    background-color: #17202c;
+  }
+  :root:not([dark]) #container.ytd-masthead {
+    --iron-icon-fill-color: #dce6ee;
+  }
+  :root:not([dark]) #background.ytd-masthead,
+  :root:not([dark]) #frosted-glass {
+    --yt-frosted-glass-desktop: #17202c;
+    --yt-spec-frosted-glass-desktop: #17202c;
+  }
+  :root:not([dark]) ytd-feed-filter-chip-bar-renderer[expand-instead-of-scroll] #chips-wrapper.ytd-feed-filter-chip-bar-renderer {
+    --iron-icon-fill-color: #dce6ee;
+    background-color: #17202c;
+  }
+  :root:not([dark]) .ytp-progress-list {
+    background: rgba(32, 43, 58, 0.8);
+  }
+  :root:not([dark]) .ytp-load-progress {
+    background: #55687b;
+  }
+  :root:not([dark]) ytd-expandable-metadata-renderer {
+    --yt-lightsource-section1-color: #17202c;
+    --yt-lightsource-section2-color: #202b3a;
+    --yt-lightsource-section3-color: #29374a;
+    --yt-lightsource-section4-color: #35465c;
+    --yt-lightsource-primary-title-color: #dce6ee;
+    --yt-lightsource-secondary-title-color: #92a7ba;
+  }
+  :root:not([dark]) yt-live-chat-renderer {
+    --yt-button-default-text-color: #dce6ee;
+    --yt-button-default-background-color: #17202c;
+    --yt-button-dark-text-color: #17202c;
+    --yt-button-dark-background-color: #8bc4d9;
+    --yt-button-payment-background-color: #8bc4d9;
+  }
+  :root:not([dark]) yt-icon-button.yt-live-chat-item-list-renderer {
+    background-color: #8bc4d9;
+    color: #17202c;
+  }
+  :root:not([dark]) yt-icon-button.yt-live-chat-item-list-renderer:hover {
+    background-color: #78bad3;
+  }
+  :root:not([dark]) #guide-skeleton,
+  :root:not([dark]) #home-container-skeleton,
+  :root:not([dark]) #home-chips {
+    background-color: #17202c;
+    z-index: -1;
+  }
+  :root:not([dark]) ytd-app[is-shorts-page] {
+    background: var(--yt-spec-base-background);
+  }
+  :root:not([dark]) #guide-skeleton .guide-ghost-icon,
+  :root:not([dark]) #guide-skeleton .guide-ghost-text,
+  :root:not([dark]) .masthead-skeleton-icon,
+  :root:not([dark]) #home-page-skeleton .skeleton-bg-color,
+  :root:not([dark]) .watch-skeleton .skeleton-bg-color {
+    background-color: #29374a;
+  }
+  :root:not([dark]) #cinematics,
+  :root:not([dark]) #cinematic-container {
+    display: none;
+  }
+  :root:not([dark]) .ytp-settings-button.ytp-hd-quality-badge::after,
+  :root:not([dark]) .ytp-settings-button.ytp-hdr-quality-badge::after,
+  :root:not([dark]) .ytp-settings-button.ytp-4k-quality-badge::after,
+  :root:not([dark]) .ytp-settings-button.ytp-5k-quality-badge::after,
+  :root:not([dark]) .ytp-settings-button.ytp-8k-quality-badge::after,
+  :root:not([dark]) .ytp-settings-button.ytp-3d-badge-grey::after,
+  :root:not([dark]) .ytp-settings-button.ytp-3d-badge::after {
+    background-color: #8bc4d9;
+  }
+  :root:not([dark]) [fill="red"],
+  :root:not([dark]) [fill="#F00"],
+  :root:not([dark]) [fill="#FF0000"],
+  :root:not([dark]) [fill="#f03"],
+  :root:not([dark]) [fill="#FF0033"] {
+    fill: #8bc4d9;
+  }
+  :root:not([dark]) [fill="white"] {
+    fill: #dce6ee;
+  }
+  :root:not([dark]) yt-icon.ytd-logo [fill="white"] {
+    fill: #0c1118;
+  }
+  :root:not([dark]) .yt-spec-icon-shape [fill="#FAFAFA"],
+  :root:not([dark]) .yt-spec-icon-shape [fill="#000"],
+  :root:not([dark]) .yt-spec-icon-shape [fill="#fff"],
+  :root:not([dark]) .yt-spec-icon-shape [fill="#FFF"],
+  :root:not([dark]) .yt-spec-icon-shape [fill="#FFFFFF"] {
+    fill: #0c1118;
+  }
+  :root:not([dark]) .ytSpecIconBadgeShapeStyleOverlay .ytSpecIconBadgeShapeIcon,
+  :root:not([dark]) .ytSpecIconBadgeShapeBadge {
+    color: #dce6ee;
+  }
+  :root:not([dark]) .ytSpecIconBadgeShapeTypeNotification .ytSpecIconBadgeShapeBadge {
+    background-color: #8bc4d9;
+    color: #17202c;
+  }
+  :root:not([dark]) .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--tonal {
+    color: #dce6ee;
+    background-color: #202b3a;
+    /* Accent for filled-in thumbs up (like button) */
+  }
+  :root:not([dark]) .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--tonal [fill="rgb(3,3,3)"],
+  :root:not([dark]) .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--tonal [fill="rgb(0,0,0)"],
+  :root:not([dark]) .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--tonal [fill="rgb(255,255,255)"] {
+    fill: #dce6ee;
+  }
+  :root:not([dark]) .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--tonal [stroke="rgb(0,0,0)"],
+  :root:not([dark]) .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--tonal [stroke="rgb(255,255,255)"] {
+    stroke: #dce6ee;
+  }
+  :root:not([dark]) .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--tonal [animated-icon-type="LIKE"] g path[fill] {
+    fill: #8bc4d9;
+  }
+  :root:not([dark]) .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--tonal [animated-icon-type="LIKE"] g path[fill] + [stroke] {
+    stroke: #8bc4d9;
+  }
+  :root:not([dark]) .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--tonal:hover {
+    background-color: #29374a;
+  }
+  :root:not([dark]) .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--outline {
+    color: #dce6ee;
+    border-color: #35465c;
+  }
+  :root:not([dark]) .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--outline:hover {
+    background-color: #35465c;
+  }
+  :root:not([dark]) .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--text {
+    color: #dce6ee;
+    /* Accent for filled-in thumbs up (like button) */
+  }
+  :root:not([dark]) .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--text path[d="M3,11h3v10H3V11z M18.77,11h-4.23l1.52-4.94C16.38,5.03,15.54,4,14.38,4c-0.58,0-1.14,0.24-1.52,0.65L7,11v10h10.43 c1.06,0,1.98-0.67,2.19-1.61l1.34-6C21.23,12.15,20.18,11,18.77,11z"] {
+    fill: #8bc4d9;
+  }
+  :root:not([dark]) .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--text:hover {
+    background-color: #29374a;
+  }
+  :root:not([dark]) .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--filled {
+    color: #17202c;
+    background-color: #8bc4d9;
+  }
+  :root:not([dark]) .yt-spec-button-shape-next--mono.yt-spec-button-shape-next--filled:hover {
+    background-color: #78bad3;
+  }
+  :root:not([dark]) .yt-spec-button-shape-next--disabled {
+    color: #667a8d;
+  }
+  :root:not([dark]) .yt-spec-button-shape-next--overlay.yt-spec-button-shape-next--tonal {
+    color: #dce6ee;
+    background-color: #202b3a;
+  }
+  :root:not([dark]) .yt-spec-button-shape-next--overlay.yt-spec-button-shape-next--tonal:hover {
+    background-color: #29374a;
+  }
+  :root:not([dark]) .yt-spec-button-shape-next--overlay.yt-spec-button-shape-next--text {
+    color: #dce6ee;
+  }
+  :root:not([dark]) .yt-spec-button-shape-next--overlay.yt-spec-button-shape-next--text:hover {
+    background-color: #202b3a;
+  }
+  :root:not([dark]) .yt-spec-button-shape-next--overlay.yt-spec-button-shape-next--filled {
+    color: #17202c;
+    background-color: #8bc4d9;
+  }
+  :root:not([dark]) .yt-spec-button-shape-next--overlay.yt-spec-button-shape-next--outline {
+    color: #dce6ee;
+    border-color: #29374a;
+  }
+  :root:not([dark]) .yt-spec-button-shape-next--overlay.yt-spec-button-shape-next--outline:hover {
+    background: #202b3a;
+  }
+  :root:not([dark]) .yt-spec-button-shape-next--call-to-action.yt-spec-button-shape-next--outline {
+    color: #8bc4d9;
+    border-color: #35465c;
+  }
+  :root:not([dark]) .yt-spec-button-shape-next--call-to-action.yt-spec-button-shape-next--outline:hover {
+    background-color: rgba(139, 196, 217, 0.3);
+    color: #8bc4d9;
+  }
+  :root:not([dark]) .yt-spec-button-shape-next--call-to-action.yt-spec-button-shape-next--text {
+    color: #8bc4d9;
+  }
+  :root:not([dark]) .yt-spec-button-shape-next--call-to-action.yt-spec-button-shape-next--text:hover {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  :root:not([dark]) .yt-spec-button-shape-next--call-to-action.yt-spec-button-shape-next--filled {
+    color: #17202c;
+    background-color: #8bc4d9;
+  }
+  :root:not([dark]) .yt-spec-button-shape-next--call-to-action.yt-spec-button-shape-next--filled:hover {
+    background-color: #9ecedf;
+  }
+  :root:not([dark]) .yt-spec-button-shape-next--disabled.yt-spec-button-shape-next--filled {
+    color: #92a7ba;
+    background-color: rgba(41, 55, 74, 0.7);
+  }
+  :root:not([dark]) .ytSearchboxComponentInputBox,
+  :root:not([dark]) .ytSearchboxComponentInputBoxDark {
+    background: var(--ytd-searchbox-background);
+    color: var(--ytd-searchbox-text-color);
+    border-color: var(--ytd-searchbox-border-color);
+    box-shadow: none;
+  }
+  :root:not([dark]) .ytSearchboxComponentInputBoxHasFocus,
+  :root:not([dark]) .ytSearchboxComponentInputBoxHasFocusDark {
+    border-color: #8bc4d9;
+  }
+  :root:not([dark]) .ytSuggestionComponentPersonalizedSuggestion {
+    color: #dce6ee;
+  }
+  :root:not([dark]) .ytSuggestionComponentHighlighted {
+    background: #29374a;
+  }
+  :root:not([dark]) .ytSuggestionComponentLargerRemovedText {
+    color: #667a8d;
+  }
+  :root:not([dark]) .ytSearchboxComponentSuggestionsContainer,
+  :root:not([dark]) .ytSearchboxComponentSuggestionsContainerDark {
+    background: var(--yt-spec-raised-background);
+    border-color: var(--yt-spec-raised-background);
+  }
+  :root:not([dark]) .ytSuggestionComponentSuggestion,
+  :root:not([dark]) .ytSuggestionComponentSuggestionDark {
+    color: var(--ytd-searchbox-text-color);
+  }
+  :root:not([dark]) .ytSearchboxComponentSearchButton,
+  :root:not([dark]) .ytSearchboxComponentSearchButtonDark {
+    color: var(--ytd-searchbox-text-color);
+    background: var(--yt-spec-raised-background);
+    border-color: var(--ytd-searchbox-border-color);
+  }
+  :root:not([dark]) .ytSearchboxComponentClearButtonIcon,
+  :root:not([dark]) .ytSearchboxComponentClearButtonIconDark {
+    color: var(--ytd-searchbox-text-color);
+  }
+  :root:not([dark]) ytd-watch-metadata {
+    --yt-saturated-raised-background: #29374a !important;
+    --yt-saturated-text-primary: #dce6ee !important;
+    --yt-saturated-text-secondary: #c2d0dc !important;
+  }
+  :root:not([dark]) ytd-text-inline-expander .ytAttributedStringLinkInheritColor:not(
+        .ytAttributedStringLink
+      ) {
+    color: #dce6ee !important;
+  }
+  :root:not([dark]) .ytAttributedStringHighlightTextDecorator {
+    background-color: #35465c !important;
+  }
+  :root:not([dark]) .ytAttributedStringLinkCallToActionColor {
+    color: #8bc4d9;
+  }
+  :root:not([dark]) .ytwCourseProgressViewModelHostProgressTitle,
+  :root:not([dark]) .ytwCourseProgressViewModelHostProgressSubtitle {
+    color: #dce6ee;
+  }
+  :root:not([dark]) .ytwCourseProgressViewModelHostProgressBar {
+    background-color: rgba(220, 230, 238, 0.2);
+  }
+  :root:not([dark]) .ytwCourseProgressViewModelHostProgressBar .ytwCourseProgressViewModelHostProgressBarFill {
+    background-color: #dce6ee;
+  }
+  :root:not([dark]) .ytwHowThisWasMadeSectionViewModelSectionTitle,
+  :root:not([dark]) .ytwHowThisWasMadeSectionViewModelBodyHeader {
+    color: #dce6ee;
+  }
+  :root:not([dark]) .ytwHowThisWasMadeSectionViewModelBodyText {
+    color: #92a7ba;
+  }
+  :root:not([dark]) .ytVideoDescriptionYouchatSectionViewModelSectionTitle {
+    color: #dce6ee;
+  }
+  :root:not([dark]) .ytVideoDescriptionYouchatSectionViewModelSubHeaderText {
+    color: #92a7ba;
+  }
+  :root:not([dark]) .ytwYouChatItemViewModelHost {
+    color: #dce6ee;
+  }
+  :root:not([dark]) .ytwYouChatChipsDataChip {
+    color: #dce6ee;
+    border-color: #35465c;
+  }
+  :root:not([dark]) .ytwYouChatChipsDataChip:hover {
+    background-color: #29374a;
+  }
+  :root:not([dark]) .chatInputViewModelChatDisclaimer {
+    color: #92a7ba;
+  }
+  :root:not([dark]) .ytwTimelineChapterViewModelTitle,
+  :root:not([dark]) .ytShelfHeaderLayoutTitle {
+    color: #dce6ee;
+  }
+  :root:not([dark]) .ytwTranscriptSegmentViewModelHost {
+    color: #92a7ba;
+  }
+  :root:not([dark]) .ytwTranscriptSegmentViewModelTimestamp {
+    background-color: #35465c;
+    color: #c2d0dc;
+  }
+  :root:not([dark]) .ytwTranscriptSegmentViewModelTimestampActive {
+    background-color: #55687b;
+    color: #dce6ee;
+  }
+  :root:not([dark]) .videoAttributesSectionViewModelTitle,
+  :root:not([dark]) .ytVideoAttributeViewModelTitle {
+    color: #dce6ee;
+  }
+  :root:not([dark]) .ytVideoAttributeViewModelSubtitle,
+  :root:not([dark]) .ytVideoAttributeViewModelSecondarySubtitle {
+    color: #c2d0dc;
+  }
+  :root:not([dark]) .ytp-sb-unsubscribe {
+    background-color: #35465c;
+    color: #dce6ee;
+  }
+  :root:not([dark]) .ytp-sb-subscribe {
+    background-color: #8bc4d9;
+    color: #17202c;
+  }
+  :root:not([dark]) .ytThumbnailOverlayProgressBarHostWatchedProgressBar {
+    background-color: #35465c;
+  }
+  :root:not([dark]) .ytThumbnailOverlayProgressBarHostWatchedProgressBarSegment {
+    background: #8bc4d9;
+  }
+  :root:not([dark]) ytd-thumbnail-overlay-resume-playback-renderer {
+    background-color: #35465c;
+  }
+  :root:not([dark]) ytd-thumbnail-overlay-resume-playback-renderer #progress.ytd-thumbnail-overlay-resume-playback-renderer {
+    background: #8bc4d9;
+  }
+  :root:not([dark]) .ytp-tooltip-bottom-text {
+    background: rgba(32, 43, 58, 0.9);
+    color: #dce6ee;
+    text-shadow: none;
+  }
+  :root:not([dark]) .ytp-popup {
+    background: rgba(32, 43, 58, 0.9);
+    text-shadow: none;
+  }
+  :root:not([dark]) .ytp-panel-menu,
+  :root:not([dark]) .ytp-panel-header,
+  :root:not([dark]) .ytp-panel-footer,
+  :root:not([dark]) .ytp-menuitem-label,
+  :root:not([dark]) .ytp-premium-label,
+  :root:not([dark]) .ytp-menuitem-content,
+  :root:not([dark]) .ytp-menuitem-label-count,
+  :root:not([dark]) .ytp-menu-label-secondary,
+  :root:not([dark]) .ytd-menu-title-renderer {
+    color: #dce6ee;
+  }
+  :root:not([dark]) .ytp-panel-footer-content-link {
+    color: #8bc4d9;
+  }
+  :root:not([dark]) .ytp-panel-back-button {
+    background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22100%25%22%20height%3D%22100%25%22%20viewBox%3D%220%200%2032%2032%22%20version%3D%221.1%22%3E%3Cpath%20d%3D%22m19.41%2020.09-4.58-4.59%204.58-4.59L18%209.5l-6%206%206%206z%22%20fill%3D%22%23dce6ee%22/%3E%3C/svg%3E");
+  }
+  :root:not([dark]) .ytp-menuitem[aria-checked="false"] .ytp-menuitem-toggle-checkbox::after {
+    background-color: #667a8d;
+  }
+  :root:not([dark]) .ytp-menuitem[aria-checked="true"] .ytp-menuitem-toggle-checkbox {
+    background-color: #35465c;
+  }
+  :root:not([dark]) .ytp-menuitem[aria-checked="true"] .ytp-menuitem-toggle-checkbox::after {
+    background-color: #dce6ee;
+  }
+  :root:not([dark]) .ytp-menuitem:not([aria-disabled="true"]):hover {
+    background-color: #29374a;
+  }
+  :root:not([dark]) yt-progress-bar .ytProgressBarLineProgressBarPlayed,
+  :root:not([dark]) yt-progress-bar .ytProgressBarPlayheadProgressBarPlayheadDot {
+    background: #8bc4d9;
+  }
+  :root:not([dark]) yt-progress-bar .ytProgressBarLineProgressBarHovered,
+  :root:not([dark]) yt-progress-bar .ytProgressBarLineProgressBarBackground {
+    background: #dce6ee;
+  }
+  :root:not([dark]) .ytp-cards-button .ytp-cards-button-icon use {
+    fill: #17202c;
+  }
+  :root:not([dark]) .ytp-cards-button .ytp-cards-button-icon path {
+    fill: #dce6ee;
+  }
+  :root:not([dark]) .ytp-cards-teaser .ytp-cards-teaser-box {
+    background-color: #35465c;
+    border-bottom-color: #35465c;
+  }
+  :root:not([dark]) .ytp-cards-teaser .ytp-cards-teaser-text {
+    color: #dce6ee;
+  }
+  :root:not([dark]) .html5-video-player {
+    color: #dce6ee;
+    background-color: #0c1118;
+    /* stats for nerds */
+  }
+  :root:not([dark]) .html5-video-player .ytp-swatch-background-color,
+  :root:not([dark]) .html5-video-player .ytp-play-progress {
+    background: #8bc4d9;
+  }
+  :root:not([dark]) .html5-video-player .ytp-svg-fill,
+  :root:not([dark]) .html5-video-player [fill="#fff"] {
+    fill: #dce6ee;
+  }
+  :root:not([dark]) .html5-video-player .ytp-volume-slider-handle,
+  :root:not([dark]) .html5-video-player .ytp-volume-slider-handle::before {
+    background-color: #dce6ee;
+  }
+  :root:not([dark]) .html5-video-player .ytp-volume-slider-handle::after {
+    background-color: rgba(220, 230, 238, 0.2);
+  }
+  :root:not([dark]) .html5-video-player .ytp-time-current,
+  :root:not([dark]) .html5-video-player .ytp-time-separator,
+  :root:not([dark]) .html5-video-player .ytp-time-duration {
+    color: #dce6ee;
+  }
+  :root:not([dark]) .html5-video-player .ytp-live-badge[disabled]::before {
+    background: #8bc4d9;
+  }
+  :root:not([dark]) .html5-video-player .ytp-live-badge::before {
+    background: #55687b;
+  }
+  :root:not([dark]) .html5-video-player .ytp-button[aria-pressed]::after,
+  :root:not([dark]) .html5-video-player .ytp-subtitles-button[aria-pressed]::after {
+    background-color: #8bc4d9;
+  }
+  :root:not([dark]) .html5-video-player .ytp-sfn {
+    background: rgba(23, 32, 44, 0.8);
+    color: #dce6ee;
+  }
+  :root:not([dark]) .html5-video-player .ytp-autonav-toggle-button {
+    background-color: #35465c;
+  }
+  :root:not([dark]) .html5-video-player .ytp-autonav-toggle-button::after {
+    background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2236%22%20height%3D%2236%22%20viewBox%3D%220%200%2036%2036%22%20fill%3D%22none%22%3E%3Cpath%20d%3D%22M12.75%204.5h-3c-.6%200-1.17.23-1.6.65-.42.43-.65%201-.65%201.6v22.5c0%20.59.23%201.16.65%201.59.43.42%201%20.66%201.6.66h3c.59%200%201.16-.24%201.59-.66.42-.43.66-1%20.66-1.59V6.75c0-.6-.24-1.17-.66-1.6-.43-.42-1-.65-1.59-.65m13.5%200h-3c-.6%200-1.17.23-1.6.65-.42.43-.65%201-.65%201.6v22.5c0%20.59.23%201.16.65%201.59.43.42%201%20.66%201.6.66h3c.59%200%201.16-.24%201.59-.66.42-.43.66-1%20.66-1.59V6.75c0-.6-.24-1.17-.66-1.6-.43-.42-1-.65-1.59-.65%22%20fill%3D%22%23dce6ee%22/%3E%3C/svg%3E");
+    background-color: #667a8d;
+  }
+  :root:not([dark]) .html5-video-player .ytp-autonav-toggle-button[aria-checked="true"]::after {
+    background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2236%22%20height%3D%2236%22%20viewBox%3D%220%200%2036%2036%22%20fill%3D%22none%22%3E%3Cpath%20d%3D%22m17%208.6-6.11-3.61c-1.5-.88-3.39.2-3.39%201.94v22.13c0%201.74%201.89%202.82%203.39%201.94L17%2027.4zm0%200v18.8L33%2018z%22%20fill%3D%22%2317202c%22/%3E%3C/svg%3E");
+    background-color: #dce6ee;
+  }
+  :root:not([dark]) ytd-rich-item-renderer.ytd-rich-item-renderer-highlight {
+    background-color: rgba(139, 196, 217, 0.1);
+    box-shadow: rgba(139, 196, 217, 0.1) 0 0 0 10px;
+  }
+  :root:not([dark]) #shorts-container {
+    --yt-spec-static-overlay-text-primary: #dce6ee;
+    /* Buy super thanks button */
+  }
+  :root:not([dark]) #shorts-container .YtwFactoidRendererLabel {
+    color: #92a7ba;
+  }
+  :root:not([dark]) #shorts-container .YtwFactoidRendererValue {
+    color: #dce6ee;
+  }
+  :root:not([dark]) #shorts-container ytd-reel-video-renderer:not([is-watch-while-mode]) .ytSpecButtonShapeWithLabelLabel {
+    color: #c2d0dc;
+  }
+  :root:not([dark]) #shorts-container ytd-reel-video-renderer[is-watch-while-mode] .ytSpecButtonShapeWithLabelLabel {
+    color: #dce6ee;
+  }
+  :root:not([dark]) #shorts-container .ytdVolumeControlsMuteIcon {
+    color: #dce6ee;
+  }
+  :root:not([dark]) #shorts-container .YtdShortsSuggestedActionStaticHostContainer {
+    background-color: rgba(23, 32, 44, 0.6);
+  }
+  :root:not([dark]) #shorts-container .YtdShortsSuggestedActionStaticHostContainer .YtdShortsSuggestedActionStaticHostLeadingIcon,
+  :root:not([dark]) #shorts-container .YtdShortsSuggestedActionStaticHostContainer .YtdShortsSuggestedActionStaticHostPrimaryText {
+    color: #dce6ee;
+  }
+  :root:not([dark]) .ytBadgeShapeThumbnailDefaultRedesign,
+  :root:not([dark]) .yt-spec-button-shape-next--overlay-dark.yt-spec-button-shape-next--tonal[style="background-color: rgba(0, 0, 0, 0.3);"],
+  :root:not([dark]) .ytdVolumeControlsBackgroundScrim,
+  :root:not([dark]) .ytInlinePlayerControlsTopRightControlsCircleButton {
+    background: rgba(23, 32, 44, 0.6) !important;
+    color: #dce6ee;
+  }
+  :root:not([dark]) .yt-spec-button-shape-next--overlay-dark.yt-spec-button-shape-next--filled {
+    background: #8bc4d9;
+    color: #17202c;
+  }
+  :root:not([dark]) .ytSpecTouchFeedbackShapeHoverEffect {
+    background-color: #202b3a !important;
+  }
+  :root:not([dark]) .ytLockupMetadataViewModelTitle {
+    color: #dce6ee !important;
+  }
+  :root:not([dark]) .ytLockupMetadataViewModelMetadata {
+    color: #92a7ba !important;
+  }
+  :root:not([dark]) .ytBadgeShapeDefault {
+    color: #92a7ba;
+    background: #29374a;
+  }
+  :root:not([dark]) .ytBadgeShapeDefault.ytBadgeShapeModern {
+    background: none;
+  }
+  :root:not([dark]) .ytBadgeShapeCommerce {
+    color: #84c9a1;
+  }
+  :root:not([dark]) .ytBadgeShapeThumbnailLive {
+    background: #8bc4d9;
+    color: #17202c;
+  }
+  :root:not([dark]) .shortsLockupViewModelHostOutsideMetadataEndpoint {
+    color: #dce6ee;
+  }
+  :root:not([dark]) .shortsLockupViewModelHostOutsideMetadataSubhead {
+    color: #92a7ba;
+  }
+  :root:not([dark]) #progressContainer.tp-yt-paper-progress {
+    background-color: #10161f;
+  }
+  :root:not([dark]) #comment-chip-container.yt-pdg-comment-chip-renderer,
+  :root:not([dark]) .slider-knob-inner.tp-yt-paper-slider {
+    background: #8bc4d9;
+  }
+  :root:not([dark]) #primaryProgress.tp-yt-paper-progress {
+    background: linear-gradient(139deg, #df9162, #cf5062, #d96373, #e3a8c4);
+  }
+  :root:not([dark]) #container.ytd-pdg-comment-preview-renderer {
+    background-color: #10161f;
+  }
+  :root:not([dark]) #comment-chip-price.yt-pdg-comment-chip-renderer,
+  :root:not([dark]) yt-icon.yt-pdg-comment-chip-renderer {
+    color: #0c1118;
+  }
+  :root:not([dark]) .ytSpecAvatarShapeLiveRing::after {
+    background: #8bc4d9 !important;
+  }
+  :root:not([dark]) .ytSpecAvatarShapeLiveBadge {
+    background-color: #8bc4d9;
+  }
+  :root:not([dark]) .ytSpecAvatarShapeLiveBadgeText {
+    color: #17202c;
+  }
+  :root:not([dark]) .ytPageHeaderViewModelHost .ytPageHeaderViewModelTitle {
+    color: #dce6ee;
+  }
+  :root:not([dark]) .ytPageHeaderViewModelHost .ytPageHeaderViewModelContentMetadata {
+    color: #92a7ba;
+  }
+  :root:not([dark]) .ytPageHeaderViewModelHost [style$="color: rgb(255, 255, 255);"] {
+    color: #dce6ee !important;
+  }
+  :root:not([dark]) .ytTruncatedTextHost {
+    color: #92a7ba;
+  }
+  :root:not([dark]) .ytAttributionViewModelSuffix .ytAttributedStringLinkCallToActionColor,
+  :root:not([dark]) .ytTruncatedTextAbsoluteButton {
+    color: #dce6ee;
+  }
+  :root:not([dark]) .ytTabShapeTab {
+    color: #c2d0dc;
+  }
+  :root:not([dark]) .ytTabShapeTabSelected {
+    color: #dce6ee;
+  }
+  :root:not([dark]) .tabGroupShapeSlider {
+    background-color: #dce6ee;
+  }
+  :root:not([dark]) .ytTabShapeHost:hover .ytTabShapeTabBar {
+    background-color: #c2d0dc;
+  }
+  :root:not([dark]) .ytContextualSheetLayoutHost,
+  :root:not([dark]) ytd-menu-popup-renderer {
+    background-color: #10161f;
+  }
+  :root:not([dark]) .ytListItemViewModelTappable:hover {
+    background-color: #202b3a;
+  }
+  :root:not([dark]) .ytPanelHeaderViewModelTitle,
+  :root:not([dark]) .ytListItemViewModelTitle,
+  :root:not([dark]) .ytListItemViewModelAccessory {
+    color: #dce6ee;
+  }
+  :root:not([dark]) .ytListItemViewModelSubtitle {
+    color: #c2d0dc;
+  }
+  :root:not([dark]) .ytSpecDialogLayoutHost {
+    background-color: #10161f;
+  }
+  :root:not([dark]) .ytSpecDialogLayoutHost .ytDialogHeaderViewModelText {
+    color: #dce6ee;
+  }
+  :root:not([dark]) .ytDropdownViewModelTitle {
+    color: #dce6ee;
+  }
+  :root:not([dark]) .ytDropdownViewModelLabel {
+    color: #92a7ba;
+  }
+  :root:not([dark]) .ytDropdownViewModelSupportError {
+    color: #d96373;
+  }
+  :root:not([dark]) .ytDropdownViewModelDropdownContainerErrorBorder {
+    border-color: #d96373;
+  }
+  :root:not([dark]) .ytStandardsTextareaShapeTextareaContainerOutline:focus-within {
+    border-color: #dce6ee;
+  }
+  :root:not([dark]) .ytSwitchShapeTrack {
+    background-color: #35465c;
+  }
+  :root:not([dark]) .ytSwitchShapeKnob {
+    background-color: #10161f;
+  }
+  :root:not([dark]) .ytSwitchShapeTrackActive {
+    background-color: #8bc4d9;
+  }
+  :root:not([dark]) .ytStandardsTextareaShapeTextarea {
+    color: #dce6ee;
+  }
+  :root:not([dark]) .ytStandardsTextareaShapePlaceholder {
+    color: #92a7ba;
+  }
+  :root:not([dark]) .ytStandardsTextareaShapeTextarea::placeholder {
+    color: transparent !important;
+  }
+  :root:not([dark]) .ytSubThreadConnection,
+  :root:not([dark]) .ytSubThreadContinuation {
+    border-left-color: #29374a;
+  }
+  :root:not([dark]) .ytSubThreadConnection {
+    border-bottom-color: #29374a;
+  }
+  :root:not([dark]) .ytSubThreadHovered > .ytSubThreadThreadline .ytSubThreadConnection,
+  :root:not([dark]) .ytSubThreadHovered > .ytSubThreadThreadline .ytSubThreadContinuation {
+    border-left-color: #55687b;
+  }
+  :root:not([dark]) .ytSubThreadHovered > .ytSubThreadThreadline .ytSubThreadConnection {
+    border-bottom-color: #55687b;
+  }
+  :root:not([dark]) .ytProfileCardViewModelHost {
+    background-color: #10161f;
+  }
+  :root:not([dark]) .ytProfileCardViewModelHost .ytProfileIdentityInfoViewModelChannelName,
+  :root:not([dark]) .ytProfileCardViewModelHost .ytProfileIdentityInfoViewModelMetadataHandleWithBoldFont {
+    color: #dce6ee;
+  }
+  :root:not([dark]) .ytProfileCardViewModelHost .ytProfileIdentityInfoViewModelBadge {
+    filter: brightness(0) saturate(100%) invert(90%) sepia(30%) saturate(99%) hue-rotate(178deg) brightness(95%) contrast(97%);
+  }
+  :root:not([dark]) .ytProfileCardViewModelHost .ytProfileIdentityInfoViewModelMetadataContent {
+    color: #92a7ba;
+  }
+  :root:not([dark]) .ytProfileCardViewModelHost .ytProfileInfoViewModelSectionTitle {
+    color: #dce6ee;
+  }
+  :root:not([dark]) .ytProfileCardViewModelHost .ytProfileInfoViewModelSectionSubtitle {
+    color: #c2d0dc;
+  }
+  :root:not([dark]) .ytProfileCardViewModelHost .ytProfileInfoViewModelSectionHeartIcon {
+    filter: brightness(0) saturate(100%) invert(81%) sepia(42%) saturate(77%) hue-rotate(166deg) brightness(95%) contrast(91%);
+  }
+  :root:not([dark]) .ytProfileCardViewModelHost .ytCommentInteractionViewModelVideoTitle {
+    color: #dce6ee;
+  }
+  :root:not([dark]) .ytProfileCardViewModelHost .ytCommentInteractionViewModelCommentContent {
+    color: #c2d0dc;
+  }
+  :root:not([dark]) .ytVideoMetadataCarouselViewModelHost,
+  :root:not([dark]) .YtVideoMetadataCarouselViewModelHost {
+    background-color: #202b3a;
+  }
+  :root:not([dark]) .ytVideoMetadataCarouselViewModelHost .ytCarouselTitleViewModelTitle,
+  :root:not([dark]) .YtVideoMetadataCarouselViewModelHost .ytCarouselTitleViewModelTitle,
+  :root:not([dark]) .ytVideoMetadataCarouselViewModelHost .YtCarouselTitleViewModelTitle,
+  :root:not([dark]) .YtVideoMetadataCarouselViewModelHost .YtCarouselTitleViewModelTitle,
+  :root:not([dark]) .ytVideoMetadataCarouselViewModelHost .yt-core-attributed-string,
+  :root:not([dark]) .YtVideoMetadataCarouselViewModelHost .yt-core-attributed-string,
+  :root:not([dark]) .ytVideoMetadataCarouselViewModelHost .yt-icon-shape,
+  :root:not([dark]) .YtVideoMetadataCarouselViewModelHost .yt-icon-shape {
+    color: #dce6ee;
+  }
+  :root:not([dark]) .ytVideoMetadataCarouselViewModelHost .ytTextCarouselItemViewModelHost,
+  :root:not([dark]) .YtVideoMetadataCarouselViewModelHost .ytTextCarouselItemViewModelHost {
+    color: #c2d0dc;
+  }
+  :root:not([dark]) .ytChipShapeInactive {
+    background-color: #202b3a;
+    color: #dce6ee;
+  }
+  :root:not([dark]) .ytChipShapeActive {
+    background-color: #8bc4d9;
+    color: #17202c;
+  }

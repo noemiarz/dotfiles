@@ -1,0 +1,382 @@
+/* ==UserStyle==
+@name        Rei Ayanami - Holodex
+@description Cold clinical slate & ice-blue Rei Ayanami theme for Holodex
+@version     1.0.0
+@match       *://*.holodex.net/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+:root:has(.theme--dark) {
+    color-scheme: dark;
+    --v-anchor-base: #8bc4d9;
+    --v-primary-base: #8bc4d9;
+    --v-primary-lighten1: #9accde;
+    --v-primary-lighten2: #aad4e3;
+    --v-primary-lighten3: #aed6e4;
+    --v-primary-lighten4: #d0e7f0;
+    --v-primary-lighten5: #d4e9f1;
+    --v-primary-darken1: #55a9c7;
+    --v-primary-darken2: #317a95;
+    --v-primary-darken3: #2c6d86;
+    --v-primary-darken4: #225467;
+    --v-accent-base: #8bc4d9;
+    --v-accent-lighten1: #9accde;
+    --v-accent-lighten2: #aad4e3;
+    --v-accent-lighten3: #aed6e4;
+    --v-accent-lighten4: #d0e7f0;
+    --v-accent-lighten5: #d4e9f1;
+    --v-accent-darken1: #55a9c7;
+    --v-accent-darken2: #317a95;
+    --v-accent-darken3: #2c6d86;
+    --v-accent-darken4: #225467;
+    --v-secondary-base: #8bc4d9;
+    --v-secondary-lighten1: #9accde;
+    --v-secondary-lighten2: #aad4e3;
+    --v-secondary-lighten3: #aed6e4;
+    --v-secondary-lighten4: #d0e7f0;
+    --v-secondary-lighten5: #d4e9f1;
+    --v-secondary-darken1: #55a9c7;
+    --v-secondary-darken2: #317a95;
+    --v-secondary-darken3: #2c6d86;
+    --v-secondary-darken4: #225467;
+    --v-error-base: #d96373;
+    --v-error-lighten1: #dd7382;
+    --v-error-lighten2: #e18490;
+    --v-error-lighten3: #e28894;
+    --v-error-lighten4: #ebadb5;
+    --v-error-lighten5: #ecb1b9;
+    --v-error-darken1: #c53044;
+    --v-error-darken2: #7f1f2c;
+    --v-error-darken3: #6f1b26;
+    --v-error-darken4: #4e131b;
+    --v-info-base: #8ab4e8;
+    --v-info-lighten1: #9bbfeb;
+    --v-info-lighten2: #accaef;
+    --v-info-lighten3: #b0cdf0;
+    --v-info-lighten4: #d7e5f7;
+    --v-info-lighten5: #dbe8f8;
+    --v-info-darken1: #4e8edc;
+    --v-info-darken2: #2362b1;
+    --v-info-darken3: #1f59a0;
+    --v-info-darken4: #19467e;
+    --v-success-base: #84c9a1;
+    --v-success-lighten1: #92cfac;
+    --v-success-lighten2: #a0d5b7;
+    --v-success-lighten3: #a4d7b9;
+    --v-success-lighten4: #c4e5d2;
+    --v-success-lighten5: #c7e7d4;
+    --v-success-darken1: #52b37b;
+    --v-success-darken2: #357a52;
+    --v-success-darken3: #2f6b48;
+    --v-success-darken4: #234f35;
+    --v-warning-base: #e6c88a;
+    --v-warning-lighten1: #ead09b;
+    --v-warning-lighten2: #edd8ac;
+    --v-warning-lighten3: #eedab0;
+    --v-warning-lighten4: #f6ecd6;
+    --v-warning-lighten5: #f7eeda;
+    --v-warning-darken1: #d9ac4f;
+    --v-warning-darken2: #ad8125;
+    --v-warning-darken3: #9c7421;
+    --v-warning-darken4: #7b5b1a;
+    --v-background-base: #17202c;
+    --v-background-lighten1: #1e2a39;
+    --v-background-lighten2: #253347;
+    --v-background-lighten3: #27364a;
+    --v-background-lighten4: #374c68;
+    --v-background-lighten5: #384e6c;
+    --v-background-darken1: #000000;
+    --v-background-darken2: #000000;
+    --v-background-darken3: #000000;
+    --v-background-darken4: #000000;
+  }
+  :root:has(.theme--dark) ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  :root:has(.theme--dark) input::placeholder,
+  :root:has(.theme--dark) textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  :root:has(.theme--dark) div.v-application {
+    background: #17202c !important;
+    color: #dce6ee;
+  }
+  :root:has(.theme--dark) header#top-bar,
+  :root:has(.theme--dark) header.v-toolbar,
+  :root:has(.theme--dark) div.v-navigation-drawer__content,
+  :root:has(.theme--dark) div#bottom-bar,
+  :root:has(.theme--dark) div.v-main__wrap > div,
+  :root:has(.theme--dark) div.v-select__selections,
+  :root:has(.theme--dark) div.v-slide-group__wrapper,
+  :root:has(.theme--dark) div.v-bottom-navigation,
+  :root:has(.theme--dark) div.v-select__slot,
+  :root:has(.theme--dark) div.v-input__slot,
+  :root:has(.theme--dark) div.v-overlay__scrim {
+    background: #17202c !important;
+  }
+  :root:has(.theme--dark) div.v-sheet {
+    background: #17202c;
+    border-color: #17202c;
+  }
+  :root:has(.theme--dark) .v-btn.v-btn--has-bg:not(.nav-btn) {
+    background-color: #202b3a !important;
+  }
+  :root:has(.theme--dark) .v-list,
+  :root:has(.theme--dark) .v-list-item,
+  :root:has(.theme--dark) .v-card,
+  :root:has(.theme--dark) .v-sheet,
+  :root:has(.theme--dark) .v-select__selections,
+  :root:has(.theme--dark) .v-label,
+  :root:has(.theme--dark) .text--secondary,
+  :root:has(.theme--dark) .v-input__slot input {
+    color: #dce6ee !important;
+  }
+  :root:has(.theme--dark) .v-list path:not([fill*="iid-1"]),
+  :root:has(.theme--dark) .v-list-item path:not([fill*="iid-1"]),
+  :root:has(.theme--dark) .v-card path:not([fill*="iid-1"]),
+  :root:has(.theme--dark) .v-sheet path:not([fill*="iid-1"]),
+  :root:has(.theme--dark) .v-select__selections path:not([fill*="iid-1"]),
+  :root:has(.theme--dark) .v-label path:not([fill*="iid-1"]),
+  :root:has(.theme--dark) .text--secondary path:not([fill*="iid-1"]),
+  :root:has(.theme--dark) .v-input__slot input path:not([fill*="iid-1"]) {
+    fill: #dce6ee;
+  }
+  :root:has(.theme--dark) .v-messages,
+  :root:has(.theme--dark) .v-list-item__subtitle,
+  :root:has(.theme--dark) .v-tab:not(.v-tab--active) {
+    color: #92a7ba !important;
+  }
+  :root:has(.theme--dark) svg.logo path {
+    fill: #83c0d6 !important;
+  }
+  :root:has(.theme--dark) svg.logo path:last-child {
+    fill: #689ee1 !important;
+  }
+  :root:has(.theme--dark) .v-chip {
+    background: #8ab4e8;
+  }
+  :root:has(.theme--dark) .primary--text,
+  :root:has(.theme--dark) .name-vtuber {
+    color: #8bc4d9 !important;
+  }
+  :root:has(.theme--dark) .text-live {
+    color: #d96373;
+  }
+  :root:has(.theme--dark) .stream-count-chip {
+    color: #0c1118 !important;
+  }
+  :root:has(.theme--dark) .nav-btn.v-btn--active {
+    color: #8bc4d9 !important;
+  }
+  :root:has(.theme--dark) div.v-sheet.v-alert {
+    background: none !important;
+    color: #e6c88a !important;
+  }
+  :root:has(.theme--dark) div.v-sheet.v-alert .v-icon path {
+    fill: #e6c88a !important;
+  }
+  :root:has(.theme--dark) hr {
+    border-color: #17202c;
+  }
+  :root:has(.theme--dark) div.v-snack {
+    color: #dce6ee;
+  }
+  :root:has(.theme--dark) div.v-snack div.v-sheet {
+    background: #202b3a !important;
+  }
+  :root:has(.theme--dark) div.v-snack button.v-btn--text {
+    color: #dce6ee !important;
+  }
+  :root:has(.theme--dark) div.v-snack button.v-btn--is-elevated.v-btn--has-bg {
+    background: #8bc4d9 !important;
+    color: #17202c;
+  }
+  :root:has(.theme--light) {
+    color-scheme: dark;
+    --v-anchor-base: #8bc4d9;
+    --v-primary-base: #8bc4d9;
+    --v-primary-lighten1: #9accde;
+    --v-primary-lighten2: #aad4e3;
+    --v-primary-lighten3: #aed6e4;
+    --v-primary-lighten4: #d0e7f0;
+    --v-primary-lighten5: #d4e9f1;
+    --v-primary-darken1: #55a9c7;
+    --v-primary-darken2: #317a95;
+    --v-primary-darken3: #2c6d86;
+    --v-primary-darken4: #225467;
+    --v-accent-base: #8bc4d9;
+    --v-accent-lighten1: #9accde;
+    --v-accent-lighten2: #aad4e3;
+    --v-accent-lighten3: #aed6e4;
+    --v-accent-lighten4: #d0e7f0;
+    --v-accent-lighten5: #d4e9f1;
+    --v-accent-darken1: #55a9c7;
+    --v-accent-darken2: #317a95;
+    --v-accent-darken3: #2c6d86;
+    --v-accent-darken4: #225467;
+    --v-secondary-base: #8bc4d9;
+    --v-secondary-lighten1: #9accde;
+    --v-secondary-lighten2: #aad4e3;
+    --v-secondary-lighten3: #aed6e4;
+    --v-secondary-lighten4: #d0e7f0;
+    --v-secondary-lighten5: #d4e9f1;
+    --v-secondary-darken1: #55a9c7;
+    --v-secondary-darken2: #317a95;
+    --v-secondary-darken3: #2c6d86;
+    --v-secondary-darken4: #225467;
+    --v-error-base: #d96373;
+    --v-error-lighten1: #dd7382;
+    --v-error-lighten2: #e18490;
+    --v-error-lighten3: #e28894;
+    --v-error-lighten4: #ebadb5;
+    --v-error-lighten5: #ecb1b9;
+    --v-error-darken1: #c53044;
+    --v-error-darken2: #7f1f2c;
+    --v-error-darken3: #6f1b26;
+    --v-error-darken4: #4e131b;
+    --v-info-base: #8ab4e8;
+    --v-info-lighten1: #9bbfeb;
+    --v-info-lighten2: #accaef;
+    --v-info-lighten3: #b0cdf0;
+    --v-info-lighten4: #d7e5f7;
+    --v-info-lighten5: #dbe8f8;
+    --v-info-darken1: #4e8edc;
+    --v-info-darken2: #2362b1;
+    --v-info-darken3: #1f59a0;
+    --v-info-darken4: #19467e;
+    --v-success-base: #84c9a1;
+    --v-success-lighten1: #92cfac;
+    --v-success-lighten2: #a0d5b7;
+    --v-success-lighten3: #a4d7b9;
+    --v-success-lighten4: #c4e5d2;
+    --v-success-lighten5: #c7e7d4;
+    --v-success-darken1: #52b37b;
+    --v-success-darken2: #357a52;
+    --v-success-darken3: #2f6b48;
+    --v-success-darken4: #234f35;
+    --v-warning-base: #e6c88a;
+    --v-warning-lighten1: #ead09b;
+    --v-warning-lighten2: #edd8ac;
+    --v-warning-lighten3: #eedab0;
+    --v-warning-lighten4: #f6ecd6;
+    --v-warning-lighten5: #f7eeda;
+    --v-warning-darken1: #d9ac4f;
+    --v-warning-darken2: #ad8125;
+    --v-warning-darken3: #9c7421;
+    --v-warning-darken4: #7b5b1a;
+    --v-background-base: #17202c;
+    --v-background-lighten1: #1e2a39;
+    --v-background-lighten2: #253347;
+    --v-background-lighten3: #27364a;
+    --v-background-lighten4: #374c68;
+    --v-background-lighten5: #384e6c;
+    --v-background-darken1: #000000;
+    --v-background-darken2: #000000;
+    --v-background-darken3: #000000;
+    --v-background-darken4: #000000;
+  }
+  :root:has(.theme--light) ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  :root:has(.theme--light) input::placeholder,
+  :root:has(.theme--light) textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  :root:has(.theme--light) div.v-application {
+    background: #17202c !important;
+    color: #dce6ee;
+  }
+  :root:has(.theme--light) header#top-bar,
+  :root:has(.theme--light) header.v-toolbar,
+  :root:has(.theme--light) div.v-navigation-drawer__content,
+  :root:has(.theme--light) div#bottom-bar,
+  :root:has(.theme--light) div.v-main__wrap > div,
+  :root:has(.theme--light) div.v-select__selections,
+  :root:has(.theme--light) div.v-slide-group__wrapper,
+  :root:has(.theme--light) div.v-bottom-navigation,
+  :root:has(.theme--light) div.v-select__slot,
+  :root:has(.theme--light) div.v-input__slot,
+  :root:has(.theme--light) div.v-overlay__scrim {
+    background: #17202c !important;
+  }
+  :root:has(.theme--light) div.v-sheet {
+    background: #17202c;
+    border-color: #17202c;
+  }
+  :root:has(.theme--light) .v-btn.v-btn--has-bg:not(.nav-btn) {
+    background-color: #202b3a !important;
+  }
+  :root:has(.theme--light) .v-list,
+  :root:has(.theme--light) .v-list-item,
+  :root:has(.theme--light) .v-card,
+  :root:has(.theme--light) .v-sheet,
+  :root:has(.theme--light) .v-select__selections,
+  :root:has(.theme--light) .v-label,
+  :root:has(.theme--light) .text--secondary,
+  :root:has(.theme--light) .v-input__slot input {
+    color: #dce6ee !important;
+  }
+  :root:has(.theme--light) .v-list path:not([fill*="iid-1"]),
+  :root:has(.theme--light) .v-list-item path:not([fill*="iid-1"]),
+  :root:has(.theme--light) .v-card path:not([fill*="iid-1"]),
+  :root:has(.theme--light) .v-sheet path:not([fill*="iid-1"]),
+  :root:has(.theme--light) .v-select__selections path:not([fill*="iid-1"]),
+  :root:has(.theme--light) .v-label path:not([fill*="iid-1"]),
+  :root:has(.theme--light) .text--secondary path:not([fill*="iid-1"]),
+  :root:has(.theme--light) .v-input__slot input path:not([fill*="iid-1"]) {
+    fill: #dce6ee;
+  }
+  :root:has(.theme--light) .v-messages,
+  :root:has(.theme--light) .v-list-item__subtitle,
+  :root:has(.theme--light) .v-tab:not(.v-tab--active) {
+    color: #92a7ba !important;
+  }
+  :root:has(.theme--light) svg.logo path {
+    fill: #83c0d6 !important;
+  }
+  :root:has(.theme--light) svg.logo path:last-child {
+    fill: #689ee1 !important;
+  }
+  :root:has(.theme--light) .v-chip {
+    background: #8ab4e8;
+  }
+  :root:has(.theme--light) .primary--text,
+  :root:has(.theme--light) .name-vtuber {
+    color: #8bc4d9 !important;
+  }
+  :root:has(.theme--light) .text-live {
+    color: #d96373;
+  }
+  :root:has(.theme--light) .stream-count-chip {
+    color: #0c1118 !important;
+  }
+  :root:has(.theme--light) .nav-btn.v-btn--active {
+    color: #8bc4d9 !important;
+  }
+  :root:has(.theme--light) div.v-sheet.v-alert {
+    background: none !important;
+    color: #e6c88a !important;
+  }
+  :root:has(.theme--light) div.v-sheet.v-alert .v-icon path {
+    fill: #e6c88a !important;
+  }
+  :root:has(.theme--light) hr {
+    border-color: #17202c;
+  }
+  :root:has(.theme--light) div.v-snack {
+    color: #dce6ee;
+  }
+  :root:has(.theme--light) div.v-snack div.v-sheet {
+    background: #202b3a !important;
+  }
+  :root:has(.theme--light) div.v-snack button.v-btn--text {
+    color: #dce6ee !important;
+  }
+  :root:has(.theme--light) div.v-snack button.v-btn--is-elevated.v-btn--has-bg {
+    background: #8bc4d9 !important;
+    color: #17202c;
+  }

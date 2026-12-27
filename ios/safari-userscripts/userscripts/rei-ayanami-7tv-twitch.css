@@ -1,0 +1,230 @@
+/* ==UserStyle==
+@name        Rei Ayanami - 7TV (Twitch)
+@description Cold clinical slate & ice-blue Rei Ayanami theme for 7TV (Twitch)
+@version     1.0.0
+@match       *://*.twitch.tv/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+.tw-root--theme-dark {
+    --seventv-text-color-normal: #dce6ee;
+    --seventv-text-color-secondary: #92a7ba;
+    --seventv-border-transparent-1: #202b3a;
+    --seventv-background-shade-1: #17202c;
+    --seventv-background-shade-2: #10161f;
+    --seventv-background-shade-3: #0c1118;
+    --seventv-background-transparent-1: #17202c;
+    --seventv-background-transparent-2: #10161f;
+    --seventv-background-transparent-3: #10161f;
+    --seventv-highlight-neutral-1: #202b3a;
+    --seventv-input-background: #10161f;
+    --seventv-input-border: #202b3a;
+    --seventv-subscriber-color: #e6c88a;
+    --seventv-highlight-color: #8bc4d9;
+    --seventv-highlight-dim-color: rgba(139, 196, 217, 0.2);
+    --seventv-primary: #8bc4d9;
+    --seventv-accent: #84c9a1;
+    --seventv-warning: #df9162;
+    --seventv-muted: #92a7ba;
+  }
+  .tw-root--theme-dark .seventv-transparent {
+    --seventv-border-transparent-1: rgba(32, 43, 58, 0.77);
+    --seventv-background-transparent-1: rgba(23, 32, 44, 0.77);
+    --seventv-background-transparent-2: rgba(16, 22, 31, 0.59);
+    --seventv-background-transparent-3: rgba(16, 22, 31, 0.71);
+  }
+  .tw-root--theme-dark .seventv-announce-message-container .announce-header {
+    background-color: #0c1118;
+  }
+  .tw-root--theme-dark .seventv-announce-message-container .announce-message {
+    background-color: #17202c;
+  }
+  .tw-root--theme-dark .grabbable-inner,
+  .tw-root--theme-dark .grabbable-outer {
+    --color-border-input: #92a7ba;
+  }
+  .tw-root--theme-dark .seventv-user-message {
+    /* First time chatter */
+    /* Mention */
+    /* Blocked */
+    /* Raider */
+    /* Returning chatter */
+  }
+  .tw-root--theme-dark .seventv-user-message[style*="--seventv-highlight-color: #c832c8"] {
+    --seventv-highlight-color: #b5a4dc !important;
+    --seventv-highlight-dim-color: rgba(181, 164, 220, 0.1) !important;
+  }
+  .tw-root--theme-dark .seventv-user-message[style*="--seventv-highlight-color: #e13232"] {
+    --seventv-highlight-color: #d96373 !important;
+    --seventv-highlight-dim-color: rgba(217, 99, 115, 0.1) !important;
+  }
+  .tw-root--theme-dark .seventv-user-message[style*="--seventv-highlight-color: #9488855A"] {
+    --seventv-highlight-color: #202b3a !important;
+  }
+  .tw-root--theme-dark .seventv-user-message[style*="--seventv-highlight-color: #6dd126"] {
+    --seventv-highlight-color: #84c9a1 !important;
+    --seventv-highlight-dim-color: rgba(132, 201, 161, 0.1) !important;
+  }
+  .tw-root--theme-dark .seventv-user-message[style*="--seventv-highlight-color: #3296e6"] {
+    --seventv-highlight-color: #8ab4e8 !important;
+    --seventv-highlight-dim-color: rgba(138, 180, 232, 0.1) !important;
+  }
+  .tw-root--theme-dark .seventv-chat-message-container:hover .seventv-chat-message-background {
+    background-color: #202b3a;
+  }
+  .tw-root--theme-dark .seventv-sub-message-container,
+  .tw-root--theme-dark .seventv-reward-message-container {
+    background-color: #17202c;
+  }
+  .tw-root--theme-dark .seventv-settings-category .seventv-settings-category-dropdown .seventv-settings-subcategory:hover {
+    background-color: #17202c !important;
+  }
+  .tw-root--theme-dark .seventv-settings-category .seventv-settings-category-dropdown .seventv-settings-subcategory.intersect {
+    background-color: #202b3a !important;
+  }
+  .tw-root--theme-dark .seventv-settings-category .settings-category-header:hover,
+  .tw-root--theme-dark .seventv-settings-category .settings-category-header:focus-within {
+    background-color: #17202c;
+  }
+  .tw-root--theme-dark .seventv-settings-category[in-view="true"] > .settings-category-header {
+    background-color: #202b3a;
+  }
+  .tw-root--theme-dark .paint-tool-home h6[style="color: red;"] {
+    color: #df9162 !important;
+  }
+  .tw-root--theme-dark section[timeline-id="LIVE"] label,
+  .tw-root--theme-dark section[timeline-id="LIVE"] div[selector="date-boundary"] {
+    color: #d96373;
+    border-color: #d96373;
+  }
+  .tw-root--theme-dark .seventv-emote-container[zero-width="true"] {
+    border-color: #e6c88a;
+  }
+  .tw-root--theme-dark .scope-labels .label-global {
+    color: #84c9a1;
+  }
+  .tw-root--theme-dark .scope-labels .label-sub-feature {
+    color: #e6c88a;
+  }
+  .tw-root--theme-dark [style*="rgb(255, 255, 255)"] .seventv-chat-user-username span {
+    color: #dce6ee !important;
+  }
+  .tw-root--theme-dark .seventv-chat-mod-buttons {
+    color: #92a7ba;
+  }
+  .tw-root--theme-dark .seventv-chat-mod-buttons svg:hover {
+    color: #dce6ee;
+  }
+  .tw-root--theme-light {
+    --seventv-text-color-normal: #dce6ee;
+    --seventv-text-color-secondary: #92a7ba;
+    --seventv-border-transparent-1: #202b3a;
+    --seventv-background-shade-1: #17202c;
+    --seventv-background-shade-2: #10161f;
+    --seventv-background-shade-3: #0c1118;
+    --seventv-background-transparent-1: #17202c;
+    --seventv-background-transparent-2: #10161f;
+    --seventv-background-transparent-3: #10161f;
+    --seventv-highlight-neutral-1: #202b3a;
+    --seventv-input-background: #10161f;
+    --seventv-input-border: #202b3a;
+    --seventv-subscriber-color: #e6c88a;
+    --seventv-highlight-color: #8bc4d9;
+    --seventv-highlight-dim-color: rgba(139, 196, 217, 0.2);
+    --seventv-primary: #8bc4d9;
+    --seventv-accent: #84c9a1;
+    --seventv-warning: #df9162;
+    --seventv-muted: #92a7ba;
+  }
+  .tw-root--theme-light .seventv-transparent {
+    --seventv-border-transparent-1: rgba(32, 43, 58, 0.77);
+    --seventv-background-transparent-1: rgba(23, 32, 44, 0.77);
+    --seventv-background-transparent-2: rgba(16, 22, 31, 0.59);
+    --seventv-background-transparent-3: rgba(16, 22, 31, 0.71);
+  }
+  .tw-root--theme-light .seventv-announce-message-container .announce-header {
+    background-color: #0c1118;
+  }
+  .tw-root--theme-light .seventv-announce-message-container .announce-message {
+    background-color: #17202c;
+  }
+  .tw-root--theme-light .grabbable-inner,
+  .tw-root--theme-light .grabbable-outer {
+    --color-border-input: #92a7ba;
+  }
+  .tw-root--theme-light .seventv-user-message {
+    /* First time chatter */
+    /* Mention */
+    /* Blocked */
+    /* Raider */
+    /* Returning chatter */
+  }
+  .tw-root--theme-light .seventv-user-message[style*="--seventv-highlight-color: #c832c8"] {
+    --seventv-highlight-color: #b5a4dc !important;
+    --seventv-highlight-dim-color: rgba(181, 164, 220, 0.1) !important;
+  }
+  .tw-root--theme-light .seventv-user-message[style*="--seventv-highlight-color: #e13232"] {
+    --seventv-highlight-color: #d96373 !important;
+    --seventv-highlight-dim-color: rgba(217, 99, 115, 0.1) !important;
+  }
+  .tw-root--theme-light .seventv-user-message[style*="--seventv-highlight-color: #9488855A"] {
+    --seventv-highlight-color: #202b3a !important;
+  }
+  .tw-root--theme-light .seventv-user-message[style*="--seventv-highlight-color: #6dd126"] {
+    --seventv-highlight-color: #84c9a1 !important;
+    --seventv-highlight-dim-color: rgba(132, 201, 161, 0.1) !important;
+  }
+  .tw-root--theme-light .seventv-user-message[style*="--seventv-highlight-color: #3296e6"] {
+    --seventv-highlight-color: #8ab4e8 !important;
+    --seventv-highlight-dim-color: rgba(138, 180, 232, 0.1) !important;
+  }
+  .tw-root--theme-light .seventv-chat-message-container:hover .seventv-chat-message-background {
+    background-color: #202b3a;
+  }
+  .tw-root--theme-light .seventv-sub-message-container,
+  .tw-root--theme-light .seventv-reward-message-container {
+    background-color: #17202c;
+  }
+  .tw-root--theme-light .seventv-settings-category .seventv-settings-category-dropdown .seventv-settings-subcategory:hover {
+    background-color: #17202c !important;
+  }
+  .tw-root--theme-light .seventv-settings-category .seventv-settings-category-dropdown .seventv-settings-subcategory.intersect {
+    background-color: #202b3a !important;
+  }
+  .tw-root--theme-light .seventv-settings-category .settings-category-header:hover,
+  .tw-root--theme-light .seventv-settings-category .settings-category-header:focus-within {
+    background-color: #17202c;
+  }
+  .tw-root--theme-light .seventv-settings-category[in-view="true"] > .settings-category-header {
+    background-color: #202b3a;
+  }
+  .tw-root--theme-light .paint-tool-home h6[style="color: red;"] {
+    color: #df9162 !important;
+  }
+  .tw-root--theme-light section[timeline-id="LIVE"] label,
+  .tw-root--theme-light section[timeline-id="LIVE"] div[selector="date-boundary"] {
+    color: #d96373;
+    border-color: #d96373;
+  }
+  .tw-root--theme-light .seventv-emote-container[zero-width="true"] {
+    border-color: #e6c88a;
+  }
+  .tw-root--theme-light .scope-labels .label-global {
+    color: #84c9a1;
+  }
+  .tw-root--theme-light .scope-labels .label-sub-feature {
+    color: #e6c88a;
+  }
+  .tw-root--theme-light [style*="rgb(255, 255, 255)"] .seventv-chat-user-username span {
+    color: #dce6ee !important;
+  }
+  .tw-root--theme-light .seventv-chat-mod-buttons {
+    color: #92a7ba;
+  }
+  .tw-root--theme-light .seventv-chat-mod-buttons svg:hover {
+    color: #dce6ee;
+  }

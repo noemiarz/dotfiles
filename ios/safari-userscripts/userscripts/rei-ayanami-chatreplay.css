@@ -1,0 +1,294 @@
+/* ==UserStyle==
+@name        Rei Ayanami - ChatReplay
+@description Cold clinical slate & ice-blue Rei Ayanami theme for ChatReplay
+@version     1.0.0
+@match       *://*.chatreplay.stream/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+:root[dark] #chat-container {
+    color-scheme: dark;
+    color: #dce6ee;
+    --text-color: #dce6ee;
+    --timestamp-color: #c2d0dc;
+    --bg-color: #17202c;
+    --bg-color-transparent: rgba(23, 32, 44, 0.1);
+    --settings-bg-color: #10161f;
+    --btn-bg-color: #202b3a;
+    --bg-color-highlight: #202b3a;
+    --scrollbar-thumb: #202b3a;
+    --btn-hover-bg: #29374a;
+    --link-color: #8bc4d9;
+    --border-color: #202b3a;
+    --settings-shadow: 0 4px 8px rgba(12, 17, 24, 0.4), 0 0 4px fade(#0c1118, 40%);
+  }
+  :root[dark] #chat-container ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  :root[dark] #chat-container input::placeholder,
+  :root[dark] #chat-container textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  :root[dark] #chat-container a:not(.username),
+  :root[dark] #chat-container i {
+    color: #8bc4d9;
+  }
+  :root[dark] #chat-container .message-notice {
+    border-left-color: #8bc4d9;
+  }
+  :root[dark] #chat-container .message--highlighted a {
+    color: #8bc4d9;
+  }
+  :root[dark] #chat-container .message--highlighted {
+    background: #8bc4d9;
+    border-color: #8bc4d9;
+    color: #17202c;
+    text-shadow: none;
+  }
+  :root[dark] #chat-container .red-dot::after {
+    background: #d96373;
+  }
+  :root[dark] #chat-container[overlay] {
+    --bg-color: rgba(#17202c, var(--overlay-opacity));
+    --bg-color-highlight: rgba(23, 32, 44, 0.4);
+    --text-shadow: -1px -1px 0px #17202c, 0px -1px 0px #17202c, 1px -1px 0px #17202c, -1px 0px
+          0px #17202c, 1px 0px 0px #17202c, -1px 1px 0px #17202c, 0px 1px 0px #17202c,
+          1px 1px 0px #17202c;
+    --text-color: #dce6ee;
+  }
+  :root[dark] #chat-container .resume-scroll {
+    background-color: #202b3a;
+  }
+  @keyframes rotating {
+    0% {
+      transform: rotate(0);
+    }
+    100% {
+      transform: rotate(360deg);
+      scale: 1.5;
+      fill: #d96373;
+    }
+  }
+  :root #chat-container {
+    color-scheme: dark;
+    color: #dce6ee;
+    --text-color: #dce6ee;
+    --timestamp-color: #c2d0dc;
+    --bg-color: #17202c;
+    --bg-color-transparent: rgba(23, 32, 44, 0.1);
+    --settings-bg-color: #10161f;
+    --btn-bg-color: #202b3a;
+    --bg-color-highlight: #202b3a;
+    --scrollbar-thumb: #202b3a;
+    --btn-hover-bg: #29374a;
+    --link-color: #8bc4d9;
+    --border-color: #202b3a;
+    --settings-shadow: 0 4px 8px rgba(12, 17, 24, 0.4), 0 0 4px fade(#0c1118, 40%);
+  }
+  :root #chat-container ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  :root #chat-container input::placeholder,
+  :root #chat-container textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  :root #chat-container a:not(.username),
+  :root #chat-container i {
+    color: #8bc4d9;
+  }
+  :root #chat-container .message-notice {
+    border-left-color: #8bc4d9;
+  }
+  :root #chat-container .message--highlighted a {
+    color: #8bc4d9;
+  }
+  :root #chat-container .message--highlighted {
+    background: #8bc4d9;
+    border-color: #8bc4d9;
+    color: #17202c;
+    text-shadow: none;
+  }
+  :root #chat-container .red-dot::after {
+    background: #d96373;
+  }
+  :root #chat-container[overlay] {
+    --bg-color: rgba(#17202c, var(--overlay-opacity));
+    --bg-color-highlight: rgba(23, 32, 44, 0.4);
+    --text-shadow: -1px -1px 0px #17202c, 0px -1px 0px #17202c, 1px -1px 0px #17202c, -1px 0px
+          0px #17202c, 1px 0px 0px #17202c, -1px 1px 0px #17202c, 0px 1px 0px #17202c,
+          1px 1px 0px #17202c;
+    --text-color: #dce6ee;
+  }
+  :root #chat-container .resume-scroll {
+    background-color: #202b3a;
+  }
+  @keyframes rotating {
+    0% {
+      transform: rotate(0);
+    }
+    100% {
+      transform: rotate(360deg);
+      scale: 1.5;
+      fill: #d96373;
+    }
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      color-scheme: dark;
+      background-color: #17202c;
+      color: #dce6ee;
+    }
+    :root ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    @keyframes rotating {
+      0% {
+        transform: rotate(0);
+      }
+      100% {
+        transform: rotate(360deg);
+        scale: 1.5;
+        fill: #d96373;
+      }
+    }
+    :root body {
+      color: #dce6ee;
+    }
+    :root .card {
+      background: rgba(12, 17, 24, 0.8);
+    }
+    :root .card.c1cw4bqg.c1cw4bqg {
+      color: #92a7ba;
+    }
+    :root a,
+    :root i {
+      color: #8bc4d9;
+    }
+    :root button.gradient,
+    :root .btn.gradient {
+      background: linear-gradient(45deg, #8bc4d9, #8c8bd9);
+      color: #17202c;
+      text-shadow: none;
+    }
+    :root button:not(.custom),
+    :root .btn {
+      background: #202b3a;
+      text-shadow: none;
+      color: #dce6ee;
+    }
+    :root .item.zmyc33:hover,
+    :root .item.active.zmyc33 {
+      background-color: #202b3a;
+    }
+    :root .video-title.damcrq,
+    :root .logo-text.c1j5psx1.c1j5psx1 {
+      color: #dce6ee;
+    }
+    :root [d="M 4,0 1,3 v 10 h 4 v 3 l 3,-3 h 2 L 15,8 V 0 Z m 10,7 -3,3 H 9 L 7,12 V 10 H 5 V 1 h 9 z"],
+    :root [d="m 8.5,3 3,2 -3,2 z"] {
+      fill: #8bc4d9;
+    }
+    :root [d="m 4,1 h 10 v 7 l -4,4 H 4 Z"] {
+      fill: #17202c;
+    }
+    :root .delete.c19loos5.c19loos5 {
+      border-color: #d96373;
+    }
+    :root .mark.z8oy0d.z8oy0d {
+      background: #8bc4d9;
+      color: #17202c;
+    }
+    :root .bg.c1ejz165.c1ejz165 {
+      opacity: 0.2;
+      filter: blur(20px);
+    }
+    :root #inner-a.tmgko.tmgko {
+      background: #10161f;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      background-color: #17202c;
+      color: #dce6ee;
+    }
+    :root ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    @keyframes rotating {
+      0% {
+        transform: rotate(0);
+      }
+      100% {
+        transform: rotate(360deg);
+        scale: 1.5;
+        fill: #d96373;
+      }
+    }
+    :root body {
+      color: #dce6ee;
+    }
+    :root .card {
+      background: rgba(12, 17, 24, 0.8);
+    }
+    :root .card.c1cw4bqg.c1cw4bqg {
+      color: #92a7ba;
+    }
+    :root a,
+    :root i {
+      color: #8bc4d9;
+    }
+    :root button.gradient,
+    :root .btn.gradient {
+      background: linear-gradient(45deg, #8bc4d9, #8c8bd9);
+      color: #17202c;
+      text-shadow: none;
+    }
+    :root button:not(.custom),
+    :root .btn {
+      background: #202b3a;
+      text-shadow: none;
+      color: #dce6ee;
+    }
+    :root .item.zmyc33:hover,
+    :root .item.active.zmyc33 {
+      background-color: #202b3a;
+    }
+    :root .video-title.damcrq,
+    :root .logo-text.c1j5psx1.c1j5psx1 {
+      color: #dce6ee;
+    }
+    :root [d="M 4,0 1,3 v 10 h 4 v 3 l 3,-3 h 2 L 15,8 V 0 Z m 10,7 -3,3 H 9 L 7,12 V 10 H 5 V 1 h 9 z"],
+    :root [d="m 8.5,3 3,2 -3,2 z"] {
+      fill: #8bc4d9;
+    }
+    :root [d="m 4,1 h 10 v 7 l -4,4 H 4 Z"] {
+      fill: #17202c;
+    }
+    :root .delete.c19loos5.c19loos5 {
+      border-color: #d96373;
+    }
+    :root .mark.z8oy0d.z8oy0d {
+      background: #8bc4d9;
+      color: #17202c;
+    }
+    :root .bg.c1ejz165.c1ejz165 {
+      opacity: 0.2;
+      filter: blur(20px);
+    }
+    :root #inner-a.tmgko.tmgko {
+      background: #10161f;
+    }
+  }

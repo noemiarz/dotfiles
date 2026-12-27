@@ -1,0 +1,1005 @@
+/* ==UserStyle==
+@name        Rei Ayanami - AniList/AniChart
+@description Cold clinical slate & ice-blue Rei Ayanami theme for AniList/AniChart
+@version     1.0.0
+@match       *://*.anilist.co/*
+@match       *://*.anichart.net/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+body:not(.site-theme-dark) {
+    color-scheme: dark;
+    --color-background-blue-dark: 194, 208, 220;
+    --color-overlay: 32, 43, 58;
+    --color-shadow: 16, 22, 31;
+    --color-shadow-dark: 185.67307692, 205.48076923, 221.32692308;
+    --color-shadow-blue: 138, 180, 232;
+    --color-text-light: 194, 208, 220;
+    --color-text-lighter: 146, 167, 186;
+    --color-text-bright: 220, 230, 238;
+    --color-blue: 139, 196, 217;
+    --color-white: 255, 255, 255;
+    --color-black: 0, 0, 0;
+    --color-red: 217, 99, 115;
+    --color-peach: 207, 80, 98;
+    --color-orange: 223, 145, 98;
+    --color-yellow: 230, 200, 138;
+    --color-green: 132, 201, 161;
+    --color-blue-100: 220, 230, 238;
+    --color-blue-200: 220, 230, 238;
+    --color-blue-300: 220, 230, 238;
+    --color-blue-400: 123, 182, 216;
+    --color-blue-500: 123, 182, 216;
+    --color-blue-600: 138, 180, 232;
+    --color-blue-700: 138, 180, 232;
+    --color-blue-800: 138, 180, 232;
+    --color-blue-900: 138, 180, 232;
+    --color-blue-1000: 138, 180, 232;
+    --color-green-100: 139, 196, 217;
+    --color-green-200: 132, 201, 161;
+    --color-green-300: 132, 201, 161;
+    --color-green-400: 132, 201, 161;
+    --color-green-500: 132, 201, 161;
+    --color-green-600: 132, 201, 161;
+    --color-green-700: 132, 201, 161;
+    --color-green-800: 132, 201, 161;
+    --color-red-100: 220, 230, 238;
+    --color-red-200: 223, 192, 200;
+    --color-red-300: 207, 80, 98;
+    --color-red-400: 217, 99, 115;
+    --color-red-500: 217, 99, 115;
+    --color-red-600: 217, 99, 115;
+    --color-red-700: 217, 99, 115;
+    --color-background: 12, 17, 24;
+    --color-foreground: 23, 32, 44;
+    --color-foreground-grey: 32, 43, 58;
+    --color-foreground-grey-dark: 22.93333333, 30.81666667, 41.56666667;
+    --color-foreground-blue: 16, 22, 31;
+    --color-foreground-blue-dark: 16, 22, 31;
+    --color-text: 220, 230, 238;
+    --color-text-light: 146, 167, 186;
+    --color-text-lighter: 194, 208, 220;
+    --color-shadow-dark: 12, 17, 24;
+    --color-shadow-blue: 12, 17, 24;
+    --color-background-1200: 220, 230, 238;
+    --color-background-1100: 220, 230, 238;
+    --color-background-1000: 220, 230, 238;
+    --color-background-900: 194, 208, 220;
+    --color-background-800: 146, 167, 186;
+    --color-background-700: 41, 55, 74;
+    --color-background-600: 32, 43, 58;
+    --color-background-500: 32, 43, 58;
+    --color-background-400: 32, 43, 58;
+    --color-background-300: 23, 32, 44;
+    --color-background-200: 16, 22, 31;
+    --color-background-100: 12, 17, 24;
+    --color-gray-1200: 220, 230, 238;
+    --color-gray-1100: 220, 230, 238;
+    --color-gray-1000: 220, 230, 238;
+    --color-gray-900: 220, 230, 238;
+    --color-gray-800: 123, 144, 163;
+    --color-gray-700: 102, 122, 141;
+    --color-gray-600: 85, 104, 123;
+    --color-gray-500: 53, 70, 92;
+    --color-gray-400: 41, 55, 74;
+    --color-gray-300: 32, 43, 58;
+    --color-gray-200: 16, 22, 31;
+    --color-gray-100: 12, 17, 24;
+    --color-blue-dim: 110.83441558, 171.73026973, 194.16558442;
+    /* DARK THEME NAV BAR */
+    /* -----------------PROFILE FIXES----------------- */
+    /* Fixes gap between stats */
+    /* ----Tracking Status List Stuff---- */
+    /* ---------SCORE TWEAKS-------------- */
+    /* --------------FOOTER--------------- */
+    /* ------------------SEARCH PAGES------------------ */
+    /* ------------------MISC EDITS-------------------- */
+    /* --Reset button in notifications----- */
+    /* Publish Button in Replies and Messages */
+    /* Mod Stuff */
+    /* Accent Text */
+    /* ------------IMAGE COVER------------ */
+    /* --------SETTINGS-------- */
+    /* --------HIDE SCROLLBAR IN BIO----- */
+    /* --------REMOVE DROPDOWN SHADOWS----- */
+    /* ---------ANILIST LIKER PLUGIN------ */
+    /* ---------AUTOMAIL TWEAKS--------- */
+  }
+  body:not(.site-theme-dark) ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  body:not(.site-theme-dark) input::placeholder,
+  body:not(.site-theme-dark) textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  body:not(.site-theme-dark) .nav-unscoped {
+    background-color: #10161f;
+  }
+  body:not(.site-theme-dark) .nav-unscoped.transparent {
+    background-color: rgba(16, 22, 31, 0.5);
+  }
+  body:not(.site-theme-dark) .nav-unscoped.transparent:hover {
+    background-color: #10161f;
+    color: #92a7ba;
+  }
+  body:not(.site-theme-dark) .user-page-unscoped.orange {
+    --color-blue: 223, 145, 98;
+    --color-blue-dim: 214.36507937, 115.31746032, 55.63492063;
+  }
+  body:not(.site-theme-dark) .user-page-unscoped.orange .progress .bar {
+    background: linear-gradient(270deg, #d67338, #df9162);
+  }
+  body:not(.site-theme-dark) .user-page-unscoped.green {
+    --color-blue: 132, 201, 161;
+    --color-blue-dim: 96.55932203, 185.44067797, 133.91525424;
+  }
+  body:not(.site-theme-dark) .user-page-unscoped.green .progress .bar {
+    background: linear-gradient(270deg, #61b986, #84c9a1);
+  }
+  body:not(.site-theme-dark) .user-page-unscoped.purple {
+    --color-blue: 181, 164, 220;
+    --color-blue-dim: 151.04761905, 127.16666667, 205.83333333;
+  }
+  body:not(.site-theme-dark) .user-page-unscoped.purple .progress .bar {
+    background: linear-gradient(270deg, #977fce, #b5a4dc);
+  }
+  body:not(.site-theme-dark) .user-page-unscoped.red {
+    --color-blue: 217, 99, 115;
+    --color-blue-dim: 207.01030928, 57.98969072, 78.19587629;
+  }
+  body:not(.site-theme-dark) .user-page-unscoped.red .progress .bar {
+    background: linear-gradient(270deg, #cf3a4e, #d96373);
+  }
+  body:not(.site-theme-dark) .user-page-unscoped.blue {
+    --color-blue: 138, 180, 232;
+    --color-blue-dim: 95.37857143, 152.67857143, 223.62142857;
+  }
+  body:not(.site-theme-dark) .user-page-unscoped.blue .progress .bar {
+    background: linear-gradient(270deg, #5f99e0, #8ab4e8);
+  }
+  body:not(.site-theme-dark) .user-page-unscoped.pink {
+    --color-blue: 227, 168, 196;
+    --color-blue-dim: 214.5826087, 129.4173913, 169.83478261;
+  }
+  body:not(.site-theme-dark) .user-page-unscoped.pink .progress .bar {
+    background: linear-gradient(270deg, #d781aa, #e3a8c4);
+  }
+  body:not(.site-theme-dark) .user-page-unscoped.gray {
+    --color-blue: 102, 122, 141;
+    --color-blue-dim: 80.59259259, 96.39506173, 111.40740741;
+  }
+  body:not(.site-theme-dark) .user-page-unscoped.gray .progress .bar {
+    background: linear-gradient(270deg, #51606f, #667a8d);
+  }
+  body:not(.site-theme-dark) .history-day {
+    --color-foreground-grey-dark: 12, 17, 24;
+  }
+  body:not(.site-theme-dark) .x-axis {
+    --color-background-300: 32, 43, 58;
+  }
+  @media (max-width: 1540px) {
+    body:not(.site-theme-dark) .stats-wrap {
+      grid-row-gap: 25px;
+    }
+  }
+  body:not(.site-theme-dark) .list[data-v-5776f768] {
+    color: #10161f !important;
+  }
+  body:not(.site-theme-dark) .media-card .list-status[status="Repeating"] {
+    background: #e3a8c4;
+  }
+  body:not(.site-theme-dark) .banner .el-icon-arrow-down::before {
+    color: #dce6ee !important;
+  }
+  body:not(.site-theme-dark) .el-textarea__inner::placeholder {
+    color: #667a8d;
+  }
+  body:not(.site-theme-dark) .el-dropdown-menu,
+  body:not(.site-theme-dark) .el-dropdown-menu__item--divided::before,
+  body:not(.site-theme-dark) .el-select-dropdown {
+    background-color: #202b3a !important;
+  }
+  body:not(.site-theme-dark) .el-popper[x-placement^="bottom"] .popper__arrow::after,
+  body:not(.site-theme-dark) .el-popper[x-placement^="bottom"] .popper__arrow,
+  body:not(.site-theme-dark) .el-tooltip__popper[x-placement^="bottom"] .popper__arrow::after,
+  body:not(.site-theme-dark) .el-tooltip__popper[x-placement^="bottom"] .popper__arrow {
+    border-bottom-color: #202b3a;
+  }
+  body:not(.site-theme-dark) .el-popper[x-placement^="top"] .popper__arrow::after,
+  body:not(.site-theme-dark) .el-popper[x-placement^="top"] .popper__arrow,
+  body:not(.site-theme-dark) .el-tooltip__popper[x-placement^="top"] .popper__arrow,
+  body:not(.site-theme-dark) .el-tooltip__popper[x-placement^="top"] .popper__arrow::after {
+    border-top-color: #202b3a;
+  }
+  body:not(.site-theme-dark) .el-dropdown .feed-filter {
+    color: #55687b;
+  }
+  body:not(.site-theme-dark) .el-dropdown-menu {
+    border-color: #dce6ee !important;
+  }
+  body:not(.site-theme-dark) .el-dropdown-menu__item--divided {
+    border-top-color: #29374a;
+  }
+  body:not(.site-theme-dark) .el-select-dropdown__item.hover,
+  body:not(.site-theme-dark) .el-select-dropdown__item:hover {
+    background-color: #17202c;
+  }
+  body:not(.site-theme-dark) .el-select-dropdown__item.selected {
+    color: #8bc4d9;
+  }
+  body:not(.site-theme-dark) .el-tooltip__popper.is-dark {
+    background: #202b3a;
+    color: #dce6ee;
+  }
+  body:not(.site-theme-dark) .tooltip > div {
+    --color-white: 220, 230, 238;
+  }
+  body:not(.site-theme-dark) .dropdown {
+    --color-gray-100: 23, 32, 44;
+    --color-background-100: 23, 32, 44;
+    --color-background-200: 16, 22, 31;
+  }
+  body:not(.site-theme-dark) .medialist .notes {
+    --color-overlay: 32, 43, 58;
+  }
+  body:not(.site-theme-dark) .el-input__inner::placeholder,
+  body:not(.site-theme-dark) .el-input__prefix {
+    color: #667a8d;
+  }
+  body:not(.site-theme-dark) .el-picker-panel {
+    color: #dce6ee;
+    background-color: #202b3a;
+    border-color: #29374a;
+  }
+  body:not(.site-theme-dark) .el-date-table th {
+    color: #667a8d;
+    border-bottom-color: #29374a;
+  }
+  body:not(.site-theme-dark) .el-date-picker__header-label {
+    color: #92a7ba;
+  }
+  body:not(.site-theme-dark) .el-date-picker__header-label:hover {
+    color: #8bc4d9;
+  }
+  body:not(.site-theme-dark) .el-picker-panel__icon-btn {
+    color: #667a8d;
+  }
+  body:not(.site-theme-dark) .el-picker-panel__icon-btn:hover {
+    color: #8bc4d9;
+  }
+  body:not(.site-theme-dark) .el-date-table td.available:hover {
+    color: #8bc4d9;
+  }
+  body:not(.site-theme-dark) .el-date-table td.current:not(.disabled) span {
+    color: #0c1118;
+    background-color: #8bc4d9;
+  }
+  body:not(.site-theme-dark) .el-date-table td.next-month,
+  body:not(.site-theme-dark) .el-date-table td.prev-month {
+    color: #35465c;
+  }
+  body:not(.site-theme-dark) .score[data-v-5ca094da] {
+    color: #17202c;
+  }
+  body:not(.site-theme-dark) .footer[data-v-0f519cab] {
+    background: #dce6ee;
+    color: #0c1118;
+    background: #10161f;
+    color: #92a7ba;
+  }
+  body:not(.site-theme-dark) .footer[data-v-0f519cab] h2 {
+    color: rgb(var(--color-blue));
+  }
+  body:not(.site-theme-dark) .search,
+  body:not(.site-theme-dark) .expand-description,
+  body:not(.site-theme-dark) .studio {
+    --color-background-200: 12, 17, 24;
+  }
+  body:not(.site-theme-dark) .search-wrap,
+  body:not(.site-theme-dark) .filters,
+  body:not(.site-theme-dark) .extra-filters-wrap,
+  body:not(.site-theme-dark) .select,
+  body:not(.site-theme-dark) .options {
+    --color-background-100: 23, 32, 44;
+  }
+  body:not(.site-theme-dark) .filter.select-wrap .options {
+    --color-background-100: 16, 22, 31;
+  }
+  body:not(.site-theme-dark) .list-editor-wrap .header::after {
+    background: rgba(16, 22, 31, 0.5);
+  }
+  body:not(.site-theme-dark) .filter.clear-all {
+    --color-background-500: 102, 122, 141;
+  }
+  body:not(.site-theme-dark) .reset-btn {
+    color: #17202c !important;
+  }
+  body:not(.site-theme-dark) .save {
+    color: #17202c !important;
+  }
+  body:not(.site-theme-dark) .el-radio {
+    color: #667a8d;
+  }
+  body:not(.site-theme-dark) .el-color-dropdown__link-btn {
+    color: #8bc4d9;
+  }
+  body:not(.site-theme-dark) .el-color-picker__color {
+    border-color: #29374a;
+  }
+  body:not(.site-theme-dark) .el-color-picker__panel {
+    background-color: #202b3a;
+    border-color: #29374a;
+  }
+  body:not(.site-theme-dark) .el-color-dropdown__btn {
+    border-color: #35465c;
+    color: #c2d0dc;
+  }
+  body:not(.site-theme-dark) .el-color-dropdown__btn:hover {
+    background-color: transparent;
+    border-color: #8bc4d9;
+    color: #8bc4d9;
+  }
+  body:not(.site-theme-dark) .input .hint {
+    --color-white: 220, 230, 238;
+  }
+  body:not(.site-theme-dark) .el-checkbox__input.is-checked + .el-checkbox__label {
+    color: #8bc4d9;
+  }
+  body:not(.site-theme-dark) .button,
+  body:not(.site-theme-dark) .option.active,
+  body:not(.site-theme-dark) .new-badge,
+  body:not(.site-theme-dark) .submissions .user .stats > div,
+  body:not(.site-theme-dark) .actions .icon,
+  body:not(.site-theme-dark) .submissions .status,
+  body:not(.site-theme-dark) .adult-label,
+  body:not(.site-theme-dark) .header .btn,
+  body:not(.site-theme-dark) .media-tag-editor .btn,
+  body:not(.site-theme-dark) [data-v-843c77a2] .btn,
+  body:not(.site-theme-dark) [data-v-22855988] .btn,
+  body:not(.site-theme-dark) .btn[data-v-156b3973],
+  body:not(.site-theme-dark) .btn[data-v-dceb4a66],
+  body:not(.site-theme-dark) .favourite-btn,
+  body:not(.site-theme-dark) .dialog .btn,
+  body:not(.site-theme-dark) .tag,
+  body:not(.site-theme-dark) .filter,
+  body:not(.site-theme-dark) .media .header div,
+  body:not(.site-theme-dark) .list-editor-wrap .header .save-btn,
+  body:not(.site-theme-dark) .actions > div:not(.donator-badge),
+  body:not(.site-theme-dark) .banner-content .mod-badge-wrap,
+  body:not(.site-theme-dark) .external-link.no-color,
+  body:not(.site-theme-dark) .count.circle,
+  body:not(.site-theme-dark) .el-dropdown-menu__item,
+  body:not(.site-theme-dark) .delete,
+  body:not(.site-theme-dark) .list-editor-wrap .list-editor .body .delete-btn,
+  body:not(.site-theme-dark) .open-user-search,
+  body:not(.site-theme-dark) .save-btn {
+    --color-white: 12, 17, 24;
+  }
+  body:not(.site-theme-dark) .submit-btn,
+  body:not(.site-theme-dark) .random-btn {
+    color: #0c1118;
+  }
+  body:not(.site-theme-dark) .user .notification-dot,
+  body:not(.site-theme-dark) .create-btn {
+    color: #0c1118 !important;
+  }
+  body:not(.site-theme-dark) .el-radio__inner::after {
+    background-color: #0c1118;
+  }
+  body:not(.site-theme-dark) .icon,
+  body:not(.site-theme-dark) .check {
+    --color-blue-300: 12, 17, 24;
+  }
+  body:not(.site-theme-dark) .cover .image-text,
+  body:not(.site-theme-dark) .plus-progress {
+    color: #dce6ee !important;
+  }
+  body:not(.site-theme-dark) .entry .plus-progress,
+  body:not(.site-theme-dark) .medialist.table .entry .edit {
+    color: #17202c !important;
+  }
+  body:not(.site-theme-dark) .el-radio__inner {
+    background-color: #dce6ee;
+  }
+  body:not(.site-theme-dark) .el-checkbox__input.is-checked .el-checkbox__inner,
+  body:not(.site-theme-dark) .el-radio__input.is-checked .el-radio__inner {
+    background-color: #8bc4d9;
+    border-color: #8bc4d9;
+  }
+  body:not(.site-theme-dark) .el-checkbox__inner::after {
+    border-color: #0c1118;
+    border-width: 2px;
+    left: 3px;
+  }
+  body:not(.site-theme-dark) .el-radio__input.is-checked + .el-radio__label {
+    color: #8bc4d9;
+  }
+  body:not(.site-theme-dark) .section::-webkit-scrollbar {
+    display: none;
+  }
+  body:not(.site-theme-dark) .section {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  body:not(.site-theme-dark) .dropdown.dropdown {
+    box-shadow: none;
+  }
+  body:not(.site-theme-dark) #AnilistLikerPlugin .btntop {
+    margin-bottom: -4px;
+    margin-top: 5px;
+  }
+  body:not(.site-theme-dark) #AnilistLikerPlugin .btnbottom {
+    margin-top: -2px;
+  }
+  body:not(.site-theme-dark) .hohMediaScore {
+    border-color: #202b3a;
+    padding: 4px;
+    border-radius: 10px;
+    margin-left: 0;
+    background-color: #17202c;
+    color: #8bc4d9;
+  }
+  body:not(.site-theme-dark) .activity-feed .hohNoteSuffix:not(:empty),
+  body:not(.site-theme-dark) .activity-feed .hohRewatchSuffix:not(:empty),
+  body:not(.site-theme-dark) .activity-feed .hohScore:not(.hohSmiley),
+  body:not(.site-theme-dark) .hohFeedScore .hohScore {
+    border-radius: 5px;
+    padding: 2.5px 5px 1px !important;
+    color: #c2d0dc !important;
+    background-color: #202b3a;
+  }
+  body:not(.site-theme-dark) .activity-feed .hohNoteSuffix:not(:empty):not(:first-of-type),
+  body:not(.site-theme-dark) .activity-feed .hohRewatchSuffix:not(:empty):not(:first-of-type),
+  body:not(.site-theme-dark) .activity-feed .hohScore:not(.hohSmiley):not(:first-of-type),
+  body:not(.site-theme-dark) .hohFeedScore .hohScore:not(:first-of-type) {
+    margin: 3px;
+  }
+  body:not(.site-theme-dark) .activity-feed .hohRewatchSuffix:not(:empty) {
+    padding-left: 2px !important;
+  }
+  body:not(.site-theme-dark) .hohExtraFilters button {
+    margin-bottom: 20px;
+  }
+  body:not(.site-theme-dark) .filter-group.compare-btn,
+  body:not(.site-theme-dark) .hohButton {
+    color: #17202c;
+  }
+  body:not(.site-theme-dark) .hohButton,
+  body:not(.site-theme-dark) .hohCheckbox input:checked + .el-checkbox__inner {
+    background-color: #8bc4d9;
+  }
+  body:not(.site-theme-dark) .hohCheckbox input:checked + .el-checkbox__inner {
+    border-color: #8bc4d9;
+  }
+  body:not(.site-theme-dark) .medialist.table .entry:hover,
+  body:not(.site-theme-dark) .medialist.table .entry .title a:hover,
+  body:not(.site-theme-dark) .compare-btn[data-v-170179fc]:hover {
+    color: #17202c;
+  }
+  body:not(.site-theme-dark) .hohCompare table {
+    background-color: #0c1118;
+  }
+  body:not(.site-theme-dark) .hohAnimeTable,
+  body:not(.site-theme-dark) .hohAnimeTable td,
+  body:not(.site-theme-dark) .hohUserRow td,
+  body:not(.site-theme-dark) .hohUserRow th,
+  body:not(.site-theme-dark) .hohHeaderRow td,
+  body:not(.site-theme-dark) .hohHeaderRow th {
+    border-color: #202b3a !important;
+  }
+  body:not(.site-theme-dark) .hohUserRow td {
+    border-top-color: #202b3a !important;
+  }
+  body:not(.site-theme-dark) .hohUserRow tr {
+    border-right-color: #202b3a !important;
+  }
+  body:not(.site-theme-dark) hr {
+    color: #202b3a;
+  }
+  body:not(.site-theme-dark) .hohCheckbox input:checked + .el-checkbox__inner .like-wrap.thread .button.liked .fa-heart,
+  body:not(.site-theme-dark) .actions .favourite.liked .fa-heart,
+  body:not(.site-theme-dark) .like-wrap.thread .button.isFavourite .fa-heart,
+  body:not(.site-theme-dark) .actions .favourite.isFavourite .fa-heart,
+  body:not(.site-theme-dark) .actions .favourite {
+    --color-white: 12, 17, 24;
+  }
+  .site-theme-dark {
+    color-scheme: dark;
+    --color-background-blue-dark: 194, 208, 220;
+    --color-overlay: 32, 43, 58;
+    --color-shadow: 16, 22, 31;
+    --color-shadow-dark: 185.67307692, 205.48076923, 221.32692308;
+    --color-shadow-blue: 138, 180, 232;
+    --color-text-light: 194, 208, 220;
+    --color-text-lighter: 146, 167, 186;
+    --color-text-bright: 220, 230, 238;
+    --color-blue: 139, 196, 217;
+    --color-white: 255, 255, 255;
+    --color-black: 0, 0, 0;
+    --color-red: 217, 99, 115;
+    --color-peach: 207, 80, 98;
+    --color-orange: 223, 145, 98;
+    --color-yellow: 230, 200, 138;
+    --color-green: 132, 201, 161;
+    --color-blue-100: 220, 230, 238;
+    --color-blue-200: 220, 230, 238;
+    --color-blue-300: 220, 230, 238;
+    --color-blue-400: 123, 182, 216;
+    --color-blue-500: 123, 182, 216;
+    --color-blue-600: 138, 180, 232;
+    --color-blue-700: 138, 180, 232;
+    --color-blue-800: 138, 180, 232;
+    --color-blue-900: 138, 180, 232;
+    --color-blue-1000: 138, 180, 232;
+    --color-green-100: 139, 196, 217;
+    --color-green-200: 132, 201, 161;
+    --color-green-300: 132, 201, 161;
+    --color-green-400: 132, 201, 161;
+    --color-green-500: 132, 201, 161;
+    --color-green-600: 132, 201, 161;
+    --color-green-700: 132, 201, 161;
+    --color-green-800: 132, 201, 161;
+    --color-red-100: 220, 230, 238;
+    --color-red-200: 223, 192, 200;
+    --color-red-300: 207, 80, 98;
+    --color-red-400: 217, 99, 115;
+    --color-red-500: 217, 99, 115;
+    --color-red-600: 217, 99, 115;
+    --color-red-700: 217, 99, 115;
+    --color-background: 12, 17, 24;
+    --color-foreground: 23, 32, 44;
+    --color-foreground-grey: 32, 43, 58;
+    --color-foreground-grey-dark: 22.93333333, 30.81666667, 41.56666667;
+    --color-foreground-blue: 16, 22, 31;
+    --color-foreground-blue-dark: 16, 22, 31;
+    --color-text: 220, 230, 238;
+    --color-text-light: 146, 167, 186;
+    --color-text-lighter: 194, 208, 220;
+    --color-shadow-dark: 12, 17, 24;
+    --color-shadow-blue: 12, 17, 24;
+    --color-background-1200: 220, 230, 238;
+    --color-background-1100: 220, 230, 238;
+    --color-background-1000: 220, 230, 238;
+    --color-background-900: 194, 208, 220;
+    --color-background-800: 146, 167, 186;
+    --color-background-700: 41, 55, 74;
+    --color-background-600: 32, 43, 58;
+    --color-background-500: 32, 43, 58;
+    --color-background-400: 32, 43, 58;
+    --color-background-300: 23, 32, 44;
+    --color-background-200: 16, 22, 31;
+    --color-background-100: 12, 17, 24;
+    --color-gray-1200: 220, 230, 238;
+    --color-gray-1100: 220, 230, 238;
+    --color-gray-1000: 220, 230, 238;
+    --color-gray-900: 220, 230, 238;
+    --color-gray-800: 123, 144, 163;
+    --color-gray-700: 102, 122, 141;
+    --color-gray-600: 85, 104, 123;
+    --color-gray-500: 53, 70, 92;
+    --color-gray-400: 41, 55, 74;
+    --color-gray-300: 32, 43, 58;
+    --color-gray-200: 16, 22, 31;
+    --color-gray-100: 12, 17, 24;
+    --color-blue-dim: 110.83441558, 171.73026973, 194.16558442;
+    /* DARK THEME NAV BAR */
+    /* -----------------PROFILE FIXES----------------- */
+    /* Fixes gap between stats */
+    /* ----Tracking Status List Stuff---- */
+    /* ---------SCORE TWEAKS-------------- */
+    /* --------------FOOTER--------------- */
+    /* ------------------SEARCH PAGES------------------ */
+    /* ------------------MISC EDITS-------------------- */
+    /* --Reset button in notifications----- */
+    /* Publish Button in Replies and Messages */
+    /* Mod Stuff */
+    /* Accent Text */
+    /* ------------IMAGE COVER------------ */
+    /* --------SETTINGS-------- */
+    /* --------HIDE SCROLLBAR IN BIO----- */
+    /* --------REMOVE DROPDOWN SHADOWS----- */
+    /* ---------ANILIST LIKER PLUGIN------ */
+    /* ---------AUTOMAIL TWEAKS--------- */
+  }
+  .site-theme-dark ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  .site-theme-dark input::placeholder,
+  .site-theme-dark textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  .site-theme-dark .nav-unscoped {
+    background-color: #10161f;
+  }
+  .site-theme-dark .nav-unscoped.transparent {
+    background-color: rgba(16, 22, 31, 0.5);
+  }
+  .site-theme-dark .nav-unscoped.transparent:hover {
+    background-color: #10161f;
+    color: #92a7ba;
+  }
+  .site-theme-dark .user-page-unscoped.orange {
+    --color-blue: 223, 145, 98;
+    --color-blue-dim: 214.36507937, 115.31746032, 55.63492063;
+  }
+  .site-theme-dark .user-page-unscoped.orange .progress .bar {
+    background: linear-gradient(270deg, #d67338, #df9162);
+  }
+  .site-theme-dark .user-page-unscoped.green {
+    --color-blue: 132, 201, 161;
+    --color-blue-dim: 96.55932203, 185.44067797, 133.91525424;
+  }
+  .site-theme-dark .user-page-unscoped.green .progress .bar {
+    background: linear-gradient(270deg, #61b986, #84c9a1);
+  }
+  .site-theme-dark .user-page-unscoped.purple {
+    --color-blue: 181, 164, 220;
+    --color-blue-dim: 151.04761905, 127.16666667, 205.83333333;
+  }
+  .site-theme-dark .user-page-unscoped.purple .progress .bar {
+    background: linear-gradient(270deg, #977fce, #b5a4dc);
+  }
+  .site-theme-dark .user-page-unscoped.red {
+    --color-blue: 217, 99, 115;
+    --color-blue-dim: 207.01030928, 57.98969072, 78.19587629;
+  }
+  .site-theme-dark .user-page-unscoped.red .progress .bar {
+    background: linear-gradient(270deg, #cf3a4e, #d96373);
+  }
+  .site-theme-dark .user-page-unscoped.blue {
+    --color-blue: 138, 180, 232;
+    --color-blue-dim: 95.37857143, 152.67857143, 223.62142857;
+  }
+  .site-theme-dark .user-page-unscoped.blue .progress .bar {
+    background: linear-gradient(270deg, #5f99e0, #8ab4e8);
+  }
+  .site-theme-dark .user-page-unscoped.pink {
+    --color-blue: 227, 168, 196;
+    --color-blue-dim: 214.5826087, 129.4173913, 169.83478261;
+  }
+  .site-theme-dark .user-page-unscoped.pink .progress .bar {
+    background: linear-gradient(270deg, #d781aa, #e3a8c4);
+  }
+  .site-theme-dark .user-page-unscoped.gray {
+    --color-blue: 102, 122, 141;
+    --color-blue-dim: 80.59259259, 96.39506173, 111.40740741;
+  }
+  .site-theme-dark .user-page-unscoped.gray .progress .bar {
+    background: linear-gradient(270deg, #51606f, #667a8d);
+  }
+  .site-theme-dark .history-day {
+    --color-foreground-grey-dark: 12, 17, 24;
+  }
+  .site-theme-dark .x-axis {
+    --color-background-300: 32, 43, 58;
+  }
+  @media (max-width: 1540px) {
+    .site-theme-dark .stats-wrap {
+      grid-row-gap: 25px;
+    }
+  }
+  .site-theme-dark .list[data-v-5776f768] {
+    color: #10161f !important;
+  }
+  .site-theme-dark .media-card .list-status[status="Repeating"] {
+    background: #e3a8c4;
+  }
+  .site-theme-dark .banner .el-icon-arrow-down::before {
+    color: #dce6ee !important;
+  }
+  .site-theme-dark .el-textarea__inner::placeholder {
+    color: #667a8d;
+  }
+  .site-theme-dark .el-dropdown-menu,
+  .site-theme-dark .el-dropdown-menu__item--divided::before,
+  .site-theme-dark .el-select-dropdown {
+    background-color: #202b3a !important;
+  }
+  .site-theme-dark .el-popper[x-placement^="bottom"] .popper__arrow::after,
+  .site-theme-dark .el-popper[x-placement^="bottom"] .popper__arrow,
+  .site-theme-dark .el-tooltip__popper[x-placement^="bottom"] .popper__arrow::after,
+  .site-theme-dark .el-tooltip__popper[x-placement^="bottom"] .popper__arrow {
+    border-bottom-color: #202b3a;
+  }
+  .site-theme-dark .el-popper[x-placement^="top"] .popper__arrow::after,
+  .site-theme-dark .el-popper[x-placement^="top"] .popper__arrow,
+  .site-theme-dark .el-tooltip__popper[x-placement^="top"] .popper__arrow,
+  .site-theme-dark .el-tooltip__popper[x-placement^="top"] .popper__arrow::after {
+    border-top-color: #202b3a;
+  }
+  .site-theme-dark .el-dropdown .feed-filter {
+    color: #55687b;
+  }
+  .site-theme-dark .el-dropdown-menu {
+    border-color: #dce6ee !important;
+  }
+  .site-theme-dark .el-dropdown-menu__item--divided {
+    border-top-color: #29374a;
+  }
+  .site-theme-dark .el-select-dropdown__item.hover,
+  .site-theme-dark .el-select-dropdown__item:hover {
+    background-color: #17202c;
+  }
+  .site-theme-dark .el-select-dropdown__item.selected {
+    color: #8bc4d9;
+  }
+  .site-theme-dark .el-tooltip__popper.is-dark {
+    background: #202b3a;
+    color: #dce6ee;
+  }
+  .site-theme-dark .tooltip > div {
+    --color-white: 220, 230, 238;
+  }
+  .site-theme-dark .dropdown {
+    --color-gray-100: 23, 32, 44;
+    --color-background-100: 23, 32, 44;
+    --color-background-200: 16, 22, 31;
+  }
+  .site-theme-dark .medialist .notes {
+    --color-overlay: 32, 43, 58;
+  }
+  .site-theme-dark .el-input__inner::placeholder,
+  .site-theme-dark .el-input__prefix {
+    color: #667a8d;
+  }
+  .site-theme-dark .el-picker-panel {
+    color: #dce6ee;
+    background-color: #202b3a;
+    border-color: #29374a;
+  }
+  .site-theme-dark .el-date-table th {
+    color: #667a8d;
+    border-bottom-color: #29374a;
+  }
+  .site-theme-dark .el-date-picker__header-label {
+    color: #92a7ba;
+  }
+  .site-theme-dark .el-date-picker__header-label:hover {
+    color: #8bc4d9;
+  }
+  .site-theme-dark .el-picker-panel__icon-btn {
+    color: #667a8d;
+  }
+  .site-theme-dark .el-picker-panel__icon-btn:hover {
+    color: #8bc4d9;
+  }
+  .site-theme-dark .el-date-table td.available:hover {
+    color: #8bc4d9;
+  }
+  .site-theme-dark .el-date-table td.current:not(.disabled) span {
+    color: #0c1118;
+    background-color: #8bc4d9;
+  }
+  .site-theme-dark .el-date-table td.next-month,
+  .site-theme-dark .el-date-table td.prev-month {
+    color: #35465c;
+  }
+  .site-theme-dark .score[data-v-5ca094da] {
+    color: #17202c;
+  }
+  .site-theme-dark .footer[data-v-0f519cab] {
+    background: #dce6ee;
+    color: #0c1118;
+    background: #10161f;
+    color: #92a7ba;
+  }
+  .site-theme-dark .footer[data-v-0f519cab] h2 {
+    color: rgb(var(--color-blue));
+  }
+  .site-theme-dark .search,
+  .site-theme-dark .expand-description,
+  .site-theme-dark .studio {
+    --color-background-200: 12, 17, 24;
+  }
+  .site-theme-dark .search-wrap,
+  .site-theme-dark .filters,
+  .site-theme-dark .extra-filters-wrap,
+  .site-theme-dark .select,
+  .site-theme-dark .options {
+    --color-background-100: 23, 32, 44;
+  }
+  .site-theme-dark .filter.select-wrap .options {
+    --color-background-100: 16, 22, 31;
+  }
+  .site-theme-dark .list-editor-wrap .header::after {
+    background: rgba(16, 22, 31, 0.5);
+  }
+  .site-theme-dark .filter.clear-all {
+    --color-background-500: 102, 122, 141;
+  }
+  .site-theme-dark .reset-btn {
+    color: #17202c !important;
+  }
+  .site-theme-dark .save {
+    color: #17202c !important;
+  }
+  .site-theme-dark .el-radio {
+    color: #667a8d;
+  }
+  .site-theme-dark .el-color-dropdown__link-btn {
+    color: #8bc4d9;
+  }
+  .site-theme-dark .el-color-picker__color {
+    border-color: #29374a;
+  }
+  .site-theme-dark .el-color-picker__panel {
+    background-color: #202b3a;
+    border-color: #29374a;
+  }
+  .site-theme-dark .el-color-dropdown__btn {
+    border-color: #35465c;
+    color: #c2d0dc;
+  }
+  .site-theme-dark .el-color-dropdown__btn:hover {
+    background-color: transparent;
+    border-color: #8bc4d9;
+    color: #8bc4d9;
+  }
+  .site-theme-dark .input .hint {
+    --color-white: 220, 230, 238;
+  }
+  .site-theme-dark .el-checkbox__input.is-checked + .el-checkbox__label {
+    color: #8bc4d9;
+  }
+  .site-theme-dark .button,
+  .site-theme-dark .option.active,
+  .site-theme-dark .new-badge,
+  .site-theme-dark .submissions .user .stats > div,
+  .site-theme-dark .actions .icon,
+  .site-theme-dark .submissions .status,
+  .site-theme-dark .adult-label,
+  .site-theme-dark .header .btn,
+  .site-theme-dark .media-tag-editor .btn,
+  .site-theme-dark [data-v-843c77a2] .btn,
+  .site-theme-dark [data-v-22855988] .btn,
+  .site-theme-dark .btn[data-v-156b3973],
+  .site-theme-dark .btn[data-v-dceb4a66],
+  .site-theme-dark .favourite-btn,
+  .site-theme-dark .dialog .btn,
+  .site-theme-dark .tag,
+  .site-theme-dark .filter,
+  .site-theme-dark .media .header div,
+  .site-theme-dark .list-editor-wrap .header .save-btn,
+  .site-theme-dark .actions > div:not(.donator-badge),
+  .site-theme-dark .banner-content .mod-badge-wrap,
+  .site-theme-dark .external-link.no-color,
+  .site-theme-dark .count.circle,
+  .site-theme-dark .el-dropdown-menu__item,
+  .site-theme-dark .delete,
+  .site-theme-dark .list-editor-wrap .list-editor .body .delete-btn,
+  .site-theme-dark .open-user-search,
+  .site-theme-dark .save-btn {
+    --color-white: 12, 17, 24;
+  }
+  .site-theme-dark .submit-btn,
+  .site-theme-dark .random-btn {
+    color: #0c1118;
+  }
+  .site-theme-dark .user .notification-dot,
+  .site-theme-dark .create-btn {
+    color: #0c1118 !important;
+  }
+  .site-theme-dark .el-radio__inner::after {
+    background-color: #0c1118;
+  }
+  .site-theme-dark .icon,
+  .site-theme-dark .check {
+    --color-blue-300: 12, 17, 24;
+  }
+  .site-theme-dark .cover .image-text,
+  .site-theme-dark .plus-progress {
+    color: #dce6ee !important;
+  }
+  .site-theme-dark .entry .plus-progress,
+  .site-theme-dark .medialist.table .entry .edit {
+    color: #17202c !important;
+  }
+  .site-theme-dark .el-radio__inner {
+    background-color: #dce6ee;
+  }
+  .site-theme-dark .el-checkbox__input.is-checked .el-checkbox__inner,
+  .site-theme-dark .el-radio__input.is-checked .el-radio__inner {
+    background-color: #8bc4d9;
+    border-color: #8bc4d9;
+  }
+  .site-theme-dark .el-checkbox__inner::after {
+    border-color: #0c1118;
+    border-width: 2px;
+    left: 3px;
+  }
+  .site-theme-dark .el-radio__input.is-checked + .el-radio__label {
+    color: #8bc4d9;
+  }
+  .site-theme-dark .section::-webkit-scrollbar {
+    display: none;
+  }
+  .site-theme-dark .section {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .site-theme-dark .dropdown.dropdown {
+    box-shadow: none;
+  }
+  .site-theme-dark #AnilistLikerPlugin .btntop {
+    margin-bottom: -4px;
+    margin-top: 5px;
+  }
+  .site-theme-dark #AnilistLikerPlugin .btnbottom {
+    margin-top: -2px;
+  }
+  .site-theme-dark .hohMediaScore {
+    border-color: #202b3a;
+    padding: 4px;
+    border-radius: 10px;
+    margin-left: 0;
+    background-color: #17202c;
+    color: #8bc4d9;
+  }
+  .site-theme-dark .activity-feed .hohNoteSuffix:not(:empty),
+  .site-theme-dark .activity-feed .hohRewatchSuffix:not(:empty),
+  .site-theme-dark .activity-feed .hohScore:not(.hohSmiley),
+  .site-theme-dark .hohFeedScore .hohScore {
+    border-radius: 5px;
+    padding: 2.5px 5px 1px !important;
+    color: #c2d0dc !important;
+    background-color: #202b3a;
+  }
+  .site-theme-dark .activity-feed .hohNoteSuffix:not(:empty):not(:first-of-type),
+  .site-theme-dark .activity-feed .hohRewatchSuffix:not(:empty):not(:first-of-type),
+  .site-theme-dark .activity-feed .hohScore:not(.hohSmiley):not(:first-of-type),
+  .site-theme-dark .hohFeedScore .hohScore:not(:first-of-type) {
+    margin: 3px;
+  }
+  .site-theme-dark .activity-feed .hohRewatchSuffix:not(:empty) {
+    padding-left: 2px !important;
+  }
+  .site-theme-dark .hohExtraFilters button {
+    margin-bottom: 20px;
+  }
+  .site-theme-dark .filter-group.compare-btn,
+  .site-theme-dark .hohButton {
+    color: #17202c;
+  }
+  .site-theme-dark .hohButton,
+  .site-theme-dark .hohCheckbox input:checked + .el-checkbox__inner {
+    background-color: #8bc4d9;
+  }
+  .site-theme-dark .hohCheckbox input:checked + .el-checkbox__inner {
+    border-color: #8bc4d9;
+  }
+  .site-theme-dark .medialist.table .entry:hover,
+  .site-theme-dark .medialist.table .entry .title a:hover,
+  .site-theme-dark .compare-btn[data-v-170179fc]:hover {
+    color: #17202c;
+  }
+  .site-theme-dark .hohCompare table {
+    background-color: #0c1118;
+  }
+  .site-theme-dark .hohAnimeTable,
+  .site-theme-dark .hohAnimeTable td,
+  .site-theme-dark .hohUserRow td,
+  .site-theme-dark .hohUserRow th,
+  .site-theme-dark .hohHeaderRow td,
+  .site-theme-dark .hohHeaderRow th {
+    border-color: #202b3a !important;
+  }
+  .site-theme-dark .hohUserRow td {
+    border-top-color: #202b3a !important;
+  }
+  .site-theme-dark .hohUserRow tr {
+    border-right-color: #202b3a !important;
+  }
+  .site-theme-dark hr {
+    color: #202b3a;
+  }
+  .site-theme-dark .hohCheckbox input:checked + .el-checkbox__inner .like-wrap.thread .button.liked .fa-heart,
+  .site-theme-dark .actions .favourite.liked .fa-heart,
+  .site-theme-dark .like-wrap.thread .button.isFavourite .fa-heart,
+  .site-theme-dark .actions .favourite.isFavourite .fa-heart,
+  .site-theme-dark .actions .favourite {
+    --color-white: 12, 17, 24;
+  }

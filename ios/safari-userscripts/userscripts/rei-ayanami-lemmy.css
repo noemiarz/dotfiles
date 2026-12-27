@@ -1,0 +1,359 @@
+/* ==UserStyle==
+@name        Rei Ayanami - Lemmy
+@description Cold clinical slate & ice-blue Rei Ayanami theme for Lemmy
+@version     1.0.0
+@match       *://*.lemmy.ml/*
+@match       *://*.lemmy.world/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: light) {
+    :root {
+      color-scheme: dark;
+    }
+    :root ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root [data-bs-theme="dark"] {
+      --bs-body-color: #dce6ee;
+      --bs-body-bg: #17202c;
+      --bs-emphasis-color: #c2d0dc;
+      --bs-secondary-color: #92a7ba;
+      --bs-secondary-bg: #10161f;
+      --bs-tertiary-color: #0c1118;
+      --bs-tertiary-bg: #0c1118;
+      --bs-primary-text-emphasis: #55687b;
+      --bs-secondary-text-emphasis: #667a8d;
+      --bs-success-text-emphasis: #84c9a1;
+      --bs-info-text-emphasis: #82cde0;
+      --bs-warning-text-emphasis: #e6c88a;
+      --bs-danger-text-emphasis: #d96373;
+      --bs-light-text-emphasis: #7b90a3;
+      --bs-dark-text-emphasis: #7b90a3;
+      --bs-primary-bg-subtle: #17202c;
+      --bs-secondary-bg-subtle: #10161f;
+      --bs-success-bg-subtle: #84c9a1;
+      --bs-info-bg-subtle: #8bc4d9;
+      --bs-warning-bg-subtle: #e6c88a;
+      --bs-danger-bg-subtle: #d96373;
+      --bs-light-bg-subtle: #17202c;
+      --bs-dark-bg-subtle: #17202c;
+      --bs-primary-border-subtle: #8bc4d9;
+      --bs-secondary-border-subtle: #8bc4d9;
+      --bs-success-border-subtle: #84c9a1;
+      --bs-info-border-subtle: #8bc4d9;
+      --bs-warning-border-subtle: #e6c88a;
+      --bs-danger-border-subtle: #d96373;
+      --bs-light-border-subtle: #0c1118;
+      --bs-dark-border-subtle: #0c1118;
+      --bs-heading-color: #dce6ee;
+      --bs-card-border-color: #0c1118;
+      --bs-link-color: #8ab4e8;
+      --bs-link-hover-color: #cf5062;
+      --bs-code-color: #b4c3eb;
+      --bs-highlight-color: #8bc4d9;
+      --bs-highlight-bg: #10161f;
+      --bs-border-color: #0c1118;
+      --bs-form-valid-color: #84c9a1;
+      --bs-form-valid-border-color: #84c9a1;
+      --bs-form-invalid-color: #d96373;
+      --bs-form-invalid-border-color: #d96373;
+      --bs-dark-rgb: #8bc4d9;
+      --bs-btn-bg: #17202c;
+    }
+    :root body {
+      color: #dce6ee;
+      background-color: #17202c;
+    }
+    :root .nav-link {
+      color: #8bc4d9;
+    }
+    :root .card {
+      --bs-card-cap-bg: #10161f;
+      --bs-card-title-color: #dce6ee;
+      --bs-card-subtitle-color: #c2d0dc;
+      --bs-card-color: #dce6ee;
+      --bs-card-cap-color: #10161f;
+      --bs-card-bg: #0c1118;
+    }
+    :root .form-control {
+      color: #dce6ee;
+      background-color: #0c1118;
+      border-color: #0c1118;
+    }
+    :root .btn-secondary {
+      --bs-btn-color: #dce6ee;
+      --bs-btn-bg: #17202c;
+      --bs-btn-border-color: #667a8d;
+      --bs-btn-hover-color: #8bc4d9;
+      --bs-btn-hover-bg: #0c1118;
+      --bs-btn-hover-border-color: #7b90a3;
+      --bs-btn-active-color: #dce6ee;
+      --bs-btn-active-bg: #8bc4d9;
+      --bs-btn-active-border-color: #0c1118;
+      --bs-btn-active-shadow: inset 0 3px 5px #0c1118;
+      --bs-btn-disabled-color: #d96373;
+      --bs-btn-disabled-bg: #0c1118;
+      --bs-btn-disabled-border-color: #10161f;
+    }
+    :root .table > :not(caption) > * > * {
+      color: #dce6ee;
+      background-color: #10161f;
+    }
+    :root .dropdown-menu-dark {
+      --bs-dropdown-color: #dce6ee;
+      --bs-dropdown-bg: #0c1118;
+      --bs-dropdown-border-color: #10161f;
+      --bs-dropdown-box-shadow: #10161f;
+      --bs-dropdown-link-color: #8ab4e8;
+      --bs-dropdown-link-hover-color: #8bc4d9;
+      --bs-dropdown-divider-bg: #55687b;
+      --bs-dropdown-link-hover-bg: #0c1118;
+      --bs-dropdown-link-active-color: #8bc4d9;
+      --bs-dropdown-link-active-bg: #10161f;
+      --bs-dropdown-link-disabled-color: #d96373;
+      --bs-dropdown-header-color: #dce6ee;
+    }
+    :root .form-select {
+      color: #dce6ee;
+      background-color: #10161f;
+      border-color: #0c1118;
+    }
+    :root .btn-outline-secondary {
+      --bs-btn-color: #dce6ee;
+      --bs-btn-border-color: #10161f;
+      --bs-btn-hover-color: #8bc4d9;
+      --bs-btn-hover-bg: #0c1118;
+      --bs-btn-hover-border-color: #55687b;
+      --bs-btn-active-color: #8bc4d9;
+      --bs-btn-active-bg: #0c1118;
+      --bs-btn-active-border-color: #0c1118;
+      --bs-btn-active-shadow: inset 0 3px 5px #0c1118;
+      --bs-btn-disabled-color: #d96373;
+      --bs-btn-disabled-border-color: #10161f;
+    }
+    :root .nav-tabs .nav-link.active,
+    :root .nav-tabs .nav-item.show .nav-link {
+      color: #8bc4d9;
+      background-color: #0c1118;
+      border-color: #10161f;
+    }
+    :root .dropdown-item {
+      color: #dce6ee;
+      background-color: #0c1118;
+    }
+    :root .dropdown-menu {
+      --bs-dropdown-color: #dce6ee;
+      --bs-dropdown-bg: #0c1118;
+      --bs-dropdown-border-color: #10161f;
+      --bs-dropdown-box-shadow: #10161f;
+      --bs-dropdown-link-color: #8ab4e8;
+      --bs-dropdown-link-hover-color: #8bc4d9;
+      --bs-dropdown-divider-bg: #55687b;
+      --bs-dropdown-link-hover-bg: #0c1118;
+      --bs-dropdown-link-active-color: #8bc4d9;
+      --bs-dropdown-link-active-bg: #10161f;
+      --bs-dropdown-link-disabled-color: #d96373;
+      --bs-dropdown-header-color: #dce6ee;
+    }
+    :root a {
+      color: #8bc4d9;
+    }
+    :root .text-bg-primary {
+      color: #dce6ee;
+    }
+    :root .text-muted {
+      color: #8bc4d9;
+    }
+    :root .text-bg-light {
+      color: #dce6ee !important;
+      background-color: rgba(16, 22, 31, 1) !important;
+    }
+    :root .alert-info,
+    :root .alert-warning {
+      background-color: #10161f !important;
+      border-color: #10161f !important;
+      color: #dce6ee !important;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+    }
+    :root ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root [data-bs-theme="dark"] {
+      --bs-body-color: #dce6ee;
+      --bs-body-bg: #17202c;
+      --bs-emphasis-color: #c2d0dc;
+      --bs-secondary-color: #92a7ba;
+      --bs-secondary-bg: #10161f;
+      --bs-tertiary-color: #0c1118;
+      --bs-tertiary-bg: #0c1118;
+      --bs-primary-text-emphasis: #55687b;
+      --bs-secondary-text-emphasis: #667a8d;
+      --bs-success-text-emphasis: #84c9a1;
+      --bs-info-text-emphasis: #82cde0;
+      --bs-warning-text-emphasis: #e6c88a;
+      --bs-danger-text-emphasis: #d96373;
+      --bs-light-text-emphasis: #7b90a3;
+      --bs-dark-text-emphasis: #7b90a3;
+      --bs-primary-bg-subtle: #17202c;
+      --bs-secondary-bg-subtle: #10161f;
+      --bs-success-bg-subtle: #84c9a1;
+      --bs-info-bg-subtle: #8bc4d9;
+      --bs-warning-bg-subtle: #e6c88a;
+      --bs-danger-bg-subtle: #d96373;
+      --bs-light-bg-subtle: #17202c;
+      --bs-dark-bg-subtle: #17202c;
+      --bs-primary-border-subtle: #8bc4d9;
+      --bs-secondary-border-subtle: #8bc4d9;
+      --bs-success-border-subtle: #84c9a1;
+      --bs-info-border-subtle: #8bc4d9;
+      --bs-warning-border-subtle: #e6c88a;
+      --bs-danger-border-subtle: #d96373;
+      --bs-light-border-subtle: #0c1118;
+      --bs-dark-border-subtle: #0c1118;
+      --bs-heading-color: #dce6ee;
+      --bs-card-border-color: #0c1118;
+      --bs-link-color: #8ab4e8;
+      --bs-link-hover-color: #cf5062;
+      --bs-code-color: #b4c3eb;
+      --bs-highlight-color: #8bc4d9;
+      --bs-highlight-bg: #10161f;
+      --bs-border-color: #0c1118;
+      --bs-form-valid-color: #84c9a1;
+      --bs-form-valid-border-color: #84c9a1;
+      --bs-form-invalid-color: #d96373;
+      --bs-form-invalid-border-color: #d96373;
+      --bs-dark-rgb: #8bc4d9;
+      --bs-btn-bg: #17202c;
+    }
+    :root body {
+      color: #dce6ee;
+      background-color: #17202c;
+    }
+    :root .nav-link {
+      color: #8bc4d9;
+    }
+    :root .card {
+      --bs-card-cap-bg: #10161f;
+      --bs-card-title-color: #dce6ee;
+      --bs-card-subtitle-color: #c2d0dc;
+      --bs-card-color: #dce6ee;
+      --bs-card-cap-color: #10161f;
+      --bs-card-bg: #0c1118;
+    }
+    :root .form-control {
+      color: #dce6ee;
+      background-color: #0c1118;
+      border-color: #0c1118;
+    }
+    :root .btn-secondary {
+      --bs-btn-color: #dce6ee;
+      --bs-btn-bg: #17202c;
+      --bs-btn-border-color: #667a8d;
+      --bs-btn-hover-color: #8bc4d9;
+      --bs-btn-hover-bg: #0c1118;
+      --bs-btn-hover-border-color: #7b90a3;
+      --bs-btn-active-color: #dce6ee;
+      --bs-btn-active-bg: #8bc4d9;
+      --bs-btn-active-border-color: #0c1118;
+      --bs-btn-active-shadow: inset 0 3px 5px #0c1118;
+      --bs-btn-disabled-color: #d96373;
+      --bs-btn-disabled-bg: #0c1118;
+      --bs-btn-disabled-border-color: #10161f;
+    }
+    :root .table > :not(caption) > * > * {
+      color: #dce6ee;
+      background-color: #10161f;
+    }
+    :root .dropdown-menu-dark {
+      --bs-dropdown-color: #dce6ee;
+      --bs-dropdown-bg: #0c1118;
+      --bs-dropdown-border-color: #10161f;
+      --bs-dropdown-box-shadow: #10161f;
+      --bs-dropdown-link-color: #8ab4e8;
+      --bs-dropdown-link-hover-color: #8bc4d9;
+      --bs-dropdown-divider-bg: #55687b;
+      --bs-dropdown-link-hover-bg: #0c1118;
+      --bs-dropdown-link-active-color: #8bc4d9;
+      --bs-dropdown-link-active-bg: #10161f;
+      --bs-dropdown-link-disabled-color: #d96373;
+      --bs-dropdown-header-color: #dce6ee;
+    }
+    :root .form-select {
+      color: #dce6ee;
+      background-color: #10161f;
+      border-color: #0c1118;
+    }
+    :root .btn-outline-secondary {
+      --bs-btn-color: #dce6ee;
+      --bs-btn-border-color: #10161f;
+      --bs-btn-hover-color: #8bc4d9;
+      --bs-btn-hover-bg: #0c1118;
+      --bs-btn-hover-border-color: #55687b;
+      --bs-btn-active-color: #8bc4d9;
+      --bs-btn-active-bg: #0c1118;
+      --bs-btn-active-border-color: #0c1118;
+      --bs-btn-active-shadow: inset 0 3px 5px #0c1118;
+      --bs-btn-disabled-color: #d96373;
+      --bs-btn-disabled-border-color: #10161f;
+    }
+    :root .nav-tabs .nav-link.active,
+    :root .nav-tabs .nav-item.show .nav-link {
+      color: #8bc4d9;
+      background-color: #0c1118;
+      border-color: #10161f;
+    }
+    :root .dropdown-item {
+      color: #dce6ee;
+      background-color: #0c1118;
+    }
+    :root .dropdown-menu {
+      --bs-dropdown-color: #dce6ee;
+      --bs-dropdown-bg: #0c1118;
+      --bs-dropdown-border-color: #10161f;
+      --bs-dropdown-box-shadow: #10161f;
+      --bs-dropdown-link-color: #8ab4e8;
+      --bs-dropdown-link-hover-color: #8bc4d9;
+      --bs-dropdown-divider-bg: #55687b;
+      --bs-dropdown-link-hover-bg: #0c1118;
+      --bs-dropdown-link-active-color: #8bc4d9;
+      --bs-dropdown-link-active-bg: #10161f;
+      --bs-dropdown-link-disabled-color: #d96373;
+      --bs-dropdown-header-color: #dce6ee;
+    }
+    :root a {
+      color: #8bc4d9;
+    }
+    :root .text-bg-primary {
+      color: #dce6ee;
+    }
+    :root .text-muted {
+      color: #8bc4d9;
+    }
+    :root .text-bg-light {
+      color: #dce6ee !important;
+      background-color: rgba(16, 22, 31, 1) !important;
+    }
+    :root .alert-info,
+    :root .alert-warning {
+      background-color: #10161f !important;
+      border-color: #10161f !important;
+      color: #dce6ee !important;
+    }
+  }

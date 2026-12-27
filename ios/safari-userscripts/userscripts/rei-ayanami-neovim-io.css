@@ -1,0 +1,197 @@
+/* ==UserStyle==
+@name        Rei Ayanami - neovim.io
+@description Cold clinical slate & ice-blue Rei Ayanami theme for neovim.io
+@version     1.0.0
+@match       *://*.neovim.io/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+@import url("https://unpkg.com/@catppuccin/highlightjs@1.0.0/css/catppuccin-variables.important.css");
+  @media (prefers-color-scheme: light) {
+    :root {
+      color-scheme: dark;
+      --ctp-rosewater: #e8d4d8;
+      --ctp-flamingo: #dfc0c8;
+      --ctp-pink: #e3a8c4;
+      --ctp-mauve: #b5a4dc;
+      --ctp-red: #d96373;
+      --ctp-maroon: #cf5062;
+      --ctp-peach: #df9162;
+      --ctp-yellow: #e6c88a;
+      --ctp-green: #84c9a1;
+      --ctp-teal: #8bc4d9;
+      --ctp-sky: #82cde0;
+      --ctp-sapphire: #7bb6d8;
+      --ctp-blue: #8ab4e8;
+      --ctp-lavender: #b4c3eb;
+      --ctp-text: #dce6ee;
+      --ctp-subtext1: #c2d0dc;
+      --ctp-subtext0: #92a7ba;
+      --ctp-overlay2: #7b90a3;
+      --ctp-overlay1: #667a8d;
+      --ctp-overlay0: #55687b;
+      --ctp-surface2: #35465c;
+      --ctp-surface1: #29374a;
+      --ctp-surface0: #202b3a;
+      --ctp-base: #17202c;
+      --ctp-mantle: #10161f;
+      --ctp-crust: #0c1118;
+      --fg-color: #dce6ee;
+      --inverse-fg-color: #202b3a;
+      --bg-color: #17202c;
+      --accent-bg-color: #10161f;
+      --link-color: #8ab4e8;
+      --accent-color: #8bc4d9;
+      --border-color: #8bc4d9;
+      --code-color: #8bc4d9;
+      --bs-btn-active-color: #17202c;
+      --tag-color: #8bc4d9;
+      --docsearch-container-background: rgba(23, 32, 44, 0.3);
+      --docsearch-modal-background: #10161f;
+      --docsearch-highlight-color: #8bc4d9;
+      --docsearch-logo-color: #8bc4d9;
+    }
+    :root ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root a:not([class]) {
+      text-decoration-color: var(--link-color);
+    }
+    :root a:not([class]):hover,
+    :root a:not([class]):focus {
+      color: var(--link-color);
+    }
+    :root a[aria-label="logo"] svg[aria-label="Neovim"] path[fill="url(#a)"] {
+      fill: #8ab4e8;
+    }
+    :root a[aria-label="logo"] svg[aria-label="Neovim"] path[fill="url(#b)"],
+    :root a[aria-label="logo"] svg[aria-label="Neovim"] path[fill="url(#c)"] {
+      fill: #84c9a1;
+    }
+    :root a[aria-label="logo"] svg[aria-label="Neovim"] g[fill="#444"] path {
+      fill: #8ab4e8;
+    }
+    :root .btn {
+      color: #17202c;
+      background: linear-gradient(#8bc4d9 0% 95%, #65b0cc 95% 100%);
+    }
+    :root .btn:hover,
+    :root .btn:focus {
+      box-shadow: 0 0 10px #8bc4d9;
+      outline-color: #dce6ee;
+    }
+    :root code,
+    :root code.hljs,
+    :root pre,
+    :root samp {
+      background-color: #10161f !important;
+      color: #dce6ee;
+    }
+    :root .generator-stats {
+      color: #92a7ba;
+    }
+    :root .DocSearch-Logo .cls-1,
+    :root .DocSearch-Logo .cls-2 {
+      fill: var(--docsearch-logo-color);
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --ctp-rosewater: #e8d4d8;
+      --ctp-flamingo: #dfc0c8;
+      --ctp-pink: #e3a8c4;
+      --ctp-mauve: #b5a4dc;
+      --ctp-red: #d96373;
+      --ctp-maroon: #cf5062;
+      --ctp-peach: #df9162;
+      --ctp-yellow: #e6c88a;
+      --ctp-green: #84c9a1;
+      --ctp-teal: #8bc4d9;
+      --ctp-sky: #82cde0;
+      --ctp-sapphire: #7bb6d8;
+      --ctp-blue: #8ab4e8;
+      --ctp-lavender: #b4c3eb;
+      --ctp-text: #dce6ee;
+      --ctp-subtext1: #c2d0dc;
+      --ctp-subtext0: #92a7ba;
+      --ctp-overlay2: #7b90a3;
+      --ctp-overlay1: #667a8d;
+      --ctp-overlay0: #55687b;
+      --ctp-surface2: #35465c;
+      --ctp-surface1: #29374a;
+      --ctp-surface0: #202b3a;
+      --ctp-base: #17202c;
+      --ctp-mantle: #10161f;
+      --ctp-crust: #0c1118;
+      --fg-color: #dce6ee;
+      --inverse-fg-color: #202b3a;
+      --bg-color: #17202c;
+      --accent-bg-color: #10161f;
+      --link-color: #8ab4e8;
+      --accent-color: #8bc4d9;
+      --border-color: #8bc4d9;
+      --code-color: #8bc4d9;
+      --bs-btn-active-color: #17202c;
+      --tag-color: #8bc4d9;
+      --docsearch-container-background: rgba(23, 32, 44, 0.3);
+      --docsearch-modal-background: #10161f;
+      --docsearch-highlight-color: #8bc4d9;
+      --docsearch-logo-color: #8bc4d9;
+    }
+    :root ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root a:not([class]) {
+      text-decoration-color: var(--link-color);
+    }
+    :root a:not([class]):hover,
+    :root a:not([class]):focus {
+      color: var(--link-color);
+    }
+    :root a[aria-label="logo"] svg[aria-label="Neovim"] path[fill="url(#a)"] {
+      fill: #8ab4e8;
+    }
+    :root a[aria-label="logo"] svg[aria-label="Neovim"] path[fill="url(#b)"],
+    :root a[aria-label="logo"] svg[aria-label="Neovim"] path[fill="url(#c)"] {
+      fill: #84c9a1;
+    }
+    :root a[aria-label="logo"] svg[aria-label="Neovim"] g[fill="#444"] path {
+      fill: #8ab4e8;
+    }
+    :root .btn {
+      color: #17202c;
+      background: linear-gradient(#8bc4d9 0% 95%, #65b0cc 95% 100%);
+    }
+    :root .btn:hover,
+    :root .btn:focus {
+      box-shadow: 0 0 10px #8bc4d9;
+      outline-color: #dce6ee;
+    }
+    :root code,
+    :root code.hljs,
+    :root pre,
+    :root samp {
+      background-color: #10161f !important;
+      color: #dce6ee;
+    }
+    :root .generator-stats {
+      color: #92a7ba;
+    }
+    :root .DocSearch-Logo .cls-1,
+    :root .DocSearch-Logo .cls-2 {
+      fill: var(--docsearch-logo-color);
+    }
+  }

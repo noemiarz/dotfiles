@@ -1,0 +1,230 @@
+/* ==UserStyle==
+@name        Rei Ayanami - YouTube (Studio)
+@description Cold clinical slate & ice-blue Rei Ayanami theme for YouTube (Studio)
+@version     1.0.0
+@match       https://studio.youtube.com/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+:root[dark] [src="https://www.gstatic.com/youtube/img/creator/yt_studio_logo_white.svg"] {
+    content: url("data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%2097.55%2024%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Cpath%20fill%3D%22%238bc4d9%22%20d%3D%22M17.1%200S6.4%200%203.8.7a4.15%204.15%200%200%200-3%203C0%206.4%200%2012%200%2012a45%2045%200%200%200%20.7%208.2%204.32%204.32%200%200%200%203%203c2.7.8%2013.4.8%2013.4.8s10.7%200%2013.4-.7a4.32%204.32%200%200%200%203-3%2045%2045%200%200%200%20.7-8.2s.1-5.7-.6-8.3a4.32%204.32%200%200%200-3-3C27.9%200%2017.1%200%2017.1%200m-3.4%206.9%208.9%205.1-8.9%205.1z%22/%3E%3Cpath%20fill%3D%22%23dce6ee%22%20d%3D%22M76.3.9v4.4c0%201.1%200%202%20.1%203.3h-.1A3.36%203.36%200%200%200%2073.4%207c-2.3%200-3.3%202-3.3%206.6V16c0%204.9.8%206.6%203.2%206.6a3.42%203.42%200%200%200%203.2-2.4h.1l.4%202.1h2.6V.9zm6.688.4c-1.126.032-1.687.55-1.687%202.1%200%201.7.599%202.1%201.799%202.1s1.8-.5%201.8-2.1-.6-2.1-1.8-2.1zM45%201.4c-3.6%200-5%201.7-5%204.9s1.1%204.5%203.7%206.8c1.6%201.4%202.8%202.5%202.8%204.8%200%201.5-.4%202.2-1.6%202.2s-1.7-.8-1.6-3.6h-3.1c-.6%204.2.8%206.1%204.5%206.2%203.5%200%205-1.5%205-5.4%200-3.1-1.3-4.4-3.7-6.6-1.9-1.8-2.8-2.5-2.8-4.6%200-1.4.3-2.2%201.6-2.2s1.6%201.1%201.5%203.9l3.1-.2c.5-4.2-.8-6.2-4.4-6.2m7.6%201.4-.4%204.5h-1.4v2.6H52v8.8c0%202.7.4%203.8%202.6%203.8a7.4%207.4%200%200%200%203.1-.6l-.6-2.2a5.2%205.2%200%200%201-1.3.2c-.5%200-.7-.3-.7-1.7V9.9h2.2V7.3H55V2.8zM91%207c-3.3%200-4.7%201.8-4.7%206.7v2.2c0%204.7%201.1%206.7%204.6%206.7s4.7-2%204.7-6.7v-2.2C95.6%208.9%2094.3%207%2091%207m-31.8.3v11.4c0%202.7.9%204%202.9%204a3.46%203.46%200%200%200%203.2-2.1h.1l.3%201.8h2.7V7.3H65v12a1.51%201.51%200%200%201-1.4%201c-.7%200-1-.6-1-1.9V7.3zm22.3%200v15.1h3.2V7.3zm9.4%202c1%200%201.3%201%201.3%203.1v4.7c0%202.2-.4%203.1-1.3%203.1s-1.2-.9-1.2-3.1v-4.7c0-2%20.2-3.1%201.2-3.1M75%209.4a1.56%201.56%200%200%201%201.3.8v8.5c-.2.9-.9%201.4-1.4%201.3-1%200-1.3-1-1.3-4.4v-1.9c0-3.3.3-4.3%201.4-4.3%22/%3E%3C/svg%3E");
+  }
+  :root[dark],
+  :root[dark] html,
+  :root[dark] html[dark],
+  :root[dark] html[dark][dark],
+  :root[dark][dark],
+  :root[dark][light],
+  :root[dark] [light],
+  :root[dark] html[light],
+  :root[dark] html[light][light] {
+    --yt-spec-black-pure-alpha-80: (null);
+    --yt-spec-black-pure-alpha-60: (null);
+    --yt-spec-black-1-alpha-98: (null);
+    --yt-spec-black-1-alpha-95: (null);
+    --iron-icon-fill-color: unset;
+    --yt-spec-text-primary: #dce6ee;
+    --ytcp-text-primary: #dce6ee;
+    --ytcp-text-primary-inverse: #17202c;
+    --ytcp-static-overlay-text-primary-inverse: #17202c;
+    --ytcp-wordmark-text: #dce6ee;
+    --ytcp-text-secondary: #92a7ba;
+    --ytcp-text-disabled: #c2d0dc;
+    --ytcp-overlay-text-primary: #7b90a3;
+    --ytcp-general-background-a: #17202c;
+    --yt-spec-base-background: #17202c;
+    --yt-spec-black-3: #17202c;
+    --yt-spec-brand-background-solid: #10161f;
+    --ytcp-brand-background-solid: #10161f;
+    --yt-spec-raised-background: #10161f;
+    --ytcp-general-background-b: #10161f;
+    --ytcp-analytics-reach-background: #10161f;
+    --yt-spec-black-2: #10161f;
+    --ytcp-general-background-c: #0c1118;
+    --ytcp-menu-background: #202b3a;
+    --ytcp-container-border-color: #202b3a;
+    --ytcp-container-hovered-border-color: #202b3a;
+    --ytcp-line-divider-solid: #202b3a;
+    --ytcp-container-border-color-inverse: #92a7ba;
+    --ytcp-line-divider-solid-inverse: #92a7ba;
+    --ytcp-call-to-action: #8bc4d9;
+    --ytcp-call-to-action-inverse: #10161f;
+    --ytcp-call-to-action-raised-background: #8bc4d9;
+    --yt-spec-brand-button-background: #8bc4d9;
+    --ytcp-call-to-action-raised-disabled: #35465c;
+    --ytcp-call-to-action-raised-disabled-background: #7b90a3;
+    --ytcp-call-to-action-raised-background-inverse: #17202c;
+    --ytcp-call-to-action-raised-disabled-inverse: #35465c;
+    --ytcp-call-to-action-raised-disabled-background-inverse: #7b90a3;
+    --yt-spec-brand-background-primary: #202b3a;
+    --yt-compact-link-icon-color: #7b90a3;
+    --ytcp-icon-active: #8bc4d9;
+    --ytcp-icon-inactive: #7b90a3;
+    --ytcp-icon-disabled: #55687b;
+    --ytcp-icon-active-inverse: #667a8d;
+    --ytcp-icon-disabled-inverse: #c2d0dc;
+    --ytcp-error-red: #d96373;
+    --ytcp-badge-red: #d96373;
+    --ytcp-error-red-inverse: #d96373;
+    --ytcp-themed-red-inverse: #d96373;
+    --ytcp-themed-red: #8bc4d9;
+    --ytcp-themed-blue: #8bc4d9;
+    --ytcp-badge-blue: rgba(139, 196, 217, 0.3);
+    --ytcp-badge-blue-solid: #8ab4e8;
+    --ytcp-themed-blue-inverse: #8ab4e8;
+    --ytcp-themed-green: #84c9a1;
+    --ytmus-genre-primary-melon: #84c9a1;
+    --ytcp-themed-green-inverse: #84c9a1;
+    --ytcp-analytics-pine: #84c9a1;
+    --ytcp-analytics-pine-inverse: #84c9a1;
+    --ytcp-analytics-parrot: #84c9a1;
+    --ytcp-themed-yellow: #df9162;
+    --ytmus-genre-primary-gold: #df9162;
+    --ytcp-yellow-inverse: #df9162;
+    --ytcp-badge-yellow: #df9162;
+    --ytcp-analytics-yellow: #df9162;
+    --ytcp-analytics-apricot: #df9162;
+    --ytcp-suggested-action: #8bc4d9;
+    --ytcp-analytics-overview: #8bc4d9;
+    --ytcp-analytics-revenue: #8bc4d9;
+    --ytcp-analytics-default-secondary: #8bc4d9;
+    --ytcp-analytics-royal-blue: #b4c3eb;
+    --ytcp-analytics-reach: #b4c3eb;
+    --ytcp-analytics-audience: #b4c3eb;
+    --ytcp-analytics-engagement: #e3a8c4;
+    --ytcp-analytics-revenue-secondary: #e3a8c4;
+    --ytcp-analytics-bubblegum: #dfc0c8;
+    --ytmus-genre-primary-ruby: #dfc0c8;
+    --ytmus-genre-primary-salmon: #b5a4dc;
+    --ytmus-genre-primary-orange: #cf5062;
+    --ytmus-genre-primary-sky: #82cde0;
+    --ytmus-genre-primary-sky-inverse: #82cde0;
+    --yt-spec-badge-chip-background: #29374a;
+    --ytcp-focus-inverse: #8bc4d9;
+    --ytcp-focus: #8bc4d9;
+    --ytcp-selected-item: #8bc4d9;
+    --ytcp-hover-item: #7b90a3;
+    --ytcp-chip-active-focus: #8bc4d9;
+    --ytcp-playhead: #7b90a3;
+    --ytcp-playhead-inverse: #7b90a3;
+  }
+  :root[dark] ytcp-button.destructive.ytls-error-dialog {
+    color: #17202c;
+  }
+  :root[dark] yt-formatted-string.ytls-error-dialog,
+  :root[dark] tp-yt-iron-icon.ytls-error-dialog {
+    color: #dce6ee;
+  }
+  :root [src="https://www.gstatic.com/youtube/img/creator/yt_studio_logo_white.svg"] {
+    content: url("data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%2097.55%2024%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Cpath%20fill%3D%22%238bc4d9%22%20d%3D%22M17.1%200S6.4%200%203.8.7a4.15%204.15%200%200%200-3%203C0%206.4%200%2012%200%2012a45%2045%200%200%200%20.7%208.2%204.32%204.32%200%200%200%203%203c2.7.8%2013.4.8%2013.4.8s10.7%200%2013.4-.7a4.32%204.32%200%200%200%203-3%2045%2045%200%200%200%20.7-8.2s.1-5.7-.6-8.3a4.32%204.32%200%200%200-3-3C27.9%200%2017.1%200%2017.1%200m-3.4%206.9%208.9%205.1-8.9%205.1z%22/%3E%3Cpath%20fill%3D%22%23dce6ee%22%20d%3D%22M76.3.9v4.4c0%201.1%200%202%20.1%203.3h-.1A3.36%203.36%200%200%200%2073.4%207c-2.3%200-3.3%202-3.3%206.6V16c0%204.9.8%206.6%203.2%206.6a3.42%203.42%200%200%200%203.2-2.4h.1l.4%202.1h2.6V.9zm6.688.4c-1.126.032-1.687.55-1.687%202.1%200%201.7.599%202.1%201.799%202.1s1.8-.5%201.8-2.1-.6-2.1-1.8-2.1zM45%201.4c-3.6%200-5%201.7-5%204.9s1.1%204.5%203.7%206.8c1.6%201.4%202.8%202.5%202.8%204.8%200%201.5-.4%202.2-1.6%202.2s-1.7-.8-1.6-3.6h-3.1c-.6%204.2.8%206.1%204.5%206.2%203.5%200%205-1.5%205-5.4%200-3.1-1.3-4.4-3.7-6.6-1.9-1.8-2.8-2.5-2.8-4.6%200-1.4.3-2.2%201.6-2.2s1.6%201.1%201.5%203.9l3.1-.2c.5-4.2-.8-6.2-4.4-6.2m7.6%201.4-.4%204.5h-1.4v2.6H52v8.8c0%202.7.4%203.8%202.6%203.8a7.4%207.4%200%200%200%203.1-.6l-.6-2.2a5.2%205.2%200%200%201-1.3.2c-.5%200-.7-.3-.7-1.7V9.9h2.2V7.3H55V2.8zM91%207c-3.3%200-4.7%201.8-4.7%206.7v2.2c0%204.7%201.1%206.7%204.6%206.7s4.7-2%204.7-6.7v-2.2C95.6%208.9%2094.3%207%2091%207m-31.8.3v11.4c0%202.7.9%204%202.9%204a3.46%203.46%200%200%200%203.2-2.1h.1l.3%201.8h2.7V7.3H65v12a1.51%201.51%200%200%201-1.4%201c-.7%200-1-.6-1-1.9V7.3zm22.3%200v15.1h3.2V7.3zm9.4%202c1%200%201.3%201%201.3%203.1v4.7c0%202.2-.4%203.1-1.3%203.1s-1.2-.9-1.2-3.1v-4.7c0-2%20.2-3.1%201.2-3.1M75%209.4a1.56%201.56%200%200%201%201.3.8v8.5c-.2.9-.9%201.4-1.4%201.3-1%200-1.3-1-1.3-4.4v-1.9c0-3.3.3-4.3%201.4-4.3%22/%3E%3C/svg%3E");
+  }
+  :root,
+  :root html,
+  :root html[dark],
+  :root html[dark][dark],
+  :root[dark],
+  :root[light],
+  :root [light],
+  :root html[light],
+  :root html[light][light] {
+    --yt-spec-black-pure-alpha-80: (null);
+    --yt-spec-black-pure-alpha-60: (null);
+    --yt-spec-black-1-alpha-98: (null);
+    --yt-spec-black-1-alpha-95: (null);
+    --iron-icon-fill-color: unset;
+    --yt-spec-text-primary: #dce6ee;
+    --ytcp-text-primary: #dce6ee;
+    --ytcp-text-primary-inverse: #17202c;
+    --ytcp-static-overlay-text-primary-inverse: #17202c;
+    --ytcp-wordmark-text: #dce6ee;
+    --ytcp-text-secondary: #92a7ba;
+    --ytcp-text-disabled: #c2d0dc;
+    --ytcp-overlay-text-primary: #7b90a3;
+    --ytcp-general-background-a: #17202c;
+    --yt-spec-base-background: #17202c;
+    --yt-spec-black-3: #17202c;
+    --yt-spec-brand-background-solid: #10161f;
+    --ytcp-brand-background-solid: #10161f;
+    --yt-spec-raised-background: #10161f;
+    --ytcp-general-background-b: #10161f;
+    --ytcp-analytics-reach-background: #10161f;
+    --yt-spec-black-2: #10161f;
+    --ytcp-general-background-c: #0c1118;
+    --ytcp-menu-background: #202b3a;
+    --ytcp-container-border-color: #202b3a;
+    --ytcp-container-hovered-border-color: #202b3a;
+    --ytcp-line-divider-solid: #202b3a;
+    --ytcp-container-border-color-inverse: #92a7ba;
+    --ytcp-line-divider-solid-inverse: #92a7ba;
+    --ytcp-call-to-action: #8bc4d9;
+    --ytcp-call-to-action-inverse: #10161f;
+    --ytcp-call-to-action-raised-background: #8bc4d9;
+    --yt-spec-brand-button-background: #8bc4d9;
+    --ytcp-call-to-action-raised-disabled: #35465c;
+    --ytcp-call-to-action-raised-disabled-background: #7b90a3;
+    --ytcp-call-to-action-raised-background-inverse: #17202c;
+    --ytcp-call-to-action-raised-disabled-inverse: #35465c;
+    --ytcp-call-to-action-raised-disabled-background-inverse: #7b90a3;
+    --yt-spec-brand-background-primary: #202b3a;
+    --yt-compact-link-icon-color: #7b90a3;
+    --ytcp-icon-active: #8bc4d9;
+    --ytcp-icon-inactive: #7b90a3;
+    --ytcp-icon-disabled: #55687b;
+    --ytcp-icon-active-inverse: #667a8d;
+    --ytcp-icon-disabled-inverse: #c2d0dc;
+    --ytcp-error-red: #d96373;
+    --ytcp-badge-red: #d96373;
+    --ytcp-error-red-inverse: #d96373;
+    --ytcp-themed-red-inverse: #d96373;
+    --ytcp-themed-red: #8bc4d9;
+    --ytcp-themed-blue: #8bc4d9;
+    --ytcp-badge-blue: rgba(139, 196, 217, 0.3);
+    --ytcp-badge-blue-solid: #8ab4e8;
+    --ytcp-themed-blue-inverse: #8ab4e8;
+    --ytcp-themed-green: #84c9a1;
+    --ytmus-genre-primary-melon: #84c9a1;
+    --ytcp-themed-green-inverse: #84c9a1;
+    --ytcp-analytics-pine: #84c9a1;
+    --ytcp-analytics-pine-inverse: #84c9a1;
+    --ytcp-analytics-parrot: #84c9a1;
+    --ytcp-themed-yellow: #df9162;
+    --ytmus-genre-primary-gold: #df9162;
+    --ytcp-yellow-inverse: #df9162;
+    --ytcp-badge-yellow: #df9162;
+    --ytcp-analytics-yellow: #df9162;
+    --ytcp-analytics-apricot: #df9162;
+    --ytcp-suggested-action: #8bc4d9;
+    --ytcp-analytics-overview: #8bc4d9;
+    --ytcp-analytics-revenue: #8bc4d9;
+    --ytcp-analytics-default-secondary: #8bc4d9;
+    --ytcp-analytics-royal-blue: #b4c3eb;
+    --ytcp-analytics-reach: #b4c3eb;
+    --ytcp-analytics-audience: #b4c3eb;
+    --ytcp-analytics-engagement: #e3a8c4;
+    --ytcp-analytics-revenue-secondary: #e3a8c4;
+    --ytcp-analytics-bubblegum: #dfc0c8;
+    --ytmus-genre-primary-ruby: #dfc0c8;
+    --ytmus-genre-primary-salmon: #b5a4dc;
+    --ytmus-genre-primary-orange: #cf5062;
+    --ytmus-genre-primary-sky: #82cde0;
+    --ytmus-genre-primary-sky-inverse: #82cde0;
+    --yt-spec-badge-chip-background: #29374a;
+    --ytcp-focus-inverse: #8bc4d9;
+    --ytcp-focus: #8bc4d9;
+    --ytcp-selected-item: #8bc4d9;
+    --ytcp-hover-item: #7b90a3;
+    --ytcp-chip-active-focus: #8bc4d9;
+    --ytcp-playhead: #7b90a3;
+    --ytcp-playhead-inverse: #7b90a3;
+  }
+  :root ytcp-button.destructive.ytls-error-dialog {
+    color: #17202c;
+  }
+  :root yt-formatted-string.ytls-error-dialog,
+  :root tp-yt-iron-icon.ytls-error-dialog {
+    color: #dce6ee;
+  }

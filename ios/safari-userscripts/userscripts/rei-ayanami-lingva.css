@@ -1,0 +1,142 @@
+/* ==UserStyle==
+@name        Rei Ayanami - Lingva
+@description Cold clinical slate & ice-blue Rei Ayanami theme for Lingva
+@version     1.0.0
+@match       *://*.lingva.ml/*
+@match       *://*.translate.plausibility.cloud/*
+@match       *://*.lingva.lunar.icu/*
+@match       *://*.translate.projectsegfau.lt/*
+@match       *://*.lingva.garudalinux.org/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+.chakra-ui-light {
+    color-scheme: dark;
+  }
+  .chakra-ui-light ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  .chakra-ui-light input::placeholder,
+  .chakra-ui-light textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  .chakra-ui-light body {
+    background: #17202c;
+    color: #dce6ee;
+  }
+  .chakra-ui-light header {
+    background-color: #8bc4d9;
+  }
+  .chakra-ui-light header .chakra-button {
+    color: #193e4c;
+    background: #9ecedf;
+  }
+  .chakra-ui-light header .chakra-button:hover {
+    background: #78bad3;
+  }
+  .chakra-ui-light footer {
+    background-color: #8bc4d9;
+    color: #193e4c;
+  }
+  .chakra-ui-light #__next > div {
+    background: #17202c;
+  }
+  .chakra-ui-light main {
+    background: #17202c;
+    color: #dce6ee;
+  }
+  .chakra-ui-light main select {
+    border-color: #8bc4d9;
+    color: #dce6ee;
+  }
+  .chakra-ui-light main .chakra-select__icon {
+    color: #dce6ee;
+  }
+  .chakra-ui-light main .chakra-button {
+    color: #8bc4d9;
+    border-color: #8bc4d9;
+  }
+  .chakra-ui-light main .chakra-button:hover:not(:disabled) {
+    background-color: rgba(139, 196, 217, 0.12);
+  }
+  .chakra-ui-light main .chakra-button.css-1huvcr7,
+  .chakra-ui-light main .chakra-button.css-q22xb2 {
+    background: #8bc4d9;
+    color: #0c1118;
+  }
+  .chakra-ui-light main .chakra-stack {
+    border-color: #8bc4d9;
+  }
+  .chakra-ui-light main textarea {
+    color: #dce6ee;
+  }
+  .chakra-ui-light main .chakra-text {
+    color: #c2d0dc;
+  }
+  .chakra-ui-dark {
+    color-scheme: dark;
+  }
+  .chakra-ui-dark ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  .chakra-ui-dark input::placeholder,
+  .chakra-ui-dark textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  .chakra-ui-dark body {
+    background: #17202c;
+    color: #dce6ee;
+  }
+  .chakra-ui-dark header {
+    background-color: #8bc4d9;
+  }
+  .chakra-ui-dark header .chakra-button {
+    color: #193e4c;
+    background: #9ecedf;
+  }
+  .chakra-ui-dark header .chakra-button:hover {
+    background: #78bad3;
+  }
+  .chakra-ui-dark footer {
+    background-color: #8bc4d9;
+    color: #193e4c;
+  }
+  .chakra-ui-dark #__next > div {
+    background: #17202c;
+  }
+  .chakra-ui-dark main {
+    background: #17202c;
+    color: #dce6ee;
+  }
+  .chakra-ui-dark main select {
+    border-color: #8bc4d9;
+    color: #dce6ee;
+  }
+  .chakra-ui-dark main .chakra-select__icon {
+    color: #dce6ee;
+  }
+  .chakra-ui-dark main .chakra-button {
+    color: #8bc4d9;
+    border-color: #8bc4d9;
+  }
+  .chakra-ui-dark main .chakra-button:hover:not(:disabled) {
+    background-color: rgba(139, 196, 217, 0.12);
+  }
+  .chakra-ui-dark main .chakra-button.css-1huvcr7,
+  .chakra-ui-dark main .chakra-button.css-q22xb2 {
+    background: #8bc4d9;
+    color: #0c1118;
+  }
+  .chakra-ui-dark main .chakra-stack {
+    border-color: #8bc4d9;
+  }
+  .chakra-ui-dark main textarea {
+    color: #dce6ee;
+  }
+  .chakra-ui-dark main .chakra-text {
+    color: #c2d0dc;
+  }

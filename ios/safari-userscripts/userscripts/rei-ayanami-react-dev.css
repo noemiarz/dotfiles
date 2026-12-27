@@ -1,0 +1,982 @@
+/* ==UserStyle==
+@name        Rei Ayanami - React.dev
+@description Cold clinical slate & ice-blue Rei Ayanami theme for React.dev
+@version     1.0.0
+@match       *://*.react.dev/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+html.dark {
+    color-scheme: dark;
+    --docsearch-modal-background: #17202c !important;
+    --docsearch-hit-background: #10161f !important;
+    --docsearch-highlight-color: #8bc4d9 !important;
+    --docsearch-primary-color: #8bc4d9 !important;
+    --docsearch-container-background: rgba(127, 132, 156, 0.8) !important;
+    --docsearch-text-color: #dce6ee !important;
+    --docsearch-logo-color: #8ab4e8 !important;
+    --docsearch-muted-color: #92a7ba !important;
+    --docsearch-searchbox-background: #8bc4d9 !important;
+    --docsearch-searchbox-focus-background: #8bc4d9 !important;
+    --docsearch-hit-color: #0c1118 !important;
+    --docsearch-hit-active-color: #17202c !important;
+    --docsearch-footer-background: #55687b !important;
+    --docsearch-key-gradient: linear-gradient(-225deg, #17202c, #0c1118) !important;
+  }
+  html.dark ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  html.dark input::placeholder,
+  html.dark textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  html.dark svg {
+    color: #8bc4d9 !important;
+  }
+  html.dark .text-primary {
+    color: #dce6ee;
+  }
+  html.dark .dark\:text-primary-dark {
+    color: #dce6ee;
+  }
+  html.dark .dark\:text-white {
+    color: #dce6ee;
+  }
+  html.dark .text-secondary {
+    color: #dce6ee;
+  }
+  html.dark .text-gray-30 {
+    color: #c2d0dc;
+  }
+  html.dark .text-red-50,
+  html.dark .text-red-30 {
+    color: #d96373 !important;
+  }
+  html.dark .text-gray-50 {
+    color: #92a7ba;
+  }
+  html.dark .text-red-50,
+  html.dark .text-red-40 {
+    color: #d96373 !important;
+  }
+  html.dark .text-red-50 svg,
+  html.dark .text-red-40 svg {
+    color: #d96373 !important;
+  }
+  html.dark .text-purple-50,
+  html.dark .text-purple-30,
+  html.dark .text-purple-60 {
+    color: #b5a4dc !important;
+  }
+  html.dark .text-purple-50 svg,
+  html.dark .text-purple-30 svg,
+  html.dark .text-purple-60 svg {
+    color: #b5a4dc !important;
+  }
+  html.dark .text-blue-50,
+  html.dark .text-blue-40,
+  html.dark .text-blue-60 {
+    color: #8ab4e8 !important;
+  }
+  html.dark .text-blue-50 svg,
+  html.dark .text-blue-40 svg,
+  html.dark .text-blue-60 svg {
+    color: #8ab4e8 !important;
+  }
+  html.dark .text-yellow-40,
+  html.dark .text-yellow-50,
+  html.dark .text-yellow-60 {
+    color: #e6c88a !important;
+  }
+  html.dark .text-yellow-40 svg,
+  html.dark .text-yellow-50 svg,
+  html.dark .text-yellow-60 svg {
+    color: #e6c88a !important;
+  }
+  html.dark .text-green-60,
+  html.dark .text-green-40 {
+    color: #84c9a1 !important;
+  }
+  html.dark .text-tertiary,
+  html.dark .text-tertiary-dark {
+    color: #92a7ba;
+  }
+  html.dark .text-link,
+  html.dark .text-link-dark {
+    color: #8bc4d9;
+  }
+  html.dark .hover\:text-link:hover,
+  html.dark .text-link:hover,
+  html.dark .text-link-dark:hover {
+    color: #8bc4d9;
+  }
+  html.dark .hover\:bg-gray-80:hover,
+  html.dark .hover\:bg-gray-5:hover {
+    background-color: #10161f;
+  }
+  html.dark .hover\:bg-card:hover {
+    background-color: #0c1118;
+  }
+  html.dark a > code {
+    color: #8bc4d9 !important;
+  }
+  html.dark .console-block code {
+    background-color: #29374a !important;
+    color: #d96373 !important;
+  }
+  html.dark .sp-wrapper {
+    --sp-colors-accent: #8bc4d9;
+    --sp-colors-clickable: #dfc0c8;
+    --sp-colors-disabled: #dce6ee;
+    --sp-colors-error: #d96373;
+    --sp-colors-error-surface: #cf5062;
+    --sp-colors-surface1: #202b3a;
+    --sp-colors-surface2: #29374a;
+    --sp-syntax-color-plain: #dce6ee;
+    --sp-syntax-color-comment: #7b90a3;
+    --sp-syntax-color-keyword: #b5a4dc;
+    --sp-syntax-color-tag: #8ab4e8;
+    --sp-syntax-color-punctuation: #7b90a3;
+    --sp-syntax-color-definition: #e6c88a;
+    --sp-syntax-color-property: #8ab4e8;
+    --sp-syntax-color-static: #df9162;
+    --sp-syntax-color-string: #84c9a1;
+  }
+  html.dark .border-blue-40 {
+    border-color: #8ab4e8;
+  }
+  html.dark .border-b-4 {
+    border-color: #dce6ee;
+  }
+  html.dark .border-yellow-40 {
+    border-color: #e6c88a;
+  }
+  html.dark .border-purple-40 {
+    border-color: #b4c3eb;
+  }
+  html.dark .border-purple-10 {
+    border-color: #b5a4dc;
+  }
+  html.dark .dark\:border-purple-30,
+  html.dark .border-purple-30 {
+    border-color: #b5a4dc;
+  }
+  html.dark .border-green-40 {
+    border-color: #84c9a1;
+  }
+  html.dark .hover\:border-gray-10:hover {
+    border-color: #8bc4d9;
+  }
+  html.dark .border-gray-300,
+  html.dark .bg-gray-90 {
+    border-color: #7b90a3;
+  }
+  html.dark .border-gray-20 {
+    border-color: #667a8d;
+  }
+  html.dark .border-link:hover {
+    border-color: #8bc4d9;
+  }
+  html.dark .dark\:border-link-dark {
+    border-color: #8bc4d9;
+  }
+  html.dark .bg-card-dark,
+  html.dark .bg-card {
+    background-color: #202b3a;
+  }
+  html.dark .bg-highlight {
+    background-color: #202b3a;
+  }
+  html.dark .bg-highlight-dark {
+    background-color: #202b3a;
+  }
+  html.dark .bg-github-highlight {
+    background-color: #202b3a;
+  }
+  html.dark .bg-link {
+    color: #202b3a;
+    background-color: #8bc4d9;
+  }
+  html.dark .bg-gradient-left,
+  html.dark .bg-gradient-left-dark {
+    background-image: conic-gradient(from 90deg at -10% 100%, #10161f 0deg, #17202c 90deg, #0c1118 1turn);
+  }
+  html.dark .bg-gray-3,
+  html.dark .bg-gray-5 {
+    background-color: #0c1118;
+  }
+  html.dark .bg-gray-40\/5,
+  html.dark .bg-gray-60\/5 {
+    background-color: #667a8d;
+  }
+  html.dark .bg-gray-40\/10,
+  html.dark .bg-gray-60\/10 {
+    background-color: #55687b;
+  }
+  html.dark .bg-gray-30,
+  html.dark .bg-gray-300,
+  html.dark .bg-gray-70,
+  html.dark .bg-gray-700 {
+    background-color: #202b3a;
+  }
+  html.dark .bg-gray-80,
+  html.dark .bg-gray-200,
+  html.dark .bg-gray-95 {
+    background-color: #10161f;
+  }
+  html.dark .bg-black {
+    background-color: #17202c;
+  }
+  html.dark .bg-green-5,
+  html.dark .bg-green-60,
+  html.dark .bg-green-40 {
+    background-color: rgba(132, 201, 161, 0.4);
+    color: #dce6ee;
+  }
+  html.dark .bg-green-5 p,
+  html.dark .bg-green-60 p,
+  html.dark .bg-green-40 p {
+    color: #dce6ee;
+  }
+  html.dark .bg-green-5 button,
+  html.dark .bg-green-60 button,
+  html.dark .bg-green-40 button {
+    color: #17202c !important;
+    background-color: #84c9a1 !important;
+  }
+  html.dark .bg-green-5 button svg,
+  html.dark .bg-green-60 button svg,
+  html.dark .bg-green-40 button svg {
+    color: #17202c !important;
+  }
+  html.dark .bg-green-5 .text-primary,
+  html.dark .bg-green-60 .text-primary,
+  html.dark .bg-green-40 .text-primary {
+    color: #dce6ee;
+  }
+  html.dark .bg-green-5 .text-link,
+  html.dark .bg-green-60 .text-link,
+  html.dark .bg-green-40 .text-link {
+    color: #8bc4d9;
+  }
+  html.dark .bg-green-5 .bg-highlight,
+  html.dark .bg-green-60 .bg-highlight,
+  html.dark .bg-green-40 .bg-highlight {
+    color: #8bc4d9;
+  }
+  html.dark .bg-green-5 .bg-link,
+  html.dark .bg-green-60 .bg-link,
+  html.dark .bg-green-40 .bg-link {
+    background-color: #8bc4d9;
+    color: #dce6ee;
+  }
+  html.dark .bg-red-5,
+  html.dark .bg-red-60 {
+    background-color: rgba(217, 99, 115, 0.4);
+    color: #dce6ee;
+  }
+  html.dark .bg-red-5 p,
+  html.dark .bg-red-60 p {
+    color: #dce6ee;
+  }
+  html.dark .bg-red-5 button,
+  html.dark .bg-red-60 button {
+    color: #17202c !important;
+    background-color: #d96373 !important;
+  }
+  html.dark .bg-red-5 button svg,
+  html.dark .bg-red-60 button svg {
+    color: #17202c !important;
+  }
+  html.dark .bg-red-5 .text-primary,
+  html.dark .bg-red-60 .text-primary {
+    color: #dce6ee;
+  }
+  html.dark .bg-red-5 .text-link,
+  html.dark .bg-red-60 .text-link {
+    color: #8bc4d9;
+  }
+  html.dark .bg-red-5 .bg-highlight,
+  html.dark .bg-red-60 .bg-highlight {
+    color: #8bc4d9;
+  }
+  html.dark .bg-red-5 .bg-link,
+  html.dark .bg-red-60 .bg-link {
+    background-color: #8bc4d9;
+    color: #dce6ee;
+  }
+  html.dark .bg-yellow-5,
+  html.dark .bg-yellow-60,
+  html.dark .bg-yellow-40 {
+    background-color: rgba(223, 145, 98, 0.4);
+    color: #dce6ee;
+  }
+  html.dark .bg-yellow-5 p,
+  html.dark .bg-yellow-60 p,
+  html.dark .bg-yellow-40 p {
+    color: #dce6ee;
+  }
+  html.dark .bg-yellow-5 button,
+  html.dark .bg-yellow-60 button,
+  html.dark .bg-yellow-40 button {
+    color: #17202c !important;
+    background-color: #df9162 !important;
+  }
+  html.dark .bg-yellow-5 button svg,
+  html.dark .bg-yellow-60 button svg,
+  html.dark .bg-yellow-40 button svg {
+    color: #17202c !important;
+  }
+  html.dark .bg-yellow-5 .text-primary,
+  html.dark .bg-yellow-60 .text-primary,
+  html.dark .bg-yellow-40 .text-primary {
+    color: #dce6ee;
+  }
+  html.dark .bg-yellow-5 .text-link,
+  html.dark .bg-yellow-60 .text-link,
+  html.dark .bg-yellow-40 .text-link {
+    color: #8bc4d9;
+  }
+  html.dark .bg-yellow-5 .bg-highlight,
+  html.dark .bg-yellow-60 .bg-highlight,
+  html.dark .bg-yellow-40 .bg-highlight {
+    color: #8bc4d9;
+  }
+  html.dark .bg-yellow-5 .bg-link,
+  html.dark .bg-yellow-60 .bg-link,
+  html.dark .bg-yellow-40 .bg-link {
+    background-color: #8bc4d9;
+    color: #dce6ee;
+  }
+  html.dark .bg-purple-5,
+  html.dark .bg-purple-60,
+  html.dark .bg-purple-40 {
+    background-color: rgba(181, 164, 220, 0.4);
+    color: #dce6ee;
+  }
+  html.dark .bg-purple-5 p,
+  html.dark .bg-purple-60 p,
+  html.dark .bg-purple-40 p {
+    color: #dce6ee;
+  }
+  html.dark .bg-purple-5 button,
+  html.dark .bg-purple-60 button,
+  html.dark .bg-purple-40 button {
+    color: #17202c !important;
+    background-color: #b5a4dc !important;
+  }
+  html.dark .bg-purple-5 button svg,
+  html.dark .bg-purple-60 button svg,
+  html.dark .bg-purple-40 button svg {
+    color: #17202c !important;
+  }
+  html.dark .bg-purple-5 .text-primary,
+  html.dark .bg-purple-60 .text-primary,
+  html.dark .bg-purple-40 .text-primary {
+    color: #dce6ee;
+  }
+  html.dark .bg-purple-5 .text-link,
+  html.dark .bg-purple-60 .text-link,
+  html.dark .bg-purple-40 .text-link {
+    color: #8bc4d9;
+  }
+  html.dark .bg-purple-5 .bg-highlight,
+  html.dark .bg-purple-60 .bg-highlight,
+  html.dark .bg-purple-40 .bg-highlight {
+    color: #8bc4d9;
+  }
+  html.dark .bg-purple-5 .bg-link,
+  html.dark .bg-purple-60 .bg-link,
+  html.dark .bg-purple-40 .bg-link {
+    background-color: #8bc4d9;
+    color: #dce6ee;
+  }
+  html.dark .bg-blue-10,
+  html.dark .bg-blue-60,
+  html.dark .bg-blue-40 {
+    background-color: rgba(138, 180, 232, 0.4);
+    color: #dce6ee;
+  }
+  html.dark .bg-blue-10 p,
+  html.dark .bg-blue-60 p,
+  html.dark .bg-blue-40 p {
+    color: #dce6ee;
+  }
+  html.dark .bg-blue-10 button,
+  html.dark .bg-blue-60 button,
+  html.dark .bg-blue-40 button {
+    color: #17202c !important;
+    background-color: #8ab4e8 !important;
+  }
+  html.dark .bg-blue-10 button svg,
+  html.dark .bg-blue-60 button svg,
+  html.dark .bg-blue-40 button svg {
+    color: #17202c !important;
+  }
+  html.dark .bg-blue-10 .text-primary,
+  html.dark .bg-blue-60 .text-primary,
+  html.dark .bg-blue-40 .text-primary {
+    color: #dce6ee;
+  }
+  html.dark .bg-blue-10 .text-link,
+  html.dark .bg-blue-60 .text-link,
+  html.dark .bg-blue-40 .text-link {
+    color: #8bc4d9;
+  }
+  html.dark .bg-blue-10 .bg-highlight,
+  html.dark .bg-blue-60 .bg-highlight,
+  html.dark .bg-blue-40 .bg-highlight {
+    color: #8bc4d9;
+  }
+  html.dark .bg-blue-10 .bg-link,
+  html.dark .bg-blue-60 .bg-link,
+  html.dark .bg-blue-40 .bg-link {
+    background-color: #8bc4d9;
+    color: #dce6ee;
+  }
+  html.dark .bg-red-30 {
+    background-color: rgba(217, 99, 115, 0.1);
+  }
+  html.dark .bg-gradient-right,
+  html.dark .bg-gradient-right-dark {
+    background-image: conic-gradient(from -90deg at 110% 100%, #0c1118 0deg, #17202c 90deg, #10161f 1turn);
+  }
+  html.dark .bg-white,
+  html.dark .bg-wash {
+    background-color: #17202c !important;
+  }
+  html.dark .bg-secondary-button {
+    background-color: #29374a;
+  }
+  html.dark .outline-link {
+    outline-color: #8bc4d9;
+  }
+  html.dark .focus\:outline-link:focus {
+    outline-color: #8bc4d9;
+  }
+  html.dark .DocSearch-Form {
+    background-color: #10161f;
+  }
+  html.dark .DocSearch-Form input {
+    color: #dce6ee;
+  }
+  html.dark .DocSearch-Form :focus-visible {
+    outline-color: 2px solid #8bc4d9 !important;
+  }
+  html.dark .DocSearch-Hit .DocSearch-Hit-title {
+    color: #dce6ee;
+  }
+  html.dark .DocSearch-Hit svg {
+    color: currentcolor !important;
+  }
+  html.dark .DocSearch-Hit .DocSearch-Hit-Tree {
+    color: #17202c !important;
+  }
+  html.dark .DocSearch-Hit[aria-selected="false"] mark {
+    color: #8bc4d9 !important;
+  }
+  html.dark .DocSearch-Hit[aria-selected="false"] .DocSearch-Hit-Tree {
+    color: #92a7ba !important;
+  }
+  html.dark .DocSearch-Hit-source {
+    color: #dce6ee;
+  }
+  html.dark .DocSearch-Cancel {
+    color: #8bc4d9;
+  }
+  html.dark .DocSearch-Footer {
+    background-color: #17202c;
+  }
+  html.dark .DocSearch-Footer [aria-label="Algolia"] .cls-1,
+  html.dark .DocSearch-Footer [aria-label="Algolia"] .cls-2 {
+    fill: #8bc4d9 !important;
+  }
+  html {
+    color-scheme: dark;
+    --docsearch-modal-background: #17202c !important;
+    --docsearch-hit-background: #10161f !important;
+    --docsearch-highlight-color: #8bc4d9 !important;
+    --docsearch-primary-color: #8bc4d9 !important;
+    --docsearch-container-background: rgba(127, 132, 156, 0.8) !important;
+    --docsearch-text-color: #dce6ee !important;
+    --docsearch-logo-color: #8ab4e8 !important;
+    --docsearch-muted-color: #92a7ba !important;
+    --docsearch-searchbox-background: #8bc4d9 !important;
+    --docsearch-searchbox-focus-background: #8bc4d9 !important;
+    --docsearch-hit-color: #0c1118 !important;
+    --docsearch-hit-active-color: #17202c !important;
+    --docsearch-footer-background: #55687b !important;
+    --docsearch-key-gradient: linear-gradient(-225deg, #17202c, #0c1118) !important;
+  }
+  html ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  html input::placeholder,
+  html textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  html svg {
+    color: #8bc4d9 !important;
+  }
+  html .text-primary {
+    color: #dce6ee;
+  }
+  html .dark\:text-primary-dark {
+    color: #dce6ee;
+  }
+  html .dark\:text-white {
+    color: #dce6ee;
+  }
+  html .text-secondary {
+    color: #dce6ee;
+  }
+  html .text-gray-30 {
+    color: #c2d0dc;
+  }
+  html .text-red-50,
+  html .text-red-30 {
+    color: #d96373 !important;
+  }
+  html .text-gray-50 {
+    color: #92a7ba;
+  }
+  html .text-red-50,
+  html .text-red-40 {
+    color: #d96373 !important;
+  }
+  html .text-red-50 svg,
+  html .text-red-40 svg {
+    color: #d96373 !important;
+  }
+  html .text-purple-50,
+  html .text-purple-30,
+  html .text-purple-60 {
+    color: #b5a4dc !important;
+  }
+  html .text-purple-50 svg,
+  html .text-purple-30 svg,
+  html .text-purple-60 svg {
+    color: #b5a4dc !important;
+  }
+  html .text-blue-50,
+  html .text-blue-40,
+  html .text-blue-60 {
+    color: #8ab4e8 !important;
+  }
+  html .text-blue-50 svg,
+  html .text-blue-40 svg,
+  html .text-blue-60 svg {
+    color: #8ab4e8 !important;
+  }
+  html .text-yellow-40,
+  html .text-yellow-50,
+  html .text-yellow-60 {
+    color: #e6c88a !important;
+  }
+  html .text-yellow-40 svg,
+  html .text-yellow-50 svg,
+  html .text-yellow-60 svg {
+    color: #e6c88a !important;
+  }
+  html .text-green-60,
+  html .text-green-40 {
+    color: #84c9a1 !important;
+  }
+  html .text-tertiary,
+  html .text-tertiary-dark {
+    color: #92a7ba;
+  }
+  html .text-link,
+  html .text-link-dark {
+    color: #8bc4d9;
+  }
+  html .hover\:text-link:hover,
+  html .text-link:hover,
+  html .text-link-dark:hover {
+    color: #8bc4d9;
+  }
+  html .hover\:bg-gray-80:hover,
+  html .hover\:bg-gray-5:hover {
+    background-color: #10161f;
+  }
+  html .hover\:bg-card:hover {
+    background-color: #0c1118;
+  }
+  html a > code {
+    color: #8bc4d9 !important;
+  }
+  html .console-block code {
+    background-color: #29374a !important;
+    color: #d96373 !important;
+  }
+  html .sp-wrapper {
+    --sp-colors-accent: #8bc4d9;
+    --sp-colors-clickable: #dfc0c8;
+    --sp-colors-disabled: #dce6ee;
+    --sp-colors-error: #d96373;
+    --sp-colors-error-surface: #cf5062;
+    --sp-colors-surface1: #202b3a;
+    --sp-colors-surface2: #29374a;
+    --sp-syntax-color-plain: #dce6ee;
+    --sp-syntax-color-comment: #7b90a3;
+    --sp-syntax-color-keyword: #b5a4dc;
+    --sp-syntax-color-tag: #8ab4e8;
+    --sp-syntax-color-punctuation: #7b90a3;
+    --sp-syntax-color-definition: #e6c88a;
+    --sp-syntax-color-property: #8ab4e8;
+    --sp-syntax-color-static: #df9162;
+    --sp-syntax-color-string: #84c9a1;
+  }
+  html .border-blue-40 {
+    border-color: #8ab4e8;
+  }
+  html .border-b-4 {
+    border-color: #dce6ee;
+  }
+  html .border-yellow-40 {
+    border-color: #e6c88a;
+  }
+  html .border-purple-40 {
+    border-color: #b4c3eb;
+  }
+  html .border-purple-10 {
+    border-color: #b5a4dc;
+  }
+  html .dark\:border-purple-30,
+  html .border-purple-30 {
+    border-color: #b5a4dc;
+  }
+  html .border-green-40 {
+    border-color: #84c9a1;
+  }
+  html .hover\:border-gray-10:hover {
+    border-color: #8bc4d9;
+  }
+  html .border-gray-300,
+  html .bg-gray-90 {
+    border-color: #7b90a3;
+  }
+  html .border-gray-20 {
+    border-color: #667a8d;
+  }
+  html .border-link:hover {
+    border-color: #8bc4d9;
+  }
+  html .dark\:border-link-dark {
+    border-color: #8bc4d9;
+  }
+  html .bg-card-dark,
+  html .bg-card {
+    background-color: #202b3a;
+  }
+  html .bg-highlight {
+    background-color: #202b3a;
+  }
+  html .bg-highlight-dark {
+    background-color: #202b3a;
+  }
+  html .bg-github-highlight {
+    background-color: #202b3a;
+  }
+  html .bg-link {
+    color: #202b3a;
+    background-color: #8bc4d9;
+  }
+  html .bg-gradient-left,
+  html .bg-gradient-left-dark {
+    background-image: conic-gradient(from 90deg at -10% 100%, #10161f 0deg, #17202c 90deg, #0c1118 1turn);
+  }
+  html .bg-gray-3,
+  html .bg-gray-5 {
+    background-color: #0c1118;
+  }
+  html .bg-gray-40\/5,
+  html .bg-gray-60\/5 {
+    background-color: #667a8d;
+  }
+  html .bg-gray-40\/10,
+  html .bg-gray-60\/10 {
+    background-color: #55687b;
+  }
+  html .bg-gray-30,
+  html .bg-gray-300,
+  html .bg-gray-70,
+  html .bg-gray-700 {
+    background-color: #202b3a;
+  }
+  html .bg-gray-80,
+  html .bg-gray-200,
+  html .bg-gray-95 {
+    background-color: #10161f;
+  }
+  html .bg-black {
+    background-color: #17202c;
+  }
+  html .bg-green-5,
+  html .bg-green-60,
+  html .bg-green-40 {
+    background-color: rgba(132, 201, 161, 0.4);
+    color: #dce6ee;
+  }
+  html .bg-green-5 p,
+  html .bg-green-60 p,
+  html .bg-green-40 p {
+    color: #dce6ee;
+  }
+  html .bg-green-5 button,
+  html .bg-green-60 button,
+  html .bg-green-40 button {
+    color: #17202c !important;
+    background-color: #84c9a1 !important;
+  }
+  html .bg-green-5 button svg,
+  html .bg-green-60 button svg,
+  html .bg-green-40 button svg {
+    color: #17202c !important;
+  }
+  html .bg-green-5 .text-primary,
+  html .bg-green-60 .text-primary,
+  html .bg-green-40 .text-primary {
+    color: #dce6ee;
+  }
+  html .bg-green-5 .text-link,
+  html .bg-green-60 .text-link,
+  html .bg-green-40 .text-link {
+    color: #8bc4d9;
+  }
+  html .bg-green-5 .bg-highlight,
+  html .bg-green-60 .bg-highlight,
+  html .bg-green-40 .bg-highlight {
+    color: #8bc4d9;
+  }
+  html .bg-green-5 .bg-link,
+  html .bg-green-60 .bg-link,
+  html .bg-green-40 .bg-link {
+    background-color: #8bc4d9;
+    color: #dce6ee;
+  }
+  html .bg-red-5,
+  html .bg-red-60 {
+    background-color: rgba(217, 99, 115, 0.4);
+    color: #dce6ee;
+  }
+  html .bg-red-5 p,
+  html .bg-red-60 p {
+    color: #dce6ee;
+  }
+  html .bg-red-5 button,
+  html .bg-red-60 button {
+    color: #17202c !important;
+    background-color: #d96373 !important;
+  }
+  html .bg-red-5 button svg,
+  html .bg-red-60 button svg {
+    color: #17202c !important;
+  }
+  html .bg-red-5 .text-primary,
+  html .bg-red-60 .text-primary {
+    color: #dce6ee;
+  }
+  html .bg-red-5 .text-link,
+  html .bg-red-60 .text-link {
+    color: #8bc4d9;
+  }
+  html .bg-red-5 .bg-highlight,
+  html .bg-red-60 .bg-highlight {
+    color: #8bc4d9;
+  }
+  html .bg-red-5 .bg-link,
+  html .bg-red-60 .bg-link {
+    background-color: #8bc4d9;
+    color: #dce6ee;
+  }
+  html .bg-yellow-5,
+  html .bg-yellow-60,
+  html .bg-yellow-40 {
+    background-color: rgba(223, 145, 98, 0.4);
+    color: #dce6ee;
+  }
+  html .bg-yellow-5 p,
+  html .bg-yellow-60 p,
+  html .bg-yellow-40 p {
+    color: #dce6ee;
+  }
+  html .bg-yellow-5 button,
+  html .bg-yellow-60 button,
+  html .bg-yellow-40 button {
+    color: #17202c !important;
+    background-color: #df9162 !important;
+  }
+  html .bg-yellow-5 button svg,
+  html .bg-yellow-60 button svg,
+  html .bg-yellow-40 button svg {
+    color: #17202c !important;
+  }
+  html .bg-yellow-5 .text-primary,
+  html .bg-yellow-60 .text-primary,
+  html .bg-yellow-40 .text-primary {
+    color: #dce6ee;
+  }
+  html .bg-yellow-5 .text-link,
+  html .bg-yellow-60 .text-link,
+  html .bg-yellow-40 .text-link {
+    color: #8bc4d9;
+  }
+  html .bg-yellow-5 .bg-highlight,
+  html .bg-yellow-60 .bg-highlight,
+  html .bg-yellow-40 .bg-highlight {
+    color: #8bc4d9;
+  }
+  html .bg-yellow-5 .bg-link,
+  html .bg-yellow-60 .bg-link,
+  html .bg-yellow-40 .bg-link {
+    background-color: #8bc4d9;
+    color: #dce6ee;
+  }
+  html .bg-purple-5,
+  html .bg-purple-60,
+  html .bg-purple-40 {
+    background-color: rgba(181, 164, 220, 0.4);
+    color: #dce6ee;
+  }
+  html .bg-purple-5 p,
+  html .bg-purple-60 p,
+  html .bg-purple-40 p {
+    color: #dce6ee;
+  }
+  html .bg-purple-5 button,
+  html .bg-purple-60 button,
+  html .bg-purple-40 button {
+    color: #17202c !important;
+    background-color: #b5a4dc !important;
+  }
+  html .bg-purple-5 button svg,
+  html .bg-purple-60 button svg,
+  html .bg-purple-40 button svg {
+    color: #17202c !important;
+  }
+  html .bg-purple-5 .text-primary,
+  html .bg-purple-60 .text-primary,
+  html .bg-purple-40 .text-primary {
+    color: #dce6ee;
+  }
+  html .bg-purple-5 .text-link,
+  html .bg-purple-60 .text-link,
+  html .bg-purple-40 .text-link {
+    color: #8bc4d9;
+  }
+  html .bg-purple-5 .bg-highlight,
+  html .bg-purple-60 .bg-highlight,
+  html .bg-purple-40 .bg-highlight {
+    color: #8bc4d9;
+  }
+  html .bg-purple-5 .bg-link,
+  html .bg-purple-60 .bg-link,
+  html .bg-purple-40 .bg-link {
+    background-color: #8bc4d9;
+    color: #dce6ee;
+  }
+  html .bg-blue-10,
+  html .bg-blue-60,
+  html .bg-blue-40 {
+    background-color: rgba(138, 180, 232, 0.4);
+    color: #dce6ee;
+  }
+  html .bg-blue-10 p,
+  html .bg-blue-60 p,
+  html .bg-blue-40 p {
+    color: #dce6ee;
+  }
+  html .bg-blue-10 button,
+  html .bg-blue-60 button,
+  html .bg-blue-40 button {
+    color: #17202c !important;
+    background-color: #8ab4e8 !important;
+  }
+  html .bg-blue-10 button svg,
+  html .bg-blue-60 button svg,
+  html .bg-blue-40 button svg {
+    color: #17202c !important;
+  }
+  html .bg-blue-10 .text-primary,
+  html .bg-blue-60 .text-primary,
+  html .bg-blue-40 .text-primary {
+    color: #dce6ee;
+  }
+  html .bg-blue-10 .text-link,
+  html .bg-blue-60 .text-link,
+  html .bg-blue-40 .text-link {
+    color: #8bc4d9;
+  }
+  html .bg-blue-10 .bg-highlight,
+  html .bg-blue-60 .bg-highlight,
+  html .bg-blue-40 .bg-highlight {
+    color: #8bc4d9;
+  }
+  html .bg-blue-10 .bg-link,
+  html .bg-blue-60 .bg-link,
+  html .bg-blue-40 .bg-link {
+    background-color: #8bc4d9;
+    color: #dce6ee;
+  }
+  html .bg-red-30 {
+    background-color: rgba(217, 99, 115, 0.1);
+  }
+  html .bg-gradient-right,
+  html .bg-gradient-right-dark {
+    background-image: conic-gradient(from -90deg at 110% 100%, #0c1118 0deg, #17202c 90deg, #10161f 1turn);
+  }
+  html .bg-white,
+  html .bg-wash {
+    background-color: #17202c !important;
+  }
+  html .bg-secondary-button {
+    background-color: #29374a;
+  }
+  html .outline-link {
+    outline-color: #8bc4d9;
+  }
+  html .focus\:outline-link:focus {
+    outline-color: #8bc4d9;
+  }
+  html .DocSearch-Form {
+    background-color: #10161f;
+  }
+  html .DocSearch-Form input {
+    color: #dce6ee;
+  }
+  html .DocSearch-Form :focus-visible {
+    outline-color: 2px solid #8bc4d9 !important;
+  }
+  html .DocSearch-Hit .DocSearch-Hit-title {
+    color: #dce6ee;
+  }
+  html .DocSearch-Hit svg {
+    color: currentcolor !important;
+  }
+  html .DocSearch-Hit .DocSearch-Hit-Tree {
+    color: #17202c !important;
+  }
+  html .DocSearch-Hit[aria-selected="false"] mark {
+    color: #8bc4d9 !important;
+  }
+  html .DocSearch-Hit[aria-selected="false"] .DocSearch-Hit-Tree {
+    color: #92a7ba !important;
+  }
+  html .DocSearch-Hit-source {
+    color: #dce6ee;
+  }
+  html .DocSearch-Cancel {
+    color: #8bc4d9;
+  }
+  html .DocSearch-Footer {
+    background-color: #17202c;
+  }
+  html .DocSearch-Footer [aria-label="Algolia"] .cls-1,
+  html .DocSearch-Footer [aria-label="Algolia"] .cls-2 {
+    fill: #8bc4d9 !important;
+  }

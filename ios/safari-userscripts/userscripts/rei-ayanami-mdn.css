@@ -1,0 +1,495 @@
+/* ==UserStyle==
+@name        Rei Ayanami - MDN
+@description Cold clinical slate & ice-blue Rei Ayanami theme for MDN
+@version     1.0.0
+@match       *://*.developer.mozilla.org/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+@import url("https://prismjs.catppuccin.com/variables.important.css");
+  .light {
+    color-scheme: dark;
+    --ctp-rosewater: #e8d4d8;
+    --ctp-flamingo: #dfc0c8;
+    --ctp-pink: #e3a8c4;
+    --ctp-mauve: #b5a4dc;
+    --ctp-red: #d96373;
+    --ctp-maroon: #cf5062;
+    --ctp-peach: #df9162;
+    --ctp-yellow: #e6c88a;
+    --ctp-green: #84c9a1;
+    --ctp-teal: #8bc4d9;
+    --ctp-sky: #82cde0;
+    --ctp-sapphire: #7bb6d8;
+    --ctp-blue: #8ab4e8;
+    --ctp-lavender: #b4c3eb;
+    --ctp-text: #dce6ee;
+    --ctp-subtext1: #c2d0dc;
+    --ctp-subtext0: #92a7ba;
+    --ctp-overlay2: #7b90a3;
+    --ctp-overlay1: #667a8d;
+    --ctp-overlay0: #55687b;
+    --ctp-surface2: #35465c;
+    --ctp-surface1: #29374a;
+    --ctp-surface0: #202b3a;
+    --ctp-base: #17202c;
+    --ctp-mantle: #10161f;
+    --ctp-crust: #0c1118;
+    --color-text-primary: #dce6ee;
+    --color-text-secondary: #92a7ba;
+    --color-background-page: #17202c;
+    --color-background-primary: #10161f;
+    --color-background-secondary: #202b3a;
+    --color-link-normal: #8ab4e8;
+    --color-link-visited: #b5a4dc;
+    --color-border-primary: #29374a;
+    --color-border-secondary: #7b90a3;
+    --color-border-active: #8bc4d9;
+    --color-area-background: rgba(139, 196, 217, 0.25);
+    --color-area-highlight-border: #8bc4d9;
+    --color-area-link: #8bc4d9;
+    --color-background-red: rgba(217, 99, 115, 0.25);
+    --color-background-orange: rgba(223, 145, 98, 0.25);
+    --color-background-yellow: rgba(230, 200, 138, 0.25);
+    --color-background-green: rgba(132, 201, 161, 0.25);
+    --color-background-blue: rgba(138, 180, 232, 0.25);
+    --color-background-purple: rgba(181, 164, 220, 0.25);
+    --color-white: #dce6ee;
+    --color-white-alpha-25: rgba(220, 230, 238, 0.25);
+    --color-white-alpha-75: rgba(220, 230, 238, 0.75);
+    --color-black: #0c1118;
+    --color-black-alpha-25: rgba(12, 17, 24, 0.25);
+    --color-black-alpha-75: rgba(12, 17, 24, 0.75);
+    --color-gray-90: hsl(214.28571429, 31.34328358%, 90%);
+    --color-gray-80: hsl(214.28571429, 31.34328358%, 80%);
+    --color-gray-60: hsl(214.28571429, 31.34328358%, 60%);
+    --color-gray-40: hsl(214.28571429, 31.34328358%, 40%);
+    --color-gray-20: hsl(214.28571429, 31.34328358%, 20%);
+    --color-gray-10: hsl(214.28571429, 31.34328358%, 10%);
+    --color-gray-05: hsl(214.28571429, 31.34328358%, 5%);
+    --color-red-90: hsl(351.86440678, 60.82474227%, 90%);
+    --color-red-80: hsl(351.86440678, 60.82474227%, 80%);
+    --color-red-50: hsl(351.86440678, 60.82474227%, 50%);
+    --color-red-20: hsl(351.86440678, 60.82474227%, 20%);
+    --color-red-10: hsl(351.86440678, 60.82474227%, 10%);
+    --color-orange-90: hsl(22.56, 66.13756614%, 90%);
+    --color-orange-80: hsl(22.56, 66.13756614%, 80%);
+    --color-orange-50: hsl(22.56, 66.13756614%, 50%);
+    --color-orange-20: hsl(22.56, 66.13756614%, 20%);
+    --color-orange-10: hsl(22.56, 66.13756614%, 10%);
+    --color-yellow-90: hsl(40.43478261, 64.78873239%, 90%);
+    --color-yellow-80: hsl(40.43478261, 64.78873239%, 80%);
+    --color-yellow-50: hsl(40.43478261, 64.78873239%, 50%);
+    --color-yellow-20: hsl(40.43478261, 64.78873239%, 20%);
+    --color-yellow-10: hsl(40.43478261, 64.78873239%, 10%);
+    --color-green-90: hsl(145.2173913, 38.98305085%, 90%);
+    --color-green-80: hsl(145.2173913, 38.98305085%, 80%);
+    --color-green-50: hsl(145.2173913, 38.98305085%, 50%);
+    --color-green-20: hsl(145.2173913, 38.98305085%, 20%);
+    --color-green-10: hsl(145.2173913, 38.98305085%, 10%);
+    --color-blue-90: hsl(213.19148936, 67.14285714%, 90%);
+    --color-blue-80: hsl(213.19148936, 67.14285714%, 80%);
+    --color-blue-50: hsl(213.19148936, 67.14285714%, 50%);
+    --color-blue-20: hsl(213.19148936, 67.14285714%, 20%);
+    --color-blue-10: hsl(213.19148936, 67.14285714%, 10%);
+    --color-purple-90: hsl(258.21428571, 44.44444444%, 90%);
+    --color-purple-80: hsl(258.21428571, 44.44444444%, 80%);
+    --color-purple-50: hsl(258.21428571, 44.44444444%, 50%);
+    --color-purple-20: hsl(258.21428571, 44.44444444%, 20%);
+    --color-purple-10: hsl(258.21428571, 44.44444444%, 10%);
+  }
+  .light ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  .light input::placeholder,
+  .light textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  .light .baseline-indicator {
+    --baseline-bg: #202b3a;
+    --baseline-engine-bg: #17202c;
+    --baseline-check: #84c9a1;
+    --baseline-cross: #df9162;
+    --baseline-img: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20fill%3D%22none%22%20viewBox%3D%220%200%20111%2062%22%3E%3Cpath%20fill%3D%22%23df9162%22%20d%3D%22m30.833%200%2018.5%2018.6-6.166%206.2-18.5-18.6z%22/%3E%3Cpath%20fill%3D%22rgba%28223,%20145,%2098,%200.2%29%22%20d%3D%22M86.333%206.2%20111%2031%2086.333%2055.8l-6.166-6.2%2018.5-18.6-18.5-18.6z%22/%3E%3Cpath%20fill%3D%22%23df9162%22%20d%3D%22m67.833%2037.2-6.166%206.2%2018.5%2018.6%206.166-6.2z%22/%3E%3Cpath%20fill%3D%22rgba%28223,%20145,%2098,%200.2%29%22%20d%3D%22m24.667%206.2%206.166%206.2-18.5%2018.6%2018.5%2018.6-6.166%206.2L0%2031z%22/%3E%3Cpath%20fill%3D%22%23df9162%22%20d%3D%22m80.167%200%206.166%206.2-55.5%2055.8-6.166-6.2z%22/%3E%3C/svg%3E");
+  }
+  .light .baseline-indicator.high {
+    --baseline-bg: rgba(132, 201, 161, 0.2);
+    --baseline-engine-bg: rgba(132, 201, 161, 0.2);
+    --baseline-check: #84c9a1;
+    --baseline-img: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20fill%3D%22none%22%20viewBox%3D%220%200%20111%2062%22%3E%3Cpath%20fill%3D%22rgba%28132,%20201,%20161,%200.2%29%22%20d%3D%22m86.333%206.2-6.166%206.2%2018.5%2018.6-18.5%2018.6-12.334-12.4-6.166%206.2%2018.5%2018.6L111%2031zM30.833%200%206.167%2024.8l6.166%206.2%2018.5-18.6%2012.334%2012.4%206.166-6.2z%22/%3E%3Cpath%20fill%3D%22%2384c9a1%22%20d%3D%22m80.167%200%206.166%206.2-55.5%2055.8L0%2031l6.167-6.2%2024.666%2024.8z%22/%3E%3C/svg%3E");
+  }
+  .light .baseline-indicator.low {
+    --baseline-bg: rgba(138, 180, 232, 0.2);
+    --baseline-engine-bg: rgba(138, 180, 232, 0.2);
+    --baseline-check: #8ab4e8;
+    --baseline-pill-bg: #8ab4e8;
+    --baseline-pill-color: #17202c;
+    --baseline-img: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20fill%3D%22none%22%20viewBox%3D%220%200%20111%2061%22%3E%3Cpath%20fill%3D%22rgba%28138,%20180,%20232,%200.2%29%22%20d%3D%22M30.833%200%2037%206.1l-6.167%206.1-6.166-6.1zm12.334%2012.2%206.166%206.1-6.166%206.1L37%2018.3zm49.333%200%206.167%206.1-6.167%206.1-6.167-6.1zm12.333%2012.2L111%2030.5l-6.167%206.1-6.166-6.1zM92.5%2036.6l6.167%206.1-6.167%206.1-6.167-6.1zM80.167%2048.8l6.166%206.1-6.166%206.1L74%2054.9zM67.833%2036.6%2074%2042.7l-6.167%206.1-6.166-6.1zM18.5%2012.2l6.167%206.1-6.167%206.1-6.167-6.1z%22/%3E%3Cpath%20fill%3D%22%238ab4e8%22%20d%3D%22m80.167%200%206.166%206.1-55.5%2054.9L0%2030.5l6.167-6.1%2024.666%2024.4z%22/%3E%3C/svg%3E");
+  }
+  .dark {
+    color-scheme: dark;
+    --ctp-rosewater: #e8d4d8;
+    --ctp-flamingo: #dfc0c8;
+    --ctp-pink: #e3a8c4;
+    --ctp-mauve: #b5a4dc;
+    --ctp-red: #d96373;
+    --ctp-maroon: #cf5062;
+    --ctp-peach: #df9162;
+    --ctp-yellow: #e6c88a;
+    --ctp-green: #84c9a1;
+    --ctp-teal: #8bc4d9;
+    --ctp-sky: #82cde0;
+    --ctp-sapphire: #7bb6d8;
+    --ctp-blue: #8ab4e8;
+    --ctp-lavender: #b4c3eb;
+    --ctp-text: #dce6ee;
+    --ctp-subtext1: #c2d0dc;
+    --ctp-subtext0: #92a7ba;
+    --ctp-overlay2: #7b90a3;
+    --ctp-overlay1: #667a8d;
+    --ctp-overlay0: #55687b;
+    --ctp-surface2: #35465c;
+    --ctp-surface1: #29374a;
+    --ctp-surface0: #202b3a;
+    --ctp-base: #17202c;
+    --ctp-mantle: #10161f;
+    --ctp-crust: #0c1118;
+    --color-text-primary: #dce6ee;
+    --color-text-secondary: #92a7ba;
+    --color-background-page: #17202c;
+    --color-background-primary: #10161f;
+    --color-background-secondary: #202b3a;
+    --color-link-normal: #8ab4e8;
+    --color-link-visited: #b5a4dc;
+    --color-border-primary: #29374a;
+    --color-border-secondary: #7b90a3;
+    --color-border-active: #8bc4d9;
+    --color-area-background: rgba(139, 196, 217, 0.25);
+    --color-area-highlight-border: #8bc4d9;
+    --color-area-link: #8bc4d9;
+    --color-background-red: rgba(217, 99, 115, 0.25);
+    --color-background-orange: rgba(223, 145, 98, 0.25);
+    --color-background-yellow: rgba(230, 200, 138, 0.25);
+    --color-background-green: rgba(132, 201, 161, 0.25);
+    --color-background-blue: rgba(138, 180, 232, 0.25);
+    --color-background-purple: rgba(181, 164, 220, 0.25);
+    --color-white: #dce6ee;
+    --color-white-alpha-25: rgba(220, 230, 238, 0.25);
+    --color-white-alpha-75: rgba(220, 230, 238, 0.75);
+    --color-black: #0c1118;
+    --color-black-alpha-25: rgba(12, 17, 24, 0.25);
+    --color-black-alpha-75: rgba(12, 17, 24, 0.75);
+    --color-gray-90: hsl(214.28571429, 31.34328358%, 90%);
+    --color-gray-80: hsl(214.28571429, 31.34328358%, 80%);
+    --color-gray-60: hsl(214.28571429, 31.34328358%, 60%);
+    --color-gray-40: hsl(214.28571429, 31.34328358%, 40%);
+    --color-gray-20: hsl(214.28571429, 31.34328358%, 20%);
+    --color-gray-10: hsl(214.28571429, 31.34328358%, 10%);
+    --color-gray-05: hsl(214.28571429, 31.34328358%, 5%);
+    --color-red-90: hsl(351.86440678, 60.82474227%, 90%);
+    --color-red-80: hsl(351.86440678, 60.82474227%, 80%);
+    --color-red-50: hsl(351.86440678, 60.82474227%, 50%);
+    --color-red-20: hsl(351.86440678, 60.82474227%, 20%);
+    --color-red-10: hsl(351.86440678, 60.82474227%, 10%);
+    --color-orange-90: hsl(22.56, 66.13756614%, 90%);
+    --color-orange-80: hsl(22.56, 66.13756614%, 80%);
+    --color-orange-50: hsl(22.56, 66.13756614%, 50%);
+    --color-orange-20: hsl(22.56, 66.13756614%, 20%);
+    --color-orange-10: hsl(22.56, 66.13756614%, 10%);
+    --color-yellow-90: hsl(40.43478261, 64.78873239%, 90%);
+    --color-yellow-80: hsl(40.43478261, 64.78873239%, 80%);
+    --color-yellow-50: hsl(40.43478261, 64.78873239%, 50%);
+    --color-yellow-20: hsl(40.43478261, 64.78873239%, 20%);
+    --color-yellow-10: hsl(40.43478261, 64.78873239%, 10%);
+    --color-green-90: hsl(145.2173913, 38.98305085%, 90%);
+    --color-green-80: hsl(145.2173913, 38.98305085%, 80%);
+    --color-green-50: hsl(145.2173913, 38.98305085%, 50%);
+    --color-green-20: hsl(145.2173913, 38.98305085%, 20%);
+    --color-green-10: hsl(145.2173913, 38.98305085%, 10%);
+    --color-blue-90: hsl(213.19148936, 67.14285714%, 90%);
+    --color-blue-80: hsl(213.19148936, 67.14285714%, 80%);
+    --color-blue-50: hsl(213.19148936, 67.14285714%, 50%);
+    --color-blue-20: hsl(213.19148936, 67.14285714%, 20%);
+    --color-blue-10: hsl(213.19148936, 67.14285714%, 10%);
+    --color-purple-90: hsl(258.21428571, 44.44444444%, 90%);
+    --color-purple-80: hsl(258.21428571, 44.44444444%, 80%);
+    --color-purple-50: hsl(258.21428571, 44.44444444%, 50%);
+    --color-purple-20: hsl(258.21428571, 44.44444444%, 20%);
+    --color-purple-10: hsl(258.21428571, 44.44444444%, 10%);
+  }
+  .dark ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  .dark input::placeholder,
+  .dark textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  .dark .baseline-indicator {
+    --baseline-bg: #202b3a;
+    --baseline-engine-bg: #17202c;
+    --baseline-check: #84c9a1;
+    --baseline-cross: #df9162;
+    --baseline-img: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20fill%3D%22none%22%20viewBox%3D%220%200%20111%2062%22%3E%3Cpath%20fill%3D%22%23df9162%22%20d%3D%22m30.833%200%2018.5%2018.6-6.166%206.2-18.5-18.6z%22/%3E%3Cpath%20fill%3D%22rgba%28223,%20145,%2098,%200.2%29%22%20d%3D%22M86.333%206.2%20111%2031%2086.333%2055.8l-6.166-6.2%2018.5-18.6-18.5-18.6z%22/%3E%3Cpath%20fill%3D%22%23df9162%22%20d%3D%22m67.833%2037.2-6.166%206.2%2018.5%2018.6%206.166-6.2z%22/%3E%3Cpath%20fill%3D%22rgba%28223,%20145,%2098,%200.2%29%22%20d%3D%22m24.667%206.2%206.166%206.2-18.5%2018.6%2018.5%2018.6-6.166%206.2L0%2031z%22/%3E%3Cpath%20fill%3D%22%23df9162%22%20d%3D%22m80.167%200%206.166%206.2-55.5%2055.8-6.166-6.2z%22/%3E%3C/svg%3E");
+  }
+  .dark .baseline-indicator.high {
+    --baseline-bg: rgba(132, 201, 161, 0.2);
+    --baseline-engine-bg: rgba(132, 201, 161, 0.2);
+    --baseline-check: #84c9a1;
+    --baseline-img: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20fill%3D%22none%22%20viewBox%3D%220%200%20111%2062%22%3E%3Cpath%20fill%3D%22rgba%28132,%20201,%20161,%200.2%29%22%20d%3D%22m86.333%206.2-6.166%206.2%2018.5%2018.6-18.5%2018.6-12.334-12.4-6.166%206.2%2018.5%2018.6L111%2031zM30.833%200%206.167%2024.8l6.166%206.2%2018.5-18.6%2012.334%2012.4%206.166-6.2z%22/%3E%3Cpath%20fill%3D%22%2384c9a1%22%20d%3D%22m80.167%200%206.166%206.2-55.5%2055.8L0%2031l6.167-6.2%2024.666%2024.8z%22/%3E%3C/svg%3E");
+  }
+  .dark .baseline-indicator.low {
+    --baseline-bg: rgba(138, 180, 232, 0.2);
+    --baseline-engine-bg: rgba(138, 180, 232, 0.2);
+    --baseline-check: #8ab4e8;
+    --baseline-pill-bg: #8ab4e8;
+    --baseline-pill-color: #17202c;
+    --baseline-img: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20fill%3D%22none%22%20viewBox%3D%220%200%20111%2061%22%3E%3Cpath%20fill%3D%22rgba%28138,%20180,%20232,%200.2%29%22%20d%3D%22M30.833%200%2037%206.1l-6.167%206.1-6.166-6.1zm12.334%2012.2%206.166%206.1-6.166%206.1L37%2018.3zm49.333%200%206.167%206.1-6.167%206.1-6.167-6.1zm12.333%2012.2L111%2030.5l-6.167%206.1-6.166-6.1zM92.5%2036.6l6.167%206.1-6.167%206.1-6.167-6.1zM80.167%2048.8l6.166%206.1-6.166%206.1L74%2054.9zM67.833%2036.6%2074%2042.7l-6.167%206.1-6.166-6.1zM18.5%2012.2l6.167%206.1-6.167%206.1-6.167-6.1z%22/%3E%3Cpath%20fill%3D%22%238ab4e8%22%20d%3D%22m80.167%200%206.166%206.1-55.5%2054.9L0%2030.5l6.167-6.1%2024.666%2024.4z%22/%3E%3C/svg%3E");
+  }
+  /* stylelint-disable selector-not-notation */
+  @media (prefers-color-scheme: light) {
+    :root:not(.light):not(.dark) {
+      color-scheme: dark;
+      --ctp-rosewater: #e8d4d8;
+      --ctp-flamingo: #dfc0c8;
+      --ctp-pink: #e3a8c4;
+      --ctp-mauve: #b5a4dc;
+      --ctp-red: #d96373;
+      --ctp-maroon: #cf5062;
+      --ctp-peach: #df9162;
+      --ctp-yellow: #e6c88a;
+      --ctp-green: #84c9a1;
+      --ctp-teal: #8bc4d9;
+      --ctp-sky: #82cde0;
+      --ctp-sapphire: #7bb6d8;
+      --ctp-blue: #8ab4e8;
+      --ctp-lavender: #b4c3eb;
+      --ctp-text: #dce6ee;
+      --ctp-subtext1: #c2d0dc;
+      --ctp-subtext0: #92a7ba;
+      --ctp-overlay2: #7b90a3;
+      --ctp-overlay1: #667a8d;
+      --ctp-overlay0: #55687b;
+      --ctp-surface2: #35465c;
+      --ctp-surface1: #29374a;
+      --ctp-surface0: #202b3a;
+      --ctp-base: #17202c;
+      --ctp-mantle: #10161f;
+      --ctp-crust: #0c1118;
+      --color-text-primary: #dce6ee;
+      --color-text-secondary: #92a7ba;
+      --color-background-page: #17202c;
+      --color-background-primary: #10161f;
+      --color-background-secondary: #202b3a;
+      --color-link-normal: #8ab4e8;
+      --color-link-visited: #b5a4dc;
+      --color-border-primary: #29374a;
+      --color-border-secondary: #7b90a3;
+      --color-border-active: #8bc4d9;
+      --color-area-background: rgba(139, 196, 217, 0.25);
+      --color-area-highlight-border: #8bc4d9;
+      --color-area-link: #8bc4d9;
+      --color-background-red: rgba(217, 99, 115, 0.25);
+      --color-background-orange: rgba(223, 145, 98, 0.25);
+      --color-background-yellow: rgba(230, 200, 138, 0.25);
+      --color-background-green: rgba(132, 201, 161, 0.25);
+      --color-background-blue: rgba(138, 180, 232, 0.25);
+      --color-background-purple: rgba(181, 164, 220, 0.25);
+      --color-white: #dce6ee;
+      --color-white-alpha-25: rgba(220, 230, 238, 0.25);
+      --color-white-alpha-75: rgba(220, 230, 238, 0.75);
+      --color-black: #0c1118;
+      --color-black-alpha-25: rgba(12, 17, 24, 0.25);
+      --color-black-alpha-75: rgba(12, 17, 24, 0.75);
+      --color-gray-90: hsl(214.28571429, 31.34328358%, 90%);
+      --color-gray-80: hsl(214.28571429, 31.34328358%, 80%);
+      --color-gray-60: hsl(214.28571429, 31.34328358%, 60%);
+      --color-gray-40: hsl(214.28571429, 31.34328358%, 40%);
+      --color-gray-20: hsl(214.28571429, 31.34328358%, 20%);
+      --color-gray-10: hsl(214.28571429, 31.34328358%, 10%);
+      --color-gray-05: hsl(214.28571429, 31.34328358%, 5%);
+      --color-red-90: hsl(351.86440678, 60.82474227%, 90%);
+      --color-red-80: hsl(351.86440678, 60.82474227%, 80%);
+      --color-red-50: hsl(351.86440678, 60.82474227%, 50%);
+      --color-red-20: hsl(351.86440678, 60.82474227%, 20%);
+      --color-red-10: hsl(351.86440678, 60.82474227%, 10%);
+      --color-orange-90: hsl(22.56, 66.13756614%, 90%);
+      --color-orange-80: hsl(22.56, 66.13756614%, 80%);
+      --color-orange-50: hsl(22.56, 66.13756614%, 50%);
+      --color-orange-20: hsl(22.56, 66.13756614%, 20%);
+      --color-orange-10: hsl(22.56, 66.13756614%, 10%);
+      --color-yellow-90: hsl(40.43478261, 64.78873239%, 90%);
+      --color-yellow-80: hsl(40.43478261, 64.78873239%, 80%);
+      --color-yellow-50: hsl(40.43478261, 64.78873239%, 50%);
+      --color-yellow-20: hsl(40.43478261, 64.78873239%, 20%);
+      --color-yellow-10: hsl(40.43478261, 64.78873239%, 10%);
+      --color-green-90: hsl(145.2173913, 38.98305085%, 90%);
+      --color-green-80: hsl(145.2173913, 38.98305085%, 80%);
+      --color-green-50: hsl(145.2173913, 38.98305085%, 50%);
+      --color-green-20: hsl(145.2173913, 38.98305085%, 20%);
+      --color-green-10: hsl(145.2173913, 38.98305085%, 10%);
+      --color-blue-90: hsl(213.19148936, 67.14285714%, 90%);
+      --color-blue-80: hsl(213.19148936, 67.14285714%, 80%);
+      --color-blue-50: hsl(213.19148936, 67.14285714%, 50%);
+      --color-blue-20: hsl(213.19148936, 67.14285714%, 20%);
+      --color-blue-10: hsl(213.19148936, 67.14285714%, 10%);
+      --color-purple-90: hsl(258.21428571, 44.44444444%, 90%);
+      --color-purple-80: hsl(258.21428571, 44.44444444%, 80%);
+      --color-purple-50: hsl(258.21428571, 44.44444444%, 50%);
+      --color-purple-20: hsl(258.21428571, 44.44444444%, 20%);
+      --color-purple-10: hsl(258.21428571, 44.44444444%, 10%);
+    }
+    :root:not(.light):not(.dark) ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root:not(.light):not(.dark) input::placeholder,
+    :root:not(.light):not(.dark) textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root:not(.light):not(.dark) .baseline-indicator {
+      --baseline-bg: #202b3a;
+      --baseline-engine-bg: #17202c;
+      --baseline-check: #84c9a1;
+      --baseline-cross: #df9162;
+      --baseline-img: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20fill%3D%22none%22%20viewBox%3D%220%200%20111%2062%22%3E%3Cpath%20fill%3D%22%23df9162%22%20d%3D%22m30.833%200%2018.5%2018.6-6.166%206.2-18.5-18.6z%22/%3E%3Cpath%20fill%3D%22rgba%28223,%20145,%2098,%200.2%29%22%20d%3D%22M86.333%206.2%20111%2031%2086.333%2055.8l-6.166-6.2%2018.5-18.6-18.5-18.6z%22/%3E%3Cpath%20fill%3D%22%23df9162%22%20d%3D%22m67.833%2037.2-6.166%206.2%2018.5%2018.6%206.166-6.2z%22/%3E%3Cpath%20fill%3D%22rgba%28223,%20145,%2098,%200.2%29%22%20d%3D%22m24.667%206.2%206.166%206.2-18.5%2018.6%2018.5%2018.6-6.166%206.2L0%2031z%22/%3E%3Cpath%20fill%3D%22%23df9162%22%20d%3D%22m80.167%200%206.166%206.2-55.5%2055.8-6.166-6.2z%22/%3E%3C/svg%3E");
+    }
+    :root:not(.light):not(.dark) .baseline-indicator.high {
+      --baseline-bg: rgba(132, 201, 161, 0.2);
+      --baseline-engine-bg: rgba(132, 201, 161, 0.2);
+      --baseline-check: #84c9a1;
+      --baseline-img: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20fill%3D%22none%22%20viewBox%3D%220%200%20111%2062%22%3E%3Cpath%20fill%3D%22rgba%28132,%20201,%20161,%200.2%29%22%20d%3D%22m86.333%206.2-6.166%206.2%2018.5%2018.6-18.5%2018.6-12.334-12.4-6.166%206.2%2018.5%2018.6L111%2031zM30.833%200%206.167%2024.8l6.166%206.2%2018.5-18.6%2012.334%2012.4%206.166-6.2z%22/%3E%3Cpath%20fill%3D%22%2384c9a1%22%20d%3D%22m80.167%200%206.166%206.2-55.5%2055.8L0%2031l6.167-6.2%2024.666%2024.8z%22/%3E%3C/svg%3E");
+    }
+    :root:not(.light):not(.dark) .baseline-indicator.low {
+      --baseline-bg: rgba(138, 180, 232, 0.2);
+      --baseline-engine-bg: rgba(138, 180, 232, 0.2);
+      --baseline-check: #8ab4e8;
+      --baseline-pill-bg: #8ab4e8;
+      --baseline-pill-color: #17202c;
+      --baseline-img: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20fill%3D%22none%22%20viewBox%3D%220%200%20111%2061%22%3E%3Cpath%20fill%3D%22rgba%28138,%20180,%20232,%200.2%29%22%20d%3D%22M30.833%200%2037%206.1l-6.167%206.1-6.166-6.1zm12.334%2012.2%206.166%206.1-6.166%206.1L37%2018.3zm49.333%200%206.167%206.1-6.167%206.1-6.167-6.1zm12.333%2012.2L111%2030.5l-6.167%206.1-6.166-6.1zM92.5%2036.6l6.167%206.1-6.167%206.1-6.167-6.1zM80.167%2048.8l6.166%206.1-6.166%206.1L74%2054.9zM67.833%2036.6%2074%2042.7l-6.167%206.1-6.166-6.1zM18.5%2012.2l6.167%206.1-6.167%206.1-6.167-6.1z%22/%3E%3Cpath%20fill%3D%22%238ab4e8%22%20d%3D%22m80.167%200%206.166%206.1-55.5%2054.9L0%2030.5l6.167-6.1%2024.666%2024.4z%22/%3E%3C/svg%3E");
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not(.light):not(.dark) {
+      color-scheme: dark;
+      --ctp-rosewater: #e8d4d8;
+      --ctp-flamingo: #dfc0c8;
+      --ctp-pink: #e3a8c4;
+      --ctp-mauve: #b5a4dc;
+      --ctp-red: #d96373;
+      --ctp-maroon: #cf5062;
+      --ctp-peach: #df9162;
+      --ctp-yellow: #e6c88a;
+      --ctp-green: #84c9a1;
+      --ctp-teal: #8bc4d9;
+      --ctp-sky: #82cde0;
+      --ctp-sapphire: #7bb6d8;
+      --ctp-blue: #8ab4e8;
+      --ctp-lavender: #b4c3eb;
+      --ctp-text: #dce6ee;
+      --ctp-subtext1: #c2d0dc;
+      --ctp-subtext0: #92a7ba;
+      --ctp-overlay2: #7b90a3;
+      --ctp-overlay1: #667a8d;
+      --ctp-overlay0: #55687b;
+      --ctp-surface2: #35465c;
+      --ctp-surface1: #29374a;
+      --ctp-surface0: #202b3a;
+      --ctp-base: #17202c;
+      --ctp-mantle: #10161f;
+      --ctp-crust: #0c1118;
+      --color-text-primary: #dce6ee;
+      --color-text-secondary: #92a7ba;
+      --color-background-page: #17202c;
+      --color-background-primary: #10161f;
+      --color-background-secondary: #202b3a;
+      --color-link-normal: #8ab4e8;
+      --color-link-visited: #b5a4dc;
+      --color-border-primary: #29374a;
+      --color-border-secondary: #7b90a3;
+      --color-border-active: #8bc4d9;
+      --color-area-background: rgba(139, 196, 217, 0.25);
+      --color-area-highlight-border: #8bc4d9;
+      --color-area-link: #8bc4d9;
+      --color-background-red: rgba(217, 99, 115, 0.25);
+      --color-background-orange: rgba(223, 145, 98, 0.25);
+      --color-background-yellow: rgba(230, 200, 138, 0.25);
+      --color-background-green: rgba(132, 201, 161, 0.25);
+      --color-background-blue: rgba(138, 180, 232, 0.25);
+      --color-background-purple: rgba(181, 164, 220, 0.25);
+      --color-white: #dce6ee;
+      --color-white-alpha-25: rgba(220, 230, 238, 0.25);
+      --color-white-alpha-75: rgba(220, 230, 238, 0.75);
+      --color-black: #0c1118;
+      --color-black-alpha-25: rgba(12, 17, 24, 0.25);
+      --color-black-alpha-75: rgba(12, 17, 24, 0.75);
+      --color-gray-90: hsl(214.28571429, 31.34328358%, 90%);
+      --color-gray-80: hsl(214.28571429, 31.34328358%, 80%);
+      --color-gray-60: hsl(214.28571429, 31.34328358%, 60%);
+      --color-gray-40: hsl(214.28571429, 31.34328358%, 40%);
+      --color-gray-20: hsl(214.28571429, 31.34328358%, 20%);
+      --color-gray-10: hsl(214.28571429, 31.34328358%, 10%);
+      --color-gray-05: hsl(214.28571429, 31.34328358%, 5%);
+      --color-red-90: hsl(351.86440678, 60.82474227%, 90%);
+      --color-red-80: hsl(351.86440678, 60.82474227%, 80%);
+      --color-red-50: hsl(351.86440678, 60.82474227%, 50%);
+      --color-red-20: hsl(351.86440678, 60.82474227%, 20%);
+      --color-red-10: hsl(351.86440678, 60.82474227%, 10%);
+      --color-orange-90: hsl(22.56, 66.13756614%, 90%);
+      --color-orange-80: hsl(22.56, 66.13756614%, 80%);
+      --color-orange-50: hsl(22.56, 66.13756614%, 50%);
+      --color-orange-20: hsl(22.56, 66.13756614%, 20%);
+      --color-orange-10: hsl(22.56, 66.13756614%, 10%);
+      --color-yellow-90: hsl(40.43478261, 64.78873239%, 90%);
+      --color-yellow-80: hsl(40.43478261, 64.78873239%, 80%);
+      --color-yellow-50: hsl(40.43478261, 64.78873239%, 50%);
+      --color-yellow-20: hsl(40.43478261, 64.78873239%, 20%);
+      --color-yellow-10: hsl(40.43478261, 64.78873239%, 10%);
+      --color-green-90: hsl(145.2173913, 38.98305085%, 90%);
+      --color-green-80: hsl(145.2173913, 38.98305085%, 80%);
+      --color-green-50: hsl(145.2173913, 38.98305085%, 50%);
+      --color-green-20: hsl(145.2173913, 38.98305085%, 20%);
+      --color-green-10: hsl(145.2173913, 38.98305085%, 10%);
+      --color-blue-90: hsl(213.19148936, 67.14285714%, 90%);
+      --color-blue-80: hsl(213.19148936, 67.14285714%, 80%);
+      --color-blue-50: hsl(213.19148936, 67.14285714%, 50%);
+      --color-blue-20: hsl(213.19148936, 67.14285714%, 20%);
+      --color-blue-10: hsl(213.19148936, 67.14285714%, 10%);
+      --color-purple-90: hsl(258.21428571, 44.44444444%, 90%);
+      --color-purple-80: hsl(258.21428571, 44.44444444%, 80%);
+      --color-purple-50: hsl(258.21428571, 44.44444444%, 50%);
+      --color-purple-20: hsl(258.21428571, 44.44444444%, 20%);
+      --color-purple-10: hsl(258.21428571, 44.44444444%, 10%);
+    }
+    :root:not(.light):not(.dark) ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root:not(.light):not(.dark) input::placeholder,
+    :root:not(.light):not(.dark) textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root:not(.light):not(.dark) .baseline-indicator {
+      --baseline-bg: #202b3a;
+      --baseline-engine-bg: #17202c;
+      --baseline-check: #84c9a1;
+      --baseline-cross: #df9162;
+      --baseline-img: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20fill%3D%22none%22%20viewBox%3D%220%200%20111%2062%22%3E%3Cpath%20fill%3D%22%23df9162%22%20d%3D%22m30.833%200%2018.5%2018.6-6.166%206.2-18.5-18.6z%22/%3E%3Cpath%20fill%3D%22rgba%28223,%20145,%2098,%200.2%29%22%20d%3D%22M86.333%206.2%20111%2031%2086.333%2055.8l-6.166-6.2%2018.5-18.6-18.5-18.6z%22/%3E%3Cpath%20fill%3D%22%23df9162%22%20d%3D%22m67.833%2037.2-6.166%206.2%2018.5%2018.6%206.166-6.2z%22/%3E%3Cpath%20fill%3D%22rgba%28223,%20145,%2098,%200.2%29%22%20d%3D%22m24.667%206.2%206.166%206.2-18.5%2018.6%2018.5%2018.6-6.166%206.2L0%2031z%22/%3E%3Cpath%20fill%3D%22%23df9162%22%20d%3D%22m80.167%200%206.166%206.2-55.5%2055.8-6.166-6.2z%22/%3E%3C/svg%3E");
+    }
+    :root:not(.light):not(.dark) .baseline-indicator.high {
+      --baseline-bg: rgba(132, 201, 161, 0.2);
+      --baseline-engine-bg: rgba(132, 201, 161, 0.2);
+      --baseline-check: #84c9a1;
+      --baseline-img: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20fill%3D%22none%22%20viewBox%3D%220%200%20111%2062%22%3E%3Cpath%20fill%3D%22rgba%28132,%20201,%20161,%200.2%29%22%20d%3D%22m86.333%206.2-6.166%206.2%2018.5%2018.6-18.5%2018.6-12.334-12.4-6.166%206.2%2018.5%2018.6L111%2031zM30.833%200%206.167%2024.8l6.166%206.2%2018.5-18.6%2012.334%2012.4%206.166-6.2z%22/%3E%3Cpath%20fill%3D%22%2384c9a1%22%20d%3D%22m80.167%200%206.166%206.2-55.5%2055.8L0%2031l6.167-6.2%2024.666%2024.8z%22/%3E%3C/svg%3E");
+    }
+    :root:not(.light):not(.dark) .baseline-indicator.low {
+      --baseline-bg: rgba(138, 180, 232, 0.2);
+      --baseline-engine-bg: rgba(138, 180, 232, 0.2);
+      --baseline-check: #8ab4e8;
+      --baseline-pill-bg: #8ab4e8;
+      --baseline-pill-color: #17202c;
+      --baseline-img: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20fill%3D%22none%22%20viewBox%3D%220%200%20111%2061%22%3E%3Cpath%20fill%3D%22rgba%28138,%20180,%20232,%200.2%29%22%20d%3D%22M30.833%200%2037%206.1l-6.167%206.1-6.166-6.1zm12.334%2012.2%206.166%206.1-6.166%206.1L37%2018.3zm49.333%200%206.167%206.1-6.167%206.1-6.167-6.1zm12.333%2012.2L111%2030.5l-6.167%206.1-6.166-6.1zM92.5%2036.6l6.167%206.1-6.167%206.1-6.167-6.1zM80.167%2048.8l6.166%206.1-6.166%206.1L74%2054.9zM67.833%2036.6%2074%2042.7l-6.167%206.1-6.166-6.1zM18.5%2012.2l6.167%206.1-6.167%206.1-6.167-6.1z%22/%3E%3Cpath%20fill%3D%22%238ab4e8%22%20d%3D%22m80.167%200%206.166%206.1-55.5%2054.9L0%2030.5l6.167-6.1%2024.666%2024.4z%22/%3E%3C/svg%3E");
+    }
+  }
+  /* stylelint-enable selector-not-notation */
