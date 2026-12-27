@@ -17,6 +17,16 @@ Hold **Tab** (>300ms) to activate the mouse layer; tap **Tab** normally for Tab.
 
 Emergency exit: **LCtrl + Space + Esc** (physical keys before remapping).
 
+### Top-row macOS media & system keys
+
+Because Kanata outputs through the Karabiner virtual keyboard, macOS sees `F1`–`F12` as standard function keys by default (for example, `F11` triggers Show Desktop instead of Volume Down). The `base` layer maps them back to macOS media/system keys, and holding **`Fn`** activates `fn-layer` to send regular `F1`–`F12`:
+
+- `F1` / `F2` → Brightness down / up (`brdn` / `brup`)
+- `F3` / `F4` / `F5` / `F6` → Mission Control / Spotlight / Dictation / Do Not Disturb (`mctl` / `sls` / `dtn` / `dnd`)
+- `F7` / `F8` / `F9` → Previous / Play-Pause / Next (`prev` / `pp` / `next`)
+- `F10` / `F11` / `F12` → Mute / Volume down / Volume up (`mute` / `vold` / `volu`)
+- `Fn + F1`–`F12` → Standard `F1`–`F12`
+
 ## Setup
 
 ### 1. Install Kanata
