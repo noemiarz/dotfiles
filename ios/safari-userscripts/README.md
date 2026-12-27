@@ -1,6 +1,6 @@
 # Rei Ayanami — iOS Safari Userscripts Theme Pack
 
-All **133 web themes** from the Rei Ayanami Stylus pack compiled from Less into plain, Safari-compatible **UserStyles** (`.css`) for the free open-source **[Userscripts](https://apps.apple.com/app/userscripts/id1463298887)** extension on iOS, iPadOS, and macOS Safari — plus an optional companion script to tint the Safari toolbar `#10161f`.
+All **134 web themes** from the Rei Ayanami Stylus pack compiled from Less into plain, Safari-compatible **UserStyles** (`.css`) for the free open-source **[Userscripts](https://apps.apple.com/app/userscripts/id1463298887)** extension on iOS, iPadOS, and macOS Safari — plus an optional companion script to tint the Safari toolbar `#10161f`.
 
 ## What's Included
 - **`userscripts/*.css`** — Plain CSS UserStyles compiled from Less with `@-moz-document` blocks completely unwrapped and converted to Userscripts `@match` / `@include` headers.
