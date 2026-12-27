@@ -86,6 +86,13 @@
     </footer>
   </div>
 
+  <div id="rei-pet" class="rei-pet" title="Rei Ayanami — click to pet, drag to move" hidden>
+    <div class="rei-pet-shadow" aria-hidden="true"></div>
+    <img id="rei-pet-sprite" class="rei-pet-sprite" alt="Chibi Rei Ayanami" draggable="false">
+    <div id="rei-pet-bubble" class="rei-pet-bubble" role="status" aria-live="polite" hidden></div>
+    <div id="rei-pet-fx" class="rei-pet-fx" aria-hidden="true"></div>
+  </div>
+
   <aside id="settings-popover" class="settings-popover" aria-label="New Tab Settings" hidden>
     <div class="popover-header">
       <span class="popover-title">EVA-00 // Settings</span>
@@ -138,6 +145,14 @@
         <span>Show Weather</span>
         <input id="toggle-weather" type="checkbox" checked>
       </label>
+      <label class="toggle-row">
+        <span>Rei Pet (Oneko)</span>
+        <input id="toggle-pet" type="checkbox" checked>
+      </label>
+      <label class="toggle-row">
+        <span>Pet Speech Bubbles</span>
+        <input id="toggle-pet-speech" type="checkbox" checked>
+      </label>
       <div class="toggle-row">
         <span>Temperature Unit</span>
         <button id="toggle-unit" type="button" class="unit-btn">°C</button>
@@ -181,6 +196,7 @@
     </div>
   </div>
 
+  <script src="pet.js"></script>
   <script src="newtab.js"></script>
 </body>
 </html>
