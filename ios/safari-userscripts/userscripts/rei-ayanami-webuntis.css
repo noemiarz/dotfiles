@@ -1,0 +1,896 @@
+/* ==UserStyle==
+@name        Rei Ayanami - WebUntis
+@description Cold clinical slate & ice-blue Rei Ayanami theme for WebUntis
+@version     1.0.0
+@match       *://*.webuntis.com/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: light) {
+    :root {
+      color-scheme: dark;
+      --ctp-rosewater: #e8d4d8;
+      --ctp-flamingo: #dfc0c8;
+      --ctp-pink: #e3a8c4;
+      --ctp-mauve: #b5a4dc;
+      --ctp-red: #d96373;
+      --ctp-maroon: #cf5062;
+      --ctp-peach: #df9162;
+      --ctp-yellow: #e6c88a;
+      --ctp-green: #84c9a1;
+      --ctp-teal: #8bc4d9;
+      --ctp-sky: #82cde0;
+      --ctp-sapphire: #7bb6d8;
+      --ctp-blue: #8ab4e8;
+      --ctp-lavender: #b4c3eb;
+      --ctp-text: #dce6ee;
+      --ctp-subtext1: #c2d0dc;
+      --ctp-subtext0: #92a7ba;
+      --ctp-overlay2: #7b90a3;
+      --ctp-overlay1: #667a8d;
+      --ctp-overlay0: #55687b;
+      --ctp-surface2: #35465c;
+      --ctp-surface1: #29374a;
+      --ctp-surface0: #202b3a;
+      --ctp-base: #17202c;
+      --ctp-mantle: #10161f;
+      --ctp-crust: #0c1118;
+      /* 1. Global page, scrollbars & base containers */
+      /* Scrollbars */
+      /* 2. School picker landing page (webuntis.com) */
+      /* 3. Navigation, sidebar & dropdowns */
+      /* 4. Dashboard, news & cards */
+      /* 5. Timetable (Stundenplan) grid & lesson cards */
+      /* Preserve WebUntis cancellation/substitution/exam colors with cool dimmed contrast */
+      /* 6. Lesson detail popovers & modals */
+      /* 7. Homework, exams & tables */
+      /* 8. Forms, inputs, buttons, icons & links */
+    }
+    :root ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root html,
+    :root body,
+    :root #root,
+    :root #app,
+    :root #content,
+    :root .webuntis-app,
+    :root .un-app,
+    :root .un-app-content,
+    :root .un-page,
+    :root .page-content-container,
+    :root .page-header-container,
+    :root .un-master-page__grid,
+    :root .un-master-page__filters,
+    :root .un-form,
+    :root .un-form.form-inline {
+      background-color: #17202c !important;
+      color: #dce6ee !important;
+      border-color: #29374a !important;
+      box-shadow: none !important;
+    }
+    :root .un-page__header {
+      background-color: #10161f !important;
+      border-bottom: 1px solid #202b3a !important;
+      color: #dce6ee !important;
+    }
+    :root ::-webkit-scrollbar {
+      width: 9px;
+      height: 9px;
+    }
+    :root ::-webkit-scrollbar-track {
+      background: #0c1118 !important;
+    }
+    :root ::-webkit-scrollbar-thumb {
+      background: #35465c !important;
+      border-radius: 5px;
+    }
+    :root ::-webkit-scrollbar-thumb:hover {
+      background: #55687b !important;
+    }
+    :root * {
+      scrollbar-width: thin;
+      scrollbar-color: #35465c #0c1118;
+    }
+    :root .search,
+    :root .search.is-focused,
+    :root .search.is-focused .Select-control,
+    :root .search.is-open:not(.is-empty) .Select-control,
+    :root .search .Select-control,
+    :root .Select-control {
+      background-color: #202b3a !important;
+      color: #dce6ee !important;
+      border-color: #29374a !important;
+      box-shadow: none !important;
+    }
+    :root .search.is-open:not(.is-empty) .Select-control,
+    :root .search.is-open:not(.is-empty) .Select-menu-outer,
+    :root .search.is-open:not(.is-empty):not(.is-loading) .Select-control,
+    :root .search.is-open:not(.is-empty):not(.is-loading) .Select-menu-outer {
+      background-color: #10161f !important;
+      border: 1px solid #29374a !important;
+      box-shadow: 0 12px 28px rgba(12, 17, 24, 0.7) !important;
+    }
+    :root .Select-menu-outer,
+    :root .Select-menu,
+    :root .Select-option {
+      background-color: #10161f !important;
+      color: #dce6ee !important;
+      border-color: #29374a !important;
+    }
+    :root .search .Select-menu-outer .Select-option.is-focused,
+    :root .Select-option.is-focused,
+    :root .Select-option:hover {
+      background-color: #202b3a !important;
+      color: #dce6ee !important;
+    }
+    :root .search .search-option,
+    :root .search .search-option small,
+    :root .search .Select-placeholder,
+    :root .Select-placeholder,
+    :root .Select-value-label,
+    :root .has-value.Select--single > .Select-control .Select-value .Select-value-label {
+      color: #dce6ee !important;
+    }
+    :root .search .search-option .search-option-label,
+    :root .search--bold {
+      color: #dce6ee !important;
+    }
+    :root .search .search-button {
+      color: #8bc4d9 !important;
+    }
+    :root .search:focus,
+    :root .search:hover {
+      color: #8bc4d9 !important;
+    }
+    :root .Select-arrow {
+      border-color: #92a7ba transparent transparent !important;
+    }
+    :root #school-move-banner {
+      background-color: #10161f !important;
+      color: #dce6ee !important;
+      border: 1px solid #29374a !important;
+    }
+    :root #school-move-banner .steps-box {
+      background-color: #202b3a !important;
+      border: 1px solid #29374a !important;
+      box-shadow: none !important;
+    }
+    :root #school-move-banner .steps-box p,
+    :root #school-move-banner .steps-box ol,
+    :root #school-move-banner .steps-box li,
+    :root #school-move-banner .tip {
+      color: #dce6ee !important;
+    }
+    :root #school-move-banner .tip .hint {
+      color: #92a7ba !important;
+    }
+    :root #school-move-banner .tip kbd {
+      background-color: #29374a !important;
+      color: #8bc4d9 !important;
+    }
+    :root .untis-navigation-bar,
+    :root .redesigned-navigation-bar,
+    :root .untis-menu-header,
+    :root .bottom-view,
+    :root .dropdown-navigation,
+    :root .top-section,
+    :root .expanded-content {
+      background: #10161f !important;
+      background-color: #10161f !important;
+      border-color: #202b3a !important;
+      color: #dce6ee !important;
+    }
+    :root .dropdown-navigation .expanded-content > span {
+      color: #dce6ee !important;
+    }
+    :root .dropdown-navigation .expanded-content > .change-school-link {
+      color: #8bc4d9 !important;
+    }
+    :root .menu-item--normal-height .item-container .item-name {
+      color: #c2d0dc !important;
+    }
+    :root .menu-item:hover .item-container {
+      background-color: #202b3a !important;
+    }
+    :root .menu-item--selected .item-container {
+      background-color: #202b3a !important;
+      border-left: 3px solid #8bc4d9 !important;
+    }
+    :root .menu-item--selected .item-container .item-name,
+    :root .menu-item:hover .item-container .item-name {
+      color: #8bc4d9 !important;
+    }
+    :root .untis-menu-header .wrapper .icon-column .back-button {
+      background-color: #202b3a !important;
+      color: #dce6ee !important;
+      box-shadow: none !important;
+    }
+    :root .untis-bootstrap .nav-tabs {
+      background-color: transparent !important;
+      border-bottom-color: #29374a !important;
+    }
+    :root .untis-bootstrap .nav-tabs > li > a {
+      color: #92a7ba !important;
+    }
+    :root .untis-bootstrap .nav-tabs > li.active > a,
+    :root .untis-bootstrap .nav-tabs > li > a:hover {
+      background-color: #202b3a !important;
+      border-color: #29374a #29374a transparent !important;
+      color: #8bc4d9 !important;
+    }
+    :root .un-app.redesigned .redesigned-main .content-container .content {
+      background: linear-gradient(207deg, #10161f, #0c1118) !important;
+      background-image: linear-gradient(207deg, #10161f, #0c1118) !important;
+    }
+    :root .un-dashboard-page .un-dashboard-widget.panel,
+    :root .un-dashboard-widget.panel,
+    :root .redesigned-widget,
+    :root .untis-bootstrap .panel,
+    :root .panel,
+    :root .card,
+    :root .un-empty {
+      background-color: #10161f !important;
+      border: 1px solid #202b3a !important;
+      color: #dce6ee !important;
+      box-shadow: 0 8px 20px -12px rgba(12, 17, 24, 0.85) !important;
+    }
+    :root .panel-heading,
+    :root .panel-footer {
+      background-color: #202b3a !important;
+      border-color: #29374a !important;
+      color: #dce6ee !important;
+    }
+    :root .panel-body,
+    :root .untis-bootstrap .panel-title > a,
+    :root .untis-bootstrap .panel-title > span,
+    :root .message,
+    :root .empty,
+    :root .redesigned-widget .redesigned-widget__top-section > .school-logo-container > h2 {
+      background-color: transparent !important;
+      color: #dce6ee !important;
+    }
+    :root .un2-redesigned-news__school-name {
+      color: #dce6ee !important;
+    }
+    :root .un2-redesigned-news__current-date {
+      color: #92a7ba !important;
+    }
+    :root .un2-message {
+      background: #202b3a !important;
+      background-color: #202b3a !important;
+      border: 1px solid #29374a !important;
+      color: #dce6ee !important;
+    }
+    :root .un2-message__content {
+      color: #c2d0dc !important;
+    }
+    :root .un2-message__content-blur {
+      background: linear-gradient(180deg, rgba(32, 43, 58, 0), #202b3a) !important;
+      background-image: linear-gradient(180deg, rgba(32, 43, 58, 0), #202b3a) !important;
+    }
+    :root .un-timetable-page__header,
+    :root .un-timetable-page__body,
+    :root .dijitContentPane,
+    :root .dijitBorderContainerNoGutter,
+    :root .grupetWidgetToolbar,
+    :root div[id*="Timetable_toolbar"] {
+      background-color: #10161f !important;
+      border-color: #202b3a !important;
+      color: #dce6ee !important;
+      box-shadow: none !important;
+    }
+    :root .un-timetable-page__element-info {
+      color: #dce6ee !important;
+    }
+    :root .un-timetable,
+    :root un-timetable {
+      background-color: #17202c !important;
+      color: #dce6ee !important;
+    }
+    :root .un-timetable .timetableColumnHeader,
+    :root .un-timetable .timetableGridRow,
+    :root .un-timetable .grupetScrollContainerTopLeft {
+      background-color: #10161f !important;
+      color: #dce6ee !important;
+      border-color: #202b3a !important;
+    }
+    :root .un-timetable .timetableGridColumn {
+      border-right: 1px solid #202b3a !important;
+    }
+    :root .un-timetable--grid-lines .timetableGridRow {
+      border-bottom: 1px solid #202b3a !important;
+    }
+    :root .un-timetable .renderedEntry,
+    :root un-timetable-period,
+    :root .un-timetable__period {
+      border-radius: 8px !important;
+      box-shadow: 0 2px 6px rgba(12, 17, 24, 0.55) !important;
+    }
+    :root .un-timetable .renderedEntry {
+      filter: saturate(0.72) brightness(0.84);
+      border: 1px solid rgba(12, 17, 24, 0.45) !important;
+    }
+    :root .un-timetable .renderedEntry:hover {
+      filter: saturate(0.88) brightness(0.95);
+    }
+    :root .un-timetable__dnd-avatar {
+      background-color: #29374a !important;
+      color: #dce6ee !important;
+      border: 1px solid #8bc4d9 !important;
+    }
+    :root .calendar-entry-form,
+    :root .calendar-entry-form .top-section,
+    :root .calendar-entry-detail-view,
+    :root .untis-bootstrap .modal-content,
+    :root .modal-content {
+      background-color: #10161f !important;
+      color: #dce6ee !important;
+      border: 1px solid #29374a !important;
+      box-shadow: 0 18px 42px rgba(12, 17, 24, 0.78) !important;
+    }
+    :root .modal-header,
+    :root .modal-body,
+    :root .modal-footer {
+      background-color: transparent !important;
+      border-color: #202b3a !important;
+      color: #dce6ee !important;
+    }
+    :root .calendar-entry-details-header .title-row,
+    :root .calendar-entry-details-header .subtitle-row,
+    :root .calendar-entry-form label,
+    :root .calendar-entry-form .untis-icon,
+    :root .calendar-entry-form .untis-icon * {
+      color: #dce6ee !important;
+    }
+    :root .calendar-entry-detail-view .lesson-detail-content {
+      border-top: 2px solid #29374a !important;
+    }
+    :root .calendar-entry-form .button-bar {
+      border-top: 1px solid #202b3a !important;
+    }
+    :root table,
+    :root tr,
+    :root td,
+    :root th {
+      background-color: transparent !important;
+      color: #dce6ee !important;
+      border-color: #202b3a !important;
+    }
+    :root thead tr th,
+    :root tfoot tr th,
+    :root .un-table__group-header td {
+      background-color: #202b3a !important;
+      color: #8bc4d9 !important;
+      border-color: #29374a !important;
+    }
+    :root .un-table__row {
+      background-color: #10161f !important;
+      color: #dce6ee !important;
+      border-color: #202b3a !important;
+    }
+    :root tr:hover td,
+    :root .un-table__row:hover {
+      background-color: #202b3a !important;
+    }
+    :root .un-table__row.un-homeworklist-table__row--upcoming {
+      background-color: #433938 !important;
+      border-left: 3px solid #df9162 !important;
+    }
+    :root .un-table__row.un-homeworklist-table__row--late {
+      background-color: #46303d !important;
+      border-left: 3px solid #d96373 !important;
+    }
+    :root .untis-bootstrap .form-control,
+    :root .form-control,
+    :root .un-input-group__input,
+    :root .un-input-group__password-button,
+    :root .range-selector div,
+    :root input,
+    :root textarea,
+    :root select {
+      background-color: #202b3a !important;
+      color: #dce6ee !important;
+      border: 1px solid #29374a !important;
+    }
+    :root .form-control:focus,
+    :root .un-input-group__input:focus,
+    :root input:focus,
+    :root textarea:focus,
+    :root select:focus {
+      border-color: #8bc4d9 !important;
+      box-shadow: 0 0 0 2px rgba(139, 196, 217, 0.22) !important;
+      outline: none !important;
+    }
+    :root .untis-bootstrap .btn-default,
+    :root .btn-default,
+    :root button {
+      background-color: #202b3a !important;
+      border-color: #29374a !important;
+      color: #dce6ee !important;
+    }
+    :root .untis-bootstrap .btn-default:hover,
+    :root .btn-default:hover {
+      background-color: #29374a !important;
+      border-color: #8bc4d9 !important;
+      color: #dce6ee !important;
+    }
+    :root .btn-primary,
+    :root .redesigned-button:not(:disabled) {
+      background-color: #8bc4d9 !important;
+      border-color: #8bc4d9 !important;
+      color: #0c1118 !important;
+    }
+    :root .untis-bootstrap .redesigned-button:disabled,
+    :root .redesigned-button:disabled {
+      background-color: #29374a !important;
+      border-color: #35465c !important;
+      color: #55687b !important;
+    }
+    :root .icon.icon-list,
+    :root .icon.icon-x,
+    :root .un-unicon__icon-questionmark::before {
+      filter: invert(0.88) hue-rotate(180deg);
+    }
+    :root .untis-bootstrap img:not(.un2-login-form__mobile-badge) {
+      filter: brightness(0.92);
+    }
+    :root a,
+    :root .un-app .un2-elements__link {
+      color: #8bc4d9 !important;
+    }
+    :root a:hover,
+    :root .un-app .un2-elements__link:hover {
+      color: #82cde0 !important;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --ctp-rosewater: #e8d4d8;
+      --ctp-flamingo: #dfc0c8;
+      --ctp-pink: #e3a8c4;
+      --ctp-mauve: #b5a4dc;
+      --ctp-red: #d96373;
+      --ctp-maroon: #cf5062;
+      --ctp-peach: #df9162;
+      --ctp-yellow: #e6c88a;
+      --ctp-green: #84c9a1;
+      --ctp-teal: #8bc4d9;
+      --ctp-sky: #82cde0;
+      --ctp-sapphire: #7bb6d8;
+      --ctp-blue: #8ab4e8;
+      --ctp-lavender: #b4c3eb;
+      --ctp-text: #dce6ee;
+      --ctp-subtext1: #c2d0dc;
+      --ctp-subtext0: #92a7ba;
+      --ctp-overlay2: #7b90a3;
+      --ctp-overlay1: #667a8d;
+      --ctp-overlay0: #55687b;
+      --ctp-surface2: #35465c;
+      --ctp-surface1: #29374a;
+      --ctp-surface0: #202b3a;
+      --ctp-base: #17202c;
+      --ctp-mantle: #10161f;
+      --ctp-crust: #0c1118;
+      /* 1. Global page, scrollbars & base containers */
+      /* Scrollbars */
+      /* 2. School picker landing page (webuntis.com) */
+      /* 3. Navigation, sidebar & dropdowns */
+      /* 4. Dashboard, news & cards */
+      /* 5. Timetable (Stundenplan) grid & lesson cards */
+      /* Preserve WebUntis cancellation/substitution/exam colors with cool dimmed contrast */
+      /* 6. Lesson detail popovers & modals */
+      /* 7. Homework, exams & tables */
+      /* 8. Forms, inputs, buttons, icons & links */
+    }
+    :root ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root html,
+    :root body,
+    :root #root,
+    :root #app,
+    :root #content,
+    :root .webuntis-app,
+    :root .un-app,
+    :root .un-app-content,
+    :root .un-page,
+    :root .page-content-container,
+    :root .page-header-container,
+    :root .un-master-page__grid,
+    :root .un-master-page__filters,
+    :root .un-form,
+    :root .un-form.form-inline {
+      background-color: #17202c !important;
+      color: #dce6ee !important;
+      border-color: #29374a !important;
+      box-shadow: none !important;
+    }
+    :root .un-page__header {
+      background-color: #10161f !important;
+      border-bottom: 1px solid #202b3a !important;
+      color: #dce6ee !important;
+    }
+    :root ::-webkit-scrollbar {
+      width: 9px;
+      height: 9px;
+    }
+    :root ::-webkit-scrollbar-track {
+      background: #0c1118 !important;
+    }
+    :root ::-webkit-scrollbar-thumb {
+      background: #35465c !important;
+      border-radius: 5px;
+    }
+    :root ::-webkit-scrollbar-thumb:hover {
+      background: #55687b !important;
+    }
+    :root * {
+      scrollbar-width: thin;
+      scrollbar-color: #35465c #0c1118;
+    }
+    :root .search,
+    :root .search.is-focused,
+    :root .search.is-focused .Select-control,
+    :root .search.is-open:not(.is-empty) .Select-control,
+    :root .search .Select-control,
+    :root .Select-control {
+      background-color: #202b3a !important;
+      color: #dce6ee !important;
+      border-color: #29374a !important;
+      box-shadow: none !important;
+    }
+    :root .search.is-open:not(.is-empty) .Select-control,
+    :root .search.is-open:not(.is-empty) .Select-menu-outer,
+    :root .search.is-open:not(.is-empty):not(.is-loading) .Select-control,
+    :root .search.is-open:not(.is-empty):not(.is-loading) .Select-menu-outer {
+      background-color: #10161f !important;
+      border: 1px solid #29374a !important;
+      box-shadow: 0 12px 28px rgba(12, 17, 24, 0.7) !important;
+    }
+    :root .Select-menu-outer,
+    :root .Select-menu,
+    :root .Select-option {
+      background-color: #10161f !important;
+      color: #dce6ee !important;
+      border-color: #29374a !important;
+    }
+    :root .search .Select-menu-outer .Select-option.is-focused,
+    :root .Select-option.is-focused,
+    :root .Select-option:hover {
+      background-color: #202b3a !important;
+      color: #dce6ee !important;
+    }
+    :root .search .search-option,
+    :root .search .search-option small,
+    :root .search .Select-placeholder,
+    :root .Select-placeholder,
+    :root .Select-value-label,
+    :root .has-value.Select--single > .Select-control .Select-value .Select-value-label {
+      color: #dce6ee !important;
+    }
+    :root .search .search-option .search-option-label,
+    :root .search--bold {
+      color: #dce6ee !important;
+    }
+    :root .search .search-button {
+      color: #8bc4d9 !important;
+    }
+    :root .search:focus,
+    :root .search:hover {
+      color: #8bc4d9 !important;
+    }
+    :root .Select-arrow {
+      border-color: #92a7ba transparent transparent !important;
+    }
+    :root #school-move-banner {
+      background-color: #10161f !important;
+      color: #dce6ee !important;
+      border: 1px solid #29374a !important;
+    }
+    :root #school-move-banner .steps-box {
+      background-color: #202b3a !important;
+      border: 1px solid #29374a !important;
+      box-shadow: none !important;
+    }
+    :root #school-move-banner .steps-box p,
+    :root #school-move-banner .steps-box ol,
+    :root #school-move-banner .steps-box li,
+    :root #school-move-banner .tip {
+      color: #dce6ee !important;
+    }
+    :root #school-move-banner .tip .hint {
+      color: #92a7ba !important;
+    }
+    :root #school-move-banner .tip kbd {
+      background-color: #29374a !important;
+      color: #8bc4d9 !important;
+    }
+    :root .untis-navigation-bar,
+    :root .redesigned-navigation-bar,
+    :root .untis-menu-header,
+    :root .bottom-view,
+    :root .dropdown-navigation,
+    :root .top-section,
+    :root .expanded-content {
+      background: #10161f !important;
+      background-color: #10161f !important;
+      border-color: #202b3a !important;
+      color: #dce6ee !important;
+    }
+    :root .dropdown-navigation .expanded-content > span {
+      color: #dce6ee !important;
+    }
+    :root .dropdown-navigation .expanded-content > .change-school-link {
+      color: #8bc4d9 !important;
+    }
+    :root .menu-item--normal-height .item-container .item-name {
+      color: #c2d0dc !important;
+    }
+    :root .menu-item:hover .item-container {
+      background-color: #202b3a !important;
+    }
+    :root .menu-item--selected .item-container {
+      background-color: #202b3a !important;
+      border-left: 3px solid #8bc4d9 !important;
+    }
+    :root .menu-item--selected .item-container .item-name,
+    :root .menu-item:hover .item-container .item-name {
+      color: #8bc4d9 !important;
+    }
+    :root .untis-menu-header .wrapper .icon-column .back-button {
+      background-color: #202b3a !important;
+      color: #dce6ee !important;
+      box-shadow: none !important;
+    }
+    :root .untis-bootstrap .nav-tabs {
+      background-color: transparent !important;
+      border-bottom-color: #29374a !important;
+    }
+    :root .untis-bootstrap .nav-tabs > li > a {
+      color: #92a7ba !important;
+    }
+    :root .untis-bootstrap .nav-tabs > li.active > a,
+    :root .untis-bootstrap .nav-tabs > li > a:hover {
+      background-color: #202b3a !important;
+      border-color: #29374a #29374a transparent !important;
+      color: #8bc4d9 !important;
+    }
+    :root .un-app.redesigned .redesigned-main .content-container .content {
+      background: linear-gradient(207deg, #10161f, #0c1118) !important;
+      background-image: linear-gradient(207deg, #10161f, #0c1118) !important;
+    }
+    :root .un-dashboard-page .un-dashboard-widget.panel,
+    :root .un-dashboard-widget.panel,
+    :root .redesigned-widget,
+    :root .untis-bootstrap .panel,
+    :root .panel,
+    :root .card,
+    :root .un-empty {
+      background-color: #10161f !important;
+      border: 1px solid #202b3a !important;
+      color: #dce6ee !important;
+      box-shadow: 0 8px 20px -12px rgba(12, 17, 24, 0.85) !important;
+    }
+    :root .panel-heading,
+    :root .panel-footer {
+      background-color: #202b3a !important;
+      border-color: #29374a !important;
+      color: #dce6ee !important;
+    }
+    :root .panel-body,
+    :root .untis-bootstrap .panel-title > a,
+    :root .untis-bootstrap .panel-title > span,
+    :root .message,
+    :root .empty,
+    :root .redesigned-widget .redesigned-widget__top-section > .school-logo-container > h2 {
+      background-color: transparent !important;
+      color: #dce6ee !important;
+    }
+    :root .un2-redesigned-news__school-name {
+      color: #dce6ee !important;
+    }
+    :root .un2-redesigned-news__current-date {
+      color: #92a7ba !important;
+    }
+    :root .un2-message {
+      background: #202b3a !important;
+      background-color: #202b3a !important;
+      border: 1px solid #29374a !important;
+      color: #dce6ee !important;
+    }
+    :root .un2-message__content {
+      color: #c2d0dc !important;
+    }
+    :root .un2-message__content-blur {
+      background: linear-gradient(180deg, rgba(32, 43, 58, 0), #202b3a) !important;
+      background-image: linear-gradient(180deg, rgba(32, 43, 58, 0), #202b3a) !important;
+    }
+    :root .un-timetable-page__header,
+    :root .un-timetable-page__body,
+    :root .dijitContentPane,
+    :root .dijitBorderContainerNoGutter,
+    :root .grupetWidgetToolbar,
+    :root div[id*="Timetable_toolbar"] {
+      background-color: #10161f !important;
+      border-color: #202b3a !important;
+      color: #dce6ee !important;
+      box-shadow: none !important;
+    }
+    :root .un-timetable-page__element-info {
+      color: #dce6ee !important;
+    }
+    :root .un-timetable,
+    :root un-timetable {
+      background-color: #17202c !important;
+      color: #dce6ee !important;
+    }
+    :root .un-timetable .timetableColumnHeader,
+    :root .un-timetable .timetableGridRow,
+    :root .un-timetable .grupetScrollContainerTopLeft {
+      background-color: #10161f !important;
+      color: #dce6ee !important;
+      border-color: #202b3a !important;
+    }
+    :root .un-timetable .timetableGridColumn {
+      border-right: 1px solid #202b3a !important;
+    }
+    :root .un-timetable--grid-lines .timetableGridRow {
+      border-bottom: 1px solid #202b3a !important;
+    }
+    :root .un-timetable .renderedEntry,
+    :root un-timetable-period,
+    :root .un-timetable__period {
+      border-radius: 8px !important;
+      box-shadow: 0 2px 6px rgba(12, 17, 24, 0.55) !important;
+    }
+    :root .un-timetable .renderedEntry {
+      filter: saturate(0.72) brightness(0.84);
+      border: 1px solid rgba(12, 17, 24, 0.45) !important;
+    }
+    :root .un-timetable .renderedEntry:hover {
+      filter: saturate(0.88) brightness(0.95);
+    }
+    :root .un-timetable__dnd-avatar {
+      background-color: #29374a !important;
+      color: #dce6ee !important;
+      border: 1px solid #8bc4d9 !important;
+    }
+    :root .calendar-entry-form,
+    :root .calendar-entry-form .top-section,
+    :root .calendar-entry-detail-view,
+    :root .untis-bootstrap .modal-content,
+    :root .modal-content {
+      background-color: #10161f !important;
+      color: #dce6ee !important;
+      border: 1px solid #29374a !important;
+      box-shadow: 0 18px 42px rgba(12, 17, 24, 0.78) !important;
+    }
+    :root .modal-header,
+    :root .modal-body,
+    :root .modal-footer {
+      background-color: transparent !important;
+      border-color: #202b3a !important;
+      color: #dce6ee !important;
+    }
+    :root .calendar-entry-details-header .title-row,
+    :root .calendar-entry-details-header .subtitle-row,
+    :root .calendar-entry-form label,
+    :root .calendar-entry-form .untis-icon,
+    :root .calendar-entry-form .untis-icon * {
+      color: #dce6ee !important;
+    }
+    :root .calendar-entry-detail-view .lesson-detail-content {
+      border-top: 2px solid #29374a !important;
+    }
+    :root .calendar-entry-form .button-bar {
+      border-top: 1px solid #202b3a !important;
+    }
+    :root table,
+    :root tr,
+    :root td,
+    :root th {
+      background-color: transparent !important;
+      color: #dce6ee !important;
+      border-color: #202b3a !important;
+    }
+    :root thead tr th,
+    :root tfoot tr th,
+    :root .un-table__group-header td {
+      background-color: #202b3a !important;
+      color: #8bc4d9 !important;
+      border-color: #29374a !important;
+    }
+    :root .un-table__row {
+      background-color: #10161f !important;
+      color: #dce6ee !important;
+      border-color: #202b3a !important;
+    }
+    :root tr:hover td,
+    :root .un-table__row:hover {
+      background-color: #202b3a !important;
+    }
+    :root .un-table__row.un-homeworklist-table__row--upcoming {
+      background-color: #433938 !important;
+      border-left: 3px solid #df9162 !important;
+    }
+    :root .un-table__row.un-homeworklist-table__row--late {
+      background-color: #46303d !important;
+      border-left: 3px solid #d96373 !important;
+    }
+    :root .untis-bootstrap .form-control,
+    :root .form-control,
+    :root .un-input-group__input,
+    :root .un-input-group__password-button,
+    :root .range-selector div,
+    :root input,
+    :root textarea,
+    :root select {
+      background-color: #202b3a !important;
+      color: #dce6ee !important;
+      border: 1px solid #29374a !important;
+    }
+    :root .form-control:focus,
+    :root .un-input-group__input:focus,
+    :root input:focus,
+    :root textarea:focus,
+    :root select:focus {
+      border-color: #8bc4d9 !important;
+      box-shadow: 0 0 0 2px rgba(139, 196, 217, 0.22) !important;
+      outline: none !important;
+    }
+    :root .untis-bootstrap .btn-default,
+    :root .btn-default,
+    :root button {
+      background-color: #202b3a !important;
+      border-color: #29374a !important;
+      color: #dce6ee !important;
+    }
+    :root .untis-bootstrap .btn-default:hover,
+    :root .btn-default:hover {
+      background-color: #29374a !important;
+      border-color: #8bc4d9 !important;
+      color: #dce6ee !important;
+    }
+    :root .btn-primary,
+    :root .redesigned-button:not(:disabled) {
+      background-color: #8bc4d9 !important;
+      border-color: #8bc4d9 !important;
+      color: #0c1118 !important;
+    }
+    :root .untis-bootstrap .redesigned-button:disabled,
+    :root .redesigned-button:disabled {
+      background-color: #29374a !important;
+      border-color: #35465c !important;
+      color: #55687b !important;
+    }
+    :root .icon.icon-list,
+    :root .icon.icon-x,
+    :root .un-unicon__icon-questionmark::before {
+      filter: invert(0.88) hue-rotate(180deg);
+    }
+    :root .untis-bootstrap img:not(.un2-login-form__mobile-badge) {
+      filter: brightness(0.92);
+    }
+    :root a,
+    :root .un-app .un2-elements__link {
+      color: #8bc4d9 !important;
+    }
+    :root a:hover,
+    :root .un-app .un2-elements__link:hover {
+      color: #82cde0 !important;
+    }
+  }
