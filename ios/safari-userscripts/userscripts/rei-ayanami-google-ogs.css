@@ -1,0 +1,236 @@
+/* ==UserStyle==
+@name        Rei Ayanami - Google (OGS)
+@description Cold clinical slate & ice-blue Rei Ayanami theme for Google (OGS)
+@version     1.0.0
+@include     /^https?://(ogs\.)?google\..*/
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: light) {
+    body .aRDKUe .rRF0wd {
+      fill: #e6c88a !important;
+    }
+    body .aRDKUe .ub0gT {
+      fill: #17202c !important;
+    }
+    body .aRDKUe .Pzuhxc {
+      color: #dce6ee !important;
+    }
+    body .aRDKUe .Pzuhxc:hover {
+      background-color: #35465c !important;
+    }
+    body .aRDKUe .hCDve {
+      color: #dce6ee !important;
+    }
+    body .aRDKUe .WkuXae {
+      color: #8ab4e8;
+    }
+    body .aRDKUe .coHE2 {
+      border-color: #35465c !important;
+    }
+    body .aRDKUe .coHE2:hover {
+      background-color: rgba(138, 180, 232, 0.25);
+    }
+    body .aRDKUe .eYSAde {
+      color: #dce6ee !important;
+    }
+    body .aRDKUe .Lvwayc {
+      background-color: #202b3a !important;
+    }
+    body .aRDKUe .Z6NXed {
+      color: #dce6ee !important;
+    }
+    body .aRDKUe .bMnvr {
+      background: #29374a !important;
+    }
+    body .aRDKUe .Wdz6e {
+      color: #92a7ba !important;
+    }
+    body .aRDKUe .LzIwWe {
+      color: #dce6ee !important;
+    }
+    body .aRDKUe .znj3je {
+      color: #dce6ee !important;
+    }
+    body .aRDKUe .fVFoBd {
+      color: #dce6ee !important;
+    }
+    body .aRDKUe .cllK4d {
+      background: #202b3a !important;
+      color: #92a7ba !important;
+    }
+    body .aRDKUe .aFCkf {
+      background: #202b3a !important;
+      color: #8ab4e8 !important;
+    }
+    body .aRDKUe .DgDbFe .vZvJBb:not(:first-child) .BVnP4c::before {
+      color: #dce6ee !important;
+    }
+    body .aRDKUe .qLP7kc .jFfZdd {
+      background: #17202c !important;
+    }
+    body .aRDKUe .Z6NXed:hover {
+      background-color: #29374a !important;
+    }
+    body .nz9sqb.EHzcec {
+      background: var(--gm3-sys-color-surface-container-high, #202b3a);
+    }
+    body .nz9sqb.EHzcec .LVal7b {
+      background: var(--gm3-sys-color-surface-container-low, #10161f);
+    }
+    body .nz9sqb .NQV3m {
+      color: var(--gm3-sys-color-primary, #8ab4e8);
+      border-color: var(--gm3-sys-color-outline, #35465c);
+    }
+    body .nz9sqb .NQV3m:hover {
+      background-color: rgba(138, 180, 232, 0.25);
+    }
+    body .nz9sqb .NQV3m:focus {
+      background-color: rgba(138, 180, 232, 0.25);
+    }
+    body .nz9sqb .Rq5Gcb {
+      color: #dce6ee !important;
+    }
+    body .nz9sqb .tX9u1b:hover {
+      background-color: #202b3a;
+    }
+    body .nz9sqb.o07G5 .tX9u1b:active,
+    body .nz9sqb.o07G5 .tX9u1b:active:focus,
+    body .nz9sqb.o07G5 .tX9u1b:active .Rq5Gcb,
+    body .nz9sqb.o07G5 .tX9u1b:active:hover .Rq5Gcb {
+      background-color: #202b3a;
+    }
+    body .aRDKUe .pRjiJb,
+    body .aRDKUe .DmSTqc {
+      color: #dce6ee;
+    }
+    body .aRDKUe .idKC9b,
+    body .aRDKUe .MbHqJ {
+      color: #92a7ba;
+    }
+    body .aRDKUe .GXg3Le {
+      color: #8ab4e8;
+    }
+    body .aRDKUe .G5bXNb {
+      background-color: #10161f;
+    }
+    body .aRDKUe .G5bXNb:hover {
+      background-color: #17202c;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    body .aRDKUe .rRF0wd {
+      fill: #e6c88a !important;
+    }
+    body .aRDKUe .ub0gT {
+      fill: #17202c !important;
+    }
+    body .aRDKUe .Pzuhxc {
+      color: #dce6ee !important;
+    }
+    body .aRDKUe .Pzuhxc:hover {
+      background-color: #35465c !important;
+    }
+    body .aRDKUe .hCDve {
+      color: #dce6ee !important;
+    }
+    body .aRDKUe .WkuXae {
+      color: #8ab4e8;
+    }
+    body .aRDKUe .coHE2 {
+      border-color: #35465c !important;
+    }
+    body .aRDKUe .coHE2:hover {
+      background-color: rgba(138, 180, 232, 0.25);
+    }
+    body .aRDKUe .eYSAde {
+      color: #dce6ee !important;
+    }
+    body .aRDKUe .Lvwayc {
+      background-color: #202b3a !important;
+    }
+    body .aRDKUe .Z6NXed {
+      color: #dce6ee !important;
+    }
+    body .aRDKUe .bMnvr {
+      background: #29374a !important;
+    }
+    body .aRDKUe .Wdz6e {
+      color: #92a7ba !important;
+    }
+    body .aRDKUe .LzIwWe {
+      color: #dce6ee !important;
+    }
+    body .aRDKUe .znj3je {
+      color: #dce6ee !important;
+    }
+    body .aRDKUe .fVFoBd {
+      color: #dce6ee !important;
+    }
+    body .aRDKUe .cllK4d {
+      background: #202b3a !important;
+      color: #92a7ba !important;
+    }
+    body .aRDKUe .aFCkf {
+      background: #202b3a !important;
+      color: #8ab4e8 !important;
+    }
+    body .aRDKUe .DgDbFe .vZvJBb:not(:first-child) .BVnP4c::before {
+      color: #dce6ee !important;
+    }
+    body .aRDKUe .qLP7kc .jFfZdd {
+      background: #17202c !important;
+    }
+    body .aRDKUe .Z6NXed:hover {
+      background-color: #29374a !important;
+    }
+    body .nz9sqb.EHzcec {
+      background: var(--gm3-sys-color-surface-container-high, #202b3a);
+    }
+    body .nz9sqb.EHzcec .LVal7b {
+      background: var(--gm3-sys-color-surface-container-low, #10161f);
+    }
+    body .nz9sqb .NQV3m {
+      color: var(--gm3-sys-color-primary, #8ab4e8);
+      border-color: var(--gm3-sys-color-outline, #35465c);
+    }
+    body .nz9sqb .NQV3m:hover {
+      background-color: rgba(138, 180, 232, 0.25);
+    }
+    body .nz9sqb .NQV3m:focus {
+      background-color: rgba(138, 180, 232, 0.25);
+    }
+    body .nz9sqb .Rq5Gcb {
+      color: #dce6ee !important;
+    }
+    body .nz9sqb .tX9u1b:hover {
+      background-color: #202b3a;
+    }
+    body .nz9sqb.o07G5 .tX9u1b:active,
+    body .nz9sqb.o07G5 .tX9u1b:active:focus,
+    body .nz9sqb.o07G5 .tX9u1b:active .Rq5Gcb,
+    body .nz9sqb.o07G5 .tX9u1b:active:hover .Rq5Gcb {
+      background-color: #202b3a;
+    }
+    body .aRDKUe .pRjiJb,
+    body .aRDKUe .DmSTqc {
+      color: #dce6ee;
+    }
+    body .aRDKUe .idKC9b,
+    body .aRDKUe .MbHqJ {
+      color: #92a7ba;
+    }
+    body .aRDKUe .GXg3Le {
+      color: #8ab4e8;
+    }
+    body .aRDKUe .G5bXNb {
+      background-color: #10161f;
+    }
+    body .aRDKUe .G5bXNb:hover {
+      background-color: #17202c;
+    }
+  }

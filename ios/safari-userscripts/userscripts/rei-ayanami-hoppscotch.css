@@ -1,0 +1,156 @@
+/* ==UserStyle==
+@name        Rei Ayanami - Hoppscotch
+@description Cold clinical slate & ice-blue Rei Ayanami theme for Hoppscotch
+@version     1.0.0
+@match       *://*.hoppscotch.io/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+:root.dark {
+    color-scheme: dark;
+    --primary-color: #17202c;
+    --primary-light-color: #10161f;
+    --primary-dark-color: #0c1118;
+    --primary-contrast-color: #10161f;
+    --secondary-color: #92a7ba;
+    --secondary-light-color: #92a7ba;
+    --secondary-dark-color: #c2d0dc;
+    --divider-color: #202b3a;
+    --divider-light-color: #202b3a;
+    --divider-dark-color: #202b3a;
+    --error-color: #d96373;
+    --tooltip-color: #dce6ee;
+    --popover-color: #0c1118;
+    --editor-theme: "vscode-esque";
+    --editor-type-color: rgba(181, 164, 220, 0.9);
+    --editor-name-color: #8ab4e8;
+    --editor-operator-color: #b5a4dc;
+    --editor-invalid-color: #cf5062;
+    --editor-separator-color: #55687b;
+    --editor-meta-color: #55687b;
+    --editor-variable-color: #84c9a1;
+    --editor-link-color: #7bb6d8;
+    --editor-constant-color: rgba(180, 195, 235, 0.012);
+    --editor-keyword-color: #d96373;
+    --accent-color: #8bc4d9;
+    --accent-light-color: rgba(139, 196, 217, 0.011);
+    --accent-dark-color: rgba(139, 196, 217, 0.8);
+    --accent-contrast-color: #0c1118;
+    --gradient-from-color: rgba(139, 196, 217, 0.0105);
+    --gradient-via-color: rgba(139, 196, 217, 0.012);
+    --gradient-to-color: rgba(139, 196, 217, 0.0085);
+    --editor-process-color: #dce6ee;
+    --banner-info-color: rgba(138, 180, 232, 0.2);
+    --method-get-color: #84c9a1;
+    --method-post-color: #e6c88a;
+    --method-put-color: #7bb6d8;
+    --method-patch-color: #b5a4dc;
+    --method-delete-color: #d96373;
+    --method-head-color: #8bc4d9;
+    --method-options-color: #b4c3eb;
+    --method-default-color: #667a8d;
+    --status-info-color: #8ab4e8;
+    --status-success-color: #84c9a1;
+    --status-redirect-color: #df9162;
+    --status-critical-error-color: #d96373;
+    --status-server-error-color: #d96373;
+    --status-missing-data-color: #55687b;
+  }
+  :root.dark ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  :root.dark input::placeholder,
+  :root.dark textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  :root.dark .cm-editor {
+    background: #10161f;
+  }
+  :root.dark .cm-editor .cm-placeholder {
+    color: #dce6ee;
+  }
+  :root.dark .cm-focused .cm-activeLine {
+    background-color: #17202c;
+  }
+  :root.dark .cm-focused .cm-activeLineGutter {
+    background-color: #202b3a;
+  }
+  :root.dark .cm-selectionBackground {
+    background: rgba(139, 196, 217, 0.3) !important;
+  }
+  :root.light {
+    color-scheme: dark;
+    --primary-color: #17202c;
+    --primary-light-color: #10161f;
+    --primary-dark-color: #0c1118;
+    --primary-contrast-color: #10161f;
+    --secondary-color: #92a7ba;
+    --secondary-light-color: #92a7ba;
+    --secondary-dark-color: #c2d0dc;
+    --divider-color: #202b3a;
+    --divider-light-color: #202b3a;
+    --divider-dark-color: #202b3a;
+    --error-color: #d96373;
+    --tooltip-color: #dce6ee;
+    --popover-color: #0c1118;
+    --editor-theme: "vscode-esque";
+    --editor-type-color: rgba(181, 164, 220, 0.9);
+    --editor-name-color: #8ab4e8;
+    --editor-operator-color: #b5a4dc;
+    --editor-invalid-color: #cf5062;
+    --editor-separator-color: #55687b;
+    --editor-meta-color: #55687b;
+    --editor-variable-color: #84c9a1;
+    --editor-link-color: #7bb6d8;
+    --editor-constant-color: rgba(180, 195, 235, 0.012);
+    --editor-keyword-color: #d96373;
+    --accent-color: #8bc4d9;
+    --accent-light-color: rgba(139, 196, 217, 0.011);
+    --accent-dark-color: rgba(139, 196, 217, 0.8);
+    --accent-contrast-color: #0c1118;
+    --gradient-from-color: rgba(139, 196, 217, 0.0105);
+    --gradient-via-color: rgba(139, 196, 217, 0.012);
+    --gradient-to-color: rgba(139, 196, 217, 0.0085);
+    --editor-process-color: #dce6ee;
+    --banner-info-color: rgba(138, 180, 232, 0.2);
+    --method-get-color: #84c9a1;
+    --method-post-color: #e6c88a;
+    --method-put-color: #7bb6d8;
+    --method-patch-color: #b5a4dc;
+    --method-delete-color: #d96373;
+    --method-head-color: #8bc4d9;
+    --method-options-color: #b4c3eb;
+    --method-default-color: #667a8d;
+    --status-info-color: #8ab4e8;
+    --status-success-color: #84c9a1;
+    --status-redirect-color: #df9162;
+    --status-critical-error-color: #d96373;
+    --status-server-error-color: #d96373;
+    --status-missing-data-color: #55687b;
+  }
+  :root.light ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  :root.light input::placeholder,
+  :root.light textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  :root.light .cm-editor {
+    background: #10161f;
+  }
+  :root.light .cm-editor .cm-placeholder {
+    color: #dce6ee;
+  }
+  :root.light .cm-focused .cm-activeLine {
+    background-color: #17202c;
+  }
+  :root.light .cm-focused .cm-activeLineGutter {
+    background-color: #202b3a;
+  }
+  :root.light .cm-selectionBackground {
+    background: rgba(139, 196, 217, 0.3) !important;
+  }

@@ -1,0 +1,3542 @@
+/* ==UserStyle==
+@name        Rei Ayanami - Quizlet
+@description Cold clinical slate & ice-blue Rei Ayanami theme for Quizlet
+@version     1.0.0
+@match       *://*.quizlet.com/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: light) {
+    :root {
+      color-scheme: dark;
+      /*     .AssemblyIcon--small {
+        color: @lavender;
+    } */
+    }
+    :root ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root :root body {
+      color: #dce6ee;
+      background: #17202c;
+    }
+    :root .DashboardLayout {
+      background-color: #17202c !important;
+    }
+    :root .TopNavigation {
+      background-color: #0c1118;
+    }
+    :root .s19dmjr1 {
+      border-color: none;
+      background: #202b3a;
+    }
+    :root .NavigationTab--span {
+      color: #dce6ee !important;
+    }
+    :root .s13oqxd2.NavigationTab:not(.no-highlight::after) {
+      background: #7b90a3;
+    }
+    :root .e1bxx0ta::after:hover {
+      background: #7b90a3;
+    }
+    :root .hri9878 {
+      color: #c2d0dc;
+    }
+    :root .AssemblyCard {
+      background-color: #10161f;
+      border-color: #10161f;
+      box-shadow: 0 0.125rem 0.5rem 0 #0c1118;
+    }
+    :root h5 {
+      color: #dce6ee;
+    }
+    :root .CourseOverviewPreviewCard-recommendationTitle {
+      color: #dce6ee;
+    }
+    :root .UISwitch-input:hover:not(:disabled) ~ .UISwitch-label {
+      color: #e6c88a;
+    }
+    :root .UIToggle-optionInput:hover:not(:disabled) ~ .UIToggle-optionLabel {
+      color: #e6c88a;
+    }
+    :root .UIToggle-optionInput:checked:not(:disabled) ~ .UIToggle-optionLabel {
+      background-color: #e6c88a;
+      color: #10161f;
+    }
+    :root .UIButton--inverted,
+    :root .UIButton--inverted:visited,
+    :root html.touch .UIButton--inverted:focus:hover:not(:active) {
+      box-shadow: inset 0 0 0 3px #55687b;
+    }
+    :root .UIButton--borderless,
+    :root .UIButton--borderless:visited,
+    :root html.touch .UIButton--borderless:focus:hover:not(:active) {
+      background: none;
+      background-color: initial;
+      color: inherit;
+    }
+    :root .UIButton,
+    :root .UIButton:visited,
+    :root html.touch .UIButton:focus:hover:not(:active) {
+      color: inherit;
+      background-color: #8ab4e8;
+    }
+    :root .UIButton--alert,
+    :root .UIButton--alert:visited,
+    :root html.touch .UIButton--alert:focus:hover:not(:active) {
+      background-color: #d96373;
+    }
+    :root .h1ebmrjk {
+      background: linear-gradient(180deg, #0000 69.83%, #17202c 100%);
+    }
+    :root .jqcfj5w {
+      filter: brightness(0) saturate(100%) invert(12%) sepia(5%) saturate(4408%) hue-rotate(195deg) brightness(93%) contrast(90%);
+    }
+    :root .RichTextEditor[aria-invalid="true"]:not([aria-disabled="true"]) .RichTextEditor-label,
+    :root .LanguageBarSide.has-error .UILink,
+    :root .LanguageBarSide.has-error select {
+      color: #cf5062;
+    }
+    :root .neeykg0 {
+      filter: brightness(0) saturate(100%) invert(14%) sepia(10%) saturate(1367%) hue-rotate(192deg) brightness(95%) contrast(95%);
+    }
+    :root .CourseOverviewPreviewCard-recommendationLink:hover {
+      background-color: #0c1118;
+    }
+    :root .CourseOverviewPreviewCard-subtitle {
+      color: #c2d0dc;
+    }
+    :root .CourseOverviewPreviewCard-recommendationLabel {
+      color: #c2d0dc;
+    }
+    :root .CourseOverviewPreviewCard-divider {
+      border-color: #10161f;
+    }
+    :root .AssemblyPrimaryButton--default {
+      background-color: #0c1118;
+      border-color: #dce6ee;
+    }
+    :root .c1vierhv {
+      border-color: #7b90a3;
+    }
+    :root .djzjpyv {
+      color: #c2d0dc;
+    }
+    :root span {
+      color: inherit;
+    }
+    :root .s139vgrg {
+      color: #c2d0dc;
+    }
+    :root form {
+      background-color: inherit;
+    }
+    :root input {
+      background-color: #202b3a;
+    }
+    :root .b1r2wylq {
+      background-color: #10161f;
+      box-shadow: 0 0.125rem 0.25rem #0c1118;
+    }
+    :root .AssemblyPill {
+      background-color: #0c1118;
+      color: #dce6ee;
+    }
+    :root .t7pmw6o {
+      color: #dce6ee;
+    }
+    :root .UIBaseCard-footer .UserLink-username,
+    :root .UserLink-username {
+      color: #dce6ee;
+    }
+    :root .UserLink-title {
+      color: #dce6ee;
+    }
+    :root .UILinkBox {
+      background-color: #10161f;
+    }
+    :root .UIBaseCardHeader-info {
+      color: #dce6ee;
+    }
+    :root .UIBaseCardHeader-thumbnail {
+      border-color: #10161f;
+    }
+    :root .a1s81tf6 {
+      background-color: #10161f;
+    }
+    :root .aup4qff {
+      color: #10161f;
+    }
+    :root .illkdv2c {
+      color: #cf5062;
+    }
+    :root .react-calendar__month-view__weekdays__weekday {
+      color: #92a7ba;
+    }
+    :root .CalendarTile--isCurrentWeek::after {
+      background-color: #10161f;
+    }
+    :root .CalendarTile--isCurrentWeek {
+      color: #dce6ee;
+    }
+    :root .AssemblyIcon--medium {
+      color: inherit;
+    }
+    :root .AssemblyIconButton--tertiary {
+      color: #dce6ee;
+    }
+    :root .AssemblyButtonBase--circle {
+      color: #dce6ee;
+    }
+    :root .AssemblySecondaryButton {
+      background-color: #0c1118;
+      color: #dce6ee;
+    }
+    :root .AssemblyPillText {
+      color: #dce6ee;
+    }
+    :root .SiteActivity-button.isGlobalNavInExperiment {
+      color: #dce6ee;
+    }
+    :root .UIIcon--large {
+      color: #dce6ee;
+    }
+    :root .s1da1u6y {
+      background-color: #0c1118;
+    }
+    :root .CalendarTile--hasEvent {
+      color: #10161f;
+    }
+    :root .c1qopd51 {
+      color: #cf5062;
+    }
+    :root .AssemblyIconButton--primary {
+      background: #17202c;
+    }
+    :root .AssemblyButtonBase:hover:not([disabled]),
+    :root [aria-disabled="true"] {
+      background: #10161f;
+    }
+    :root .SiteActivity-button {
+      border-color: #7b90a3;
+      color: #dce6ee;
+    }
+    :root .SiteActivity-button:focus,
+    :root .SiteActivity-button:hover {
+      border-color: #55687b;
+      color: #c2d0dc;
+    }
+    :root .NotificationBadge-container {
+      background: #7b90a3;
+    }
+    :root [d17q91q7][aria-expanded="true"] {
+      background-color: #dce6ee;
+    }
+    :root .UILinkBox-link .UILink:active,
+    :root .UILinkBox-link .UILink:focus,
+    :root .UILinkBox-link .UILink:hover {
+      border-bottom-color: #7b90a3;
+    }
+    :root .AssemblySmallCard-hover:hover::after {
+      background-color: #7b90a3;
+    }
+    :root .rellgo5 {
+      color: #dce6ee;
+    }
+    :root #react-autowhatever-site-header-global-search-autosuggest {
+      background-color: #0c1118;
+      border-color: #10161f;
+    }
+    :root .tqxyjjt {
+      color: #dce6ee;
+    }
+    :root text {
+      color: #c2d0dc;
+    }
+    :root li.react-autosuggest__suggestion:hover {
+      background: #10161f;
+    }
+    :root .poy4xqf {
+      background: #0c1118;
+      border-color: #0c1118;
+    }
+    :root .wej97zk {
+      background-color: #0c1118;
+    }
+    :root .wvbj6cw {
+      background-color: #0c1118;
+    }
+    :root .c721v4v {
+      color: #dce6ee;
+    }
+    :root .c139umgt {
+      color: #dce6ee;
+    }
+    :root .t1ow6gy9 {
+      color: #c2d0dc;
+    }
+    :root .u1jilvfz {
+      background-color: #7b90a3;
+    }
+    :root .wej97zk:hover {
+      background-color: #10161f;
+    }
+    :root .s1ovpdog {
+      background-color: #10161f;
+      border-top-color: #55687b;
+    }
+    :root .c1ap9d88 .AssemblyMenuItem--title {
+      color: #92a7ba;
+    }
+    :root .c1ap9d88:hover {
+      background-color: #17202c;
+    }
+    :root .c1ap9d88 {
+      background-color: #10161f;
+    }
+    :root .h1hbonvg {
+      background-color: #10161f;
+    }
+    :root .UIBaseCard-labelTag {
+      background-color: #202b3a;
+      color: #dce6ee;
+    }
+    :root .UIIcon--chevron-right {
+      color: #dce6ee;
+    }
+    :root .UIIcon--chevron-left {
+      color: #dce6ee;
+    }
+    :root .UIPopover,
+    :root .UIPopover::after {
+      background-color: #10161f;
+    }
+    :root .UIPopover.UIPopover--mediumShadow {
+      box-shadow: 0 0.125rem 0.25rem #0c1118;
+    }
+    :root .SetRecommendationCard-contextMenuItem:hover {
+      background-color: #0c1118;
+    }
+    :root .cxvmyeq {
+      border-color: #0c1118;
+    }
+    :root .wxhi4p:hover {
+      background-color: #10161f;
+    }
+    :root .AssemblyTab {
+      color: #92a7ba;
+    }
+    :root .AssemblyTab::after {
+      color: #92a7ba;
+    }
+    :root .s4cgp9b.AssemblyTab {
+      color: #dce6ee;
+    }
+    :root .AssemblyTab:hover {
+      color: #b4c3eb;
+    }
+    :root .f1ub3img {
+      border-top-color: #7b90a3;
+    }
+    :root .AssemblyTabsWrapper::before {
+      background-color: #7b90a3;
+    }
+    :root .s4cgp9b.AssemblyTab::after {
+      background: #8ab4e8;
+    }
+    :root .AssemblyTab:hover::after {
+      background: #8ab4e8;
+    }
+    :root .w15oa27z:hover {
+      background: #10161f;
+    }
+    :root .i1v4i7rf.textbookIcon {
+      background-image: url("https://assets.quizlet.com/a/j/dist/app/i/explanations/textbook_night.1ff39f68b703b28.svg");
+    }
+    :root .sinah8x {
+      color: #92a7ba;
+    }
+    :root .SetPage {
+      background-color: #17202c;
+    }
+    :root .SetPage .SetPage-setDetailsInfoWrapper,
+    :root .SetPage .SetPage-setIntroWrapper.SetPage-setIntroWrapper {
+      background-color: #17202c;
+    }
+    :root .SetPage-setDetailsInfoWrapper {
+      background-color: #17202c;
+    }
+    :root .SetPage-setDetailsTermsWrapper {
+      background-color: #17202c;
+    }
+    :root .SetPage .SetPage-setDetailsTermsWrapper,
+    :root .SetPage .SetPage-setLinksWrapper.SetPage-setLinksWrapper {
+      background-color: #17202c;
+    }
+    :root .SiteFooter {
+      background-color: #17202c;
+      color: #dce6ee;
+    }
+    :root .SiteFooter-bottom {
+      background-color: #17202c;
+    }
+    :root .SetPageStickyHeader.is-pinned {
+      background-color: #0c1118;
+    }
+    :root .StudyModesNavItem {
+      background-color: #10161f;
+    }
+    :root .StudyModesNavItemName {
+      color: #dce6ee;
+    }
+    :root .StudyModesNavItemName:visited {
+      color: #dce6ee;
+    }
+    :root .c78g08u {
+      background-color: #10161f;
+      box-shadow: 0 0.25rem 1rem 0 #0c1118;
+    }
+    :root .o1rf13bx {
+      color: #dce6ee;
+    }
+    :root .lck97c5 {
+      background: #10161f;
+    }
+    :root .SetPageTerm {
+      background: #10161f;
+    }
+    :root .AssemblyIconButton--secondary {
+      background: #0c1118;
+    }
+    :root .UIDropdown--inverted {
+      background: #17202c;
+    }
+    :root .UIDropdown-select {
+      color: #dce6ee;
+    }
+    :root .soyu1j6 {
+      color: #cf5062;
+    }
+    :root .s1e29328.cbb9lkx {
+      color: #d96373;
+      background: #e8d4d8;
+      border-color: #df9162;
+    }
+    :root .kahyre1 {
+      color: #84c9a1;
+    }
+    :root .kzo3tk {
+      color: #8ab4e8;
+    }
+    :root .SiteActivity-button .NotificationBadge-container {
+      background-color: #8ab4e8;
+    }
+    :root .hgmlhdt {
+      background-color: #0c1118;
+    }
+    :root .o1rfl3bx {
+      color: #dce6ee;
+      border-color: #7b90a3;
+    }
+    :root .c1lf7cxm {
+      color: #92a7ba;
+    }
+    :root .l3ucz5w {
+      color: #c2d0dc;
+    }
+    :root .u3v4pv0 {
+      color: #92a7ba;
+    }
+    :root .StudyModesNavItem:hover {
+      border-bottom-color: #7b90a3;
+    }
+    :root .o1g4qwv {
+      background-color: #0c1118;
+    }
+    :root .tqyy7cr.h19ive8k {
+      color: #dce6ee;
+    }
+    :root .t1kgxwr0 {
+      color: #dce6ee;
+    }
+    :root .tuxzbsj {
+      fill: #dce6ee;
+    }
+    :root .c5iom2o {
+      color: #b4c3eb;
+    }
+    :root .lck97c5:focus .c5iom2o,
+    :root .lck97c5:hover .c5iom2o {
+      color: #8ab4e8;
+    }
+    :root .t4sjwm7 {
+      color: #dce6ee;
+    }
+    :root body.colorRefresh-setPageOnly .UISwitch-label {
+      color: #dce6ee;
+    }
+    :root .UISwitch-label {
+      border-color: #667a8d;
+      background-color: #10161f;
+      color: #92a7ba;
+    }
+    :root .SetPageTerm-sideContent {
+      border-right-color: #7b90a3;
+    }
+    :root .UISwitch-input:checked:not(:disabled ~ .UISwitch-label) {
+      color: #10161f;
+      border-color: #e6c88a;
+      background-color: #e6c88a;
+    }
+    :root .AssemblyIconButton--highlight {
+      background: none;
+      color: #e6c88a;
+    }
+    :root .UIToggle-optionLabel {
+      background-color: #10161f;
+      color: #8ab4e8;
+    }
+    :root .AssemblyIconButton--highlight:hover:not([disabled]) {
+      background-color: #0c1118;
+    }
+    :root .AssemblyIconButton--tertiary:hover:not([disabled]) {
+      background-color: #0c1118;
+    }
+    :root .AssemblyButtonBase--square {
+      color: #dce6ee;
+    }
+    :root .z1x1k8pd.svwhkoh {
+      color: #84c9a1;
+      border-color: #84c9a1;
+    }
+    :root .svwhkoh {
+      background-color: #10161f;
+    }
+    :root .kzo3tk.cbb9lkx {
+      background: #84c9a1;
+      border-color: #84c9a1;
+      color: #8ab4e8;
+    }
+    :root .kahyre1.l40n85g {
+      color: #84c9a1;
+    }
+    :root .soyu1j6.l40n85g {
+      color: #d96373;
+    }
+    :root .axrvw3e.s1e29328.cbb9lkx {
+      background: #dfc0c8;
+      border-color: #dfc0c8;
+      color: #d96373;
+    }
+    :root .mnlifen {
+      background: #10161f;
+    }
+    :root .f1yw38c3 {
+      background: none;
+    }
+    :root .AssemblyToggleSwitch-input:checked + .AssemblyToggleSwitch-fauxInput {
+      background: #b4c3eb;
+    }
+    :root .AssemblyToggleSwitch-input:checked + .AssemblyToggleSwitch-fauxInput::after {
+      background-color: #e3a8c4;
+    }
+    :root .AssemblyToggleSwitch-fauxInput {
+      background: #667a8d;
+    }
+    :root .AssemblyToggleSwitch-fauxInput::after {
+      background: #b4c3eb;
+    }
+    :root .c13e2cpr {
+      background-color: #10161f;
+      color: #dce6ee;
+    }
+    :root .AssemblyInput {
+      background-color: #202b3a;
+      color: #dce6ee;
+    }
+    :root .AssemblyInput-input {
+      color: #c2d0dc;
+    }
+    :root .a1k2umqi {
+      background-color: #0c1118;
+    }
+    :root .bxtl8jy {
+      background-color: #202b3a;
+      color: #dce6ee;
+    }
+    :root .ah6785x {
+      color: #c2d0dc;
+    }
+    :root .a1fcz3cu:focus-within > .ah6785x {
+      color: #c2d0dc;
+    }
+    :root .e29yge6 .react-autosuggest__container .react-autosuggest__suggestions-container--open {
+      background: #10161f;
+    }
+    :root .e1g8wmc7 {
+      background-color: #202b3a;
+    }
+    :root .AssemblyLink--secondary:hover {
+      color: #df9162;
+    }
+    :root .a1k2umqi:focus-within {
+      border-bottom-color: #8ab4e8;
+    }
+    :root .cgyrcnx {
+      background-color: #7b90a3;
+    }
+    :root .byhd60 {
+      background-color: #cf5062;
+    }
+    :root .d11ucs5j {
+      background: #7b90a3;
+    }
+    :root .sjsxdsz {
+      border-bottom-color: #7b90a3;
+    }
+    :root .fz4nps6 {
+      border-top-color: #7b90a3;
+    }
+    :root .AssemblyPrimaryButton--default:disabled,
+    :root .AssemblyPrimaryButton--default[aria-disabled="true"] {
+      background: #202b3a;
+      border-color: #17202c;
+      color: #92a7ba;
+    }
+    :root .ptc18zm {
+      background: inherit;
+    }
+    :root .c1gi3y8b {
+      background: #0c1118;
+    }
+    :root .k3lm6f3 {
+      background-color: #0c1118;
+      color: #dce6ee;
+    }
+    :root .w1uwrq7e {
+      color: #dce6ee;
+      border-color: #7b90a3;
+    }
+    :root .t1d08860 {
+      color: inherit;
+    }
+    :root .i1p8x1gp .i1e9rt5 {
+      color: #cf5062;
+    }
+    :root .i1p8x1gp {
+      background-color: #10161f;
+    }
+    :root .i1p8x1gp,
+    :root .i1p8x1gp:focus,
+    :root .i1p8x1gp:hover {
+      border-color: #cf5062;
+    }
+    :root .cv1rd7s {
+      background: #10161f;
+    }
+    :root .cv1rd7s,
+    :root .cv1rd7s:focus,
+    :root .cv1rd7s:hover {
+      border-color: #84c9a1;
+    }
+    :root .cv1rd7s .i1e9rt5 {
+      color: #84c9a1;
+    }
+    :root .b1jcf4jl {
+      background-color: #0c1118;
+    }
+    :root .pck8ctn {
+      color: #dce6ee;
+    }
+    :root .i6cf9vy {
+      color: #d96373;
+    }
+    :root .c2mfnz6 {
+      color: #84c9a1;
+    }
+    :root .pr2w5fu:first-child {
+      border-right-color: #7b90a3;
+    }
+    :root .t117larf {
+      background-color: #0c1118;
+      border-color: #7b90a3;
+      color: #dce6ee;
+    }
+    :root .q1m09plc:hover {
+      background-color: #0c1118;
+    }
+    :root .q1m09plc {
+      color: #8ab4e8;
+    }
+    :root .hbcu5v.q1m09plc {
+      color: #c2d0dc;
+    }
+    :root .qzk5crt {
+      color: #dce6ee;
+    }
+    :root .sd72jj0 {
+      color: #c2d0dc;
+    }
+    :root .UIModalHeader {
+      background-color: #0c1118;
+    }
+    :root .UIModalBody {
+      background-color: #10161f;
+    }
+    :root .TestModeOptions {
+      background-color: #10161f;
+    }
+    :root .UIModal-box {
+      color: #dce6ee;
+    }
+    :root .UICheckbox-label {
+      color: #dce6ee;
+    }
+    :root .UICheckbox-input:checked ~ .UICheckbox-fauxInput {
+      border-color: #e6c88a;
+    }
+    :root .UICheckbox-fauxInput::after {
+      border-color: #e6c88a;
+      border-width: 0 0 0.125rem 0.125rem;
+    }
+    :root .UIInput-input {
+      color: #dce6ee;
+    }
+    :root .UIInput[aria-invalid="false"] .UIInput-input ~ .UIInput-border {
+      box-shadow: 0 0.125rem 0 0 #7b90a3;
+    }
+    :root .UILink,
+    :root .UILink:visited {
+      color: #e8d4d8;
+    }
+    :root .UIButton:active,
+    :root html.cursor .UIButton:hover,
+    :root html.cursor .UIButton:hover:visited {
+      background-color: #82cde0;
+    }
+    :root .UIHorizontalRule {
+      border-bottom-color: #7b90a3;
+    }
+    :root .OptionsModal-description,
+    :root .TestModeOptions-listOption-description {
+      color: #92a7ba;
+    }
+    :root .swjz05g {
+      background-color: #0c1118;
+    }
+    :root .swjz05g,
+    :root .swjz05g:focus,
+    :root .swjz05g:hover {
+      border-color: #8ab4e8;
+    }
+    :root .s2y71yx label {
+      background: #202b3a;
+    }
+    :root .s2y71yx input {
+      background: inherit;
+      color: #dce6ee;
+    }
+    :root .TextbookRecommendations {
+      background: #0c1118;
+    }
+    :root .TextbookCard-Details {
+      color: #c2d0dc;
+    }
+    :root .AssemblyLink--title:any-link {
+      color: #dce6ee;
+    }
+    :root .AssemblyLink--title:hover {
+      color: #e6c88a;
+    }
+    :root .ah3z5j1 {
+      border-color: #8ab4e8;
+    }
+    :root .hkyil8p {
+      color: #8ab4e8;
+    }
+    :root .e17gih4t {
+      border-color: #7b90a3;
+    }
+    :root .o1q1tz6w {
+      border-color: #7b90a3;
+      color: #dce6ee;
+    }
+    :root .hg3d33q {
+      border-color: #0000;
+    }
+    :root .ser6cev,
+    :root .c86ukn8 {
+      color: #92a7ba;
+    }
+    :root .a99ei82 {
+      background-color: #10161f;
+      border-color: #7b90a3;
+    }
+    :root .qcpiy8g {
+      color: #dce6ee;
+    }
+    :root .pqa404y {
+      color: #84c9a1;
+    }
+    :root .s18c8hjh {
+      color: #cf5062;
+    }
+    :root .ljt3l6v {
+      fill: #92a7ba;
+    }
+    :root .c16l7630.iayao2g {
+      color: #84c9a1;
+    }
+    :root .i1e9dzkh.iayao2g {
+      color: #cf5062;
+    }
+    :root .w1e3jc65 {
+      background-color: #10161f;
+      border-color: #10161f;
+    }
+    :root .t7fr19y {
+      color: #b4c3eb;
+    }
+    :root .dw1ojws {
+      color: #92a7ba;
+    }
+    :root .w1e3jc65:hover {
+      border-color: #7b90a3;
+    }
+    :root .q1nxab59 {
+      color: #c2d0dc;
+    }
+    :root .ssbjprp {
+      color: #92a7ba;
+    }
+    :root .smvj06a {
+      color: #c2d0dc;
+    }
+    :root .cfzatrd.a548wz9 {
+      color: #84c9a1;
+    }
+    :root .cag3g2z.anp68o5 {
+      color: #84c9a1;
+    }
+    :root .CombinePage-wrap {
+      background-color: #17202c;
+    }
+    :root .CombinePageTable-row {
+      background-color: #10161f;
+    }
+    :root .CombinePageTable-rowTermCount {
+      color: #c2d0dc;
+    }
+    :root .CombinePageTable-setTitle .UIHeading--four {
+      color: #dce6ee;
+    }
+    :root .UIDropdown {
+      background: #10161f;
+      border-color: #0c1118;
+    }
+    :root .UIDropdown .UIDropdown-icon {
+      color: #7b90a3;
+    }
+    :root .UIDropdown-select:focus option {
+      background: #10161f;
+    }
+    :root option:hover {
+      background: #0c1118;
+    }
+    :root .ModeControls {
+      background-color: #10161f;
+    }
+    :root .ModeControls-backText {
+      color: #dce6ee;
+    }
+    :root .ModeControls-back {
+      border-bottom-color: #7b90a3;
+    }
+    :root .UIButton--whiteBorder {
+      background: #0c1118;
+      border-color: #17202c;
+      color: #dce6ee;
+    }
+    :root .MatchModeControls-currentTime {
+      color: #8ab4e8;
+    }
+    :root .MatchModeQuestionScatterTile {
+      background-color: #10161f;
+      border-color: #55687b;
+    }
+    :root .MatchModeQuestionScatterTile.is-draggedOver,
+    :root .MatchModeQuestionScatterTile.is-dragging,
+    :root .MatchModeQuestionScatterTile:hover {
+      border-color: #7b90a3;
+    }
+    :root .MatchModeQuestionScatterTile.is-incorrect {
+      border-color: #cf5062;
+    }
+    :root .MatchModeQuestionScatterTile.is-correct {
+      border-color: #84c9a1;
+    }
+    :root .HighscoresList {
+      background-color: #0c1118;
+    }
+    :root .HighscoreRow {
+      background-color: #10161f;
+    }
+    :root .UIButton[aria-disabled="true"],
+    :root .UIButton[aria-disabled="true"]:active,
+    :root .UIButton[aria-disabled="true"]:focus,
+    :root .UIButton[aria-disabled="true"]:visited,
+    :root .UIButton[disabled],
+    :root .UIButton[disabled]:active,
+    :root .UIButton[disabled]:focus,
+    :root .UIButton[disabled]:visited,
+    :root html.cursor .UIButton[aria-disabled="true"]:hover,
+    :root html.cursor .UIButton[disabled]:hover {
+      background-color: #10161f;
+    }
+    :root .t10tqhey {
+      background-color: #10161f;
+      color: #dce6ee;
+      border-color: #0c1118;
+    }
+    :root .t9i9vmb.h19ive8k,
+    :root .t1s26kx5.h19ive8k,
+    :root .s1rx7q8q.h19ive8k {
+      color: #dce6ee;
+    }
+    :root .s8j1d54,
+    :root .c49e2ip {
+      color: #c2d0dc;
+    }
+    :root .c6p6uaq .react-calendar__month-view__days__day {
+      color: #dce6ee;
+    }
+    :root .c6p6uaq .react-calendar__month-view__days__day--neighboringMonth {
+      color: #92a7ba;
+    }
+    :root .AchievementsImage--isActive .a130rwfv,
+    :root .al33ekg.isActive .a130rwfv {
+      color: #92a7ba;
+    }
+    :root .s1rtnf4c::before,
+    :root .s1rtnf4c::after {
+      background: none;
+    }
+    :root .AchievementsImage--isActive .a130rwfv,
+    :root .al33ekg.isActive .a130rwfv,
+    :root .DashboardLayout .SetPreviewLink--noLinkBox,
+    :root .DashboardLayout .PreviewCard--noLinkBox {
+      background-color: #10161f;
+    }
+    :root .SetPreview-queryMatchHighlight {
+      background: #e6c88a;
+      color: #17202c;
+    }
+    :root .cpey3pe {
+      color: #dce6ee;
+    }
+    :root .s1fl65t6 {
+      color: #92a7ba;
+    }
+    :root .t1ne2oir {
+      color: #dce6ee;
+    }
+    :root .b1xq6unb {
+      color: #dce6ee;
+    }
+    :root .bp0a7jj {
+      color: #c2d0dc;
+    }
+    :root .pltikop {
+      color: #8ab4e8;
+    }
+    :root .SettingsBox-box {
+      background-color: #10161f;
+    }
+    :root .EdgyDataCoursePillbox .UIPill {
+      background: #0c1118;
+      border-color: #7b90a3;
+      color: #dce6ee;
+    }
+    :root .UIAutosuggest .react-autosuggest__suggestions-container {
+      background: #10161f;
+    }
+    :root .UIAutosuggest .react-autosuggest__suggestion {
+      border-bottom-color: #7b90a3;
+    }
+    :root .UIAutosuggest .react-autosuggest__suggestion.react-autosuggest__suggestion--highlighted {
+      border-bottom-color: #e6c88a;
+    }
+    :root .EdgyDataCourseSelector-suggestion .EdgyDataCourseSelector-suggestionName {
+      color: #dce6ee;
+    }
+    :root .UIInput-input.UIInput-autoExpandInput.is-focused ~ .UIInput-border,
+    :root .UIInput-input:focus ~ .UIInput-border {
+      box-shadow: 0 0.25rem 0 0 #e6c88a;
+    }
+    :root .Divider-label {
+      background: #10161f;
+    }
+    :root .the-label,
+    :root .UIButton {
+      color: #0c1118;
+    }
+    :root input:checked + .p22broa {
+      box-shadow: 0 0 0 0.25rem #8ab4e8;
+    }
+    :root .button.google {
+      background-color: #d96373;
+      border-color: #df9162;
+    }
+    :root .button.google::after {
+      border-right-color: #df9162;
+    }
+    :root .b1opuclq {
+      background-color: #10161f;
+      box-shadow: 0 0.25rem 1rem 0 #0c1118;
+    }
+    :root .button.apple .label,
+    :root .button.facebook .label,
+    :root .button.google .label {
+      color: #0c1118;
+    }
+    :root .button.facebook {
+      background-color: #8ab4e8;
+      border-color: #b4c3eb;
+    }
+    :root .button.facebook::after {
+      border-right-color: #b4c3eb;
+    }
+    :root .UIInput-input:-webkit-autofill,
+    :root .UIInput-input:-webkit-autofill:focus,
+    :root .UIInput-input:-webkit-autofill:hover {
+      box-shadow: none !important;
+    }
+    :root .UIInput-input:-internal-autofill-previewed,
+    :root .UIInput-input:-internal-autofill-selected {
+      -webkit-text-fill-color: #dce6ee;
+    }
+    :root .UILink:active,
+    :root html.cursor .UILink:hover,
+    :root html.cursor .UILink:hover:visited {
+      color: #cf5062;
+    }
+    :root .setting legend,
+    :root .setting p {
+      color: #dce6ee;
+    }
+    :root .UIButton-wrapper {
+      color: inherit;
+    }
+    :root .UIButton--alert:active,
+    :root html.cursor .UIButton--alert:hover,
+    :root html.cursor .UIButton--alert:hover:visited {
+      background-color: #cf5062;
+    }
+    :root .c1qo8ql4 {
+      background-color: #17202c;
+    }
+    :root .phx9gy6 {
+      color: #dce6ee;
+    }
+    :root .soad3d7 {
+      color: #dce6ee;
+    }
+    :root .AssemblyLink--primary:any-link {
+      color: #e8d4d8;
+    }
+    :root .AssemblyLink {
+      color: #e8d4d8;
+    }
+    :root .UIButton--borderless:active,
+    :root html.cursor .UIButton--borderless:hover,
+    :root html.cursor .UIButton--borderless:hover:visited {
+      background-color: initial;
+      color: #e6c88a;
+    }
+    :root .UIButton--borderless[aria-disabled="true"],
+    :root .UIButton--borderless[aria-disabled="true"]:active,
+    :root .UIButton--borderless[aria-disabled="true"]:focus,
+    :root .UIButton--borderless[aria-disabled="true"]:visited,
+    :root .UIButton--borderless[disabled],
+    :root .UIButton--borderless[disabled]:active,
+    :root .UIButton--borderless[disabled]:focus,
+    :root .UIButton--borderless[disabled]:visited,
+    :root html.cursor .UIButton--borderless[aria-disabled="true"]:hover,
+    :root html.cursor .UIButton--borderless[disabled]:hover {
+      background-color: initial;
+    }
+    :root .s19dmjr1.isGlobalNavInExperiment.is-focused,
+    :root .s19dmjr1.isGlobalNavInExperiment.is-focused input {
+      background: #202b3a;
+    }
+    :root .t1iqlnnn p {
+      color: #c2d0dc;
+    }
+    :root .axupt8p,
+    :root .igkckaz {
+      color: #e8d4d8;
+    }
+    :root .axupt8p:active,
+    :root .axupt8p:focus,
+    :root .axupt8p:hover {
+      color: #dfc0c8;
+    }
+    :root .cnuw08l {
+      background-color: #10161f;
+    }
+    :root .c192jkj8 {
+      color: #dce6ee;
+    }
+    :root .a1sd82zg {
+      background-color: #0c1118;
+      border-left-color: #b4c3eb;
+    }
+    :root .g84nzqs {
+      background-image: none;
+    }
+    :root .du7o3ew > div:not(:last-child) {
+      border-right-color: #7b90a3;
+    }
+    :root .i73vo82:hover {
+      color: #0c1118;
+      background-color: #0c1118;
+    }
+    :root .f2nmi2p {
+      border-top-color: #7b90a3;
+    }
+    :root .a1scx0nz {
+      background-color: #10161f;
+    }
+    :root .a4ouqer {
+      color: #dce6ee;
+    }
+    :root .t104cykg {
+      color: #dce6ee;
+    }
+    :root .ExplanationsLandingPage #PrismicExplanationsSearchBarTarget label,
+    :root .ExplanationsLandingPage #SearchBarTarget label,
+    :root .explanations.prismic-page #PrismicExplanationsSearchBarTarget label,
+    :root .explanations.prismic-page #SearchBarTarget label {
+      background-color: #202b3a;
+    }
+    :root .l1rgb1ub {
+      border-color: #7b90a3;
+    }
+    :root .theme-night .h1uvmh9x,
+    :root .h1uvmh9x {
+      background: #10161f;
+    }
+    :root .h1wn8ccf {
+      color: #dce6ee;
+    }
+    :root .ccm0r9d {
+      color: #92a7ba;
+    }
+    :root .AssemblySmallCard-isActive::after {
+      background-color: #b4c3eb;
+    }
+    :root .i192320l {
+      border-color: #10161f;
+    }
+    :root .b1j40uwt::before {
+      background-color: #10161f;
+    }
+    :root .theme-night .g84nzqs {
+      background: none;
+    }
+    :root .CreateSetHeader-sticky {
+      background: #17202c;
+    }
+    :root .a1fcz3cu {
+      background-color: #202b3a;
+    }
+    :root .CreateSetHeader-permissionsLink {
+      color: #c2d0dc;
+    }
+    :root .CreateSetDiagramUploader .UIFloatedCard--white,
+    :root .TermContent-inner {
+      background-color: #10161f;
+    }
+    :root .CreateSetDiagramUploader-banner {
+      border-color: #55687b;
+    }
+    :root .AssemblyIconButton--primaryInverted {
+      border-color: #7b90a3;
+    }
+    :root .StudiableItemToolbar {
+      border-bottom-color: #7b90a3;
+    }
+    :root .b18prmdf {
+      box-shadow: 0 0.125rem 0 0 #7b90a3;
+    }
+    :root .ImageUploadProminentContextToggle {
+      border-color: #55687b;
+    }
+    :root .UILinkButton {
+      border-bottom-color: #8ab4e8;
+      color: #dce6ee;
+    }
+    :root .p10i2lyl {
+      background-color: #10161f;
+    }
+    :root * + .KeyboardShortcuts-shortcut,
+    :root .KeyboardShortcuts-shortcut + *,
+    :root .KeyboardShortcuts-shortcut + .KeyboardShortcuts-shortcut {
+      border-top-color: #7b90a3;
+    }
+    :root .UIKeyboardInput {
+      color: #dce6ee;
+      border-color: #7b90a3;
+    }
+    :root .UIDropdown-select option {
+      color: #dce6ee;
+    }
+    :root .UIButton--inverted:active,
+    :root html.cursor .UIButton--inverted:hover,
+    :root html.cursor .UIButton--inverted:hover:visited {
+      box-shadow: inset 0 0 0 3px #7b90a3;
+    }
+    :root .PMEditor:focus-within ~ .b18prmdf {
+      box-shadow: 0 0.25rem 0 0 #e6c88a;
+    }
+    :root .UITooltip,
+    :root .UITooltip::after {
+      background: #0c1118;
+    }
+    :root :not(.ie11 .UITooltip),
+    :root :not(.ie11 .UIPopover) {
+      filter: none;
+    }
+    :root .LanguageSelect-option:hover,
+    :root .Select-option.is-focused .LanguageSelect-option {
+      background-color: #e6c88a;
+    }
+    :root .i1u1jhdl {
+      background-color: #0c1118;
+    }
+    :root .TermRowDragPlaceholder {
+      background: #17202c;
+    }
+    :root .CreateSetDiagramUploader-banner.is-dropTarget {
+      border-color: #e6c88a;
+    }
+    :root .TermContent-addRow:hover .UILinkButton {
+      border-bottom-color: #e6c88a;
+    }
+    :root .tetv1rf.t8spden:hover {
+      background-color: #0c1118;
+    }
+    :root .ImportTerms {
+      background-color: #17202c;
+    }
+    :root .ImportTerms-import,
+    :root .ImportTerms-preview {
+      background-color: #17202c;
+    }
+    :root .ImportTerms-textarea {
+      color: #dce6ee;
+      border-color: #7b90a3;
+    }
+    :root .TermRowsPreview .TermRowsPreview-row {
+      background: #10161f;
+    }
+    :root .UIRadio-input:checked ~ .UIRadio-fauxInput {
+      border-color: #e6c88a;
+    }
+    :root .UIRadio-fauxInput::after {
+      background-color: #e6c88a;
+    }
+    :root .UILinkButton:active,
+    :root .UILinkButton:focus,
+    :root .UILinkButton:hover {
+      border-bottom-color: #e6c88a;
+    }
+    :root .AutosuggestContextItem {
+      background-color: #0c1118;
+      color: #dce6ee;
+    }
+    :root .AssemblyNotice-error {
+      border-color: #d96373;
+      background-color: #202b3a;
+    }
+    :root .TermRow.is-duplicate {
+      outline-color: #e6c88a;
+    }
+    :root .AssemblyPrimaryButton--danger {
+      background: #d96373;
+      color: #0c1118;
+    }
+    :root .AssemblyPrimaryButton--danger:hover:not([disabled]),
+    :root [aria-disabled="true"] {
+      background: #e3a8c4;
+    }
+    :root .s19dmjr1.is-focused,
+    :root .s19dmjr1.is-focused input,
+    :root .s2y71yx label,
+    :root .s2y71yx.is-expanded label {
+      background: #202b3a;
+      color: #dce6ee;
+    }
+    :root .eeiq5c0 {
+      color: #dce6ee;
+    }
+    :root .t1r0fp00,
+    :root .t1elfe8k {
+      color: #92a7ba;
+    }
+    :root .MobilePage {
+      background: #17202c;
+    }
+    :root .MobilePage-feature {
+      border-color: #7b90a3;
+    }
+    :root .MobilePage-anyDevice {
+      border-top-color: #7b90a3;
+    }
+    :root .AssemblyTextButton--secondary {
+      color: #dce6ee;
+    }
+    :root .AssemblyPrimaryButton--upgrade {
+      background: #e6c88a;
+    }
+    :root .page,
+    :root .PrismicSimpleRichText--white,
+    :root .PrismicTextCallout--whiteBackground,
+    :root .PrismicVideoEmbedWithText--whiteBackground,
+    :root .p1mcvm6s,
+    :root .PrismicImageTextTile--whiteBackground,
+    :root .PrismicTextCallout--twilightBlue200Background,
+    :root #SearchResultsPageHeader-mainExperiment {
+      background-color: #17202c;
+    }
+    :root .tfomyx6,
+    :root .i1rs7b62,
+    :root .d5ww82k {
+      color: #dce6ee;
+    }
+    :root .cssrxmc {
+      background-color: #e6c88a;
+    }
+    :root .PrismicImageTextTile-tileWrapper {
+      background-color: #10161f;
+    }
+    :root .AssemblyPrimaryButton--upgrade:hover:not([disabled]) {
+      background: #e8d4d8;
+    }
+    :root .s1qq0zr7 {
+      background-color: #10161f;
+    }
+    :root .sv0yvnj a,
+    :root .sv0yvnj a:visited:not(:last-child) {
+      color: #dce6ee;
+    }
+    :root .sg4pwu6:hover,
+    :root .hivq638,
+    :root .s1ahro8n:hover {
+      background-color: #0c1118;
+    }
+    :root .e7lqtuc .react-autosuggest__suggestions-container.react-autosuggest__suggestions-container--open {
+      background-color: #10161f;
+    }
+    :root .e7lqtuc .react-autosuggest__section-title,
+    :root .SearchResultsPageHeader-queryFeedback,
+    :root .SearchResultsPage-contentType .SearchResultsPage-emptyStateHeadline,
+    :root .SearchResultsPage-contentType .SearchResultsPage-emptyStateDescription,
+    :root .SearchResultsPage-contentType .SearchResultsPage-emptyStateSuggestionsList {
+      color: #dce6ee;
+    }
+    :root .markdown-body {
+      color: #c2d0dc;
+    }
+    :root .e7lqtuc li.react-autosuggest__suggestion.react-autosuggest__suggestion--highlighted,
+    :root .e7lqtuc li.react-autosuggest__suggestion:hover {
+      background-color: #0c1118;
+      border-color: #b4c3eb;
+    }
+    :root .UserPreviewCard-username,
+    :root .ClassPreviewCard-title {
+      color: #dce6ee;
+    }
+    :root .UserPreviewCard-classesDescription,
+    :root .UserPreviewCard-createdSetsDescription,
+    :root .QuestionCard-subject,
+    :root .ClassPreviewCard-location,
+    :root .ClassPreviewCard-membersDescription,
+    :root .ClassPreviewCard-studySetsDescription {
+      color: #c2d0dc;
+    }
+    :root .QuestionCard-bottomGradient {
+      background-image: none;
+    }
+    :root .AssemblyTextButton--primary {
+      color: #e8d4d8;
+    }
+    :root .TosLegend--normal {
+      color: #c2d0dc;
+    }
+    :root .AssemblyLink--secondary:any-link {
+      color: #e8d4d8;
+    }
+    :root .lghzn8f,
+    :root .a1cdxe01.h9lvpq {
+      color: #dce6ee;
+    }
+    :root .s1mff1xn,
+    :root .AssemblyCheckbox-label {
+      color: #dce6ee;
+    }
+    :root .ccnmm10 {
+      background-color: #10161f;
+    }
+    :root .c1g4obhz {
+      background-color: #0c1118;
+      color: #dce6ee;
+    }
+    :root .SetPageTerm-wordText,
+    :root .SetPageTerm-definitionText {
+      color: #dce6ee;
+    }
+    :root .SetPageTerms-embeddedDesktopAdWrapper {
+      background: #10161f;
+    }
+    :root .c1qw5oc {
+      background: #0c1118;
+      border-bottom-color: #202b3a;
+    }
+    :root .c19lfjrd,
+    :root .l1fkuqeb {
+      background-color: #17202c;
+    }
+    :root .bxyvgmh {
+      background-color: #10161f;
+    }
+    :root .ata5p6z[aria-disabled="true"],
+    :root .ata5p6z[aria-disabled="true"] div,
+    :root .ata5p6z[aria-disabled="true"] textarea {
+      background-color: #10161f;
+    }
+    :root .ata5p6z {
+      border-color: #7b90a3;
+      background-color: #10161f;
+    }
+    :root .AssemblyIconButton--primary:disabled,
+    :root .AssemblyIconButton--primary[aria-disabled="true"] {
+      background: #29374a;
+      color: #dce6ee;
+    }
+    :root .ugcsb7m {
+      background-color: #8ab4e8;
+      color: #0c1118;
+    }
+    :root .AssemblySecondaryButton:disabled,
+    :root .AssemblySecondaryButton[aria-disabled="true"] {
+      background-color: #17202c;
+      border-color: #7b90a3;
+    }
+    :root .m9mf1hr div,
+    :root .m9mf1hr textarea {
+      background-color: #10161f;
+    }
+    :root .lu5rlws {
+      color: #c2d0dc;
+    }
+    :root .b1yjduyh {
+      background-color: #10161f;
+    }
+    :root .d6tac4m {
+      background-color: #202b3a;
+    }
+    :root .RecentFeed-empty {
+      background-color: #10161f;
+    }
+    :root .i1ykvw4f {
+      background: #10161f;
+    }
+    :root .i1ykvw4f:hover {
+      background: #0c1118;
+    }
+    :root .RecentFeed-empty--cta {
+      color: #dce6ee;
+    }
+    :root .UIButton--whiteBorder:active,
+    :root html.cursor .UIButton--whiteBorder:hover,
+    :root html.cursor .UIButton--whiteBorder:hover:visited {
+      color: #e6c88a;
+    }
+    :root .c124zyvn {
+      background: #17202c;
+    }
+    :root .AssemblyLink--primary:hover {
+      color: #cf5062;
+    }
+    :root .cczh2hb,
+    :root .h1jftztg,
+    :root .t2m5erc {
+      color: #dce6ee;
+    }
+    :root .t1nv0ihp,
+    :root .sku1zau,
+    :root .s54kfc3 {
+      color: #c2d0dc;
+    }
+    :root .ImageUploadProminentContextToggle .ImageUploadProminentContextToggle-IconExplanation {
+      color: #dce6ee;
+    }
+    :root .SiteHeaderLogo-link {
+      color: #8ab4e8;
+    }
+    :root .c1sgnxr5 {
+      color: #84c9a1;
+    }
+    :root .suyglfi {
+      color: #dce6ee;
+    }
+    :root .s2y71yx li.react-autosuggest__suggestion.react-autosuggest__suggestion--highlighted,
+    :root .s2y71yx li.react-autosuggest__suggestion:hover {
+      background: #10161f;
+    }
+    :root .q1kwd3of {
+      color: #7b90a3;
+    }
+    :root .c1741jrq:not(:first-child) {
+      border-top-color: #7b90a3;
+    }
+    :root .SetsView-studySetResults {
+      color: #dce6ee;
+    }
+    :root .UILink .SetPreview-cardHeaderTitle,
+    :root .UILink .SetPreview-cardHeaderTitle:visited,
+    :root html.touch .UILink .SetPreview-cardHeaderTitle:focus:hover:not(:active) {
+      color: #dce6ee;
+    }
+    :root .SetPreview-cardBylineClass {
+      color: #92a7ba;
+    }
+    :root .UILink .SetPreview-cardHeaderTitle:active,
+    :root html.cursor .UILink .SetPreview-cardHeaderTitle:hover,
+    :root html.cursor .UILink .SetPreview-cardHeaderTitle:hover:visited {
+      color: #e6c88a;
+    }
+    :root .e29yge6 .react-autosuggest__container .react-autosuggest__suggestion.react-autosuggest__suggestion--highlighted,
+    :root .e29yge6 .react-autosuggest__container .react-autosuggest__suggestion:hover {
+      background-color: #0c1118;
+    }
+    :root .e29yge6 .react-autosuggest__container .react-autosuggest__suggestion {
+      border-bottom-color: #10161f;
+    }
+    :root .EdgyDataCourseSelector-addYourOwn {
+      color: #8ab4e8;
+    }
+    :root .i5h71e0 {
+      background-color: #202b3a;
+    }
+    :root .ikdjsw2 {
+      color: #dce6ee;
+    }
+    :root .i1m3kkj2 {
+      color: #dce6ee;
+    }
+    :root .i1190urg {
+      color: #92a7ba;
+    }
+    :root .le206v0 {
+      border-color: #7b90a3;
+    }
+    :root .sby7w0g {
+      background: #7b90a3;
+    }
+    :root .c3s5vdc:hover {
+      background-color: #8ab4e8;
+    }
+    :root .g4cyoxx {
+      color: #dce6ee;
+    }
+    :root .s1lyn4nc {
+      background: #8ab4e8;
+    }
+    :root .UIModal.is-white .UIModal-box {
+      background: #10161f;
+    }
+    :root .UIModalBadge {
+      background-color: #8ab4e8;
+      color: #0c1118;
+    }
+    :root .CombinePage-sourceSelectWrap .UIFieldset-legend {
+      color: #dce6ee;
+    }
+    :root .k1reqlz9.ijrfqxy svg {
+      fill: #84c9a1;
+    }
+    :root .dhmqhsx.ijrfqxy svg {
+      fill: #d96373;
+    }
+    :root .c6p6uaq .react-calendar__navigation__label {
+      color: #dce6ee;
+    }
+    :root .c6p6uaq .react-calendar__navigation__arrow {
+      color: #dce6ee;
+    }
+    :root .c6p6uaq .react-calendar__navigation__arrow:disabled {
+      color: #667a8d;
+    }
+    :root .f1sxiitf {
+      background: none;
+    }
+    :root .c1ext0pg {
+      background-color: #29374a;
+      color: #dce6ee;
+    }
+    :root .sl7nfp9 {
+      background-color: #10161f;
+    }
+    :root .sdw19mu .SetPreviewCardV1 {
+      border-bottom-color: #7b90a3;
+    }
+    :root .fiejqa {
+      background: none;
+    }
+    :root .t1ied0h6 {
+      color: #c2d0dc;
+    }
+    :root .SetListMediumCard-isActive::before {
+      background-color: #b4c3eb;
+    }
+    :root .c51obz3 {
+      background-color: #17202c;
+    }
+    :root .s80h93u {
+      color: #dce6ee;
+      border-color: #7b90a3;
+    }
+    :root .s80h93u:active:not([disabled]),
+    :root .s80h93u:hover:not([disabled]) {
+      background: #0c1118;
+    }
+    :root .r78nxpu > div:hover {
+      background-color: #10161f;
+    }
+    :root .stbnqj0 {
+      color: #dce6ee;
+    }
+    :root .c1n6gny6,
+    :root .to5kbh1 {
+      color: #dce6ee;
+    }
+    :root .tb3hrve {
+      color: #92a7ba;
+    }
+    :root .HurricaneBanner--default {
+      background: #0c1118;
+      border-bottom-color: #202b3a;
+    }
+    :root .HurricaneBanner--default .HurricaneBanner-text {
+      color: #dce6ee;
+    }
+    :root .StudyModesNavSectionTitle {
+      color: #dce6ee;
+    }
+    :root .cgkxufs {
+      background: #0c1118;
+      border-bottom-color: #55687b;
+    }
+    :root .TeacherChoosePageView-gameTypeOption {
+      background-color: #10161f;
+    }
+    :root .TeacherChoosePageView-gameTypes--text {
+      color: #dce6ee;
+    }
+    :root .TeacherChoosePageView-gameTypes--description {
+      color: #92a7ba;
+    }
+    :root .TeacherChoosePageView-gameTypes--cta,
+    :root .CardContent-cta {
+      color: #8ab4e8;
+    }
+    :root .TeacherChoosePageView-gameTypeOption:hover,
+    :root .PlayModeCard:hover {
+      border-bottom-color: #e6c88a;
+    }
+    :root .PlayModeCard:active,
+    :root .PlayModeCard:focus:not(:active:not(:hover)),
+    :root html.cursor .PlayModeCard:hover,
+    :root html.cursor .PlayModeCard:hover:visited {
+      border-color: #e6c88a;
+    }
+    :root .PlayModeCard {
+      background-color: #10161f;
+    }
+    :root .CardContent-option {
+      background: #0c1118;
+      color: #dce6ee;
+    }
+    :root .CardContent-text,
+    :root .CardContent-title {
+      color: #dce6ee;
+    }
+    :root .TeacherLobbyView-join {
+      background-color: #10161f;
+    }
+    :root .TeacherLobbyView .UIFloatedCard,
+    :root .TeacherStartGameView-side,
+    :root .TeacherEndView-side {
+      background: #0c1118;
+    }
+    :root .theme-night .TeacherLobbyView .UIFloatedCard {
+      border-color: #7b90a3;
+    }
+    :root .TeacherLobbyView-join--instructionLink .UIButton {
+      color: #8ab4e8;
+    }
+    :root .TeacherLobbyView-player:hover {
+      color: #d96373;
+    }
+    :root .td5er02 .UIFloatedCard {
+      background-color: #10161f;
+    }
+    :root .TermStat--perfectTerms .TermStat-header {
+      background-color: #84c9a1;
+    }
+    :root .TermStat-header {
+      color: #10161f;
+    }
+    :root .TermStatGroup-navProgress {
+      color: #92a7ba \1;
+    }
+    :root .TeacherEndView-side--bottomButton .UIButton.UIButton--whiteBorderRounded {
+      color: #dce6ee;
+    }
+    :root .SegmentedControl.SegmentedControl--quizletBlue .SegmentedControl-navItem.is-active,
+    :root .segmented-control.SegmentedControl--quizletBlue .SegmentedControl-navItem.is-active {
+      background: #b4c3eb;
+      color: #0c1118;
+    }
+    :root .StudyWhileWaitingView {
+      background-color: #17202c;
+    }
+    :root .firefox .CardsList.CardsList--showSingle .CardsItem .CardsItemSide .CardsItemInner,
+    :root .ie11 .CardsList.CardsList--showSingle .CardsItem .CardsItemSide .CardsItemInner,
+    :root .webkit .CardsList.CardsList--showSingle .CardsItem .CardsItemSide .CardsItemInner {
+      background-color: #10161f;
+    }
+    :root .StudentTeamView-teamInner {
+      background-color: #10161f;
+    }
+    :root .StudentAnswerOption .UIButton {
+      background-color: #10161f !important;
+    }
+    :root .StudentAnswerOption .UIButton:active,
+    :root html.cursor .StudentAnswerOption .UIButton:hover,
+    :root html.cursor .StudentAnswerOption .UIButton:hover:visited {
+      border-color: #e6c88a;
+    }
+    :root .StudentPlayingHeader {
+      background: #0c1118;
+    }
+    :root .StudentLeaderboard-headstart {
+      background: #8ab4e8;
+    }
+    :root .StudentLeaderboard {
+      background: #b4c3eb;
+    }
+    :root .StudentLeaderboard-team {
+      background: #8ab4e8;
+    }
+    :root .StudentGameboard-feedback.is-incorrectAnswer {
+      background: #d96373;
+    }
+    :root .StudentAnswerOption.is-showingIncorrectFeedback.StudentAnswerOption .UIButton {
+      background: #d96373 !important;
+    }
+    :root .StudentAnswerOption.is-showingCorrectFeedback.StudentAnswerOption .UIButton {
+      background: #84c9a1 !important;
+    }
+    :root .StudentIncorrectAnswerFeedback-section--correct .StudentIncorrectAnswerFeedback-heading {
+      color: #84c9a1;
+    }
+    :root .TermStat--learnedTerms .TermStat-header {
+      background-color: #d96373;
+    }
+    :root .TeacherChoosePageView-gameTypeOption:active,
+    :root .TeacherChoosePageView-gameTypeOption:focus:not(:active:not(:hover)),
+    :root html.cursor .TeacherChoosePageView-gameTypeOption:hover,
+    :root html.cursor .TeacherChoosePageView-gameTypeOption:hover:visited {
+      border-color: #e6c88a;
+    }
+    :root .tllqvk3,
+    :root .c1tmoumb {
+      background-color: #10161f;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      /*     .AssemblyIcon--small {
+        color: @lavender;
+    } */
+    }
+    :root ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root :root body {
+      color: #dce6ee;
+      background: #17202c;
+    }
+    :root .DashboardLayout {
+      background-color: #17202c !important;
+    }
+    :root .TopNavigation {
+      background-color: #0c1118;
+    }
+    :root .s19dmjr1 {
+      border-color: none;
+      background: #202b3a;
+    }
+    :root .NavigationTab--span {
+      color: #dce6ee !important;
+    }
+    :root .s13oqxd2.NavigationTab:not(.no-highlight::after) {
+      background: #7b90a3;
+    }
+    :root .e1bxx0ta::after:hover {
+      background: #7b90a3;
+    }
+    :root .hri9878 {
+      color: #c2d0dc;
+    }
+    :root .AssemblyCard {
+      background-color: #10161f;
+      border-color: #10161f;
+      box-shadow: 0 0.125rem 0.5rem 0 #0c1118;
+    }
+    :root h5 {
+      color: #dce6ee;
+    }
+    :root .CourseOverviewPreviewCard-recommendationTitle {
+      color: #dce6ee;
+    }
+    :root .UISwitch-input:hover:not(:disabled) ~ .UISwitch-label {
+      color: #e6c88a;
+    }
+    :root .UIToggle-optionInput:hover:not(:disabled) ~ .UIToggle-optionLabel {
+      color: #e6c88a;
+    }
+    :root .UIToggle-optionInput:checked:not(:disabled) ~ .UIToggle-optionLabel {
+      background-color: #e6c88a;
+      color: #10161f;
+    }
+    :root .UIButton--inverted,
+    :root .UIButton--inverted:visited,
+    :root html.touch .UIButton--inverted:focus:hover:not(:active) {
+      box-shadow: inset 0 0 0 3px #55687b;
+    }
+    :root .UIButton--borderless,
+    :root .UIButton--borderless:visited,
+    :root html.touch .UIButton--borderless:focus:hover:not(:active) {
+      background: none;
+      background-color: initial;
+      color: inherit;
+    }
+    :root .UIButton,
+    :root .UIButton:visited,
+    :root html.touch .UIButton:focus:hover:not(:active) {
+      color: inherit;
+      background-color: #8ab4e8;
+    }
+    :root .UIButton--alert,
+    :root .UIButton--alert:visited,
+    :root html.touch .UIButton--alert:focus:hover:not(:active) {
+      background-color: #d96373;
+    }
+    :root .h1ebmrjk {
+      background: linear-gradient(180deg, #0000 69.83%, #17202c 100%);
+    }
+    :root .jqcfj5w {
+      filter: brightness(0) saturate(100%) invert(12%) sepia(5%) saturate(4408%) hue-rotate(195deg) brightness(93%) contrast(90%);
+    }
+    :root .RichTextEditor[aria-invalid="true"]:not([aria-disabled="true"]) .RichTextEditor-label,
+    :root .LanguageBarSide.has-error .UILink,
+    :root .LanguageBarSide.has-error select {
+      color: #cf5062;
+    }
+    :root .neeykg0 {
+      filter: brightness(0) saturate(100%) invert(14%) sepia(10%) saturate(1367%) hue-rotate(192deg) brightness(95%) contrast(95%);
+    }
+    :root .CourseOverviewPreviewCard-recommendationLink:hover {
+      background-color: #0c1118;
+    }
+    :root .CourseOverviewPreviewCard-subtitle {
+      color: #c2d0dc;
+    }
+    :root .CourseOverviewPreviewCard-recommendationLabel {
+      color: #c2d0dc;
+    }
+    :root .CourseOverviewPreviewCard-divider {
+      border-color: #10161f;
+    }
+    :root .AssemblyPrimaryButton--default {
+      background-color: #0c1118;
+      border-color: #dce6ee;
+    }
+    :root .c1vierhv {
+      border-color: #7b90a3;
+    }
+    :root .djzjpyv {
+      color: #c2d0dc;
+    }
+    :root span {
+      color: inherit;
+    }
+    :root .s139vgrg {
+      color: #c2d0dc;
+    }
+    :root form {
+      background-color: inherit;
+    }
+    :root input {
+      background-color: #202b3a;
+    }
+    :root .b1r2wylq {
+      background-color: #10161f;
+      box-shadow: 0 0.125rem 0.25rem #0c1118;
+    }
+    :root .AssemblyPill {
+      background-color: #0c1118;
+      color: #dce6ee;
+    }
+    :root .t7pmw6o {
+      color: #dce6ee;
+    }
+    :root .UIBaseCard-footer .UserLink-username,
+    :root .UserLink-username {
+      color: #dce6ee;
+    }
+    :root .UserLink-title {
+      color: #dce6ee;
+    }
+    :root .UILinkBox {
+      background-color: #10161f;
+    }
+    :root .UIBaseCardHeader-info {
+      color: #dce6ee;
+    }
+    :root .UIBaseCardHeader-thumbnail {
+      border-color: #10161f;
+    }
+    :root .a1s81tf6 {
+      background-color: #10161f;
+    }
+    :root .aup4qff {
+      color: #10161f;
+    }
+    :root .illkdv2c {
+      color: #cf5062;
+    }
+    :root .react-calendar__month-view__weekdays__weekday {
+      color: #92a7ba;
+    }
+    :root .CalendarTile--isCurrentWeek::after {
+      background-color: #10161f;
+    }
+    :root .CalendarTile--isCurrentWeek {
+      color: #dce6ee;
+    }
+    :root .AssemblyIcon--medium {
+      color: inherit;
+    }
+    :root .AssemblyIconButton--tertiary {
+      color: #dce6ee;
+    }
+    :root .AssemblyButtonBase--circle {
+      color: #dce6ee;
+    }
+    :root .AssemblySecondaryButton {
+      background-color: #0c1118;
+      color: #dce6ee;
+    }
+    :root .AssemblyPillText {
+      color: #dce6ee;
+    }
+    :root .SiteActivity-button.isGlobalNavInExperiment {
+      color: #dce6ee;
+    }
+    :root .UIIcon--large {
+      color: #dce6ee;
+    }
+    :root .s1da1u6y {
+      background-color: #0c1118;
+    }
+    :root .CalendarTile--hasEvent {
+      color: #10161f;
+    }
+    :root .c1qopd51 {
+      color: #cf5062;
+    }
+    :root .AssemblyIconButton--primary {
+      background: #17202c;
+    }
+    :root .AssemblyButtonBase:hover:not([disabled]),
+    :root [aria-disabled="true"] {
+      background: #10161f;
+    }
+    :root .SiteActivity-button {
+      border-color: #7b90a3;
+      color: #dce6ee;
+    }
+    :root .SiteActivity-button:focus,
+    :root .SiteActivity-button:hover {
+      border-color: #55687b;
+      color: #c2d0dc;
+    }
+    :root .NotificationBadge-container {
+      background: #7b90a3;
+    }
+    :root [d17q91q7][aria-expanded="true"] {
+      background-color: #dce6ee;
+    }
+    :root .UILinkBox-link .UILink:active,
+    :root .UILinkBox-link .UILink:focus,
+    :root .UILinkBox-link .UILink:hover {
+      border-bottom-color: #7b90a3;
+    }
+    :root .AssemblySmallCard-hover:hover::after {
+      background-color: #7b90a3;
+    }
+    :root .rellgo5 {
+      color: #dce6ee;
+    }
+    :root #react-autowhatever-site-header-global-search-autosuggest {
+      background-color: #0c1118;
+      border-color: #10161f;
+    }
+    :root .tqxyjjt {
+      color: #dce6ee;
+    }
+    :root text {
+      color: #c2d0dc;
+    }
+    :root li.react-autosuggest__suggestion:hover {
+      background: #10161f;
+    }
+    :root .poy4xqf {
+      background: #0c1118;
+      border-color: #0c1118;
+    }
+    :root .wej97zk {
+      background-color: #0c1118;
+    }
+    :root .wvbj6cw {
+      background-color: #0c1118;
+    }
+    :root .c721v4v {
+      color: #dce6ee;
+    }
+    :root .c139umgt {
+      color: #dce6ee;
+    }
+    :root .t1ow6gy9 {
+      color: #c2d0dc;
+    }
+    :root .u1jilvfz {
+      background-color: #7b90a3;
+    }
+    :root .wej97zk:hover {
+      background-color: #10161f;
+    }
+    :root .s1ovpdog {
+      background-color: #10161f;
+      border-top-color: #55687b;
+    }
+    :root .c1ap9d88 .AssemblyMenuItem--title {
+      color: #92a7ba;
+    }
+    :root .c1ap9d88:hover {
+      background-color: #17202c;
+    }
+    :root .c1ap9d88 {
+      background-color: #10161f;
+    }
+    :root .h1hbonvg {
+      background-color: #10161f;
+    }
+    :root .UIBaseCard-labelTag {
+      background-color: #202b3a;
+      color: #dce6ee;
+    }
+    :root .UIIcon--chevron-right {
+      color: #dce6ee;
+    }
+    :root .UIIcon--chevron-left {
+      color: #dce6ee;
+    }
+    :root .UIPopover,
+    :root .UIPopover::after {
+      background-color: #10161f;
+    }
+    :root .UIPopover.UIPopover--mediumShadow {
+      box-shadow: 0 0.125rem 0.25rem #0c1118;
+    }
+    :root .SetRecommendationCard-contextMenuItem:hover {
+      background-color: #0c1118;
+    }
+    :root .cxvmyeq {
+      border-color: #0c1118;
+    }
+    :root .wxhi4p:hover {
+      background-color: #10161f;
+    }
+    :root .AssemblyTab {
+      color: #92a7ba;
+    }
+    :root .AssemblyTab::after {
+      color: #92a7ba;
+    }
+    :root .s4cgp9b.AssemblyTab {
+      color: #dce6ee;
+    }
+    :root .AssemblyTab:hover {
+      color: #b4c3eb;
+    }
+    :root .f1ub3img {
+      border-top-color: #7b90a3;
+    }
+    :root .AssemblyTabsWrapper::before {
+      background-color: #7b90a3;
+    }
+    :root .s4cgp9b.AssemblyTab::after {
+      background: #8ab4e8;
+    }
+    :root .AssemblyTab:hover::after {
+      background: #8ab4e8;
+    }
+    :root .w15oa27z:hover {
+      background: #10161f;
+    }
+    :root .i1v4i7rf.textbookIcon {
+      background-image: url("https://assets.quizlet.com/a/j/dist/app/i/explanations/textbook_night.1ff39f68b703b28.svg");
+    }
+    :root .sinah8x {
+      color: #92a7ba;
+    }
+    :root .SetPage {
+      background-color: #17202c;
+    }
+    :root .SetPage .SetPage-setDetailsInfoWrapper,
+    :root .SetPage .SetPage-setIntroWrapper.SetPage-setIntroWrapper {
+      background-color: #17202c;
+    }
+    :root .SetPage-setDetailsInfoWrapper {
+      background-color: #17202c;
+    }
+    :root .SetPage-setDetailsTermsWrapper {
+      background-color: #17202c;
+    }
+    :root .SetPage .SetPage-setDetailsTermsWrapper,
+    :root .SetPage .SetPage-setLinksWrapper.SetPage-setLinksWrapper {
+      background-color: #17202c;
+    }
+    :root .SiteFooter {
+      background-color: #17202c;
+      color: #dce6ee;
+    }
+    :root .SiteFooter-bottom {
+      background-color: #17202c;
+    }
+    :root .SetPageStickyHeader.is-pinned {
+      background-color: #0c1118;
+    }
+    :root .StudyModesNavItem {
+      background-color: #10161f;
+    }
+    :root .StudyModesNavItemName {
+      color: #dce6ee;
+    }
+    :root .StudyModesNavItemName:visited {
+      color: #dce6ee;
+    }
+    :root .c78g08u {
+      background-color: #10161f;
+      box-shadow: 0 0.25rem 1rem 0 #0c1118;
+    }
+    :root .o1rf13bx {
+      color: #dce6ee;
+    }
+    :root .lck97c5 {
+      background: #10161f;
+    }
+    :root .SetPageTerm {
+      background: #10161f;
+    }
+    :root .AssemblyIconButton--secondary {
+      background: #0c1118;
+    }
+    :root .UIDropdown--inverted {
+      background: #17202c;
+    }
+    :root .UIDropdown-select {
+      color: #dce6ee;
+    }
+    :root .soyu1j6 {
+      color: #cf5062;
+    }
+    :root .s1e29328.cbb9lkx {
+      color: #d96373;
+      background: #e8d4d8;
+      border-color: #df9162;
+    }
+    :root .kahyre1 {
+      color: #84c9a1;
+    }
+    :root .kzo3tk {
+      color: #8ab4e8;
+    }
+    :root .SiteActivity-button .NotificationBadge-container {
+      background-color: #8ab4e8;
+    }
+    :root .hgmlhdt {
+      background-color: #0c1118;
+    }
+    :root .o1rfl3bx {
+      color: #dce6ee;
+      border-color: #7b90a3;
+    }
+    :root .c1lf7cxm {
+      color: #92a7ba;
+    }
+    :root .l3ucz5w {
+      color: #c2d0dc;
+    }
+    :root .u3v4pv0 {
+      color: #92a7ba;
+    }
+    :root .StudyModesNavItem:hover {
+      border-bottom-color: #7b90a3;
+    }
+    :root .o1g4qwv {
+      background-color: #0c1118;
+    }
+    :root .tqyy7cr.h19ive8k {
+      color: #dce6ee;
+    }
+    :root .t1kgxwr0 {
+      color: #dce6ee;
+    }
+    :root .tuxzbsj {
+      fill: #dce6ee;
+    }
+    :root .c5iom2o {
+      color: #b4c3eb;
+    }
+    :root .lck97c5:focus .c5iom2o,
+    :root .lck97c5:hover .c5iom2o {
+      color: #8ab4e8;
+    }
+    :root .t4sjwm7 {
+      color: #dce6ee;
+    }
+    :root body.colorRefresh-setPageOnly .UISwitch-label {
+      color: #dce6ee;
+    }
+    :root .UISwitch-label {
+      border-color: #667a8d;
+      background-color: #10161f;
+      color: #92a7ba;
+    }
+    :root .SetPageTerm-sideContent {
+      border-right-color: #7b90a3;
+    }
+    :root .UISwitch-input:checked:not(:disabled ~ .UISwitch-label) {
+      color: #10161f;
+      border-color: #e6c88a;
+      background-color: #e6c88a;
+    }
+    :root .AssemblyIconButton--highlight {
+      background: none;
+      color: #e6c88a;
+    }
+    :root .UIToggle-optionLabel {
+      background-color: #10161f;
+      color: #8ab4e8;
+    }
+    :root .AssemblyIconButton--highlight:hover:not([disabled]) {
+      background-color: #0c1118;
+    }
+    :root .AssemblyIconButton--tertiary:hover:not([disabled]) {
+      background-color: #0c1118;
+    }
+    :root .AssemblyButtonBase--square {
+      color: #dce6ee;
+    }
+    :root .z1x1k8pd.svwhkoh {
+      color: #84c9a1;
+      border-color: #84c9a1;
+    }
+    :root .svwhkoh {
+      background-color: #10161f;
+    }
+    :root .kzo3tk.cbb9lkx {
+      background: #84c9a1;
+      border-color: #84c9a1;
+      color: #8ab4e8;
+    }
+    :root .kahyre1.l40n85g {
+      color: #84c9a1;
+    }
+    :root .soyu1j6.l40n85g {
+      color: #d96373;
+    }
+    :root .axrvw3e.s1e29328.cbb9lkx {
+      background: #dfc0c8;
+      border-color: #dfc0c8;
+      color: #d96373;
+    }
+    :root .mnlifen {
+      background: #10161f;
+    }
+    :root .f1yw38c3 {
+      background: none;
+    }
+    :root .AssemblyToggleSwitch-input:checked + .AssemblyToggleSwitch-fauxInput {
+      background: #b4c3eb;
+    }
+    :root .AssemblyToggleSwitch-input:checked + .AssemblyToggleSwitch-fauxInput::after {
+      background-color: #e3a8c4;
+    }
+    :root .AssemblyToggleSwitch-fauxInput {
+      background: #667a8d;
+    }
+    :root .AssemblyToggleSwitch-fauxInput::after {
+      background: #b4c3eb;
+    }
+    :root .c13e2cpr {
+      background-color: #10161f;
+      color: #dce6ee;
+    }
+    :root .AssemblyInput {
+      background-color: #202b3a;
+      color: #dce6ee;
+    }
+    :root .AssemblyInput-input {
+      color: #c2d0dc;
+    }
+    :root .a1k2umqi {
+      background-color: #0c1118;
+    }
+    :root .bxtl8jy {
+      background-color: #202b3a;
+      color: #dce6ee;
+    }
+    :root .ah6785x {
+      color: #c2d0dc;
+    }
+    :root .a1fcz3cu:focus-within > .ah6785x {
+      color: #c2d0dc;
+    }
+    :root .e29yge6 .react-autosuggest__container .react-autosuggest__suggestions-container--open {
+      background: #10161f;
+    }
+    :root .e1g8wmc7 {
+      background-color: #202b3a;
+    }
+    :root .AssemblyLink--secondary:hover {
+      color: #df9162;
+    }
+    :root .a1k2umqi:focus-within {
+      border-bottom-color: #8ab4e8;
+    }
+    :root .cgyrcnx {
+      background-color: #7b90a3;
+    }
+    :root .byhd60 {
+      background-color: #cf5062;
+    }
+    :root .d11ucs5j {
+      background: #7b90a3;
+    }
+    :root .sjsxdsz {
+      border-bottom-color: #7b90a3;
+    }
+    :root .fz4nps6 {
+      border-top-color: #7b90a3;
+    }
+    :root .AssemblyPrimaryButton--default:disabled,
+    :root .AssemblyPrimaryButton--default[aria-disabled="true"] {
+      background: #202b3a;
+      border-color: #17202c;
+      color: #92a7ba;
+    }
+    :root .ptc18zm {
+      background: inherit;
+    }
+    :root .c1gi3y8b {
+      background: #0c1118;
+    }
+    :root .k3lm6f3 {
+      background-color: #0c1118;
+      color: #dce6ee;
+    }
+    :root .w1uwrq7e {
+      color: #dce6ee;
+      border-color: #7b90a3;
+    }
+    :root .t1d08860 {
+      color: inherit;
+    }
+    :root .i1p8x1gp .i1e9rt5 {
+      color: #cf5062;
+    }
+    :root .i1p8x1gp {
+      background-color: #10161f;
+    }
+    :root .i1p8x1gp,
+    :root .i1p8x1gp:focus,
+    :root .i1p8x1gp:hover {
+      border-color: #cf5062;
+    }
+    :root .cv1rd7s {
+      background: #10161f;
+    }
+    :root .cv1rd7s,
+    :root .cv1rd7s:focus,
+    :root .cv1rd7s:hover {
+      border-color: #84c9a1;
+    }
+    :root .cv1rd7s .i1e9rt5 {
+      color: #84c9a1;
+    }
+    :root .b1jcf4jl {
+      background-color: #0c1118;
+    }
+    :root .pck8ctn {
+      color: #dce6ee;
+    }
+    :root .i6cf9vy {
+      color: #d96373;
+    }
+    :root .c2mfnz6 {
+      color: #84c9a1;
+    }
+    :root .pr2w5fu:first-child {
+      border-right-color: #7b90a3;
+    }
+    :root .t117larf {
+      background-color: #0c1118;
+      border-color: #7b90a3;
+      color: #dce6ee;
+    }
+    :root .q1m09plc:hover {
+      background-color: #0c1118;
+    }
+    :root .q1m09plc {
+      color: #8ab4e8;
+    }
+    :root .hbcu5v.q1m09plc {
+      color: #c2d0dc;
+    }
+    :root .qzk5crt {
+      color: #dce6ee;
+    }
+    :root .sd72jj0 {
+      color: #c2d0dc;
+    }
+    :root .UIModalHeader {
+      background-color: #0c1118;
+    }
+    :root .UIModalBody {
+      background-color: #10161f;
+    }
+    :root .TestModeOptions {
+      background-color: #10161f;
+    }
+    :root .UIModal-box {
+      color: #dce6ee;
+    }
+    :root .UICheckbox-label {
+      color: #dce6ee;
+    }
+    :root .UICheckbox-input:checked ~ .UICheckbox-fauxInput {
+      border-color: #e6c88a;
+    }
+    :root .UICheckbox-fauxInput::after {
+      border-color: #e6c88a;
+      border-width: 0 0 0.125rem 0.125rem;
+    }
+    :root .UIInput-input {
+      color: #dce6ee;
+    }
+    :root .UIInput[aria-invalid="false"] .UIInput-input ~ .UIInput-border {
+      box-shadow: 0 0.125rem 0 0 #7b90a3;
+    }
+    :root .UILink,
+    :root .UILink:visited {
+      color: #e8d4d8;
+    }
+    :root .UIButton:active,
+    :root html.cursor .UIButton:hover,
+    :root html.cursor .UIButton:hover:visited {
+      background-color: #82cde0;
+    }
+    :root .UIHorizontalRule {
+      border-bottom-color: #7b90a3;
+    }
+    :root .OptionsModal-description,
+    :root .TestModeOptions-listOption-description {
+      color: #92a7ba;
+    }
+    :root .swjz05g {
+      background-color: #0c1118;
+    }
+    :root .swjz05g,
+    :root .swjz05g:focus,
+    :root .swjz05g:hover {
+      border-color: #8ab4e8;
+    }
+    :root .s2y71yx label {
+      background: #202b3a;
+    }
+    :root .s2y71yx input {
+      background: inherit;
+      color: #dce6ee;
+    }
+    :root .TextbookRecommendations {
+      background: #0c1118;
+    }
+    :root .TextbookCard-Details {
+      color: #c2d0dc;
+    }
+    :root .AssemblyLink--title:any-link {
+      color: #dce6ee;
+    }
+    :root .AssemblyLink--title:hover {
+      color: #e6c88a;
+    }
+    :root .ah3z5j1 {
+      border-color: #8ab4e8;
+    }
+    :root .hkyil8p {
+      color: #8ab4e8;
+    }
+    :root .e17gih4t {
+      border-color: #7b90a3;
+    }
+    :root .o1q1tz6w {
+      border-color: #7b90a3;
+      color: #dce6ee;
+    }
+    :root .hg3d33q {
+      border-color: #0000;
+    }
+    :root .ser6cev,
+    :root .c86ukn8 {
+      color: #92a7ba;
+    }
+    :root .a99ei82 {
+      background-color: #10161f;
+      border-color: #7b90a3;
+    }
+    :root .qcpiy8g {
+      color: #dce6ee;
+    }
+    :root .pqa404y {
+      color: #84c9a1;
+    }
+    :root .s18c8hjh {
+      color: #cf5062;
+    }
+    :root .ljt3l6v {
+      fill: #92a7ba;
+    }
+    :root .c16l7630.iayao2g {
+      color: #84c9a1;
+    }
+    :root .i1e9dzkh.iayao2g {
+      color: #cf5062;
+    }
+    :root .w1e3jc65 {
+      background-color: #10161f;
+      border-color: #10161f;
+    }
+    :root .t7fr19y {
+      color: #b4c3eb;
+    }
+    :root .dw1ojws {
+      color: #92a7ba;
+    }
+    :root .w1e3jc65:hover {
+      border-color: #7b90a3;
+    }
+    :root .q1nxab59 {
+      color: #c2d0dc;
+    }
+    :root .ssbjprp {
+      color: #92a7ba;
+    }
+    :root .smvj06a {
+      color: #c2d0dc;
+    }
+    :root .cfzatrd.a548wz9 {
+      color: #84c9a1;
+    }
+    :root .cag3g2z.anp68o5 {
+      color: #84c9a1;
+    }
+    :root .CombinePage-wrap {
+      background-color: #17202c;
+    }
+    :root .CombinePageTable-row {
+      background-color: #10161f;
+    }
+    :root .CombinePageTable-rowTermCount {
+      color: #c2d0dc;
+    }
+    :root .CombinePageTable-setTitle .UIHeading--four {
+      color: #dce6ee;
+    }
+    :root .UIDropdown {
+      background: #10161f;
+      border-color: #0c1118;
+    }
+    :root .UIDropdown .UIDropdown-icon {
+      color: #7b90a3;
+    }
+    :root .UIDropdown-select:focus option {
+      background: #10161f;
+    }
+    :root option:hover {
+      background: #0c1118;
+    }
+    :root .ModeControls {
+      background-color: #10161f;
+    }
+    :root .ModeControls-backText {
+      color: #dce6ee;
+    }
+    :root .ModeControls-back {
+      border-bottom-color: #7b90a3;
+    }
+    :root .UIButton--whiteBorder {
+      background: #0c1118;
+      border-color: #17202c;
+      color: #dce6ee;
+    }
+    :root .MatchModeControls-currentTime {
+      color: #8ab4e8;
+    }
+    :root .MatchModeQuestionScatterTile {
+      background-color: #10161f;
+      border-color: #55687b;
+    }
+    :root .MatchModeQuestionScatterTile.is-draggedOver,
+    :root .MatchModeQuestionScatterTile.is-dragging,
+    :root .MatchModeQuestionScatterTile:hover {
+      border-color: #7b90a3;
+    }
+    :root .MatchModeQuestionScatterTile.is-incorrect {
+      border-color: #cf5062;
+    }
+    :root .MatchModeQuestionScatterTile.is-correct {
+      border-color: #84c9a1;
+    }
+    :root .HighscoresList {
+      background-color: #0c1118;
+    }
+    :root .HighscoreRow {
+      background-color: #10161f;
+    }
+    :root .UIButton[aria-disabled="true"],
+    :root .UIButton[aria-disabled="true"]:active,
+    :root .UIButton[aria-disabled="true"]:focus,
+    :root .UIButton[aria-disabled="true"]:visited,
+    :root .UIButton[disabled],
+    :root .UIButton[disabled]:active,
+    :root .UIButton[disabled]:focus,
+    :root .UIButton[disabled]:visited,
+    :root html.cursor .UIButton[aria-disabled="true"]:hover,
+    :root html.cursor .UIButton[disabled]:hover {
+      background-color: #10161f;
+    }
+    :root .t10tqhey {
+      background-color: #10161f;
+      color: #dce6ee;
+      border-color: #0c1118;
+    }
+    :root .t9i9vmb.h19ive8k,
+    :root .t1s26kx5.h19ive8k,
+    :root .s1rx7q8q.h19ive8k {
+      color: #dce6ee;
+    }
+    :root .s8j1d54,
+    :root .c49e2ip {
+      color: #c2d0dc;
+    }
+    :root .c6p6uaq .react-calendar__month-view__days__day {
+      color: #dce6ee;
+    }
+    :root .c6p6uaq .react-calendar__month-view__days__day--neighboringMonth {
+      color: #92a7ba;
+    }
+    :root .AchievementsImage--isActive .a130rwfv,
+    :root .al33ekg.isActive .a130rwfv {
+      color: #92a7ba;
+    }
+    :root .s1rtnf4c::before,
+    :root .s1rtnf4c::after {
+      background: none;
+    }
+    :root .AchievementsImage--isActive .a130rwfv,
+    :root .al33ekg.isActive .a130rwfv,
+    :root .DashboardLayout .SetPreviewLink--noLinkBox,
+    :root .DashboardLayout .PreviewCard--noLinkBox {
+      background-color: #10161f;
+    }
+    :root .SetPreview-queryMatchHighlight {
+      background: #e6c88a;
+      color: #17202c;
+    }
+    :root .cpey3pe {
+      color: #dce6ee;
+    }
+    :root .s1fl65t6 {
+      color: #92a7ba;
+    }
+    :root .t1ne2oir {
+      color: #dce6ee;
+    }
+    :root .b1xq6unb {
+      color: #dce6ee;
+    }
+    :root .bp0a7jj {
+      color: #c2d0dc;
+    }
+    :root .pltikop {
+      color: #8ab4e8;
+    }
+    :root .SettingsBox-box {
+      background-color: #10161f;
+    }
+    :root .EdgyDataCoursePillbox .UIPill {
+      background: #0c1118;
+      border-color: #7b90a3;
+      color: #dce6ee;
+    }
+    :root .UIAutosuggest .react-autosuggest__suggestions-container {
+      background: #10161f;
+    }
+    :root .UIAutosuggest .react-autosuggest__suggestion {
+      border-bottom-color: #7b90a3;
+    }
+    :root .UIAutosuggest .react-autosuggest__suggestion.react-autosuggest__suggestion--highlighted {
+      border-bottom-color: #e6c88a;
+    }
+    :root .EdgyDataCourseSelector-suggestion .EdgyDataCourseSelector-suggestionName {
+      color: #dce6ee;
+    }
+    :root .UIInput-input.UIInput-autoExpandInput.is-focused ~ .UIInput-border,
+    :root .UIInput-input:focus ~ .UIInput-border {
+      box-shadow: 0 0.25rem 0 0 #e6c88a;
+    }
+    :root .Divider-label {
+      background: #10161f;
+    }
+    :root .the-label,
+    :root .UIButton {
+      color: #0c1118;
+    }
+    :root input:checked + .p22broa {
+      box-shadow: 0 0 0 0.25rem #8ab4e8;
+    }
+    :root .button.google {
+      background-color: #d96373;
+      border-color: #df9162;
+    }
+    :root .button.google::after {
+      border-right-color: #df9162;
+    }
+    :root .b1opuclq {
+      background-color: #10161f;
+      box-shadow: 0 0.25rem 1rem 0 #0c1118;
+    }
+    :root .button.apple .label,
+    :root .button.facebook .label,
+    :root .button.google .label {
+      color: #0c1118;
+    }
+    :root .button.facebook {
+      background-color: #8ab4e8;
+      border-color: #b4c3eb;
+    }
+    :root .button.facebook::after {
+      border-right-color: #b4c3eb;
+    }
+    :root .UIInput-input:-webkit-autofill,
+    :root .UIInput-input:-webkit-autofill:focus,
+    :root .UIInput-input:-webkit-autofill:hover {
+      box-shadow: none !important;
+    }
+    :root .UIInput-input:-internal-autofill-previewed,
+    :root .UIInput-input:-internal-autofill-selected {
+      -webkit-text-fill-color: #dce6ee;
+    }
+    :root .UILink:active,
+    :root html.cursor .UILink:hover,
+    :root html.cursor .UILink:hover:visited {
+      color: #cf5062;
+    }
+    :root .setting legend,
+    :root .setting p {
+      color: #dce6ee;
+    }
+    :root .UIButton-wrapper {
+      color: inherit;
+    }
+    :root .UIButton--alert:active,
+    :root html.cursor .UIButton--alert:hover,
+    :root html.cursor .UIButton--alert:hover:visited {
+      background-color: #cf5062;
+    }
+    :root .c1qo8ql4 {
+      background-color: #17202c;
+    }
+    :root .phx9gy6 {
+      color: #dce6ee;
+    }
+    :root .soad3d7 {
+      color: #dce6ee;
+    }
+    :root .AssemblyLink--primary:any-link {
+      color: #e8d4d8;
+    }
+    :root .AssemblyLink {
+      color: #e8d4d8;
+    }
+    :root .UIButton--borderless:active,
+    :root html.cursor .UIButton--borderless:hover,
+    :root html.cursor .UIButton--borderless:hover:visited {
+      background-color: initial;
+      color: #e6c88a;
+    }
+    :root .UIButton--borderless[aria-disabled="true"],
+    :root .UIButton--borderless[aria-disabled="true"]:active,
+    :root .UIButton--borderless[aria-disabled="true"]:focus,
+    :root .UIButton--borderless[aria-disabled="true"]:visited,
+    :root .UIButton--borderless[disabled],
+    :root .UIButton--borderless[disabled]:active,
+    :root .UIButton--borderless[disabled]:focus,
+    :root .UIButton--borderless[disabled]:visited,
+    :root html.cursor .UIButton--borderless[aria-disabled="true"]:hover,
+    :root html.cursor .UIButton--borderless[disabled]:hover {
+      background-color: initial;
+    }
+    :root .s19dmjr1.isGlobalNavInExperiment.is-focused,
+    :root .s19dmjr1.isGlobalNavInExperiment.is-focused input {
+      background: #202b3a;
+    }
+    :root .t1iqlnnn p {
+      color: #c2d0dc;
+    }
+    :root .axupt8p,
+    :root .igkckaz {
+      color: #e8d4d8;
+    }
+    :root .axupt8p:active,
+    :root .axupt8p:focus,
+    :root .axupt8p:hover {
+      color: #dfc0c8;
+    }
+    :root .cnuw08l {
+      background-color: #10161f;
+    }
+    :root .c192jkj8 {
+      color: #dce6ee;
+    }
+    :root .a1sd82zg {
+      background-color: #0c1118;
+      border-left-color: #b4c3eb;
+    }
+    :root .g84nzqs {
+      background-image: none;
+    }
+    :root .du7o3ew > div:not(:last-child) {
+      border-right-color: #7b90a3;
+    }
+    :root .i73vo82:hover {
+      color: #0c1118;
+      background-color: #0c1118;
+    }
+    :root .f2nmi2p {
+      border-top-color: #7b90a3;
+    }
+    :root .a1scx0nz {
+      background-color: #10161f;
+    }
+    :root .a4ouqer {
+      color: #dce6ee;
+    }
+    :root .t104cykg {
+      color: #dce6ee;
+    }
+    :root .ExplanationsLandingPage #PrismicExplanationsSearchBarTarget label,
+    :root .ExplanationsLandingPage #SearchBarTarget label,
+    :root .explanations.prismic-page #PrismicExplanationsSearchBarTarget label,
+    :root .explanations.prismic-page #SearchBarTarget label {
+      background-color: #202b3a;
+    }
+    :root .l1rgb1ub {
+      border-color: #7b90a3;
+    }
+    :root .theme-night .h1uvmh9x,
+    :root .h1uvmh9x {
+      background: #10161f;
+    }
+    :root .h1wn8ccf {
+      color: #dce6ee;
+    }
+    :root .ccm0r9d {
+      color: #92a7ba;
+    }
+    :root .AssemblySmallCard-isActive::after {
+      background-color: #b4c3eb;
+    }
+    :root .i192320l {
+      border-color: #10161f;
+    }
+    :root .b1j40uwt::before {
+      background-color: #10161f;
+    }
+    :root .theme-night .g84nzqs {
+      background: none;
+    }
+    :root .CreateSetHeader-sticky {
+      background: #17202c;
+    }
+    :root .a1fcz3cu {
+      background-color: #202b3a;
+    }
+    :root .CreateSetHeader-permissionsLink {
+      color: #c2d0dc;
+    }
+    :root .CreateSetDiagramUploader .UIFloatedCard--white,
+    :root .TermContent-inner {
+      background-color: #10161f;
+    }
+    :root .CreateSetDiagramUploader-banner {
+      border-color: #55687b;
+    }
+    :root .AssemblyIconButton--primaryInverted {
+      border-color: #7b90a3;
+    }
+    :root .StudiableItemToolbar {
+      border-bottom-color: #7b90a3;
+    }
+    :root .b18prmdf {
+      box-shadow: 0 0.125rem 0 0 #7b90a3;
+    }
+    :root .ImageUploadProminentContextToggle {
+      border-color: #55687b;
+    }
+    :root .UILinkButton {
+      border-bottom-color: #8ab4e8;
+      color: #dce6ee;
+    }
+    :root .p10i2lyl {
+      background-color: #10161f;
+    }
+    :root * + .KeyboardShortcuts-shortcut,
+    :root .KeyboardShortcuts-shortcut + *,
+    :root .KeyboardShortcuts-shortcut + .KeyboardShortcuts-shortcut {
+      border-top-color: #7b90a3;
+    }
+    :root .UIKeyboardInput {
+      color: #dce6ee;
+      border-color: #7b90a3;
+    }
+    :root .UIDropdown-select option {
+      color: #dce6ee;
+    }
+    :root .UIButton--inverted:active,
+    :root html.cursor .UIButton--inverted:hover,
+    :root html.cursor .UIButton--inverted:hover:visited {
+      box-shadow: inset 0 0 0 3px #7b90a3;
+    }
+    :root .PMEditor:focus-within ~ .b18prmdf {
+      box-shadow: 0 0.25rem 0 0 #e6c88a;
+    }
+    :root .UITooltip,
+    :root .UITooltip::after {
+      background: #0c1118;
+    }
+    :root :not(.ie11 .UITooltip),
+    :root :not(.ie11 .UIPopover) {
+      filter: none;
+    }
+    :root .LanguageSelect-option:hover,
+    :root .Select-option.is-focused .LanguageSelect-option {
+      background-color: #e6c88a;
+    }
+    :root .i1u1jhdl {
+      background-color: #0c1118;
+    }
+    :root .TermRowDragPlaceholder {
+      background: #17202c;
+    }
+    :root .CreateSetDiagramUploader-banner.is-dropTarget {
+      border-color: #e6c88a;
+    }
+    :root .TermContent-addRow:hover .UILinkButton {
+      border-bottom-color: #e6c88a;
+    }
+    :root .tetv1rf.t8spden:hover {
+      background-color: #0c1118;
+    }
+    :root .ImportTerms {
+      background-color: #17202c;
+    }
+    :root .ImportTerms-import,
+    :root .ImportTerms-preview {
+      background-color: #17202c;
+    }
+    :root .ImportTerms-textarea {
+      color: #dce6ee;
+      border-color: #7b90a3;
+    }
+    :root .TermRowsPreview .TermRowsPreview-row {
+      background: #10161f;
+    }
+    :root .UIRadio-input:checked ~ .UIRadio-fauxInput {
+      border-color: #e6c88a;
+    }
+    :root .UIRadio-fauxInput::after {
+      background-color: #e6c88a;
+    }
+    :root .UILinkButton:active,
+    :root .UILinkButton:focus,
+    :root .UILinkButton:hover {
+      border-bottom-color: #e6c88a;
+    }
+    :root .AutosuggestContextItem {
+      background-color: #0c1118;
+      color: #dce6ee;
+    }
+    :root .AssemblyNotice-error {
+      border-color: #d96373;
+      background-color: #202b3a;
+    }
+    :root .TermRow.is-duplicate {
+      outline-color: #e6c88a;
+    }
+    :root .AssemblyPrimaryButton--danger {
+      background: #d96373;
+      color: #0c1118;
+    }
+    :root .AssemblyPrimaryButton--danger:hover:not([disabled]),
+    :root [aria-disabled="true"] {
+      background: #e3a8c4;
+    }
+    :root .s19dmjr1.is-focused,
+    :root .s19dmjr1.is-focused input,
+    :root .s2y71yx label,
+    :root .s2y71yx.is-expanded label {
+      background: #202b3a;
+      color: #dce6ee;
+    }
+    :root .eeiq5c0 {
+      color: #dce6ee;
+    }
+    :root .t1r0fp00,
+    :root .t1elfe8k {
+      color: #92a7ba;
+    }
+    :root .MobilePage {
+      background: #17202c;
+    }
+    :root .MobilePage-feature {
+      border-color: #7b90a3;
+    }
+    :root .MobilePage-anyDevice {
+      border-top-color: #7b90a3;
+    }
+    :root .AssemblyTextButton--secondary {
+      color: #dce6ee;
+    }
+    :root .AssemblyPrimaryButton--upgrade {
+      background: #e6c88a;
+    }
+    :root .page,
+    :root .PrismicSimpleRichText--white,
+    :root .PrismicTextCallout--whiteBackground,
+    :root .PrismicVideoEmbedWithText--whiteBackground,
+    :root .p1mcvm6s,
+    :root .PrismicImageTextTile--whiteBackground,
+    :root .PrismicTextCallout--twilightBlue200Background,
+    :root #SearchResultsPageHeader-mainExperiment {
+      background-color: #17202c;
+    }
+    :root .tfomyx6,
+    :root .i1rs7b62,
+    :root .d5ww82k {
+      color: #dce6ee;
+    }
+    :root .cssrxmc {
+      background-color: #e6c88a;
+    }
+    :root .PrismicImageTextTile-tileWrapper {
+      background-color: #10161f;
+    }
+    :root .AssemblyPrimaryButton--upgrade:hover:not([disabled]) {
+      background: #e8d4d8;
+    }
+    :root .s1qq0zr7 {
+      background-color: #10161f;
+    }
+    :root .sv0yvnj a,
+    :root .sv0yvnj a:visited:not(:last-child) {
+      color: #dce6ee;
+    }
+    :root .sg4pwu6:hover,
+    :root .hivq638,
+    :root .s1ahro8n:hover {
+      background-color: #0c1118;
+    }
+    :root .e7lqtuc .react-autosuggest__suggestions-container.react-autosuggest__suggestions-container--open {
+      background-color: #10161f;
+    }
+    :root .e7lqtuc .react-autosuggest__section-title,
+    :root .SearchResultsPageHeader-queryFeedback,
+    :root .SearchResultsPage-contentType .SearchResultsPage-emptyStateHeadline,
+    :root .SearchResultsPage-contentType .SearchResultsPage-emptyStateDescription,
+    :root .SearchResultsPage-contentType .SearchResultsPage-emptyStateSuggestionsList {
+      color: #dce6ee;
+    }
+    :root .markdown-body {
+      color: #c2d0dc;
+    }
+    :root .e7lqtuc li.react-autosuggest__suggestion.react-autosuggest__suggestion--highlighted,
+    :root .e7lqtuc li.react-autosuggest__suggestion:hover {
+      background-color: #0c1118;
+      border-color: #b4c3eb;
+    }
+    :root .UserPreviewCard-username,
+    :root .ClassPreviewCard-title {
+      color: #dce6ee;
+    }
+    :root .UserPreviewCard-classesDescription,
+    :root .UserPreviewCard-createdSetsDescription,
+    :root .QuestionCard-subject,
+    :root .ClassPreviewCard-location,
+    :root .ClassPreviewCard-membersDescription,
+    :root .ClassPreviewCard-studySetsDescription {
+      color: #c2d0dc;
+    }
+    :root .QuestionCard-bottomGradient {
+      background-image: none;
+    }
+    :root .AssemblyTextButton--primary {
+      color: #e8d4d8;
+    }
+    :root .TosLegend--normal {
+      color: #c2d0dc;
+    }
+    :root .AssemblyLink--secondary:any-link {
+      color: #e8d4d8;
+    }
+    :root .lghzn8f,
+    :root .a1cdxe01.h9lvpq {
+      color: #dce6ee;
+    }
+    :root .s1mff1xn,
+    :root .AssemblyCheckbox-label {
+      color: #dce6ee;
+    }
+    :root .ccnmm10 {
+      background-color: #10161f;
+    }
+    :root .c1g4obhz {
+      background-color: #0c1118;
+      color: #dce6ee;
+    }
+    :root .SetPageTerm-wordText,
+    :root .SetPageTerm-definitionText {
+      color: #dce6ee;
+    }
+    :root .SetPageTerms-embeddedDesktopAdWrapper {
+      background: #10161f;
+    }
+    :root .c1qw5oc {
+      background: #0c1118;
+      border-bottom-color: #202b3a;
+    }
+    :root .c19lfjrd,
+    :root .l1fkuqeb {
+      background-color: #17202c;
+    }
+    :root .bxyvgmh {
+      background-color: #10161f;
+    }
+    :root .ata5p6z[aria-disabled="true"],
+    :root .ata5p6z[aria-disabled="true"] div,
+    :root .ata5p6z[aria-disabled="true"] textarea {
+      background-color: #10161f;
+    }
+    :root .ata5p6z {
+      border-color: #7b90a3;
+      background-color: #10161f;
+    }
+    :root .AssemblyIconButton--primary:disabled,
+    :root .AssemblyIconButton--primary[aria-disabled="true"] {
+      background: #29374a;
+      color: #dce6ee;
+    }
+    :root .ugcsb7m {
+      background-color: #8ab4e8;
+      color: #0c1118;
+    }
+    :root .AssemblySecondaryButton:disabled,
+    :root .AssemblySecondaryButton[aria-disabled="true"] {
+      background-color: #17202c;
+      border-color: #7b90a3;
+    }
+    :root .m9mf1hr div,
+    :root .m9mf1hr textarea {
+      background-color: #10161f;
+    }
+    :root .lu5rlws {
+      color: #c2d0dc;
+    }
+    :root .b1yjduyh {
+      background-color: #10161f;
+    }
+    :root .d6tac4m {
+      background-color: #202b3a;
+    }
+    :root .RecentFeed-empty {
+      background-color: #10161f;
+    }
+    :root .i1ykvw4f {
+      background: #10161f;
+    }
+    :root .i1ykvw4f:hover {
+      background: #0c1118;
+    }
+    :root .RecentFeed-empty--cta {
+      color: #dce6ee;
+    }
+    :root .UIButton--whiteBorder:active,
+    :root html.cursor .UIButton--whiteBorder:hover,
+    :root html.cursor .UIButton--whiteBorder:hover:visited {
+      color: #e6c88a;
+    }
+    :root .c124zyvn {
+      background: #17202c;
+    }
+    :root .AssemblyLink--primary:hover {
+      color: #cf5062;
+    }
+    :root .cczh2hb,
+    :root .h1jftztg,
+    :root .t2m5erc {
+      color: #dce6ee;
+    }
+    :root .t1nv0ihp,
+    :root .sku1zau,
+    :root .s54kfc3 {
+      color: #c2d0dc;
+    }
+    :root .ImageUploadProminentContextToggle .ImageUploadProminentContextToggle-IconExplanation {
+      color: #dce6ee;
+    }
+    :root .SiteHeaderLogo-link {
+      color: #8ab4e8;
+    }
+    :root .c1sgnxr5 {
+      color: #84c9a1;
+    }
+    :root .suyglfi {
+      color: #dce6ee;
+    }
+    :root .s2y71yx li.react-autosuggest__suggestion.react-autosuggest__suggestion--highlighted,
+    :root .s2y71yx li.react-autosuggest__suggestion:hover {
+      background: #10161f;
+    }
+    :root .q1kwd3of {
+      color: #7b90a3;
+    }
+    :root .c1741jrq:not(:first-child) {
+      border-top-color: #7b90a3;
+    }
+    :root .SetsView-studySetResults {
+      color: #dce6ee;
+    }
+    :root .UILink .SetPreview-cardHeaderTitle,
+    :root .UILink .SetPreview-cardHeaderTitle:visited,
+    :root html.touch .UILink .SetPreview-cardHeaderTitle:focus:hover:not(:active) {
+      color: #dce6ee;
+    }
+    :root .SetPreview-cardBylineClass {
+      color: #92a7ba;
+    }
+    :root .UILink .SetPreview-cardHeaderTitle:active,
+    :root html.cursor .UILink .SetPreview-cardHeaderTitle:hover,
+    :root html.cursor .UILink .SetPreview-cardHeaderTitle:hover:visited {
+      color: #e6c88a;
+    }
+    :root .e29yge6 .react-autosuggest__container .react-autosuggest__suggestion.react-autosuggest__suggestion--highlighted,
+    :root .e29yge6 .react-autosuggest__container .react-autosuggest__suggestion:hover {
+      background-color: #0c1118;
+    }
+    :root .e29yge6 .react-autosuggest__container .react-autosuggest__suggestion {
+      border-bottom-color: #10161f;
+    }
+    :root .EdgyDataCourseSelector-addYourOwn {
+      color: #8ab4e8;
+    }
+    :root .i5h71e0 {
+      background-color: #202b3a;
+    }
+    :root .ikdjsw2 {
+      color: #dce6ee;
+    }
+    :root .i1m3kkj2 {
+      color: #dce6ee;
+    }
+    :root .i1190urg {
+      color: #92a7ba;
+    }
+    :root .le206v0 {
+      border-color: #7b90a3;
+    }
+    :root .sby7w0g {
+      background: #7b90a3;
+    }
+    :root .c3s5vdc:hover {
+      background-color: #8ab4e8;
+    }
+    :root .g4cyoxx {
+      color: #dce6ee;
+    }
+    :root .s1lyn4nc {
+      background: #8ab4e8;
+    }
+    :root .UIModal.is-white .UIModal-box {
+      background: #10161f;
+    }
+    :root .UIModalBadge {
+      background-color: #8ab4e8;
+      color: #0c1118;
+    }
+    :root .CombinePage-sourceSelectWrap .UIFieldset-legend {
+      color: #dce6ee;
+    }
+    :root .k1reqlz9.ijrfqxy svg {
+      fill: #84c9a1;
+    }
+    :root .dhmqhsx.ijrfqxy svg {
+      fill: #d96373;
+    }
+    :root .c6p6uaq .react-calendar__navigation__label {
+      color: #dce6ee;
+    }
+    :root .c6p6uaq .react-calendar__navigation__arrow {
+      color: #dce6ee;
+    }
+    :root .c6p6uaq .react-calendar__navigation__arrow:disabled {
+      color: #667a8d;
+    }
+    :root .f1sxiitf {
+      background: none;
+    }
+    :root .c1ext0pg {
+      background-color: #29374a;
+      color: #dce6ee;
+    }
+    :root .sl7nfp9 {
+      background-color: #10161f;
+    }
+    :root .sdw19mu .SetPreviewCardV1 {
+      border-bottom-color: #7b90a3;
+    }
+    :root .fiejqa {
+      background: none;
+    }
+    :root .t1ied0h6 {
+      color: #c2d0dc;
+    }
+    :root .SetListMediumCard-isActive::before {
+      background-color: #b4c3eb;
+    }
+    :root .c51obz3 {
+      background-color: #17202c;
+    }
+    :root .s80h93u {
+      color: #dce6ee;
+      border-color: #7b90a3;
+    }
+    :root .s80h93u:active:not([disabled]),
+    :root .s80h93u:hover:not([disabled]) {
+      background: #0c1118;
+    }
+    :root .r78nxpu > div:hover {
+      background-color: #10161f;
+    }
+    :root .stbnqj0 {
+      color: #dce6ee;
+    }
+    :root .c1n6gny6,
+    :root .to5kbh1 {
+      color: #dce6ee;
+    }
+    :root .tb3hrve {
+      color: #92a7ba;
+    }
+    :root .HurricaneBanner--default {
+      background: #0c1118;
+      border-bottom-color: #202b3a;
+    }
+    :root .HurricaneBanner--default .HurricaneBanner-text {
+      color: #dce6ee;
+    }
+    :root .StudyModesNavSectionTitle {
+      color: #dce6ee;
+    }
+    :root .cgkxufs {
+      background: #0c1118;
+      border-bottom-color: #55687b;
+    }
+    :root .TeacherChoosePageView-gameTypeOption {
+      background-color: #10161f;
+    }
+    :root .TeacherChoosePageView-gameTypes--text {
+      color: #dce6ee;
+    }
+    :root .TeacherChoosePageView-gameTypes--description {
+      color: #92a7ba;
+    }
+    :root .TeacherChoosePageView-gameTypes--cta,
+    :root .CardContent-cta {
+      color: #8ab4e8;
+    }
+    :root .TeacherChoosePageView-gameTypeOption:hover,
+    :root .PlayModeCard:hover {
+      border-bottom-color: #e6c88a;
+    }
+    :root .PlayModeCard:active,
+    :root .PlayModeCard:focus:not(:active:not(:hover)),
+    :root html.cursor .PlayModeCard:hover,
+    :root html.cursor .PlayModeCard:hover:visited {
+      border-color: #e6c88a;
+    }
+    :root .PlayModeCard {
+      background-color: #10161f;
+    }
+    :root .CardContent-option {
+      background: #0c1118;
+      color: #dce6ee;
+    }
+    :root .CardContent-text,
+    :root .CardContent-title {
+      color: #dce6ee;
+    }
+    :root .TeacherLobbyView-join {
+      background-color: #10161f;
+    }
+    :root .TeacherLobbyView .UIFloatedCard,
+    :root .TeacherStartGameView-side,
+    :root .TeacherEndView-side {
+      background: #0c1118;
+    }
+    :root .theme-night .TeacherLobbyView .UIFloatedCard {
+      border-color: #7b90a3;
+    }
+    :root .TeacherLobbyView-join--instructionLink .UIButton {
+      color: #8ab4e8;
+    }
+    :root .TeacherLobbyView-player:hover {
+      color: #d96373;
+    }
+    :root .td5er02 .UIFloatedCard {
+      background-color: #10161f;
+    }
+    :root .TermStat--perfectTerms .TermStat-header {
+      background-color: #84c9a1;
+    }
+    :root .TermStat-header {
+      color: #10161f;
+    }
+    :root .TermStatGroup-navProgress {
+      color: #92a7ba \1;
+    }
+    :root .TeacherEndView-side--bottomButton .UIButton.UIButton--whiteBorderRounded {
+      color: #dce6ee;
+    }
+    :root .SegmentedControl.SegmentedControl--quizletBlue .SegmentedControl-navItem.is-active,
+    :root .segmented-control.SegmentedControl--quizletBlue .SegmentedControl-navItem.is-active {
+      background: #b4c3eb;
+      color: #0c1118;
+    }
+    :root .StudyWhileWaitingView {
+      background-color: #17202c;
+    }
+    :root .firefox .CardsList.CardsList--showSingle .CardsItem .CardsItemSide .CardsItemInner,
+    :root .ie11 .CardsList.CardsList--showSingle .CardsItem .CardsItemSide .CardsItemInner,
+    :root .webkit .CardsList.CardsList--showSingle .CardsItem .CardsItemSide .CardsItemInner {
+      background-color: #10161f;
+    }
+    :root .StudentTeamView-teamInner {
+      background-color: #10161f;
+    }
+    :root .StudentAnswerOption .UIButton {
+      background-color: #10161f !important;
+    }
+    :root .StudentAnswerOption .UIButton:active,
+    :root html.cursor .StudentAnswerOption .UIButton:hover,
+    :root html.cursor .StudentAnswerOption .UIButton:hover:visited {
+      border-color: #e6c88a;
+    }
+    :root .StudentPlayingHeader {
+      background: #0c1118;
+    }
+    :root .StudentLeaderboard-headstart {
+      background: #8ab4e8;
+    }
+    :root .StudentLeaderboard {
+      background: #b4c3eb;
+    }
+    :root .StudentLeaderboard-team {
+      background: #8ab4e8;
+    }
+    :root .StudentGameboard-feedback.is-incorrectAnswer {
+      background: #d96373;
+    }
+    :root .StudentAnswerOption.is-showingIncorrectFeedback.StudentAnswerOption .UIButton {
+      background: #d96373 !important;
+    }
+    :root .StudentAnswerOption.is-showingCorrectFeedback.StudentAnswerOption .UIButton {
+      background: #84c9a1 !important;
+    }
+    :root .StudentIncorrectAnswerFeedback-section--correct .StudentIncorrectAnswerFeedback-heading {
+      color: #84c9a1;
+    }
+    :root .TermStat--learnedTerms .TermStat-header {
+      background-color: #d96373;
+    }
+    :root .TeacherChoosePageView-gameTypeOption:active,
+    :root .TeacherChoosePageView-gameTypeOption:focus:not(:active:not(:hover)),
+    :root html.cursor .TeacherChoosePageView-gameTypeOption:hover,
+    :root html.cursor .TeacherChoosePageView-gameTypeOption:hover:visited {
+      border-color: #e6c88a;
+    }
+    :root .tllqvk3,
+    :root .c1tmoumb {
+      background-color: #10161f;
+    }
+  }

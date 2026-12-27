@@ -1,0 +1,92 @@
+/* ==UserStyle==
+@name        Rei Ayanami - ChatGPT (Auth)
+@description Cold clinical slate & ice-blue Rei Ayanami theme for ChatGPT (Auth)
+@version     1.0.0
+@match       *://*.auth.openai.com/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: light) {
+    :root {
+      color-scheme: dark;
+      color: #dce6ee;
+      background-color: #17202c;
+      --main-page-background: #17202c;
+      --text-primary: #dce6ee;
+      --text-secondary: #c2d0dc;
+      --text-tertiary: #92a7ba;
+      --text-placeholder: #92a7ba;
+      --accent-blue: #8bc4d9;
+      --link: #8bc4d9;
+      --border-medium: #35465c;
+      --button-primary-background: #dce6ee;
+      --button-primary-hover: #c2d0dc;
+      --button-text-on-primary: #17202c;
+      --button-outline-hover: #202b3a;
+      --gray-100: #35465c;
+    }
+    :root ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root a[href="https://chatgpt.com"] > svg {
+      filter: brightness(0) saturate(100%) invert(90%) sepia(30%) saturate(99%) hue-rotate(178deg) brightness(95%) contrast(97%);
+    }
+    :root input {
+      color: #dce6ee;
+    }
+    :root [class*="_toggleVisibilityButton"]:where(:hover, :focus-visible)::before {
+      background-color: #202b3a;
+    }
+    :root [data-overlay-container] [class*="_tooltip"] {
+      --tooltip-background-color: #10161f !important;
+      --tooltip-color: #dce6ee !important;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      color: #dce6ee;
+      background-color: #17202c;
+      --main-page-background: #17202c;
+      --text-primary: #dce6ee;
+      --text-secondary: #c2d0dc;
+      --text-tertiary: #92a7ba;
+      --text-placeholder: #92a7ba;
+      --accent-blue: #8bc4d9;
+      --link: #8bc4d9;
+      --border-medium: #35465c;
+      --button-primary-background: #dce6ee;
+      --button-primary-hover: #c2d0dc;
+      --button-text-on-primary: #17202c;
+      --button-outline-hover: #202b3a;
+      --gray-100: #35465c;
+    }
+    :root ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root a[href="https://chatgpt.com"] > svg {
+      filter: brightness(0) saturate(100%) invert(90%) sepia(30%) saturate(99%) hue-rotate(178deg) brightness(95%) contrast(97%);
+    }
+    :root input {
+      color: #dce6ee;
+    }
+    :root [class*="_toggleVisibilityButton"]:where(:hover, :focus-visible)::before {
+      background-color: #202b3a;
+    }
+    :root [data-overlay-container] [class*="_tooltip"] {
+      --tooltip-background-color: #10161f !important;
+      --tooltip-color: #dce6ee !important;
+    }
+  }

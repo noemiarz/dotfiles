@@ -1,0 +1,226 @@
+/* ==UserStyle==
+@name        Rei Ayanami - Vercel/Next.js
+@description Cold clinical slate & ice-blue Rei Ayanami theme for Vercel/Next.js
+@version     1.0.0
+@match       *://*.vercel.com/*
+@match       *://*.nextjs.org/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+@import url("https://prismjs.catppuccin.com/variables.important.css");
+  :root.dark-theme {
+    color-scheme: dark;
+    --ctp-rosewater: #e8d4d8;
+    --ctp-flamingo: #dfc0c8;
+    --ctp-pink: #e3a8c4;
+    --ctp-mauve: #b5a4dc;
+    --ctp-red: #d96373;
+    --ctp-maroon: #cf5062;
+    --ctp-peach: #df9162;
+    --ctp-yellow: #e6c88a;
+    --ctp-green: #84c9a1;
+    --ctp-teal: #8bc4d9;
+    --ctp-sky: #82cde0;
+    --ctp-sapphire: #7bb6d8;
+    --ctp-blue: #8ab4e8;
+    --ctp-lavender: #b4c3eb;
+    --ctp-text: #dce6ee;
+    --ctp-subtext1: #c2d0dc;
+    --ctp-subtext0: #92a7ba;
+    --ctp-overlay2: #7b90a3;
+    --ctp-overlay1: #667a8d;
+    --ctp-overlay0: #55687b;
+    --ctp-surface2: #35465c;
+    --ctp-surface1: #29374a;
+    --ctp-surface0: #202b3a;
+    --ctp-base: #17202c;
+    --ctp-mantle: #10161f;
+    --ctp-crust: #0c1118;
+    --geist-foreground: #dce6ee;
+    --geist-background: #10161f;
+    --accents-1: #17202c;
+    --accents-2: #202b3a;
+    --accents-3: #29374a;
+    --accents-4: #35465c;
+    --accents-5: #55687b;
+    --accents-6: #667a8d;
+    --accents-7: #7b90a3;
+    --accents-8: #92a7ba;
+    --geist-link-color: #8bc4d9;
+    --geist-selection: #92a7ba;
+    --geist-success: #8bc4d9;
+    --geist-error: #d96373;
+    --geist-cyan: #8bc4d9;
+    --ds-background-100: #17202c;
+    --ds-background-200: #10161f;
+    --ds-gray-100: #10161f;
+    --ds-gray-200: #202b3a;
+    --ds-gray-300: #29374a;
+    --ds-gray-400: #29374a;
+    --ds-gray-600: #92a7ba;
+    --ds-gray-700: #c2d0dc;
+    --ds-gray-800: #c2d0dc;
+    --ds-gray-900: #92a7ba;
+    --ds-gray-900-value: 146, 167, 186;
+    --ds-gray-1000: #dce6ee;
+    --ds-gray-1000-value: 220, 230, 238;
+    --ds-gray-alpha-100: rgba(220, 230, 238, 0.06);
+    --ds-gray-alpha-200: rgba(220, 230, 238, 0.09);
+    --ds-gray-alpha-400: #202b3a;
+    --ds-gray-alpha-900: rgba(220, 230, 238, 0.61);
+    --themed-hover-bg: #c2d0dc;
+    --ds-red-400: #d96373;
+    --ds-red-800: #d96373;
+    --ds-red-900: #de7885;
+    --ds-blue-200: rgba(139, 196, 217, 0.3);
+    --ds-blue-300: rgba(139, 196, 217, 0.4);
+    --ds-blue-400: rgba(139, 196, 217, 0.5);
+    --ds-blue-700: #8bc4d9;
+    --ds-blue-900: #8bc4d9;
+    --tw-gradient-top: transparent;
+  }
+  :root.dark-theme ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  :root.dark-theme input::placeholder,
+  :root.dark-theme textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  :root.dark-theme svg {
+    --geist-stroke: var(--geist-background) !important;
+  }
+  :root.dark-theme .geist-disabled img,
+  :root.dark-theme .geist-disabled svg {
+    filter: none;
+  }
+  :root.dark-theme .styled-scrollbar {
+    scrollbar-color: #8bc4d9 transparent;
+  }
+  :root.dark-theme .dark\:from-black,
+  :root.dark-theme .from-white {
+    --tw-gradient-from: #10161f;
+  }
+  :root.dark-theme .shadow,
+  :root.dark-theme .shadow-md,
+  :root.dark-theme .shadow-sm {
+    box-shadow: none !important;
+  }
+  :root.dark-theme .card-grid_card__S85BZ {
+    background: linear-gradient(180deg, #17202c 0%, #0c1118 100%);
+  }
+  :root.dark-theme .card-grid_card__S85BZ:hover {
+    background: linear-gradient(180deg, #17202c 0%, #10161f 100%);
+  }
+  :root.dark-theme [class*="fieldset_footer"] {
+    background-color: #17202c;
+  }
+  :root.light-theme {
+    color-scheme: dark;
+    --ctp-rosewater: #e8d4d8;
+    --ctp-flamingo: #dfc0c8;
+    --ctp-pink: #e3a8c4;
+    --ctp-mauve: #b5a4dc;
+    --ctp-red: #d96373;
+    --ctp-maroon: #cf5062;
+    --ctp-peach: #df9162;
+    --ctp-yellow: #e6c88a;
+    --ctp-green: #84c9a1;
+    --ctp-teal: #8bc4d9;
+    --ctp-sky: #82cde0;
+    --ctp-sapphire: #7bb6d8;
+    --ctp-blue: #8ab4e8;
+    --ctp-lavender: #b4c3eb;
+    --ctp-text: #dce6ee;
+    --ctp-subtext1: #c2d0dc;
+    --ctp-subtext0: #92a7ba;
+    --ctp-overlay2: #7b90a3;
+    --ctp-overlay1: #667a8d;
+    --ctp-overlay0: #55687b;
+    --ctp-surface2: #35465c;
+    --ctp-surface1: #29374a;
+    --ctp-surface0: #202b3a;
+    --ctp-base: #17202c;
+    --ctp-mantle: #10161f;
+    --ctp-crust: #0c1118;
+    --geist-foreground: #dce6ee;
+    --geist-background: #10161f;
+    --accents-1: #17202c;
+    --accents-2: #202b3a;
+    --accents-3: #29374a;
+    --accents-4: #35465c;
+    --accents-5: #55687b;
+    --accents-6: #667a8d;
+    --accents-7: #7b90a3;
+    --accents-8: #92a7ba;
+    --geist-link-color: #8bc4d9;
+    --geist-selection: #92a7ba;
+    --geist-success: #8bc4d9;
+    --geist-error: #d96373;
+    --geist-cyan: #8bc4d9;
+    --ds-background-100: #17202c;
+    --ds-background-200: #10161f;
+    --ds-gray-100: #10161f;
+    --ds-gray-200: #202b3a;
+    --ds-gray-300: #29374a;
+    --ds-gray-400: #29374a;
+    --ds-gray-600: #92a7ba;
+    --ds-gray-700: #c2d0dc;
+    --ds-gray-800: #c2d0dc;
+    --ds-gray-900: #92a7ba;
+    --ds-gray-900-value: 146, 167, 186;
+    --ds-gray-1000: #dce6ee;
+    --ds-gray-1000-value: 220, 230, 238;
+    --ds-gray-alpha-100: rgba(220, 230, 238, 0.06);
+    --ds-gray-alpha-200: rgba(220, 230, 238, 0.09);
+    --ds-gray-alpha-400: #202b3a;
+    --ds-gray-alpha-900: rgba(220, 230, 238, 0.61);
+    --themed-hover-bg: #c2d0dc;
+    --ds-red-400: #d96373;
+    --ds-red-800: #d96373;
+    --ds-red-900: #de7885;
+    --ds-blue-200: rgba(139, 196, 217, 0.3);
+    --ds-blue-300: rgba(139, 196, 217, 0.4);
+    --ds-blue-400: rgba(139, 196, 217, 0.5);
+    --ds-blue-700: #8bc4d9;
+    --ds-blue-900: #8bc4d9;
+    --tw-gradient-top: transparent;
+  }
+  :root.light-theme ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  :root.light-theme input::placeholder,
+  :root.light-theme textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  :root.light-theme svg {
+    --geist-stroke: var(--geist-background) !important;
+  }
+  :root.light-theme .geist-disabled img,
+  :root.light-theme .geist-disabled svg {
+    filter: none;
+  }
+  :root.light-theme .styled-scrollbar {
+    scrollbar-color: #8bc4d9 transparent;
+  }
+  :root.light-theme .dark\:from-black,
+  :root.light-theme .from-white {
+    --tw-gradient-from: #10161f;
+  }
+  :root.light-theme .shadow,
+  :root.light-theme .shadow-md,
+  :root.light-theme .shadow-sm {
+    box-shadow: none !important;
+  }
+  :root.light-theme .card-grid_card__S85BZ {
+    background: linear-gradient(180deg, #17202c 0%, #0c1118 100%);
+  }
+  :root.light-theme .card-grid_card__S85BZ:hover {
+    background: linear-gradient(180deg, #17202c 0%, #10161f 100%);
+  }
+  :root.light-theme [class*="fieldset_footer"] {
+    background-color: #17202c;
+  }

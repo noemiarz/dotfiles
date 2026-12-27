@@ -1,0 +1,188 @@
+/* ==UserStyle==
+@name        Rei Ayanami - Instagram (Direct)
+@description Cold clinical slate & ice-blue Rei Ayanami theme for Instagram (Direct)
+@version     1.0.0
+@include     /^.*instagram.com/direct.*/
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+._aa4d {
+    /* Chat background */
+    /* messages you've sent */
+    /* sidebar */
+    /* New Chat Button */
+    /* Chat button */
+    /* notes */
+    /* voice clip */
+    /* voice clip recording container */
+    /* explicit music icon in notes */
+  }
+  ._aa4d .x11jlvup {
+    --chat-outgoing-message-bubble-background-color: rgba(138, 180, 232, 0.8);
+  }
+  ._aa4d .x1n2onr6 {
+    --chat-incoming-message-bubble-background-color: #202b3a;
+  }
+  ._aa4d .xnz67gz {
+    background-color: #17202c;
+  }
+  ._aa4d .xyk4ms5 {
+    color: #0c1118 !important;
+  }
+  ._aa4d .xvbhtw8 {
+    background-color: #10161f;
+  }
+  ._aa4d .x186z157,
+  ._aa4d .xk50ysn,
+  ._aa4d .xi81zsa {
+    color: #92a7ba !important;
+  }
+  ._aa4d .xk5f4mz {
+    background-color: #202b3a;
+  }
+  ._aa4d .x1i10hfl:hover {
+    color: #dce6ee;
+  }
+  ._aa4d .x1bvjpef {
+    color: #0c1118;
+  }
+  ._aa4d .x1bvjpef:hover {
+    color: #9ecedf;
+  }
+  ._aa4d .xsnw5ke,
+  ._aa4d .x3zg9eu::after {
+    background-color: #202b3a !important;
+  }
+  ._aa4d .x103n6ev,
+  ._aa4d .xzxgvzf {
+    background-image: linear-gradient(-90deg, rgba(32, 43, 58, 0.3), #202b3a);
+  }
+  ._aa4d div.x7ywyr2[style*="background-color: rgb(var(--ig-highlight-background))"] div[aria-label="Play"],
+  ._aa4d div.x7ywyr2[style*="background-color: rgb(var(--ig-highlight-background))"] div[aria-label="Pause"],
+  ._aa4d div.x7ywyr2[style*="background-color: rgb(var(--ig-highlight-background))"] div[role="timer"],
+  ._aa4d div.x7ywyr2[style*="background-color: rgb(var(--ig-highlight-background))"] div[role="slider"] {
+    background-color: #dce6ee !important;
+  }
+  ._aa4d div.x7ywyr2[style*="background-color: rgb(var(--ig-highlight-background))"] div[style*="clip-path"] div.x5yr21d.xh8yej3.x1bhxuv2 {
+    background-color: #92a7ba !important;
+  }
+  ._aa4d div.x7ywyr2[style*="background-color: rgb(var(--ig-highlight-background))"] div[aria-label="Play"]:hover {
+    background-color: #c2d0dc !important;
+  }
+  ._aa4d div.x7ywyr2[style*="background-color: var(--mwp-primary-theme-color)"] {
+    background-color: var(--mwp-primary-theme-color) !important;
+  }
+  ._aa4d div.x7ywyr2[style*="background-color: var(--mwp-primary-theme-color)"] div[aria-label="Play"],
+  ._aa4d div.x7ywyr2[style*="background-color: var(--mwp-primary-theme-color)"] div[aria-label="Pause"],
+  ._aa4d div.x7ywyr2[style*="background-color: var(--mwp-primary-theme-color)"] div[role="slider"],
+  ._aa4d div.x7ywyr2[style*="background-color: var(--mwp-primary-theme-color)"] div[role="timer"] {
+    background-color: #dce6ee !important;
+  }
+  ._aa4d div.x7ywyr2[style*="background-color: var(--mwp-primary-theme-color)"] div[aria-label="Play"]:hover {
+    background-color: #c2d0dc !important;
+  }
+  ._aa4d div[style*="background-color: var(--chat-composer-button-color)"] div[role="slider"] {
+    opacity: 1 !important;
+    background-color: #79a9e5 !important;
+  }
+  ._aa4d div[style*="background-color: var(--chat-composer-button-color)"] div[aria-label="Play"],
+  ._aa4d div[style*="background-color: var(--chat-composer-button-color)"] div[aria-label="Pause"],
+  ._aa4d div[style*="background-color: var(--chat-composer-button-color)"] div[role="timer"],
+  ._aa4d div[style*="background-color: var(--chat-composer-button-color)"] div[aria-label="Stop recording"] {
+    background-color: #dce6ee !important;
+  }
+  ._aa4d .x1cp0k07 {
+    color: #dce6ee;
+  }
+  ._aa4c {
+    /* Chat background */
+    /* messages you've sent */
+    /* sidebar */
+    /* New Chat Button */
+    /* Chat button */
+    /* notes */
+    /* voice clip */
+    /* voice clip recording container */
+    /* explicit music icon in notes */
+  }
+  ._aa4c .x11jlvup {
+    --chat-outgoing-message-bubble-background-color: rgba(138, 180, 232, 0.8);
+  }
+  ._aa4c .x1n2onr6 {
+    --chat-incoming-message-bubble-background-color: #202b3a;
+  }
+  ._aa4c .xnz67gz {
+    background-color: #17202c;
+  }
+  ._aa4c .xyk4ms5 {
+    color: #0c1118 !important;
+  }
+  ._aa4c .xvbhtw8 {
+    background-color: #10161f;
+  }
+  ._aa4c .x186z157,
+  ._aa4c .xk50ysn,
+  ._aa4c .xi81zsa {
+    color: #92a7ba !important;
+  }
+  ._aa4c .xk5f4mz {
+    background-color: #202b3a;
+  }
+  ._aa4c .x1i10hfl:hover {
+    color: #dce6ee;
+  }
+  ._aa4c .x1bvjpef {
+    color: #0c1118;
+  }
+  ._aa4c .x1bvjpef:hover {
+    color: #9ecedf;
+  }
+  ._aa4c .xsnw5ke,
+  ._aa4c .x3zg9eu::after {
+    background-color: #202b3a !important;
+  }
+  ._aa4c .x103n6ev,
+  ._aa4c .xzxgvzf {
+    background-image: linear-gradient(-90deg, rgba(32, 43, 58, 0.3), #202b3a);
+  }
+  ._aa4c div.x7ywyr2[style*="background-color: rgb(var(--ig-highlight-background))"] div[aria-label="Play"],
+  ._aa4c div.x7ywyr2[style*="background-color: rgb(var(--ig-highlight-background))"] div[aria-label="Pause"],
+  ._aa4c div.x7ywyr2[style*="background-color: rgb(var(--ig-highlight-background))"] div[role="timer"],
+  ._aa4c div.x7ywyr2[style*="background-color: rgb(var(--ig-highlight-background))"] div[role="slider"] {
+    background-color: #dce6ee !important;
+  }
+  ._aa4c div.x7ywyr2[style*="background-color: rgb(var(--ig-highlight-background))"] div[style*="clip-path"] div.x5yr21d.xh8yej3.x1bhxuv2 {
+    background-color: #92a7ba !important;
+  }
+  ._aa4c div.x7ywyr2[style*="background-color: rgb(var(--ig-highlight-background))"] div[aria-label="Play"]:hover {
+    background-color: #c2d0dc !important;
+  }
+  ._aa4c div.x7ywyr2[style*="background-color: var(--mwp-primary-theme-color)"] {
+    background-color: var(--mwp-primary-theme-color) !important;
+  }
+  ._aa4c div.x7ywyr2[style*="background-color: var(--mwp-primary-theme-color)"] div[aria-label="Play"],
+  ._aa4c div.x7ywyr2[style*="background-color: var(--mwp-primary-theme-color)"] div[aria-label="Pause"],
+  ._aa4c div.x7ywyr2[style*="background-color: var(--mwp-primary-theme-color)"] div[role="slider"],
+  ._aa4c div.x7ywyr2[style*="background-color: var(--mwp-primary-theme-color)"] div[role="timer"] {
+    background-color: #dce6ee !important;
+  }
+  ._aa4c div.x7ywyr2[style*="background-color: var(--mwp-primary-theme-color)"] div[aria-label="Play"]:hover {
+    background-color: #c2d0dc !important;
+  }
+  ._aa4c div[style*="background-color: var(--chat-composer-button-color)"] div[role="slider"] {
+    opacity: 1 !important;
+    background-color: #79a9e5 !important;
+  }
+  ._aa4c div[style*="background-color: var(--chat-composer-button-color)"] div[aria-label="Play"],
+  ._aa4c div[style*="background-color: var(--chat-composer-button-color)"] div[aria-label="Pause"],
+  ._aa4c div[style*="background-color: var(--chat-composer-button-color)"] div[role="timer"],
+  ._aa4c div[style*="background-color: var(--chat-composer-button-color)"] div[aria-label="Stop recording"] {
+    background-color: #dce6ee !important;
+  }
+  ._aa4c .x1cp0k07 {
+    color: #dce6ee;
+  }

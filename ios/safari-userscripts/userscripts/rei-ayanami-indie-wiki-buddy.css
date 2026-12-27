@@ -1,0 +1,46 @@
+/* ==UserStyle==
+@name        Rei Ayanami - Indie Wiki Buddy
+@description Cold clinical slate & ice-blue Rei Ayanami theme for Indie Wiki Buddy
+@version     1.0.0
+@match       *://*.bing.com/*
+@match       *://*.search.brave.com/*
+@match       *://*.duckduckgo.com/*
+@match       *://*.ecosia.org/*
+@match       *://*.kagi.com/*
+@match       *://*.qwant.com/*
+@match       *://*.search.yahoo.com/*
+@match       *://*.startpage.com/*
+@match       *://*.ya.ru/*
+@include     /^https?://(www\.)?google\..*/
+@include     /^https?://(www\.)?yandex\..*/
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: light) {
+    :root .iwb-new-link button {
+      color: #17202c;
+      background: #8ab4e8;
+    }
+    :root .iwb-new-link button:hover {
+      background: #82cde0;
+    }
+    :root .iwb-result-controls {
+      color: #dce6ee !important;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root .iwb-new-link button {
+      color: #17202c;
+      background: #8ab4e8;
+    }
+    :root .iwb-new-link button:hover {
+      background: #82cde0;
+    }
+    :root .iwb-result-controls {
+      color: #dce6ee !important;
+    }
+  }

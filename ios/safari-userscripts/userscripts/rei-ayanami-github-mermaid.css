@@ -1,0 +1,408 @@
+/* ==UserStyle==
+@name        Rei Ayanami - GitHub (Mermaid)
+@description Cold clinical slate & ice-blue Rei Ayanami theme for GitHub (Mermaid)
+@version     1.0.0
+@match       https://viewscreen.githubusercontent.com/markdown/mermaid*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: light) {
+    [data-color-mode="auto"][data-light-theme="light"] {
+      background-color: #17202c;
+      --color-btn-text: #dce6ee;
+      --color-btn-bg: #202b3a;
+      --color-btn-border: #29374a;
+      --color-btn-hover-bg: #29374a;
+      --color-btn-hover-border: #35465c;
+      --color-btn-active-bg: #35465c;
+      --color-btn-selected-bg: #35465c;
+      --color-btn-counter-bg: #35465c;
+      --color-btn-outline-text: #8bc4d9;
+      --color-fg-muted: #c2d0dc;
+      --button-default-fgColor-rest: #dce6ee;
+      --button-default-bgColor-rest: #202b3a;
+      --button-default-bgColor-hover: #29374a;
+      --button-default-bgColor-active: #35465c;
+      --button-default-bgColor-selected: #35465c;
+      --button-default-bgColor-disabled: rgba(32, 43, 58, 0.7);
+      --button-default-borderColor-rest: #29374a;
+      --button-default-borderColor-hover: #29374a;
+      --button-default-borderColor-active: #29374a;
+      --button-default-borderColor-disabled: rgba(32, 43, 58, 0.7);
+    }
+    [data-color-mode="auto"][data-light-theme="light"] ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    [data-color-mode="auto"][data-light-theme="light"] #diagram .node rect,
+    [data-color-mode="auto"][data-light-theme="light"] #diagram .node circle,
+    [data-color-mode="auto"][data-light-theme="light"] #diagram .node ellipse,
+    [data-color-mode="auto"][data-light-theme="light"] #diagram .node polygon,
+    [data-color-mode="auto"][data-light-theme="light"] #diagram .node path {
+      fill: rgba(139, 196, 217, 0.1);
+      stroke: #8bc4d9;
+    }
+    [data-color-mode="auto"][data-light-theme="light"] #diagram .cluster rect {
+      fill: #202b3a;
+      stroke: #35465c;
+    }
+    [data-color-mode="auto"][data-light-theme="light"] #diagram .label text,
+    [data-color-mode="auto"][data-light-theme="light"] #diagram span,
+    [data-color-mode="auto"][data-light-theme="light"] #diagram p {
+      fill: #dce6ee;
+      color: #dce6ee;
+    }
+    [data-color-mode="auto"][data-light-theme="light"] #diagram .flowchart-link {
+      stroke: #92a7ba;
+    }
+    [data-color-mode="auto"][data-light-theme="light"] #diagram .marker {
+      stroke: #92a7ba;
+      fill: #92a7ba;
+    }
+    [data-color-mode="auto"][data-light-theme="light"] #diagram .edgeLabel {
+      background-color: #0c1118;
+    }
+    [data-color-mode="auto"][data-light-theme="light"] #diagram .edgeLabel p {
+      background-color: #35465c;
+    }
+    [data-color-mode="auto"][data-light-theme="light"] .octicon {
+      fill: var(--color-fg-muted) !important;
+    }
+    [data-color-mode="auto"][data-light-theme="dark"] {
+      background-color: #17202c;
+      --color-btn-text: #dce6ee;
+      --color-btn-bg: #202b3a;
+      --color-btn-border: #29374a;
+      --color-btn-hover-bg: #29374a;
+      --color-btn-hover-border: #35465c;
+      --color-btn-active-bg: #35465c;
+      --color-btn-selected-bg: #35465c;
+      --color-btn-counter-bg: #35465c;
+      --color-btn-outline-text: #8bc4d9;
+      --color-fg-muted: #c2d0dc;
+      --button-default-fgColor-rest: #dce6ee;
+      --button-default-bgColor-rest: #202b3a;
+      --button-default-bgColor-hover: #29374a;
+      --button-default-bgColor-active: #35465c;
+      --button-default-bgColor-selected: #35465c;
+      --button-default-bgColor-disabled: rgba(32, 43, 58, 0.7);
+      --button-default-borderColor-rest: #29374a;
+      --button-default-borderColor-hover: #29374a;
+      --button-default-borderColor-active: #29374a;
+      --button-default-borderColor-disabled: rgba(32, 43, 58, 0.7);
+    }
+    [data-color-mode="auto"][data-light-theme="dark"] ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    [data-color-mode="auto"][data-light-theme="dark"] #diagram .node rect,
+    [data-color-mode="auto"][data-light-theme="dark"] #diagram .node circle,
+    [data-color-mode="auto"][data-light-theme="dark"] #diagram .node ellipse,
+    [data-color-mode="auto"][data-light-theme="dark"] #diagram .node polygon,
+    [data-color-mode="auto"][data-light-theme="dark"] #diagram .node path {
+      fill: rgba(139, 196, 217, 0.1);
+      stroke: #8bc4d9;
+    }
+    [data-color-mode="auto"][data-light-theme="dark"] #diagram .cluster rect {
+      fill: #202b3a;
+      stroke: #35465c;
+    }
+    [data-color-mode="auto"][data-light-theme="dark"] #diagram .label text,
+    [data-color-mode="auto"][data-light-theme="dark"] #diagram span,
+    [data-color-mode="auto"][data-light-theme="dark"] #diagram p {
+      fill: #dce6ee;
+      color: #dce6ee;
+    }
+    [data-color-mode="auto"][data-light-theme="dark"] #diagram .flowchart-link {
+      stroke: #92a7ba;
+    }
+    [data-color-mode="auto"][data-light-theme="dark"] #diagram .marker {
+      stroke: #92a7ba;
+      fill: #92a7ba;
+    }
+    [data-color-mode="auto"][data-light-theme="dark"] #diagram .edgeLabel {
+      background-color: #0c1118;
+    }
+    [data-color-mode="auto"][data-light-theme="dark"] #diagram .edgeLabel p {
+      background-color: #35465c;
+    }
+    [data-color-mode="auto"][data-light-theme="dark"] .octicon {
+      fill: var(--color-fg-muted) !important;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    [data-color-mode="auto"][data-dark-theme="light"] {
+      background-color: #17202c;
+      --color-btn-text: #dce6ee;
+      --color-btn-bg: #202b3a;
+      --color-btn-border: #29374a;
+      --color-btn-hover-bg: #29374a;
+      --color-btn-hover-border: #35465c;
+      --color-btn-active-bg: #35465c;
+      --color-btn-selected-bg: #35465c;
+      --color-btn-counter-bg: #35465c;
+      --color-btn-outline-text: #8bc4d9;
+      --color-fg-muted: #c2d0dc;
+      --button-default-fgColor-rest: #dce6ee;
+      --button-default-bgColor-rest: #202b3a;
+      --button-default-bgColor-hover: #29374a;
+      --button-default-bgColor-active: #35465c;
+      --button-default-bgColor-selected: #35465c;
+      --button-default-bgColor-disabled: rgba(32, 43, 58, 0.7);
+      --button-default-borderColor-rest: #29374a;
+      --button-default-borderColor-hover: #29374a;
+      --button-default-borderColor-active: #29374a;
+      --button-default-borderColor-disabled: rgba(32, 43, 58, 0.7);
+    }
+    [data-color-mode="auto"][data-dark-theme="light"] ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    [data-color-mode="auto"][data-dark-theme="light"] #diagram .node rect,
+    [data-color-mode="auto"][data-dark-theme="light"] #diagram .node circle,
+    [data-color-mode="auto"][data-dark-theme="light"] #diagram .node ellipse,
+    [data-color-mode="auto"][data-dark-theme="light"] #diagram .node polygon,
+    [data-color-mode="auto"][data-dark-theme="light"] #diagram .node path {
+      fill: rgba(139, 196, 217, 0.1);
+      stroke: #8bc4d9;
+    }
+    [data-color-mode="auto"][data-dark-theme="light"] #diagram .cluster rect {
+      fill: #202b3a;
+      stroke: #35465c;
+    }
+    [data-color-mode="auto"][data-dark-theme="light"] #diagram .label text,
+    [data-color-mode="auto"][data-dark-theme="light"] #diagram span,
+    [data-color-mode="auto"][data-dark-theme="light"] #diagram p {
+      fill: #dce6ee;
+      color: #dce6ee;
+    }
+    [data-color-mode="auto"][data-dark-theme="light"] #diagram .flowchart-link {
+      stroke: #92a7ba;
+    }
+    [data-color-mode="auto"][data-dark-theme="light"] #diagram .marker {
+      stroke: #92a7ba;
+      fill: #92a7ba;
+    }
+    [data-color-mode="auto"][data-dark-theme="light"] #diagram .edgeLabel {
+      background-color: #0c1118;
+    }
+    [data-color-mode="auto"][data-dark-theme="light"] #diagram .edgeLabel p {
+      background-color: #35465c;
+    }
+    [data-color-mode="auto"][data-dark-theme="light"] .octicon {
+      fill: var(--color-fg-muted) !important;
+    }
+    [data-color-mode="auto"][data-dark-theme="dark"] {
+      background-color: #17202c;
+      --color-btn-text: #dce6ee;
+      --color-btn-bg: #202b3a;
+      --color-btn-border: #29374a;
+      --color-btn-hover-bg: #29374a;
+      --color-btn-hover-border: #35465c;
+      --color-btn-active-bg: #35465c;
+      --color-btn-selected-bg: #35465c;
+      --color-btn-counter-bg: #35465c;
+      --color-btn-outline-text: #8bc4d9;
+      --color-fg-muted: #c2d0dc;
+      --button-default-fgColor-rest: #dce6ee;
+      --button-default-bgColor-rest: #202b3a;
+      --button-default-bgColor-hover: #29374a;
+      --button-default-bgColor-active: #35465c;
+      --button-default-bgColor-selected: #35465c;
+      --button-default-bgColor-disabled: rgba(32, 43, 58, 0.7);
+      --button-default-borderColor-rest: #29374a;
+      --button-default-borderColor-hover: #29374a;
+      --button-default-borderColor-active: #29374a;
+      --button-default-borderColor-disabled: rgba(32, 43, 58, 0.7);
+    }
+    [data-color-mode="auto"][data-dark-theme="dark"] ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    [data-color-mode="auto"][data-dark-theme="dark"] #diagram .node rect,
+    [data-color-mode="auto"][data-dark-theme="dark"] #diagram .node circle,
+    [data-color-mode="auto"][data-dark-theme="dark"] #diagram .node ellipse,
+    [data-color-mode="auto"][data-dark-theme="dark"] #diagram .node polygon,
+    [data-color-mode="auto"][data-dark-theme="dark"] #diagram .node path {
+      fill: rgba(139, 196, 217, 0.1);
+      stroke: #8bc4d9;
+    }
+    [data-color-mode="auto"][data-dark-theme="dark"] #diagram .cluster rect {
+      fill: #202b3a;
+      stroke: #35465c;
+    }
+    [data-color-mode="auto"][data-dark-theme="dark"] #diagram .label text,
+    [data-color-mode="auto"][data-dark-theme="dark"] #diagram span,
+    [data-color-mode="auto"][data-dark-theme="dark"] #diagram p {
+      fill: #dce6ee;
+      color: #dce6ee;
+    }
+    [data-color-mode="auto"][data-dark-theme="dark"] #diagram .flowchart-link {
+      stroke: #92a7ba;
+    }
+    [data-color-mode="auto"][data-dark-theme="dark"] #diagram .marker {
+      stroke: #92a7ba;
+      fill: #92a7ba;
+    }
+    [data-color-mode="auto"][data-dark-theme="dark"] #diagram .edgeLabel {
+      background-color: #0c1118;
+    }
+    [data-color-mode="auto"][data-dark-theme="dark"] #diagram .edgeLabel p {
+      background-color: #35465c;
+    }
+    [data-color-mode="auto"][data-dark-theme="dark"] .octicon {
+      fill: var(--color-fg-muted) !important;
+    }
+  }
+  [data-color-mode="light"][data-light-theme="dark"],
+  [data-color-mode="dark"][data-dark-theme="dark"] {
+    background-color: #17202c;
+    --color-btn-text: #dce6ee;
+    --color-btn-bg: #202b3a;
+    --color-btn-border: #29374a;
+    --color-btn-hover-bg: #29374a;
+    --color-btn-hover-border: #35465c;
+    --color-btn-active-bg: #35465c;
+    --color-btn-selected-bg: #35465c;
+    --color-btn-counter-bg: #35465c;
+    --color-btn-outline-text: #8bc4d9;
+    --color-fg-muted: #c2d0dc;
+    --button-default-fgColor-rest: #dce6ee;
+    --button-default-bgColor-rest: #202b3a;
+    --button-default-bgColor-hover: #29374a;
+    --button-default-bgColor-active: #35465c;
+    --button-default-bgColor-selected: #35465c;
+    --button-default-bgColor-disabled: rgba(32, 43, 58, 0.7);
+    --button-default-borderColor-rest: #29374a;
+    --button-default-borderColor-hover: #29374a;
+    --button-default-borderColor-active: #29374a;
+    --button-default-borderColor-disabled: rgba(32, 43, 58, 0.7);
+  }
+  [data-color-mode="light"][data-light-theme="dark"] ::selection,
+  [data-color-mode="dark"][data-dark-theme="dark"] ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  [data-color-mode="light"][data-light-theme="dark"] #diagram .node rect,
+  [data-color-mode="dark"][data-dark-theme="dark"] #diagram .node rect,
+  [data-color-mode="light"][data-light-theme="dark"] #diagram .node circle,
+  [data-color-mode="dark"][data-dark-theme="dark"] #diagram .node circle,
+  [data-color-mode="light"][data-light-theme="dark"] #diagram .node ellipse,
+  [data-color-mode="dark"][data-dark-theme="dark"] #diagram .node ellipse,
+  [data-color-mode="light"][data-light-theme="dark"] #diagram .node polygon,
+  [data-color-mode="dark"][data-dark-theme="dark"] #diagram .node polygon,
+  [data-color-mode="light"][data-light-theme="dark"] #diagram .node path,
+  [data-color-mode="dark"][data-dark-theme="dark"] #diagram .node path {
+    fill: rgba(139, 196, 217, 0.1);
+    stroke: #8bc4d9;
+  }
+  [data-color-mode="light"][data-light-theme="dark"] #diagram .cluster rect,
+  [data-color-mode="dark"][data-dark-theme="dark"] #diagram .cluster rect {
+    fill: #202b3a;
+    stroke: #35465c;
+  }
+  [data-color-mode="light"][data-light-theme="dark"] #diagram .label text,
+  [data-color-mode="dark"][data-dark-theme="dark"] #diagram .label text,
+  [data-color-mode="light"][data-light-theme="dark"] #diagram span,
+  [data-color-mode="dark"][data-dark-theme="dark"] #diagram span,
+  [data-color-mode="light"][data-light-theme="dark"] #diagram p,
+  [data-color-mode="dark"][data-dark-theme="dark"] #diagram p {
+    fill: #dce6ee;
+    color: #dce6ee;
+  }
+  [data-color-mode="light"][data-light-theme="dark"] #diagram .flowchart-link,
+  [data-color-mode="dark"][data-dark-theme="dark"] #diagram .flowchart-link {
+    stroke: #92a7ba;
+  }
+  [data-color-mode="light"][data-light-theme="dark"] #diagram .marker,
+  [data-color-mode="dark"][data-dark-theme="dark"] #diagram .marker {
+    stroke: #92a7ba;
+    fill: #92a7ba;
+  }
+  [data-color-mode="light"][data-light-theme="dark"] #diagram .edgeLabel,
+  [data-color-mode="dark"][data-dark-theme="dark"] #diagram .edgeLabel {
+    background-color: #0c1118;
+  }
+  [data-color-mode="light"][data-light-theme="dark"] #diagram .edgeLabel p,
+  [data-color-mode="dark"][data-dark-theme="dark"] #diagram .edgeLabel p {
+    background-color: #35465c;
+  }
+  [data-color-mode="light"][data-light-theme="dark"] .octicon,
+  [data-color-mode="dark"][data-dark-theme="dark"] .octicon {
+    fill: var(--color-fg-muted) !important;
+  }
+  [data-color-mode="light"][data-light-theme="light"],
+  [data-color-mode="dark"][data-dark-theme="light"] {
+    background-color: #17202c;
+    --color-btn-text: #dce6ee;
+    --color-btn-bg: #202b3a;
+    --color-btn-border: #29374a;
+    --color-btn-hover-bg: #29374a;
+    --color-btn-hover-border: #35465c;
+    --color-btn-active-bg: #35465c;
+    --color-btn-selected-bg: #35465c;
+    --color-btn-counter-bg: #35465c;
+    --color-btn-outline-text: #8bc4d9;
+    --color-fg-muted: #c2d0dc;
+    --button-default-fgColor-rest: #dce6ee;
+    --button-default-bgColor-rest: #202b3a;
+    --button-default-bgColor-hover: #29374a;
+    --button-default-bgColor-active: #35465c;
+    --button-default-bgColor-selected: #35465c;
+    --button-default-bgColor-disabled: rgba(32, 43, 58, 0.7);
+    --button-default-borderColor-rest: #29374a;
+    --button-default-borderColor-hover: #29374a;
+    --button-default-borderColor-active: #29374a;
+    --button-default-borderColor-disabled: rgba(32, 43, 58, 0.7);
+  }
+  [data-color-mode="light"][data-light-theme="light"] ::selection,
+  [data-color-mode="dark"][data-dark-theme="light"] ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  [data-color-mode="light"][data-light-theme="light"] #diagram .node rect,
+  [data-color-mode="dark"][data-dark-theme="light"] #diagram .node rect,
+  [data-color-mode="light"][data-light-theme="light"] #diagram .node circle,
+  [data-color-mode="dark"][data-dark-theme="light"] #diagram .node circle,
+  [data-color-mode="light"][data-light-theme="light"] #diagram .node ellipse,
+  [data-color-mode="dark"][data-dark-theme="light"] #diagram .node ellipse,
+  [data-color-mode="light"][data-light-theme="light"] #diagram .node polygon,
+  [data-color-mode="dark"][data-dark-theme="light"] #diagram .node polygon,
+  [data-color-mode="light"][data-light-theme="light"] #diagram .node path,
+  [data-color-mode="dark"][data-dark-theme="light"] #diagram .node path {
+    fill: rgba(139, 196, 217, 0.1);
+    stroke: #8bc4d9;
+  }
+  [data-color-mode="light"][data-light-theme="light"] #diagram .cluster rect,
+  [data-color-mode="dark"][data-dark-theme="light"] #diagram .cluster rect {
+    fill: #202b3a;
+    stroke: #35465c;
+  }
+  [data-color-mode="light"][data-light-theme="light"] #diagram .label text,
+  [data-color-mode="dark"][data-dark-theme="light"] #diagram .label text,
+  [data-color-mode="light"][data-light-theme="light"] #diagram span,
+  [data-color-mode="dark"][data-dark-theme="light"] #diagram span,
+  [data-color-mode="light"][data-light-theme="light"] #diagram p,
+  [data-color-mode="dark"][data-dark-theme="light"] #diagram p {
+    fill: #dce6ee;
+    color: #dce6ee;
+  }
+  [data-color-mode="light"][data-light-theme="light"] #diagram .flowchart-link,
+  [data-color-mode="dark"][data-dark-theme="light"] #diagram .flowchart-link {
+    stroke: #92a7ba;
+  }
+  [data-color-mode="light"][data-light-theme="light"] #diagram .marker,
+  [data-color-mode="dark"][data-dark-theme="light"] #diagram .marker {
+    stroke: #92a7ba;
+    fill: #92a7ba;
+  }
+  [data-color-mode="light"][data-light-theme="light"] #diagram .edgeLabel,
+  [data-color-mode="dark"][data-dark-theme="light"] #diagram .edgeLabel {
+    background-color: #0c1118;
+  }
+  [data-color-mode="light"][data-light-theme="light"] #diagram .edgeLabel p,
+  [data-color-mode="dark"][data-dark-theme="light"] #diagram .edgeLabel p {
+    background-color: #35465c;
+  }
+  [data-color-mode="light"][data-light-theme="light"] .octicon,
+  [data-color-mode="dark"][data-dark-theme="light"] .octicon {
+    fill: var(--color-fg-muted) !important;
+  }

@@ -1,0 +1,75 @@
+/* ==UserStyle==
+@name        Rei Ayanami - Indie Wiki Buddy (Wikis)
+@description Cold clinical slate & ice-blue Rei Ayanami theme for Indie Wiki Buddy (Wikis)
+@version     1.0.0
+@match       *://*.fandom.com/*
+@match       *://*.fextralife.com/*
+@match       *://*.neoseeker.com/*
+@match       *://*.breezewiki.com/*
+@match       *://*.antifandom.com/*
+@match       *://*.bw.artemislena.eu/*
+@match       *://*.breezewiki.catsarch.com/*
+@match       *://*.breezewiki.esmailelbob.xyz/*
+@match       *://*.breezewiki.frontendfriendly.xyz/*
+@match       *://*.bw.hamstro.dev/*
+@match       *://*.breeze.hostux.net/*
+@match       *://*.breezewiki.hyperreal.coffee/*
+@match       *://*.breeze.mint.lgbt/*
+@match       *://*.breezewiki.nadeko.net/*
+@match       *://*.nerd.whatever.social/*
+@match       *://*.breeze.nohost.network/*
+@match       *://*.z.opnxng.com/*
+@match       *://*.bw.projectsegfau.lt/*
+@match       *://*.breezewiki.pussthecat.org/*
+@match       *://*.bw.vern.cc/*
+@match       *://*.breeze.whateveritworks.org/*
+@match       *://*.breezewiki.woodland.cafe/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: light) {
+    :root .indie-wiki-banner {
+      background: #10161f;
+      color: #dce6ee;
+    }
+    :root .indie-wiki-banner ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root .indie-wiki-banner-exit {
+      color: #dce6ee;
+    }
+    :root .indie-wiki-banner-link {
+      color: #8ab4e8;
+    }
+    :root .indie-wiki-banner-link:hover {
+      color: #82cde0;
+    }
+    :root .indie-wiki-banner-disabled {
+      color: #92a7ba;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root .indie-wiki-banner {
+      background: #10161f;
+      color: #dce6ee;
+    }
+    :root .indie-wiki-banner ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root .indie-wiki-banner-exit {
+      color: #dce6ee;
+    }
+    :root .indie-wiki-banner-link {
+      color: #8ab4e8;
+    }
+    :root .indie-wiki-banner-link:hover {
+      color: #82cde0;
+    }
+    :root .indie-wiki-banner-disabled {
+      color: #92a7ba;
+    }
+  }

@@ -1,0 +1,104 @@
+/* ==UserStyle==
+@name        Rei Ayanami - Crowdin (Translate)
+@description Cold clinical slate & ice-blue Rei Ayanami theme for Crowdin (Translate)
+@version     1.0.0
+@include     /https://crowdin.com/translate/.*/
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: light) {
+    color-scheme: dark;
+    ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    input::placeholder,
+    textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    body {
+      background-color: #10161f !important;
+      color: #dce6ee !important;
+    }
+    #left_panel,
+    .nav-tabs,
+    .navbar-inner.editor-navbar,
+    #discussions_control,
+    #main_menu {
+      background-color: #202b3a !important;
+    }
+    #editor-center-layout,
+    .editor-pane-inner,
+    #translation_wrapper,
+    #translation_text_container,
+    .texts-to-translate-header,
+    #right_panel,
+    .texts-to-translate-paging,
+    #asset_preview_wrapper.no-preview,
+    .editor-pane-title-and-buttons-helper {
+      background-color: #17202c !important;
+      color: #dce6ee !important;
+    }
+    .body.dark-theme #main_menu .nav-pills > li.active > a {
+      background-color: #8ab4e8;
+    }
+    .progress .bar-validate {
+      background-color: #b4c3eb;
+    }
+    .progress .bar-translate {
+      background-color: #7bb6d8;
+    }
+    a,
+    .btn-link {
+      color: #e8d4d8 !important;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    color-scheme: dark;
+    ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    input::placeholder,
+    textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    body {
+      background-color: #10161f !important;
+      color: #dce6ee !important;
+    }
+    #left_panel,
+    .nav-tabs,
+    .navbar-inner.editor-navbar,
+    #discussions_control,
+    #main_menu {
+      background-color: #202b3a !important;
+    }
+    #editor-center-layout,
+    .editor-pane-inner,
+    #translation_wrapper,
+    #translation_text_container,
+    .texts-to-translate-header,
+    #right_panel,
+    .texts-to-translate-paging,
+    #asset_preview_wrapper.no-preview,
+    .editor-pane-title-and-buttons-helper {
+      background-color: #17202c !important;
+      color: #dce6ee !important;
+    }
+    .body.dark-theme #main_menu .nav-pills > li.active > a {
+      background-color: #8ab4e8;
+    }
+    .progress .bar-validate {
+      background-color: #b4c3eb;
+    }
+    .progress .bar-translate {
+      background-color: #7bb6d8;
+    }
+    a,
+    .btn-link {
+      color: #e8d4d8 !important;
+    }
+  }

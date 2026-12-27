@@ -1,0 +1,366 @@
+/* ==UserStyle==
+@name        Rei Ayanami - Claude
+@description Cold clinical slate & ice-blue Rei Ayanami theme for Claude
+@version     1.0.0
+@match       *://*.claude.ai/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+:root[data-color-version="v2"][data-mode="dark"] {
+    color-scheme: dark;
+    --accent-brand: 196.15384615384613 50.64935064935065% 69.80392156862744%;
+    --accent-000: 196.15384615384613 50.64935064935065% 69.80392156862744%;
+    --accent-100: 196.15384615384613 50.64935064935065% 69.80392156862744%;
+    --accent-200: 196.15384615384613 50.649350649350666% 74.80392156862746%;
+    --accent-900: 196.15384615384613 50.6493506493507% 59.80392156862745%;
+    --accent-main-000: 196.15384615384613 50.64935064935065% 69.80392156862744%;
+    --accent-main-100: 196.15384615384613 50.64935064935065% 69.80392156862744%;
+    --accent-main-200: 196.15384615384613 50.64935064935065% 69.80392156862744%;
+    --accent-main-900: 196.15384615384613 50.64935064935065% 69.80392156862744%;
+    --accent-pro-000: 196.15384615384613 50.64935064935065% 69.80392156862744%;
+    --accent-pro-100: 196.15384615384613 50.64935064935065% 69.80392156862744%;
+    --accent-pro-200: 196.15384615384613 50.64935064935065% 69.80392156862744%;
+    --accent-pro-900: 196.15384615384613 50.64935064935065% 69.80392156862744%;
+    --accent-secondary-000: 196.15384615384613 50.64935064935065% 69.80392156862744%;
+    --accent-secondary-100: 196.15384615384613 50.64935064935065% 69.80392156862744%;
+    --accent-secondary-200: 196.15384615384613 50.64935064935065% 69.80392156862744%;
+    --accent-secondary-900: 196.15384615384613 50.64935064935065% 69.80392156862744%;
+    --bg-000: 214.6153846153846 28.888888888888893% 17.64705882352941%;
+    --bg-100: 214.28571428571428 31.343283582089548% 13.137254901960786%;
+    --bg-200: 216 31.914893617021274% 9.215686274509805%;
+    --bg-300: 214.6153846153846 28.888888888888893% 17.64705882352941%;
+    --bg-400: 214.54545454545453 28.695652173913043% 22.54901960784314%;
+    --bg-500: 213.84615384615384 26.89655172413793% 28.431372549019606%;
+    --brand-000: 196.15384615384613 50.64935064935065% 69.80392156862744%;
+    --brand-100: 196.15384615384613 50.649350649350666% 74.80392156862746%;
+    --brand-200: 196.15384615384613 50.649350649350666% 74.80392156862746%;
+    --brand-900: 215 33.33333333333333% 7.0588235294117645%;
+    --border-000: 214.28571428571428 31.343283582089548% 13.137254901960786%;
+    --border-100: 215 33.33333333333333% 7.0588235294117645%;
+    --border-200: 215 33.33333333333333% 7.0588235294117645%;
+    --border-300: 210 18.269230769230774% 40.78431372549019%;
+    --border-400: 209.23076923076925 16.049382716049383% 47.64705882352941%;
+    --border-500: 208.49999999999997 17.85714285714285% 56.07843137254902%;
+    --danger-000: 351.496062992126 56.95067264573991% 56.27450980392157%;
+    --danger-100: 351.86440677966107 60.824742268041234% 61.96078431372549%;
+    --danger-200: 351.86440677966107 60.824742268041234% 61.96078431372549%;
+    --danger-900: 331.52542372881356 51.30434782608694% 77.45098039215685%;
+    --oncolor-000: 216 31.914893617021267% 4.215686274509804%;
+    --oncolor-100: 216 31.914893617021274% 9.215686274509805%;
+    --oncolor-200: 216 31.914893617021274% 9.215686274509805%;
+    --oncolor-300: 216 31.91489361702126% 14.215686274509803%;
+    --success-000: 145.21739130434784 38.98305084745761% 65.29411764705883%;
+    --success-100: 145.21739130434784 38.98305084745763% 70.29411764705883%;
+    --success-200: 145.21739130434784 38.98305084745763% 70.29411764705883%;
+    --success-900: 145.21739130434784 38.983050847457605% 80.29411764705883%;
+    --text-000: 206.66666666666666 34.61538461538462% 84.80392156862744%;
+    --text-100: 206.66666666666666 34.615384615384606% 89.80392156862746%;
+    --text-200: 206.66666666666666 34.615384615384606% 89.80392156862746%;
+    --text-300: 208.49999999999997 22.471910112359552% 65.09803921568627%;
+    --text-400: 207.6923076923077 27.083333333333353% 81.17647058823529%;
+    --text-500: 208.49999999999997 22.471910112359552% 65.09803921568627%;
+    --warning-000: 40.43478260869565 64.78873239436619% 72.15686274509804%;
+    --warning-100: 40.434782608695635 64.78873239436619% 77.15686274509804%;
+    --warning-200: 40.434782608695635 64.78873239436619% 77.15686274509804%;
+    --warning-900: 40.43478260869567 64.78873239436626% 87.15686274509804%;
+    /* Side bar */
+    /* Code blocks */
+    /* Inline code */
+    /* Tooltip */
+    /* Logo */
+    /* "New chat" plus icon */
+    /* "Subscribe to Pro" and "Create Team Account" buttons */
+    /* Pay monthly/annually buttons */
+    /* Delete conversation button */
+    /* Checkbox */
+    /* "Add writing example" button */
+    /* "Describe your style" list */
+    /* "Be as descriptive as possible..." helper text */
+    /* "Preview with an example..." pills */
+    /* "Previewing with ..." dropdown button */
+    /* White background (e.g., toggle switch thumb) */
+  }
+  :root[data-color-version="v2"][data-mode="dark"] ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  :root[data-color-version="v2"][data-mode="dark"] input::placeholder,
+  :root[data-color-version="v2"][data-mode="dark"] textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  :root[data-color-version="v2"][data-mode="dark"] nav.\!bg-bg-200 {
+    background: #10161f !important;
+  }
+  :root[data-color-version="v2"][data-mode="dark"] .code-block__code {
+    background: #0c1118 !important;
+  }
+  :root[data-color-version="v2"][data-mode="dark"] .code-block__code code {
+    /* Default color */
+    /* Green */
+    /* Yellow */
+    /* Blue */
+    /* Red */
+    /* Magenta */
+    /* Gray */
+  }
+  :root[data-color-version="v2"][data-mode="dark"] .code-block__code code span {
+    color: #dce6ee !important;
+  }
+  :root[data-color-version="v2"][data-mode="dark"] .code-block__code code span.token[style="color: rgb(152, 195, 121);"] {
+    color: #84c9a1 !important;
+  }
+  :root[data-color-version="v2"][data-mode="dark"] .code-block__code code span.token[style="color: rgb(209, 154, 102);"] {
+    color: #e6c88a !important;
+  }
+  :root[data-color-version="v2"][data-mode="dark"] .code-block__code code span.token[style="color: rgb(97, 175, 239);"] {
+    color: #8ab4e8 !important;
+  }
+  :root[data-color-version="v2"][data-mode="dark"] .code-block__code code span.token[style="color: rgb(224, 108, 117);"] {
+    color: #d96373 !important;
+  }
+  :root[data-color-version="v2"][data-mode="dark"] .code-block__code code span.token[style="color: rgb(198, 120, 221);"] {
+    color: #b5a4dc !important;
+  }
+  :root[data-color-version="v2"][data-mode="dark"] .code-block__code code span.token[style="color: rgb(171, 178, 191);"] {
+    color: #7b90a3 !important;
+  }
+  :root[data-color-version="v2"][data-mode="dark"] code.text-danger-000 {
+    color: #8bc4d9 !important;
+  }
+  :root[data-color-version="v2"][data-mode="dark"] div.bg-black\/80 {
+    background: #0c1118 !important;
+  }
+  :root[data-color-version="v2"][data-mode="dark"] div.text-white {
+    color: #dce6ee !important;
+  }
+  :root[data-color-version="v2"][data-mode="dark"] div.text-\[\#D97757\] {
+    color: #8bc4d9 !important;
+  }
+  :root[data-color-version="v2"][data-mode="dark"] div.text-always-white svg {
+    color: #17202c !important;
+  }
+  :root[data-color-version="v2"][data-mode="dark"] button.bg-accent-pro-100 > span.inline-block {
+    color: #17202c !important;
+  }
+  :root[data-color-version="v2"][data-mode="dark"] button.bg-accent-secondary-900 span.text-text-000 {
+    color: #17202c !important;
+  }
+  :root[data-color-version="v2"][data-mode="dark"] button.bg-accent-secondary-900 span.text-text-300 {
+    color: #35465c !important;
+  }
+  :root[data-color-version="v2"][data-mode="dark"] button.bg-accent-secondary-900 div.bg-accent-secondary-000 {
+    background: #51a7c6 !important;
+  }
+  :root[data-color-version="v2"][data-mode="dark"] div.\!text-danger-000.\[\&\[data-highlighted\]\]\:bg-danger-900[data-highlighted] {
+    background: rgba(217, 99, 115, 0.2) !important;
+  }
+  :root[data-color-version="v2"][data-mode="dark"] input[type="checkbox"] + div.bg-bg-000 {
+    background: #dce6ee !important;
+  }
+  :root[data-color-version="v2"][data-mode="dark"] button.\!text-accent-secondary-100.bg-accent-secondary-900 {
+    color: #17202c !important;
+  }
+  :root[data-color-version="v2"][data-mode="dark"] button.\!text-accent-secondary-100.bg-accent-secondary-900:hover {
+    color: #dce6ee !important;
+  }
+  :root[data-color-version="v2"][data-mode="dark"] button.\!bg-accent-secondary-900.text-accent-secondary-000 {
+    color: #17202c !important;
+  }
+  :root[data-color-version="v2"][data-mode="dark"] div.bg-accent-secondary-900.text-text-200 {
+    color: #17202c !important;
+  }
+  :root[data-color-version="v2"][data-mode="dark"] button.hover\:bg-accent-secondary-900.hover\:text-accent-secondary-000 {
+    color: #8bc4d9 !important;
+  }
+  :root[data-color-version="v2"][data-mode="dark"] button.hover\:bg-accent-secondary-900.hover\:text-accent-secondary-000:hover {
+    color: #17202c !important;
+  }
+  :root[data-color-version="v2"][data-mode="dark"] button.\!text-accent-secondary-100.hover\:\!bg-accent-secondary-900 {
+    color: #8bc4d9 !important;
+  }
+  :root[data-color-version="v2"][data-mode="dark"] button.\!text-accent-secondary-100.hover\:\!bg-accent-secondary-900:hover {
+    color: #17202c !important;
+  }
+  :root[data-color-version="v2"][data-mode="dark"] .bg-white {
+    background-color: #dce6ee;
+  }
+  :root[data-color-version="v2"][data-mode="light"] {
+    color-scheme: dark;
+    --accent-brand: 196.15384615384613 50.64935064935065% 69.80392156862744%;
+    --accent-000: 196.15384615384613 50.64935064935065% 69.80392156862744%;
+    --accent-100: 196.15384615384613 50.64935064935065% 69.80392156862744%;
+    --accent-200: 196.15384615384613 50.649350649350666% 74.80392156862746%;
+    --accent-900: 196.15384615384613 50.6493506493507% 59.80392156862745%;
+    --accent-main-000: 196.15384615384613 50.64935064935065% 69.80392156862744%;
+    --accent-main-100: 196.15384615384613 50.64935064935065% 69.80392156862744%;
+    --accent-main-200: 196.15384615384613 50.64935064935065% 69.80392156862744%;
+    --accent-main-900: 196.15384615384613 50.64935064935065% 69.80392156862744%;
+    --accent-pro-000: 196.15384615384613 50.64935064935065% 69.80392156862744%;
+    --accent-pro-100: 196.15384615384613 50.64935064935065% 69.80392156862744%;
+    --accent-pro-200: 196.15384615384613 50.64935064935065% 69.80392156862744%;
+    --accent-pro-900: 196.15384615384613 50.64935064935065% 69.80392156862744%;
+    --accent-secondary-000: 196.15384615384613 50.64935064935065% 69.80392156862744%;
+    --accent-secondary-100: 196.15384615384613 50.64935064935065% 69.80392156862744%;
+    --accent-secondary-200: 196.15384615384613 50.64935064935065% 69.80392156862744%;
+    --accent-secondary-900: 196.15384615384613 50.64935064935065% 69.80392156862744%;
+    --bg-000: 214.6153846153846 28.888888888888893% 17.64705882352941%;
+    --bg-100: 214.28571428571428 31.343283582089548% 13.137254901960786%;
+    --bg-200: 216 31.914893617021274% 9.215686274509805%;
+    --bg-300: 214.6153846153846 28.888888888888893% 17.64705882352941%;
+    --bg-400: 214.54545454545453 28.695652173913043% 22.54901960784314%;
+    --bg-500: 213.84615384615384 26.89655172413793% 28.431372549019606%;
+    --brand-000: 196.15384615384613 50.64935064935065% 69.80392156862744%;
+    --brand-100: 196.15384615384613 50.649350649350666% 74.80392156862746%;
+    --brand-200: 196.15384615384613 50.649350649350666% 74.80392156862746%;
+    --brand-900: 215 33.33333333333333% 7.0588235294117645%;
+    --border-000: 214.28571428571428 31.343283582089548% 13.137254901960786%;
+    --border-100: 215 33.33333333333333% 7.0588235294117645%;
+    --border-200: 215 33.33333333333333% 7.0588235294117645%;
+    --border-300: 210 18.269230769230774% 40.78431372549019%;
+    --border-400: 209.23076923076925 16.049382716049383% 47.64705882352941%;
+    --border-500: 208.49999999999997 17.85714285714285% 56.07843137254902%;
+    --danger-000: 351.496062992126 56.95067264573991% 56.27450980392157%;
+    --danger-100: 351.86440677966107 60.824742268041234% 61.96078431372549%;
+    --danger-200: 351.86440677966107 60.824742268041234% 61.96078431372549%;
+    --danger-900: 331.52542372881356 51.30434782608694% 77.45098039215685%;
+    --oncolor-000: 216 31.914893617021267% 4.215686274509804%;
+    --oncolor-100: 216 31.914893617021274% 9.215686274509805%;
+    --oncolor-200: 216 31.914893617021274% 9.215686274509805%;
+    --oncolor-300: 216 31.91489361702126% 14.215686274509803%;
+    --success-000: 145.21739130434784 38.98305084745761% 65.29411764705883%;
+    --success-100: 145.21739130434784 38.98305084745763% 70.29411764705883%;
+    --success-200: 145.21739130434784 38.98305084745763% 70.29411764705883%;
+    --success-900: 145.21739130434784 38.983050847457605% 80.29411764705883%;
+    --text-000: 206.66666666666666 34.61538461538462% 84.80392156862744%;
+    --text-100: 206.66666666666666 34.615384615384606% 89.80392156862746%;
+    --text-200: 206.66666666666666 34.615384615384606% 89.80392156862746%;
+    --text-300: 208.49999999999997 22.471910112359552% 65.09803921568627%;
+    --text-400: 207.6923076923077 27.083333333333353% 81.17647058823529%;
+    --text-500: 208.49999999999997 22.471910112359552% 65.09803921568627%;
+    --warning-000: 40.43478260869565 64.78873239436619% 72.15686274509804%;
+    --warning-100: 40.434782608695635 64.78873239436619% 77.15686274509804%;
+    --warning-200: 40.434782608695635 64.78873239436619% 77.15686274509804%;
+    --warning-900: 40.43478260869567 64.78873239436626% 87.15686274509804%;
+    /* Side bar */
+    /* Code blocks */
+    /* Inline code */
+    /* Tooltip */
+    /* Logo */
+    /* "New chat" plus icon */
+    /* "Subscribe to Pro" and "Create Team Account" buttons */
+    /* Pay monthly/annually buttons */
+    /* Delete conversation button */
+    /* Checkbox */
+    /* "Add writing example" button */
+    /* "Describe your style" list */
+    /* "Be as descriptive as possible..." helper text */
+    /* "Preview with an example..." pills */
+    /* "Previewing with ..." dropdown button */
+    /* White background (e.g., toggle switch thumb) */
+  }
+  :root[data-color-version="v2"][data-mode="light"] ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  :root[data-color-version="v2"][data-mode="light"] input::placeholder,
+  :root[data-color-version="v2"][data-mode="light"] textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  :root[data-color-version="v2"][data-mode="light"] nav.\!bg-bg-200 {
+    background: #10161f !important;
+  }
+  :root[data-color-version="v2"][data-mode="light"] .code-block__code {
+    background: #0c1118 !important;
+  }
+  :root[data-color-version="v2"][data-mode="light"] .code-block__code code {
+    /* Default color */
+    /* Green */
+    /* Yellow */
+    /* Blue */
+    /* Red */
+    /* Magenta */
+    /* Gray */
+  }
+  :root[data-color-version="v2"][data-mode="light"] .code-block__code code span {
+    color: #dce6ee !important;
+  }
+  :root[data-color-version="v2"][data-mode="light"] .code-block__code code span.token[style="color: rgb(152, 195, 121);"] {
+    color: #84c9a1 !important;
+  }
+  :root[data-color-version="v2"][data-mode="light"] .code-block__code code span.token[style="color: rgb(209, 154, 102);"] {
+    color: #e6c88a !important;
+  }
+  :root[data-color-version="v2"][data-mode="light"] .code-block__code code span.token[style="color: rgb(97, 175, 239);"] {
+    color: #8ab4e8 !important;
+  }
+  :root[data-color-version="v2"][data-mode="light"] .code-block__code code span.token[style="color: rgb(224, 108, 117);"] {
+    color: #d96373 !important;
+  }
+  :root[data-color-version="v2"][data-mode="light"] .code-block__code code span.token[style="color: rgb(198, 120, 221);"] {
+    color: #b5a4dc !important;
+  }
+  :root[data-color-version="v2"][data-mode="light"] .code-block__code code span.token[style="color: rgb(171, 178, 191);"] {
+    color: #7b90a3 !important;
+  }
+  :root[data-color-version="v2"][data-mode="light"] code.text-danger-000 {
+    color: #8bc4d9 !important;
+  }
+  :root[data-color-version="v2"][data-mode="light"] div.bg-black\/80 {
+    background: #0c1118 !important;
+  }
+  :root[data-color-version="v2"][data-mode="light"] div.text-white {
+    color: #dce6ee !important;
+  }
+  :root[data-color-version="v2"][data-mode="light"] div.text-\[\#D97757\] {
+    color: #8bc4d9 !important;
+  }
+  :root[data-color-version="v2"][data-mode="light"] div.text-always-white svg {
+    color: #17202c !important;
+  }
+  :root[data-color-version="v2"][data-mode="light"] button.bg-accent-pro-100 > span.inline-block {
+    color: #17202c !important;
+  }
+  :root[data-color-version="v2"][data-mode="light"] button.bg-accent-secondary-900 span.text-text-000 {
+    color: #17202c !important;
+  }
+  :root[data-color-version="v2"][data-mode="light"] button.bg-accent-secondary-900 span.text-text-300 {
+    color: #35465c !important;
+  }
+  :root[data-color-version="v2"][data-mode="light"] button.bg-accent-secondary-900 div.bg-accent-secondary-000 {
+    background: #51a7c6 !important;
+  }
+  :root[data-color-version="v2"][data-mode="light"] div.\!text-danger-000.\[\&\[data-highlighted\]\]\:bg-danger-900[data-highlighted] {
+    background: rgba(217, 99, 115, 0.2) !important;
+  }
+  :root[data-color-version="v2"][data-mode="light"] input[type="checkbox"] + div.bg-bg-000 {
+    background: #dce6ee !important;
+  }
+  :root[data-color-version="v2"][data-mode="light"] button.\!text-accent-secondary-100.bg-accent-secondary-900 {
+    color: #17202c !important;
+  }
+  :root[data-color-version="v2"][data-mode="light"] button.\!text-accent-secondary-100.bg-accent-secondary-900:hover {
+    color: #dce6ee !important;
+  }
+  :root[data-color-version="v2"][data-mode="light"] button.\!bg-accent-secondary-900.text-accent-secondary-000 {
+    color: #17202c !important;
+  }
+  :root[data-color-version="v2"][data-mode="light"] div.bg-accent-secondary-900.text-text-200 {
+    color: #17202c !important;
+  }
+  :root[data-color-version="v2"][data-mode="light"] button.hover\:bg-accent-secondary-900.hover\:text-accent-secondary-000 {
+    color: #8bc4d9 !important;
+  }
+  :root[data-color-version="v2"][data-mode="light"] button.hover\:bg-accent-secondary-900.hover\:text-accent-secondary-000:hover {
+    color: #17202c !important;
+  }
+  :root[data-color-version="v2"][data-mode="light"] button.\!text-accent-secondary-100.hover\:\!bg-accent-secondary-900 {
+    color: #8bc4d9 !important;
+  }
+  :root[data-color-version="v2"][data-mode="light"] button.\!text-accent-secondary-100.hover\:\!bg-accent-secondary-900:hover {
+    color: #17202c !important;
+  }
+  :root[data-color-version="v2"][data-mode="light"] .bg-white {
+    background-color: #dce6ee;
+  }

@@ -1,0 +1,165 @@
+/* ==UserStyle==
+@name        Rei Ayanami - freedesktop.org
+@description Cold clinical slate & ice-blue Rei Ayanami theme for freedesktop.org
+@version     1.0.0
+@match       *://*.www.freedesktop.org/*
+@match       *://*.specifications.freedesktop.org/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: light) {
+    :root {
+      color-scheme: dark;
+    }
+    :root ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root body {
+      background-color: #17202c;
+      color: #dce6ee;
+    }
+    :root #content h1,
+    :root #content h2,
+    :root #content h3,
+    :root #content h4,
+    :root #content h5,
+    :root #content h6 {
+      color: #8bc4d9;
+    }
+    :root .pageheader {
+      background-color: #10161f;
+      border-color: #0c1118;
+      color: #c2d0dc;
+    }
+    :root .pageheader .actions ul li a,
+    :root input[type="submit"] {
+      background-color: transparent;
+      color: #8bc4d9;
+      border-color: #8bc4d9;
+    }
+    :root input#searchbox {
+      color: #c2d0dc;
+      background-color: #55687b;
+      border-color: #667a8d;
+      box-shadow: none;
+    }
+    :root input#searchbox:focus {
+      border-color: #8bc4d9;
+      outline-color: none;
+      outline-style: none;
+    }
+    :root .headerpath .title {
+      color: #c2d0dc;
+    }
+    :root a:link {
+      color: #8ab4e8;
+    }
+    :root a:visited {
+      color: #b4c3eb;
+    }
+    :root code {
+      background-color: #0c1118;
+      color: #dce6ee;
+    }
+    :root pre {
+      background-color: #10161f;
+      border-color: #202b3a;
+    }
+    :root pre code {
+      background-color: #10161f;
+      color: #dce6ee;
+    }
+    :root hr {
+      border-style: solid;
+      border-color: #29374a;
+    }
+    :root .topnav,
+    :root tr:nth-child(2n+1) {
+      border-color: #202b3a;
+      background-color: #10161f;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+    }
+    :root ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root body {
+      background-color: #17202c;
+      color: #dce6ee;
+    }
+    :root #content h1,
+    :root #content h2,
+    :root #content h3,
+    :root #content h4,
+    :root #content h5,
+    :root #content h6 {
+      color: #8bc4d9;
+    }
+    :root .pageheader {
+      background-color: #10161f;
+      border-color: #0c1118;
+      color: #c2d0dc;
+    }
+    :root .pageheader .actions ul li a,
+    :root input[type="submit"] {
+      background-color: transparent;
+      color: #8bc4d9;
+      border-color: #8bc4d9;
+    }
+    :root input#searchbox {
+      color: #c2d0dc;
+      background-color: #55687b;
+      border-color: #667a8d;
+      box-shadow: none;
+    }
+    :root input#searchbox:focus {
+      border-color: #8bc4d9;
+      outline-color: none;
+      outline-style: none;
+    }
+    :root .headerpath .title {
+      color: #c2d0dc;
+    }
+    :root a:link {
+      color: #8ab4e8;
+    }
+    :root a:visited {
+      color: #b4c3eb;
+    }
+    :root code {
+      background-color: #0c1118;
+      color: #dce6ee;
+    }
+    :root pre {
+      background-color: #10161f;
+      border-color: #202b3a;
+    }
+    :root pre code {
+      background-color: #10161f;
+      color: #dce6ee;
+    }
+    :root hr {
+      border-style: solid;
+      border-color: #29374a;
+    }
+    :root .topnav,
+    :root tr:nth-child(2n+1) {
+      border-color: #202b3a;
+      background-color: #10161f;
+    }
+  }

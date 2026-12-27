@@ -1,0 +1,211 @@
+/* ==UserStyle==
+@name        Rei Ayanami - Nitter
+@description Cold clinical slate & ice-blue Rei Ayanami theme for Nitter
+@version     1.0.0
+@match       *://*.nitter.net/*
+@match       *://*.nitter.unixfox.eu/*
+@match       *://*.nitter.42l.fr/*
+@match       *://*.nitter.fdn.fr/*
+@match       *://*.nitter.1d4.us/*
+@match       *://*.nitter.kavin.rocks/*
+@match       *://*.nitter.namazso.eu/*
+@match       *://*.nitter.hu/*
+@match       *://*.bird.trom.tf/*
+@match       *://*.nitter.it/*
+@match       *://*.twitter.censors.us/*
+@match       *://*.nitter.grimneko.de/*
+@match       *://*.n.hyperborea.cloud/*
+@match       *://*.nitter.ca/*
+@match       *://*.twitter.076.ne.jp/*
+@match       *://*.nitter.mstdn.social/*
+@match       *://*.nitter.fly.dev/*
+@match       *://*.nitter.weiler.rocks/*
+@match       *://*.nitter.sethforprivacy.com/*
+@match       *://*.nttr.stream/*
+@match       *://*.nitter.tiekoetter.com/*
+@match       *://*.nitter.spaceint.fr/*
+@match       *://*.nitter.privacy.com.denitter.mastodon.pro/*
+@match       *://*.nitter.notraxx.chnitter.poast.org/*
+@match       *://*.nitter.bird.froth.zone/*
+@match       *://*.nitter.dcs0.hu/*
+@match       *://*.twitter.beparanoid.de/*
+@match       *://*.n.ramle.be/*
+@match       *://*.nitter.cz/*
+@match       *://*.nitter.privacydev.net/*
+@match       *://*.tweet.lambda.dance/*
+@match       *://*.nitter.kylrth.com/*
+@match       *://*.nitter.oishi-ra.men/*
+@match       *://*.nitter.foss.wtf/*
+@match       *://*.nitter.priv.pw/*
+@match       *://*.t.com.sb/*
+@match       *://*.xcancel.com/*
+@match       *://*.nitter.poast.org/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: light) {
+    :root {
+      color-scheme: dark;
+      /* logo */
+      /* Fix Poll Leader color */
+      /* xcancel "verifying your request" */
+      /* error text color contrast */
+      /* twitter blue verification checkmark contrast */
+    }
+    :root ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root body {
+      --bg_color: #10161f;
+      --fg_color: #dce6ee;
+      --fg_faded: #c2d0dc;
+      --fg_dark: #8bc4d9;
+      --fg_nav: #8bc4d9;
+      --bg_panel: #0c1118;
+      --bg_elements: #17202c;
+      --bg_overlays: #17202c;
+      --bg_hover: #0c1118;
+      --grey: #c2d0dc;
+      --dark_grey: #55687b;
+      --darker_grey: #17202c;
+      --darkest_grey: #10161f;
+      --border_grey: #17202c;
+      --accent: #8bc4d9;
+      --accent_light: #b1d8e6;
+      --accent_dark: #65b0cc;
+      --accent_border: #65b0cc;
+      --play_button: #8bc4d9;
+      --play_button_hover: #8bc4d9;
+      --more_replies_dots: #65b0cc;
+      --error_red: #d96373;
+      --verified_blue: #8ab4e8;
+      --icon_text: #dce6ee;
+      --tab: #dce6ee;
+      --tab_selected: #8bc4d9;
+      --profile_stat: #dce6ee;
+      --verified_government: #92a7ba;
+      --verified_business: #e6c88a;
+      background-color: var(--bg_color);
+      color: var(--fg_color);
+      line-height: 1.3;
+      margin: 0;
+    }
+    :root img.site-logo {
+      content: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22500%22%20height%3D%22500%22%20fill%3D%22none%22%3E%3Cpath%20stroke%3D%22%238bc4d9%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%2220%22%20d%3D%22M145%2041H81v418h78V183.5L355%20459h64V41h-78v275.5z%22/%3E%3C/svg%3E");
+    }
+    :root .poll-meter.leader {
+      color: var(--bg_color);
+    }
+    :root [style="background-color:#1f1f1f;color:#1f1f1f;font-family:Arial,Helvetica,sans-serif;font-size:100%;"] {
+      background: #17202c !important;
+    }
+    :root [style="background-color:#1f1f1f;color:#1f1f1f;font-family:Arial,Helvetica,sans-serif;font-size:100%;"] h1,
+    :root [style="background-color:#1f1f1f;color:#1f1f1f;font-family:Arial,Helvetica,sans-serif;font-size:100%;"] h2,
+    :root [style="background-color:#1f1f1f;color:#1f1f1f;font-family:Arial,Helvetica,sans-serif;font-size:100%;"] p,
+    :root [style="background-color:#1f1f1f;color:#1f1f1f;font-family:Arial,Helvetica,sans-serif;font-size:100%;"] #status {
+      color: #8bc4d9 !important;
+    }
+    :root [style="background-color:#1f1f1f;color:#1f1f1f;font-family:Arial,Helvetica,sans-serif;font-size:100%;"] [style="width:auto;margin:16px auto;border:1px solid #FF6C60;background-color:#1f1f1f;border-radius:3px 3px 3px 3px;padding:10px;"] {
+      background: #17202c !important;
+      border-color: #8bc4d9 !important;
+    }
+    :root .error-panel {
+      color: #0c1118;
+    }
+    :root .error-panel a {
+      color: #0c1118;
+      text-decoration: underline;
+    }
+    :root .verified-icon.blue {
+      color: #0c1118;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      /* logo */
+      /* Fix Poll Leader color */
+      /* xcancel "verifying your request" */
+      /* error text color contrast */
+      /* twitter blue verification checkmark contrast */
+    }
+    :root ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root body {
+      --bg_color: #10161f;
+      --fg_color: #dce6ee;
+      --fg_faded: #c2d0dc;
+      --fg_dark: #8bc4d9;
+      --fg_nav: #8bc4d9;
+      --bg_panel: #0c1118;
+      --bg_elements: #17202c;
+      --bg_overlays: #17202c;
+      --bg_hover: #0c1118;
+      --grey: #c2d0dc;
+      --dark_grey: #55687b;
+      --darker_grey: #17202c;
+      --darkest_grey: #10161f;
+      --border_grey: #17202c;
+      --accent: #8bc4d9;
+      --accent_light: #b1d8e6;
+      --accent_dark: #65b0cc;
+      --accent_border: #65b0cc;
+      --play_button: #8bc4d9;
+      --play_button_hover: #8bc4d9;
+      --more_replies_dots: #65b0cc;
+      --error_red: #d96373;
+      --verified_blue: #8ab4e8;
+      --icon_text: #dce6ee;
+      --tab: #dce6ee;
+      --tab_selected: #8bc4d9;
+      --profile_stat: #dce6ee;
+      --verified_government: #92a7ba;
+      --verified_business: #e6c88a;
+      background-color: var(--bg_color);
+      color: var(--fg_color);
+      line-height: 1.3;
+      margin: 0;
+    }
+    :root img.site-logo {
+      content: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22500%22%20height%3D%22500%22%20fill%3D%22none%22%3E%3Cpath%20stroke%3D%22%238bc4d9%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%2220%22%20d%3D%22M145%2041H81v418h78V183.5L355%20459h64V41h-78v275.5z%22/%3E%3C/svg%3E");
+    }
+    :root .poll-meter.leader {
+      color: var(--bg_color);
+    }
+    :root [style="background-color:#1f1f1f;color:#1f1f1f;font-family:Arial,Helvetica,sans-serif;font-size:100%;"] {
+      background: #17202c !important;
+    }
+    :root [style="background-color:#1f1f1f;color:#1f1f1f;font-family:Arial,Helvetica,sans-serif;font-size:100%;"] h1,
+    :root [style="background-color:#1f1f1f;color:#1f1f1f;font-family:Arial,Helvetica,sans-serif;font-size:100%;"] h2,
+    :root [style="background-color:#1f1f1f;color:#1f1f1f;font-family:Arial,Helvetica,sans-serif;font-size:100%;"] p,
+    :root [style="background-color:#1f1f1f;color:#1f1f1f;font-family:Arial,Helvetica,sans-serif;font-size:100%;"] #status {
+      color: #8bc4d9 !important;
+    }
+    :root [style="background-color:#1f1f1f;color:#1f1f1f;font-family:Arial,Helvetica,sans-serif;font-size:100%;"] [style="width:auto;margin:16px auto;border:1px solid #FF6C60;background-color:#1f1f1f;border-radius:3px 3px 3px 3px;padding:10px;"] {
+      background: #17202c !important;
+      border-color: #8bc4d9 !important;
+    }
+    :root .error-panel {
+      color: #0c1118;
+    }
+    :root .error-panel a {
+      color: #0c1118;
+      text-decoration: underline;
+    }
+    :root .verified-icon.blue {
+      color: #0c1118;
+    }
+  }

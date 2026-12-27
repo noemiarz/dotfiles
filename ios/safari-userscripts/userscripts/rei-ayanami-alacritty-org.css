@@ -1,0 +1,132 @@
+/* ==UserStyle==
+@name        Rei Ayanami - alacritty.org
+@description Cold clinical slate & ice-blue Rei Ayanami theme for alacritty.org
+@version     1.0.0
+@match       *://*.alacritty.org/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: light) {
+    :root {
+      color-scheme: dark;
+    }
+    :root ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root body {
+      color: #dce6ee !important;
+      background-color: #17202c !important;
+    }
+    :root a {
+      color: #8bc4d9 !important;
+    }
+    :root header {
+      background-color: #10161f !important;
+      border-bottom-color: #202b3a !important;
+    }
+    :root header nav > a {
+      color: #dce6ee !important;
+    }
+    :root em {
+      color: #84c9a1 !important;
+    }
+    :root strong,
+    :root strong > a {
+      color: #8ab4e8 !important;
+    }
+    :root #pick-version select {
+      color: #dce6ee !important;
+      background-color: #202b3a;
+      border-color: #55687b;
+    }
+    :root h1 {
+      color: #8bc4d9 !important;
+    }
+    :root a:not([name]) {
+      text-shadow: none !important;
+    }
+    :root code {
+      background-color: #202b3a;
+    }
+    :root video {
+      background-color: #55687b !important;
+    }
+    :root img:not(img#logo-img) {
+      border-color: #55687b !important;
+    }
+    :root img#logo-img {
+      border-color: #10161f !important;
+    }
+    :root kbd {
+      background-color: #29374a !important;
+      border-color: #55687b !important;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+    }
+    :root ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root body {
+      color: #dce6ee !important;
+      background-color: #17202c !important;
+    }
+    :root a {
+      color: #8bc4d9 !important;
+    }
+    :root header {
+      background-color: #10161f !important;
+      border-bottom-color: #202b3a !important;
+    }
+    :root header nav > a {
+      color: #dce6ee !important;
+    }
+    :root em {
+      color: #84c9a1 !important;
+    }
+    :root strong,
+    :root strong > a {
+      color: #8ab4e8 !important;
+    }
+    :root #pick-version select {
+      color: #dce6ee !important;
+      background-color: #202b3a;
+      border-color: #55687b;
+    }
+    :root h1 {
+      color: #8bc4d9 !important;
+    }
+    :root a:not([name]) {
+      text-shadow: none !important;
+    }
+    :root code {
+      background-color: #202b3a;
+    }
+    :root video {
+      background-color: #55687b !important;
+    }
+    :root img:not(img#logo-img) {
+      border-color: #55687b !important;
+    }
+    :root img#logo-img {
+      border-color: #10161f !important;
+    }
+    :root kbd {
+      background-color: #29374a !important;
+      border-color: #55687b !important;
+    }
+  }

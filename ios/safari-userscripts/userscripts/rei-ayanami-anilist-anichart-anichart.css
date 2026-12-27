@@ -1,0 +1,78 @@
+/* ==UserStyle==
+@name        Rei Ayanami - AniList/AniChart (AniChart)
+@description Cold clinical slate & ice-blue Rei Ayanami theme for AniList/AniChart (AniChart)
+@version     1.0.0
+@match       *://*.anichart.net/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+body:not(.site-theme-dark) {
+    color-scheme: dark;
+  }
+  body:not(.site-theme-dark) ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  body:not(.site-theme-dark) input::placeholder,
+  body:not(.site-theme-dark) textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  body:not(.site-theme-dark) .login[data-v-0d5bfbcd],
+  body:not(.site-theme-dark) .login[data-v-0d5bfbcd]:hover {
+    color: #17202c;
+  }
+  body:not(.site-theme-dark) [fill="#3db4f2" i] {
+    fill: #8bc4d9 !important;
+  }
+  body:not(.site-theme-dark) .nav {
+    background: #10161f;
+  }
+  body:not(.site-theme-dark) .external-link {
+    background: #29374a;
+  }
+  body:not(.site-theme-dark) .external-link [stroke="#fff" i] {
+    stroke: #dce6ee !important;
+  }
+  body:not(.site-theme-dark) .external-link .icon,
+  body:not(.site-theme-dark) .dropdown-menu:hover {
+    --color-white: 12, 17, 24;
+  }
+  body:not(.site-theme-dark) [fill="#fff" i] {
+    fill: #0c1118 !important;
+  }
+  .site-theme-dark {
+    color-scheme: dark;
+  }
+  .site-theme-dark ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  .site-theme-dark input::placeholder,
+  .site-theme-dark textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  .site-theme-dark .login[data-v-0d5bfbcd],
+  .site-theme-dark .login[data-v-0d5bfbcd]:hover {
+    color: #17202c;
+  }
+  .site-theme-dark [fill="#3db4f2" i] {
+    fill: #8bc4d9 !important;
+  }
+  .site-theme-dark .nav {
+    background: #10161f;
+  }
+  .site-theme-dark .external-link {
+    background: #29374a;
+  }
+  .site-theme-dark .external-link [stroke="#fff" i] {
+    stroke: #dce6ee !important;
+  }
+  .site-theme-dark .external-link .icon,
+  .site-theme-dark .dropdown-menu:hover {
+    --color-white: 12, 17, 24;
+  }
+  .site-theme-dark [fill="#fff" i] {
+    fill: #0c1118 !important;
+  }

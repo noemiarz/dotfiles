@@ -1,0 +1,428 @@
+/* ==UserStyle==
+@name        Rei Ayanami - ichi.moe
+@description Cold clinical slate & ice-blue Rei Ayanami theme for ichi.moe
+@version     1.0.0
+@match       *://*.ichi.moe/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: light) {
+    :root {
+      color-scheme: dark;
+      /* Options */
+    }
+    :root ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root html,
+    :root body {
+      background: #17202c;
+      color: #dce6ee;
+    }
+    :root footer {
+      color: #c2d0dc;
+    }
+    :root span.query-word:hover {
+      border-color: #e3a8c4;
+    }
+    :root .panel-error {
+      background-color: rgba(217, 99, 115, 0.8);
+    }
+    :root .highlight {
+      background-color: rgba(230, 200, 138, 0.8);
+    }
+    :root .gloss {
+      background-color: #202b3a;
+    }
+    :root .gloss,
+    :root .gloss-rtext {
+      border-color: #55687b;
+    }
+    :root .gloss:target {
+      box-shadow: 0 0 5px #55687b;
+      -webkit-box-shadow: 0 0 5px #55687b;
+      -moz-box-shadow: 0 0 5px #55687b;
+    }
+    :root a {
+      color: #7bb6d8;
+    }
+    :root a.wiktionary-link {
+      color: #dce6ee;
+    }
+    :root a.info-link {
+      color: #dce6ee;
+    }
+    :root a.info-link:hover {
+      border-bottom-color: #7bb6d8;
+    }
+    :root .note-skipped a {
+      color: #c2d0dc;
+    }
+    :root .note-skipped a:hover {
+      border-color: #c2d0dc;
+    }
+    :root .jspDrag {
+      background-color: #35465c;
+    }
+    :root .conj-negative {
+      color: #d96373;
+    }
+    :root .conj-formal {
+      color: #8ab4e8;
+    }
+    :root .pos-desc {
+      color: #84c9a1;
+    }
+    :root .reading-table tr:nth-of-type(2n),
+    :root table.kanji-match tr:nth-of-type(2n) {
+      background: rgba(41, 55, 74, 0.5);
+    }
+    :root .kanji-big a {
+      color: #c2d0dc;
+    }
+    :root .autocomplete-suggestions {
+      border-color: #55687b;
+    }
+    :root .autocomplete-suggestions,
+    :root .autocomplete-selected {
+      background: #202b3a;
+    }
+    :root .autocomplete-suggestions strong {
+      color: #b4c3eb;
+    }
+    :root .autocomplete-group strong {
+      border-bottom-color: #dce6ee;
+    }
+    :root .button {
+      background-color: #7bb6d8;
+      border-color: #7bb6d8;
+      color: #17202c;
+    }
+    :root button:hover,
+    :root button:focus,
+    :root .button:hover,
+    :root .button:focus {
+      background-color: #3079a3;
+      color: #17202c;
+    }
+    :root h1,
+    :root h2,
+    :root h3,
+    :root h4,
+    :root h5,
+    :root h6 {
+      color: #dce6ee;
+    }
+    :root input[type="text"],
+    :root input[type="password"],
+    :root input[type="date"],
+    :root input[type="datetime"],
+    :root input[type="datetime-local"],
+    :root input[type="month"],
+    :root input[type="week"],
+    :root input[type="email"],
+    :root input[type="number"],
+    :root input[type="search"],
+    :root input[type="tel"],
+    :root input[type="time"],
+    :root input[type="url"],
+    :root input[type="color"],
+    :root textarea,
+    :root input[type="file"],
+    :root input[type="checkbox"],
+    :root input[type="radio"],
+    :root select,
+    :root input[type="text"]:focus,
+    :root input[type="password"]:focus,
+    :root input[type="date"]:focus,
+    :root input[type="datetime"]:focus,
+    :root input[type="datetime-local"]:focus,
+    :root input[type="month"]:focus,
+    :root input[type="week"]:focus,
+    :root input[type="email"]:focus,
+    :root input[type="number"]:focus,
+    :root input[type="search"]:focus,
+    :root input[type="tel"]:focus,
+    :root input[type="time"]:focus,
+    :root input[type="url"]:focus,
+    :root input[type="color"]:focus,
+    :root textarea:focus,
+    :root input[type="file"]:focus,
+    :root input[type="checkbox"]:focus,
+    :root input[type="radio"]:focus,
+    :root select:focus {
+      background-color: #202b3a;
+      border-color: #29374a;
+      color: #dce6ee;
+    }
+    :root .header-nav a {
+      color: #e3a8c4;
+    }
+    :root .header-nav a:hover {
+      color: #d06e9d;
+    }
+    :root .jspTrack {
+      background: #29374a;
+    }
+    :root .f-dropdown {
+      background-color: #202b3a;
+      border-color: #c2d0dc;
+    }
+    :root .f-dropdown::before {
+      border-color: transparent transparent #c2d0dc;
+    }
+    :root span.query-pick {
+      color: #dce6ee;
+    }
+    :root .has-tip {
+      color: #c2d0dc;
+      border-color: #667a8d;
+    }
+    :root .has-tip:hover,
+    :root .has-tip:focus {
+      border-bottom-color: #7bb6d8;
+      color: #7bb6d8;
+    }
+    :root label {
+      color: #c2d0dc;
+    }
+    :root table {
+      background: #17202c;
+      background-color: #29374a;
+    }
+    :root table tr th,
+    :root table tr td {
+      color: #c2d0dc;
+    }
+    :root table tr.even,
+    :root table tr.alt,
+    :root table tr:nth-of-type(2n) {
+      background: rgba(41, 55, 74, 0.5);
+    }
+    :root .kanji-table td,
+    :root .reading-table tr ~ tr > td,
+    :root table.kanji-match td,
+    :root tr.match-row-kanji,
+    :root tr.match-row-reading {
+      border-color: #29374a;
+    }
+    :root img {
+      filter: contrast(1.2) opacity(85%);
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      /* Options */
+    }
+    :root ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root html,
+    :root body {
+      background: #17202c;
+      color: #dce6ee;
+    }
+    :root footer {
+      color: #c2d0dc;
+    }
+    :root span.query-word:hover {
+      border-color: #e3a8c4;
+    }
+    :root .panel-error {
+      background-color: rgba(217, 99, 115, 0.8);
+    }
+    :root .highlight {
+      background-color: rgba(230, 200, 138, 0.8);
+    }
+    :root .gloss {
+      background-color: #202b3a;
+    }
+    :root .gloss,
+    :root .gloss-rtext {
+      border-color: #55687b;
+    }
+    :root .gloss:target {
+      box-shadow: 0 0 5px #55687b;
+      -webkit-box-shadow: 0 0 5px #55687b;
+      -moz-box-shadow: 0 0 5px #55687b;
+    }
+    :root a {
+      color: #7bb6d8;
+    }
+    :root a.wiktionary-link {
+      color: #dce6ee;
+    }
+    :root a.info-link {
+      color: #dce6ee;
+    }
+    :root a.info-link:hover {
+      border-bottom-color: #7bb6d8;
+    }
+    :root .note-skipped a {
+      color: #c2d0dc;
+    }
+    :root .note-skipped a:hover {
+      border-color: #c2d0dc;
+    }
+    :root .jspDrag {
+      background-color: #35465c;
+    }
+    :root .conj-negative {
+      color: #d96373;
+    }
+    :root .conj-formal {
+      color: #8ab4e8;
+    }
+    :root .pos-desc {
+      color: #84c9a1;
+    }
+    :root .reading-table tr:nth-of-type(2n),
+    :root table.kanji-match tr:nth-of-type(2n) {
+      background: rgba(41, 55, 74, 0.5);
+    }
+    :root .kanji-big a {
+      color: #c2d0dc;
+    }
+    :root .autocomplete-suggestions {
+      border-color: #55687b;
+    }
+    :root .autocomplete-suggestions,
+    :root .autocomplete-selected {
+      background: #202b3a;
+    }
+    :root .autocomplete-suggestions strong {
+      color: #b4c3eb;
+    }
+    :root .autocomplete-group strong {
+      border-bottom-color: #dce6ee;
+    }
+    :root .button {
+      background-color: #7bb6d8;
+      border-color: #7bb6d8;
+      color: #17202c;
+    }
+    :root button:hover,
+    :root button:focus,
+    :root .button:hover,
+    :root .button:focus {
+      background-color: #3079a3;
+      color: #17202c;
+    }
+    :root h1,
+    :root h2,
+    :root h3,
+    :root h4,
+    :root h5,
+    :root h6 {
+      color: #dce6ee;
+    }
+    :root input[type="text"],
+    :root input[type="password"],
+    :root input[type="date"],
+    :root input[type="datetime"],
+    :root input[type="datetime-local"],
+    :root input[type="month"],
+    :root input[type="week"],
+    :root input[type="email"],
+    :root input[type="number"],
+    :root input[type="search"],
+    :root input[type="tel"],
+    :root input[type="time"],
+    :root input[type="url"],
+    :root input[type="color"],
+    :root textarea,
+    :root input[type="file"],
+    :root input[type="checkbox"],
+    :root input[type="radio"],
+    :root select,
+    :root input[type="text"]:focus,
+    :root input[type="password"]:focus,
+    :root input[type="date"]:focus,
+    :root input[type="datetime"]:focus,
+    :root input[type="datetime-local"]:focus,
+    :root input[type="month"]:focus,
+    :root input[type="week"]:focus,
+    :root input[type="email"]:focus,
+    :root input[type="number"]:focus,
+    :root input[type="search"]:focus,
+    :root input[type="tel"]:focus,
+    :root input[type="time"]:focus,
+    :root input[type="url"]:focus,
+    :root input[type="color"]:focus,
+    :root textarea:focus,
+    :root input[type="file"]:focus,
+    :root input[type="checkbox"]:focus,
+    :root input[type="radio"]:focus,
+    :root select:focus {
+      background-color: #202b3a;
+      border-color: #29374a;
+      color: #dce6ee;
+    }
+    :root .header-nav a {
+      color: #e3a8c4;
+    }
+    :root .header-nav a:hover {
+      color: #d06e9d;
+    }
+    :root .jspTrack {
+      background: #29374a;
+    }
+    :root .f-dropdown {
+      background-color: #202b3a;
+      border-color: #c2d0dc;
+    }
+    :root .f-dropdown::before {
+      border-color: transparent transparent #c2d0dc;
+    }
+    :root span.query-pick {
+      color: #dce6ee;
+    }
+    :root .has-tip {
+      color: #c2d0dc;
+      border-color: #667a8d;
+    }
+    :root .has-tip:hover,
+    :root .has-tip:focus {
+      border-bottom-color: #7bb6d8;
+      color: #7bb6d8;
+    }
+    :root label {
+      color: #c2d0dc;
+    }
+    :root table {
+      background: #17202c;
+      background-color: #29374a;
+    }
+    :root table tr th,
+    :root table tr td {
+      color: #c2d0dc;
+    }
+    :root table tr.even,
+    :root table tr.alt,
+    :root table tr:nth-of-type(2n) {
+      background: rgba(41, 55, 74, 0.5);
+    }
+    :root .kanji-table td,
+    :root .reading-table tr ~ tr > td,
+    :root table.kanji-match td,
+    :root tr.match-row-kanji,
+    :root tr.match-row-reading {
+      border-color: #29374a;
+    }
+    :root img {
+      filter: contrast(1.2) opacity(85%);
+    }
+  }

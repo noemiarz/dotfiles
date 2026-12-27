@@ -1,0 +1,328 @@
+/* ==UserStyle==
+@name        Rei Ayanami - Anonymous Overflow
+@description Cold clinical slate & ice-blue Rei Ayanami theme for Anonymous Overflow
+@version     1.0.0
+@match       *://*.ao.vern.cc/*
+@match       *://*.overflow.adminforge.de/*
+@match       *://*.overflow.floppa.cloud/*
+@match       *://*.overflow.hostux.net/*
+@match       *://*.ao.bloat.cat/*
+@match       *://*.ao.owo.si/*
+@match       *://*.overflow.r4fo.com/*
+@match       *://*.overflow.ducks.party/*
+@match       *://*.anonymousoverflow.privacyredirect.com/*
+@match       *://*.soflow.nerdvpn.de/*
+@match       *://*.overflow.einfachzocken.eu/*
+@match       *://*.anonymousoverflow.catsarch.com/*
+@match       *://*.overflow.darkness.services/*
+@match       *://*.anonflow.aketawi.space/*
+@match       *://*.o.iii.st/*
+@match       *://*.overflow.canine.tools/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+@import url("https://python.catppuccin.com/pygments/catppuccin-variables.important.css");
+  @media (prefers-color-scheme: light) {
+    :root[data-theme="auto"] {
+      color-scheme: dark;
+      --ctp-rosewater: #e8d4d8;
+      --ctp-flamingo: #dfc0c8;
+      --ctp-pink: #e3a8c4;
+      --ctp-mauve: #b5a4dc;
+      --ctp-red: #d96373;
+      --ctp-maroon: #cf5062;
+      --ctp-peach: #df9162;
+      --ctp-yellow: #e6c88a;
+      --ctp-green: #84c9a1;
+      --ctp-teal: #8bc4d9;
+      --ctp-sky: #82cde0;
+      --ctp-sapphire: #7bb6d8;
+      --ctp-blue: #8ab4e8;
+      --ctp-lavender: #b4c3eb;
+      --ctp-text: #dce6ee;
+      --ctp-subtext1: #c2d0dc;
+      --ctp-subtext0: #92a7ba;
+      --ctp-overlay2: #7b90a3;
+      --ctp-overlay1: #667a8d;
+      --ctp-overlay0: #55687b;
+      --ctp-surface2: #35465c;
+      --ctp-surface1: #29374a;
+      --ctp-surface0: #202b3a;
+      --ctp-base: #17202c;
+      --ctp-mantle: #10161f;
+      --ctp-crust: #0c1118;
+      --main-bg: #17202c;
+      --text-color: #dce6ee;
+      --muted-text-color: #92a7ba;
+      --link-color: #8ab4e8;
+      --meta-bg: #29374a;
+      --input-bg: #10161f;
+      --input-bg-hover: #29374a;
+      --divider-color: #55687b;
+    }
+    :root[data-theme="auto"] ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root[data-theme="auto"] input::placeholder,
+    :root[data-theme="auto"] textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root[data-theme="auto"] .view-input:focus {
+      border-color: #35465c;
+    }
+    :root[data-theme="auto"] .answer-link .icon img {
+      background: none;
+      filter: brightness(0) saturate(100%) invert(90%) sepia(30%) saturate(99%) hue-rotate(178deg) brightness(95%) contrast(97%);
+    }
+    :root[data-theme="auto"] .answer-meta.accepted {
+      background-color: #84c9a1;
+      color: #17202c;
+    }
+    :root[data-theme="auto"] .answer-meta.accepted .answer-link .icon img {
+      filter: brightness(0) saturate(100%) invert(20%) sepia(1%) saturate(5221%) hue-rotate(205deg) brightness(97%) contrast(148%);
+    }
+    :root[data-theme="auto"] .sorting img[src="/static/icons/sort.svg"] {
+      filter: brightness(0) saturate(100%) invert(74%) sepia(68%) saturate(1305%) hue-rotate(184deg) brightness(114%) contrast(46%);
+    }
+    :root[data-theme="auto"] .logo {
+      content: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2049%2048%22%3E%3Ccircle%20cx%3D%2214.5%22%20cy%3D%2233.5%22%20r%3D%2214.5%22%20fill%3D%22%238bc4d9%22/%3E%3Ccircle%20cx%3D%2214.5%22%20cy%3D%2214.5%22%20r%3D%2214.5%22%20fill%3D%22%23dce6ee%22/%3E%3Ccircle%20cx%3D%2234.5%22%20cy%3D%2214.5%22%20r%3D%2214.5%22%20fill%3D%22%238bc4d9%22/%3E%3Ccircle%20cx%3D%2234.5%22%20cy%3D%2233.5%22%20r%3D%2214.5%22%20fill%3D%22%23dce6ee%22/%3E%3C/svg%3E");
+    }
+    :root[data-theme="auto"] hr {
+      border-color: #55687b;
+    }
+    :root[data-theme="auto"] .error {
+      background-color: #d96373;
+    }
+    :root[data-theme="auto"] .error,
+    :root[data-theme="auto"] .success {
+      color: #0c1118;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root[data-theme="auto"] {
+      color-scheme: dark;
+      --ctp-rosewater: #e8d4d8;
+      --ctp-flamingo: #dfc0c8;
+      --ctp-pink: #e3a8c4;
+      --ctp-mauve: #b5a4dc;
+      --ctp-red: #d96373;
+      --ctp-maroon: #cf5062;
+      --ctp-peach: #df9162;
+      --ctp-yellow: #e6c88a;
+      --ctp-green: #84c9a1;
+      --ctp-teal: #8bc4d9;
+      --ctp-sky: #82cde0;
+      --ctp-sapphire: #7bb6d8;
+      --ctp-blue: #8ab4e8;
+      --ctp-lavender: #b4c3eb;
+      --ctp-text: #dce6ee;
+      --ctp-subtext1: #c2d0dc;
+      --ctp-subtext0: #92a7ba;
+      --ctp-overlay2: #7b90a3;
+      --ctp-overlay1: #667a8d;
+      --ctp-overlay0: #55687b;
+      --ctp-surface2: #35465c;
+      --ctp-surface1: #29374a;
+      --ctp-surface0: #202b3a;
+      --ctp-base: #17202c;
+      --ctp-mantle: #10161f;
+      --ctp-crust: #0c1118;
+      --main-bg: #17202c;
+      --text-color: #dce6ee;
+      --muted-text-color: #92a7ba;
+      --link-color: #8ab4e8;
+      --meta-bg: #29374a;
+      --input-bg: #10161f;
+      --input-bg-hover: #29374a;
+      --divider-color: #55687b;
+    }
+    :root[data-theme="auto"] ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root[data-theme="auto"] input::placeholder,
+    :root[data-theme="auto"] textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root[data-theme="auto"] .view-input:focus {
+      border-color: #35465c;
+    }
+    :root[data-theme="auto"] .answer-link .icon img {
+      background: none;
+      filter: brightness(0) saturate(100%) invert(90%) sepia(30%) saturate(99%) hue-rotate(178deg) brightness(95%) contrast(97%);
+    }
+    :root[data-theme="auto"] .answer-meta.accepted {
+      background-color: #84c9a1;
+      color: #17202c;
+    }
+    :root[data-theme="auto"] .answer-meta.accepted .answer-link .icon img {
+      filter: brightness(0) saturate(100%) invert(20%) sepia(1%) saturate(5221%) hue-rotate(205deg) brightness(97%) contrast(148%);
+    }
+    :root[data-theme="auto"] .sorting img[src="/static/icons/sort.svg"] {
+      filter: brightness(0) saturate(100%) invert(74%) sepia(68%) saturate(1305%) hue-rotate(184deg) brightness(114%) contrast(46%);
+    }
+    :root[data-theme="auto"] .logo {
+      content: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2049%2048%22%3E%3Ccircle%20cx%3D%2214.5%22%20cy%3D%2233.5%22%20r%3D%2214.5%22%20fill%3D%22%238bc4d9%22/%3E%3Ccircle%20cx%3D%2214.5%22%20cy%3D%2214.5%22%20r%3D%2214.5%22%20fill%3D%22%23dce6ee%22/%3E%3Ccircle%20cx%3D%2234.5%22%20cy%3D%2214.5%22%20r%3D%2214.5%22%20fill%3D%22%238bc4d9%22/%3E%3Ccircle%20cx%3D%2234.5%22%20cy%3D%2233.5%22%20r%3D%2214.5%22%20fill%3D%22%23dce6ee%22/%3E%3C/svg%3E");
+    }
+    :root[data-theme="auto"] hr {
+      border-color: #55687b;
+    }
+    :root[data-theme="auto"] .error {
+      background-color: #d96373;
+    }
+    :root[data-theme="auto"] .error,
+    :root[data-theme="auto"] .success {
+      color: #0c1118;
+    }
+  }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --ctp-rosewater: #e8d4d8;
+    --ctp-flamingo: #dfc0c8;
+    --ctp-pink: #e3a8c4;
+    --ctp-mauve: #b5a4dc;
+    --ctp-red: #d96373;
+    --ctp-maroon: #cf5062;
+    --ctp-peach: #df9162;
+    --ctp-yellow: #e6c88a;
+    --ctp-green: #84c9a1;
+    --ctp-teal: #8bc4d9;
+    --ctp-sky: #82cde0;
+    --ctp-sapphire: #7bb6d8;
+    --ctp-blue: #8ab4e8;
+    --ctp-lavender: #b4c3eb;
+    --ctp-text: #dce6ee;
+    --ctp-subtext1: #c2d0dc;
+    --ctp-subtext0: #92a7ba;
+    --ctp-overlay2: #7b90a3;
+    --ctp-overlay1: #667a8d;
+    --ctp-overlay0: #55687b;
+    --ctp-surface2: #35465c;
+    --ctp-surface1: #29374a;
+    --ctp-surface0: #202b3a;
+    --ctp-base: #17202c;
+    --ctp-mantle: #10161f;
+    --ctp-crust: #0c1118;
+    --main-bg: #17202c;
+    --text-color: #dce6ee;
+    --muted-text-color: #92a7ba;
+    --link-color: #8ab4e8;
+    --meta-bg: #29374a;
+    --input-bg: #10161f;
+    --input-bg-hover: #29374a;
+    --divider-color: #55687b;
+  }
+  :root[data-theme="dark"] ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  :root[data-theme="dark"] input::placeholder,
+  :root[data-theme="dark"] textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  :root[data-theme="dark"] .view-input:focus {
+    border-color: #35465c;
+  }
+  :root[data-theme="dark"] .answer-link .icon img {
+    background: none;
+    filter: brightness(0) saturate(100%) invert(90%) sepia(30%) saturate(99%) hue-rotate(178deg) brightness(95%) contrast(97%);
+  }
+  :root[data-theme="dark"] .answer-meta.accepted {
+    background-color: #84c9a1;
+    color: #17202c;
+  }
+  :root[data-theme="dark"] .answer-meta.accepted .answer-link .icon img {
+    filter: brightness(0) saturate(100%) invert(20%) sepia(1%) saturate(5221%) hue-rotate(205deg) brightness(97%) contrast(148%);
+  }
+  :root[data-theme="dark"] .sorting img[src="/static/icons/sort.svg"] {
+    filter: brightness(0) saturate(100%) invert(74%) sepia(68%) saturate(1305%) hue-rotate(184deg) brightness(114%) contrast(46%);
+  }
+  :root[data-theme="dark"] .logo {
+    content: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2049%2048%22%3E%3Ccircle%20cx%3D%2214.5%22%20cy%3D%2233.5%22%20r%3D%2214.5%22%20fill%3D%22%238bc4d9%22/%3E%3Ccircle%20cx%3D%2214.5%22%20cy%3D%2214.5%22%20r%3D%2214.5%22%20fill%3D%22%23dce6ee%22/%3E%3Ccircle%20cx%3D%2234.5%22%20cy%3D%2214.5%22%20r%3D%2214.5%22%20fill%3D%22%238bc4d9%22/%3E%3Ccircle%20cx%3D%2234.5%22%20cy%3D%2233.5%22%20r%3D%2214.5%22%20fill%3D%22%23dce6ee%22/%3E%3C/svg%3E");
+  }
+  :root[data-theme="dark"] hr {
+    border-color: #55687b;
+  }
+  :root[data-theme="dark"] .error {
+    background-color: #d96373;
+  }
+  :root[data-theme="dark"] .error,
+  :root[data-theme="dark"] .success {
+    color: #0c1118;
+  }
+  :root[data-theme="light"] {
+    color-scheme: dark;
+    --ctp-rosewater: #e8d4d8;
+    --ctp-flamingo: #dfc0c8;
+    --ctp-pink: #e3a8c4;
+    --ctp-mauve: #b5a4dc;
+    --ctp-red: #d96373;
+    --ctp-maroon: #cf5062;
+    --ctp-peach: #df9162;
+    --ctp-yellow: #e6c88a;
+    --ctp-green: #84c9a1;
+    --ctp-teal: #8bc4d9;
+    --ctp-sky: #82cde0;
+    --ctp-sapphire: #7bb6d8;
+    --ctp-blue: #8ab4e8;
+    --ctp-lavender: #b4c3eb;
+    --ctp-text: #dce6ee;
+    --ctp-subtext1: #c2d0dc;
+    --ctp-subtext0: #92a7ba;
+    --ctp-overlay2: #7b90a3;
+    --ctp-overlay1: #667a8d;
+    --ctp-overlay0: #55687b;
+    --ctp-surface2: #35465c;
+    --ctp-surface1: #29374a;
+    --ctp-surface0: #202b3a;
+    --ctp-base: #17202c;
+    --ctp-mantle: #10161f;
+    --ctp-crust: #0c1118;
+    --main-bg: #17202c;
+    --text-color: #dce6ee;
+    --muted-text-color: #92a7ba;
+    --link-color: #8ab4e8;
+    --meta-bg: #29374a;
+    --input-bg: #10161f;
+    --input-bg-hover: #29374a;
+    --divider-color: #55687b;
+  }
+  :root[data-theme="light"] ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  :root[data-theme="light"] input::placeholder,
+  :root[data-theme="light"] textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  :root[data-theme="light"] .view-input:focus {
+    border-color: #35465c;
+  }
+  :root[data-theme="light"] .answer-link .icon img {
+    background: none;
+    filter: brightness(0) saturate(100%) invert(90%) sepia(30%) saturate(99%) hue-rotate(178deg) brightness(95%) contrast(97%);
+  }
+  :root[data-theme="light"] .answer-meta.accepted {
+    background-color: #84c9a1;
+    color: #17202c;
+  }
+  :root[data-theme="light"] .answer-meta.accepted .answer-link .icon img {
+    filter: brightness(0) saturate(100%) invert(20%) sepia(1%) saturate(5221%) hue-rotate(205deg) brightness(97%) contrast(148%);
+  }
+  :root[data-theme="light"] .sorting img[src="/static/icons/sort.svg"] {
+    filter: brightness(0) saturate(100%) invert(74%) sepia(68%) saturate(1305%) hue-rotate(184deg) brightness(114%) contrast(46%);
+  }
+  :root[data-theme="light"] .logo {
+    content: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2049%2048%22%3E%3Ccircle%20cx%3D%2214.5%22%20cy%3D%2233.5%22%20r%3D%2214.5%22%20fill%3D%22%238bc4d9%22/%3E%3Ccircle%20cx%3D%2214.5%22%20cy%3D%2214.5%22%20r%3D%2214.5%22%20fill%3D%22%23dce6ee%22/%3E%3Ccircle%20cx%3D%2234.5%22%20cy%3D%2214.5%22%20r%3D%2214.5%22%20fill%3D%22%238bc4d9%22/%3E%3Ccircle%20cx%3D%2234.5%22%20cy%3D%2233.5%22%20r%3D%2214.5%22%20fill%3D%22%23dce6ee%22/%3E%3C/svg%3E");
+  }
+  :root[data-theme="light"] hr {
+    border-color: #55687b;
+  }
+  :root[data-theme="light"] .error {
+    background-color: #d96373;
+  }
+  :root[data-theme="light"] .error,
+  :root[data-theme="light"] .success {
+    color: #0c1118;
+  }

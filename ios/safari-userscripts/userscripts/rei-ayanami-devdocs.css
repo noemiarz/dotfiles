@@ -1,0 +1,203 @@
+/* ==UserStyle==
+@name        Rei Ayanami - DevDocs
+@description Cold clinical slate & ice-blue Rei Ayanami theme for DevDocs
+@version     1.0.0
+@match       *://*.devdocs.io/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+@import url("https://prismjs.catppuccin.com/variables.important.css");
+  html._theme-default {
+    color-scheme: dark;
+    --ctp-rosewater: #e8d4d8;
+    --ctp-flamingo: #dfc0c8;
+    --ctp-pink: #e3a8c4;
+    --ctp-mauve: #b5a4dc;
+    --ctp-red: #d96373;
+    --ctp-maroon: #cf5062;
+    --ctp-peach: #df9162;
+    --ctp-yellow: #e6c88a;
+    --ctp-green: #84c9a1;
+    --ctp-teal: #8bc4d9;
+    --ctp-sky: #82cde0;
+    --ctp-sapphire: #7bb6d8;
+    --ctp-blue: #8ab4e8;
+    --ctp-lavender: #b4c3eb;
+    --ctp-text: #dce6ee;
+    --ctp-subtext1: #c2d0dc;
+    --ctp-subtext0: #92a7ba;
+    --ctp-overlay2: #7b90a3;
+    --ctp-overlay1: #667a8d;
+    --ctp-overlay0: #55687b;
+    --ctp-surface2: #35465c;
+    --ctp-surface1: #29374a;
+    --ctp-surface0: #202b3a;
+    --ctp-base: #17202c;
+    --ctp-mantle: #10161f;
+    --ctp-crust: #0c1118;
+    --documentBackground: #17202c;
+    --contentBackground: #17202c;
+    --textColor: #dce6ee;
+    --textColorLight: #c2d0dc;
+    --textColorLighter: #92a7ba;
+    --textColorRed: #d96373;
+    --focusBackground: #202b3a;
+    --focusBorder: #29374a;
+    --focusText: #dce6ee;
+    --selectionBackground: #8bc4d9;
+    --selectionText: #17202c;
+    --selectionBorder: #29374a;
+    --highlightBackground: #35465c;
+    --loadingText: #7b90a3;
+    --linkColor: #8ab4e8;
+    --linkColorHover: #82cde0;
+    --headerBackground: #0c1118;
+    --headerBorder: #29374a;
+    --searchTagBackground: #0c1118;
+    --searchBorder: #29374a;
+    --inputFocusBorder: #8bc4d9;
+    --sidebarBackground: #10161f;
+    --sidebarBorder: #29374a;
+    --scrollbarColor: #55687b;
+    --scrollbarColorHover: #667a8d;
+    --boxHeaderBackground: #10161f;
+    --boxHeaderColor: #dce6ee;
+    --boxBackground: #10161f;
+    --boxBorder: #29374a;
+    --boxBorderLight: #29374a;
+    --noteBackground: #202b3a;
+    --noteBorder: #29374a;
+    --noteGreenBackground: rgba(132, 201, 161, 0.3);
+    --noteGreenBorder: #29374a;
+    --noteBlueBackground: rgba(138, 180, 232, 0.3);
+    --noteBlueBorder: #29374a;
+    --noteOrangeBackground: rgba(223, 145, 98, 0.3);
+    --noteOrangeBorder: #29374a;
+    --noteRedBackground: rgba(217, 99, 115, 0.3);
+    --noteRedBorder: #29374a;
+    --notifBackground: #202b3a;
+    --notifBorder: 1px solid #29374a;
+    --notifColor: #dce6ee;
+    --tipBackground: #202b3a;
+    --tipBorder: 1px solid #29374a;
+    --noticeBackground: #202b3a;
+    --noticeBorder: #29374a;
+    --labelBackground: #202b3a;
+  }
+  html._theme-default ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  html._theme-default input::placeholder,
+  html._theme-default textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  html._theme-default ._list-arrow {
+    fill: #55687b;
+    opacity: 1;
+  }
+  html._theme-default ._list-arrow:hover {
+    fill: #667a8d;
+  }
+  html._theme-default ._search > svg {
+    fill: #7b90a3;
+    opacity: 1;
+  }
+  html._theme-dark {
+    color-scheme: dark;
+    --ctp-rosewater: #e8d4d8;
+    --ctp-flamingo: #dfc0c8;
+    --ctp-pink: #e3a8c4;
+    --ctp-mauve: #b5a4dc;
+    --ctp-red: #d96373;
+    --ctp-maroon: #cf5062;
+    --ctp-peach: #df9162;
+    --ctp-yellow: #e6c88a;
+    --ctp-green: #84c9a1;
+    --ctp-teal: #8bc4d9;
+    --ctp-sky: #82cde0;
+    --ctp-sapphire: #7bb6d8;
+    --ctp-blue: #8ab4e8;
+    --ctp-lavender: #b4c3eb;
+    --ctp-text: #dce6ee;
+    --ctp-subtext1: #c2d0dc;
+    --ctp-subtext0: #92a7ba;
+    --ctp-overlay2: #7b90a3;
+    --ctp-overlay1: #667a8d;
+    --ctp-overlay0: #55687b;
+    --ctp-surface2: #35465c;
+    --ctp-surface1: #29374a;
+    --ctp-surface0: #202b3a;
+    --ctp-base: #17202c;
+    --ctp-mantle: #10161f;
+    --ctp-crust: #0c1118;
+    --documentBackground: #17202c;
+    --contentBackground: #17202c;
+    --textColor: #dce6ee;
+    --textColorLight: #c2d0dc;
+    --textColorLighter: #92a7ba;
+    --textColorRed: #d96373;
+    --focusBackground: #202b3a;
+    --focusBorder: #29374a;
+    --focusText: #dce6ee;
+    --selectionBackground: #8bc4d9;
+    --selectionText: #17202c;
+    --selectionBorder: #29374a;
+    --highlightBackground: #35465c;
+    --loadingText: #7b90a3;
+    --linkColor: #8ab4e8;
+    --linkColorHover: #82cde0;
+    --headerBackground: #0c1118;
+    --headerBorder: #29374a;
+    --searchTagBackground: #0c1118;
+    --searchBorder: #29374a;
+    --inputFocusBorder: #8bc4d9;
+    --sidebarBackground: #10161f;
+    --sidebarBorder: #29374a;
+    --scrollbarColor: #55687b;
+    --scrollbarColorHover: #667a8d;
+    --boxHeaderBackground: #10161f;
+    --boxHeaderColor: #dce6ee;
+    --boxBackground: #10161f;
+    --boxBorder: #29374a;
+    --boxBorderLight: #29374a;
+    --noteBackground: #202b3a;
+    --noteBorder: #29374a;
+    --noteGreenBackground: rgba(132, 201, 161, 0.3);
+    --noteGreenBorder: #29374a;
+    --noteBlueBackground: rgba(138, 180, 232, 0.3);
+    --noteBlueBorder: #29374a;
+    --noteOrangeBackground: rgba(223, 145, 98, 0.3);
+    --noteOrangeBorder: #29374a;
+    --noteRedBackground: rgba(217, 99, 115, 0.3);
+    --noteRedBorder: #29374a;
+    --notifBackground: #202b3a;
+    --notifBorder: 1px solid #29374a;
+    --notifColor: #dce6ee;
+    --tipBackground: #202b3a;
+    --tipBorder: 1px solid #29374a;
+    --noticeBackground: #202b3a;
+    --noticeBorder: #29374a;
+    --labelBackground: #202b3a;
+  }
+  html._theme-dark ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  html._theme-dark input::placeholder,
+  html._theme-dark textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  html._theme-dark ._list-arrow {
+    fill: #55687b;
+    opacity: 1;
+  }
+  html._theme-dark ._list-arrow:hover {
+    fill: #667a8d;
+  }
+  html._theme-dark ._search > svg {
+    fill: #7b90a3;
+    opacity: 1;
+  }

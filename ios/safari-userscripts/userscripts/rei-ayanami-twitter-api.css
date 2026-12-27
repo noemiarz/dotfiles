@@ -1,0 +1,145 @@
+/* ==UserStyle==
+@name        Rei Ayanami - Twitter (API)
+@description Cold clinical slate & ice-blue Rei Ayanami theme for Twitter (API)
+@version     1.0.0
+@match       *://*.api.twitter.com/*
+@match       *://*.api.x.com/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: light) {
+    :root html {
+      background: #10161f;
+    }
+    :root #header {
+      color: #92a7ba;
+      background: #17202c;
+      border-bottom-color: #29374a;
+    }
+    :root #header .logo a {
+      border-bottom-color: transparent;
+    }
+    :root #header #session a {
+      background: transparent;
+      color: #92a7ba;
+    }
+    :root #header #session h2 img {
+      border-color: #29374a;
+    }
+    :root .footer {
+      background: #10161f;
+      border-top-color: #29374a;
+    }
+    :root .auth h2 {
+      color: #c2d0dc;
+    }
+    :root .oauth #bd {
+      border-color: #29374a;
+    }
+    :root .app-info h3 img {
+      border-color: #17202c;
+    }
+    :root .permissions.allow strong {
+      color: #84c9a1;
+    }
+    :root .button {
+      background: #55687b;
+      color: #dce6ee;
+      border-color: #29374a;
+    }
+    :root .button:hover {
+      color: #dce6ee;
+      border-color: #29374a;
+      background: #222d3c;
+    }
+    :root .button.selected,
+    :root .follow-button .unfollow .button {
+      background-color: #8bc4d9;
+      color: #0c1118;
+      border-color: #65b0cc;
+    }
+    :root .button.selected:hover,
+    :root .follow-button .unfollow .button:hover {
+      background-color: #65b0cc;
+    }
+    :root .button.selected .app-info,
+    :root .follow-button .unfollow .button .app-info,
+    :root .button.selected #bd h3,
+    :root .follow-button .unfollow .button #bd h3 {
+      color: #92a7ba;
+    }
+    :root .button.selected #ft,
+    :root .follow-button .unfollow .button #ft {
+      color: #55687b;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root html {
+      background: #10161f;
+    }
+    :root #header {
+      color: #92a7ba;
+      background: #17202c;
+      border-bottom-color: #29374a;
+    }
+    :root #header .logo a {
+      border-bottom-color: transparent;
+    }
+    :root #header #session a {
+      background: transparent;
+      color: #92a7ba;
+    }
+    :root #header #session h2 img {
+      border-color: #29374a;
+    }
+    :root .footer {
+      background: #10161f;
+      border-top-color: #29374a;
+    }
+    :root .auth h2 {
+      color: #c2d0dc;
+    }
+    :root .oauth #bd {
+      border-color: #29374a;
+    }
+    :root .app-info h3 img {
+      border-color: #17202c;
+    }
+    :root .permissions.allow strong {
+      color: #84c9a1;
+    }
+    :root .button {
+      background: #55687b;
+      color: #dce6ee;
+      border-color: #29374a;
+    }
+    :root .button:hover {
+      color: #dce6ee;
+      border-color: #29374a;
+      background: #222d3c;
+    }
+    :root .button.selected,
+    :root .follow-button .unfollow .button {
+      background-color: #8bc4d9;
+      color: #0c1118;
+      border-color: #65b0cc;
+    }
+    :root .button.selected:hover,
+    :root .follow-button .unfollow .button:hover {
+      background-color: #65b0cc;
+    }
+    :root .button.selected .app-info,
+    :root .follow-button .unfollow .button .app-info,
+    :root .button.selected #bd h3,
+    :root .follow-button .unfollow .button #bd h3 {
+      color: #92a7ba;
+    }
+    :root .button.selected #ft,
+    :root .follow-button .unfollow .button #ft {
+      color: #55687b;
+    }
+  }

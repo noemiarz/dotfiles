@@ -1,0 +1,732 @@
+/* ==UserStyle==
+@name        Rei Ayanami - Migadu Webmail
+@description Cold clinical slate & ice-blue Rei Ayanami theme for Migadu Webmail
+@version     1.0.0
+@match       *://*.webmail.migadu.com/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: light) {
+    :root {
+      color-scheme: dark;
+      --main-color: #dce6ee;
+      --main-bg-color: #17202c;
+      --border-color: #202b3a;
+      --dropdown-menu-color: #dce6ee;
+      --dropdown-menu-bg-color: #17202c;
+      --dropdown-menu-hover-bg-color: #29374a;
+      --dropdown-menu-hover-color: #dce6ee;
+      --dropdown-menu-disabled-color: #92a7ba;
+      --dropdown-menu-border-clr: #202b3a;
+      --folders-color: #dce6ee;
+      --folders-disabled-color: #35465c;
+      --folders-selected-color: #8ab4e8;
+      --folders-selected-bg-color: rgba(138, 180, 232, 0.1);
+      --folders-focused-color: #8ab4e8;
+      --folders-hover-color: #dce6ee;
+      --folders-hover-bg-color: #17202c;
+      --folders-drop-color: #dce6ee;
+      --settings-menu-color: #dce6ee;
+      --settings-menu-selected-color: #8ab4e8;
+      --settings-menu-selected-bg-color: rgba(138, 180, 232, 0.1);
+      --settings-menu-hover-color: #dce6ee;
+      --settings-menu-hover-bg-color: #17202c;
+      --message-list-toolbar-bg-color: #55687b;
+      --panel-bg-clr: #17202c;
+      --message-header-bg-clr: #10161f;
+      --hr-color: #202b3a;
+      --dialog-bg-clr: #17202c;
+      --dialog-clr: #dce6ee;
+      --tr-hover-bg-clr: #0c1118;
+      --loading-color: #dce6ee;
+      --login-color: #dce6ee;
+      --login-bg-color: #0c1118;
+      --tab-hover-border-clr: #202b3a;
+      --tab-active-bg-clr: #0c1118;
+      --tr-odd-bg-clr: #10161f;
+      /* Login page */
+      /* Inbox */
+      /* Buttons */
+      --btn-clr: #dce6ee;
+      --btn-border-clr: #55687b;
+      /* Links */
+      --link-color: #8ab4e8;
+      /* Inputs */
+      --input-bg-clr: #17202c;
+      --input-border-clr: #202b3a;
+      --input-focus-border-clr: #55687b;
+      --input-clr: #c2d0dc;
+      /* stylelint-disable property-disallowed-list */
+      /* stylelint-enable property-disallowed-list */
+      /* Nothing selected */
+      /* Loading messages */
+      /* Tags */
+      /* Profile pictures */
+      /* Settings */
+      /* Send mail modal */
+      /* Minimize and close icons */
+      /* Email address field */
+      /* Untheme message content */
+    }
+    :root ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root .LoginView .btn,
+    :root .LoginView input {
+      border-color: #202b3a;
+    }
+    :root .LoginView input:focus,
+    :root .LoginView input:hover {
+      border-color: #29374a;
+    }
+    :root .messageItemHeader,
+    :root .bodySubHeader,
+    :root .thm-message-list-top-toolbar,
+    :root .thm-message-list-bottom-toolbar {
+      background: #10161f !important;
+    }
+    :root .btn [class^="icon-"] {
+      color: #dce6ee;
+    }
+    :root .btn.btn-success {
+      background-color: rgba(132, 201, 161, 0.2);
+    }
+    :root .btn.btn-success,
+    :root .btn.btn-success [class^="icon-"] {
+      color: #84c9a1 !important;
+    }
+    :root .btn.btn-success:hover,
+    :root .btn.btn-success:active {
+      background-color: rgba(132, 201, 161, 0.4);
+    }
+    :root .btn.btn-warning {
+      background-color: rgba(230, 200, 138, 0.2);
+    }
+    :root .btn.btn-warning,
+    :root .btn.btn-warning [class^="icon-"] {
+      color: #e6c88a !important;
+    }
+    :root .btn.btn-warning:hover,
+    :root .btn.btn-warning:active {
+      background-color: rgba(230, 200, 138, 0.4);
+    }
+    :root .btn.btn-danger {
+      background-color: rgba(217, 99, 115, 0.2);
+    }
+    :root .btn.btn-danger,
+    :root .btn.btn-danger [class^="icon-"] {
+      color: #d96373 !important;
+    }
+    :root .btn.btn-danger:hover,
+    :root .btn.btn-danger:active {
+      background-color: rgba(217, 99, 115, 0.4);
+    }
+    :root .btn.disabled,
+    :root .btn.disabled.fontastic,
+    :root .btn.disabled .fontastic {
+      color: #202b3a !important;
+    }
+    :root .btn,
+    :root .btn.disabled,
+    :root .btn[disabled],
+    :root .btn.disabled:hover,
+    :root .btn[disabled]:hover {
+      border-color: #202b3a !important;
+      text-shadow: none !important;
+      background-color: #17202c;
+    }
+    :root .btn:hover {
+      background-color: #10161f;
+    }
+    :root #messageItem .b-text-part a:visited {
+      color: #b5a4dc;
+    }
+    :root .select,
+    :root select {
+      background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20height%3D%2210px%22%20width%3D%2215px%22%3E%3Ctext%20x%3D%220%22%20y%3D%2210%22%20fill%3D%22%23c2d0dc%22%3E%E2%96%BE%3C/text%3E%3C/svg%3E") !important;
+    }
+    :root .e-checkbox.material-design input:checked + div {
+      border-color: #61b986;
+    }
+    @keyframes checkmark-to-box {
+      0% {
+        top: -1px;
+        left: 5px;
+        width: 10px;
+        height: 18px;
+        border: 2px solid #61b986;
+        border-width: 0 2px 2px 0;
+        transform: rotate(45deg);
+      }
+      50% {
+        top: 13px;
+        left: 5px;
+        width: 4px;
+        height: 4px;
+        transform: rotate(45deg);
+      }
+      100% {
+        top: 0;
+        left: 0;
+        width: 18px;
+        height: 18px;
+        border: 2px solid #55687b;
+        transform: rotate(0);
+      }
+    }
+    @keyframes box-to-checkmark {
+      0% {
+        top: 0;
+        left: 0;
+        width: 18px;
+        height: 18px;
+        border: 2px solid #55687b;
+        transform: rotate(0);
+      }
+      50% {
+        top: 13px;
+        left: 5px;
+        width: 4px;
+        height: 4px;
+        transform: rotate(45deg);
+      }
+      100% {
+        top: -1px;
+        left: 5px;
+        width: 10px;
+        height: 18px;
+        border: 2px solid #61b986;
+        border-width: 0 2px 2px 0;
+        transform: rotate(45deg);
+      }
+    }
+    :root .messageView .b-message-view-desc,
+    :root #V-PopupsContacts .b-view-content .b-contact-view-desc {
+      color: #55687b;
+    }
+    :root .messageList .b-content .listDragOver,
+    :root .messageList .b-content .listEmptyMessage,
+    :root .messageList .b-content .listError,
+    :root .messageList .b-content .listLoading {
+      color: #55687b;
+    }
+    :root .messageList .b-content .listError {
+      color: #d96373;
+    }
+    :root #messageItem .loading,
+    :root #V-PopupsContacts .b-list-content .listEmptyList,
+    :root #V-PopupsContacts .b-list-content .listEmptyListLoading,
+    :root #V-PopupsContacts .b-list-content .listEmptySearchList {
+      color: #55687b;
+    }
+    :root .icon-spinner {
+      border-color: #29374a;
+      border-top-color: #dce6ee;
+    }
+    :root .iconcolor-green {
+      color: #84c9a1;
+    }
+    :root .iconcolor-red {
+      color: #d96373;
+    }
+    :root .b-folders .is-flagged .flag-icon::after,
+    :root .messageListItem.hasFlaggedSubMessage .flagParent::after,
+    :root .messageListItem.msgflag-\\flagged .flagParent::after {
+      color: #e3ad76;
+    }
+    :root .msgflag-\$important .checkboxMessage {
+      background-color: #d96373;
+    }
+    :root .msgflag-\$important.focused {
+      background-color: rgba(217, 99, 115, 0.3);
+    }
+    :root .msgflag-\$important:not(.focused) {
+      color: #d96373;
+    }
+    :root .msgflag-\$todo .checkboxMessage {
+      background-color: #8ab4e8;
+      color: #dce6ee;
+    }
+    :root .msgflag-\$todo.focused {
+      background-color: rgba(138, 180, 232, 0.3);
+    }
+    :root .msgflag-\$todo:not(.focused) {
+      color: #8ab4e8;
+    }
+    :root .msgflag-\$label5 .checkboxMessage {
+      background-color: #d781aa;
+      color: #dce6ee;
+    }
+    :root .msgflag-\$label4 .checkboxMessage {
+      background-color: #8ab4e8;
+      color: #dce6ee;
+    }
+    :root .msgflag-\$label3 .checkboxMessage {
+      background-color: #84c9a1;
+      color: #dce6ee;
+    }
+    :root .msgflag-\$label2 .checkboxMessage {
+      background-color: #e3ad76;
+      color: #dce6ee;
+    }
+    :root .msgflag-\$label1 .checkboxMessage {
+      background-color: #d96373;
+      color: #dce6ee;
+    }
+    :root .msgflag-\$label5.focused {
+      background-color: rgba(227, 168, 196, 0.3);
+    }
+    :root .msgflag-\$label4.focused {
+      background-color: rgba(138, 180, 232, 0.3);
+    }
+    :root .msgflag-\$label3.focused {
+      background-color: rgba(132, 201, 161, 0.3);
+    }
+    :root .msgflag-\$label2.focused {
+      background-color: rgba(224, 150, 127, 0.3);
+    }
+    :root .msgflag-\$label1.focused {
+      background-color: rgba(217, 99, 115, 0.3);
+    }
+    :root .msgflag-\$label5:not(.focused) {
+      color: #d781aa;
+    }
+    :root .msgflag-\$label4:not(.focused) {
+      color: #8ab4e8;
+    }
+    :root .msgflag-\$label3:not(.focused) {
+      color: #84c9a1;
+    }
+    :root .msgflag-\$label2:not(.focused) {
+      color: #e3ad76;
+    }
+    :root .msgflag-\$label1:not(.focused) {
+      color: #d96373;
+    }
+    :root .messageList .b-content .listSearchDesc {
+      border-bottom-color: #202b3a;
+    }
+    :root #V-Settings-Themes figure.selected {
+      background-color: rgba(132, 201, 161, 0.4);
+      border-color: #dce6ee;
+    }
+    :root #V-Settings-Themes figure:hover {
+      border-color: #202b3a;
+    }
+    :root #V-PopupsContacts .e-contact-item.focused,
+    :root .messageListItem.focused {
+      border-left-color: #35465c;
+      background-color: #202b3a;
+    }
+    :root #V-PopupsContacts .e-contact-item.checked,
+    :root .messageListItem.checked {
+      border-left-color: #b1d8e6;
+    }
+    :root #V-PopupsContacts .e-contact-item.checked.focused,
+    :root .messageListItem.checked.focused,
+    :root #V-PopupsContacts .e-contact-item.selected,
+    :root .messageListItem.selected {
+      border-left-color: #8bc4d9;
+    }
+    :root #V-PopupsContacts .e-contact-item.selected,
+    :root .messageListItem.selected {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root #V-PopupsContacts .e-contact-item {
+      border-left-color: #202b3a;
+    }
+    :root .squire-toolbar,
+    :root #V-PopupsCompose .attachmentAreaParent {
+      border-color: #202b3a;
+    }
+    :root #V-PopupsCompose header {
+      color: #dce6ee;
+    }
+    :root #V-PopupsCompose header div.pull-right a.minimize-custom,
+    :root #V-PopupsCompose .close,
+    :root .close {
+      border-color: #dce6ee;
+      color: #dce6ee;
+    }
+    :root .emailaddresses li[draggable] {
+      background-color: #10161f;
+      border-color: #202b3a;
+      box-shadow: 0 1px 0 rgba(16, 22, 31, 0.75) inset;
+      color: #dce6ee;
+    }
+    :root .emailaddresses li a {
+      color: #202b3a;
+    }
+    :root div:has(> .bodyText) {
+      color: #333;
+      background-color: #fff;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --main-color: #dce6ee;
+      --main-bg-color: #17202c;
+      --border-color: #202b3a;
+      --dropdown-menu-color: #dce6ee;
+      --dropdown-menu-bg-color: #17202c;
+      --dropdown-menu-hover-bg-color: #29374a;
+      --dropdown-menu-hover-color: #dce6ee;
+      --dropdown-menu-disabled-color: #92a7ba;
+      --dropdown-menu-border-clr: #202b3a;
+      --folders-color: #dce6ee;
+      --folders-disabled-color: #35465c;
+      --folders-selected-color: #8ab4e8;
+      --folders-selected-bg-color: rgba(138, 180, 232, 0.1);
+      --folders-focused-color: #8ab4e8;
+      --folders-hover-color: #dce6ee;
+      --folders-hover-bg-color: #17202c;
+      --folders-drop-color: #dce6ee;
+      --settings-menu-color: #dce6ee;
+      --settings-menu-selected-color: #8ab4e8;
+      --settings-menu-selected-bg-color: rgba(138, 180, 232, 0.1);
+      --settings-menu-hover-color: #dce6ee;
+      --settings-menu-hover-bg-color: #17202c;
+      --message-list-toolbar-bg-color: #55687b;
+      --panel-bg-clr: #17202c;
+      --message-header-bg-clr: #10161f;
+      --hr-color: #202b3a;
+      --dialog-bg-clr: #17202c;
+      --dialog-clr: #dce6ee;
+      --tr-hover-bg-clr: #0c1118;
+      --loading-color: #dce6ee;
+      --login-color: #dce6ee;
+      --login-bg-color: #0c1118;
+      --tab-hover-border-clr: #202b3a;
+      --tab-active-bg-clr: #0c1118;
+      --tr-odd-bg-clr: #10161f;
+      /* Login page */
+      /* Inbox */
+      /* Buttons */
+      --btn-clr: #dce6ee;
+      --btn-border-clr: #55687b;
+      /* Links */
+      --link-color: #8ab4e8;
+      /* Inputs */
+      --input-bg-clr: #17202c;
+      --input-border-clr: #202b3a;
+      --input-focus-border-clr: #55687b;
+      --input-clr: #c2d0dc;
+      /* stylelint-disable property-disallowed-list */
+      /* stylelint-enable property-disallowed-list */
+      /* Nothing selected */
+      /* Loading messages */
+      /* Tags */
+      /* Profile pictures */
+      /* Settings */
+      /* Send mail modal */
+      /* Minimize and close icons */
+      /* Email address field */
+      /* Untheme message content */
+    }
+    :root ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root .LoginView .btn,
+    :root .LoginView input {
+      border-color: #202b3a;
+    }
+    :root .LoginView input:focus,
+    :root .LoginView input:hover {
+      border-color: #29374a;
+    }
+    :root .messageItemHeader,
+    :root .bodySubHeader,
+    :root .thm-message-list-top-toolbar,
+    :root .thm-message-list-bottom-toolbar {
+      background: #10161f !important;
+    }
+    :root .btn [class^="icon-"] {
+      color: #dce6ee;
+    }
+    :root .btn.btn-success {
+      background-color: rgba(132, 201, 161, 0.2);
+    }
+    :root .btn.btn-success,
+    :root .btn.btn-success [class^="icon-"] {
+      color: #84c9a1 !important;
+    }
+    :root .btn.btn-success:hover,
+    :root .btn.btn-success:active {
+      background-color: rgba(132, 201, 161, 0.4);
+    }
+    :root .btn.btn-warning {
+      background-color: rgba(230, 200, 138, 0.2);
+    }
+    :root .btn.btn-warning,
+    :root .btn.btn-warning [class^="icon-"] {
+      color: #e6c88a !important;
+    }
+    :root .btn.btn-warning:hover,
+    :root .btn.btn-warning:active {
+      background-color: rgba(230, 200, 138, 0.4);
+    }
+    :root .btn.btn-danger {
+      background-color: rgba(217, 99, 115, 0.2);
+    }
+    :root .btn.btn-danger,
+    :root .btn.btn-danger [class^="icon-"] {
+      color: #d96373 !important;
+    }
+    :root .btn.btn-danger:hover,
+    :root .btn.btn-danger:active {
+      background-color: rgba(217, 99, 115, 0.4);
+    }
+    :root .btn.disabled,
+    :root .btn.disabled.fontastic,
+    :root .btn.disabled .fontastic {
+      color: #202b3a !important;
+    }
+    :root .btn,
+    :root .btn.disabled,
+    :root .btn[disabled],
+    :root .btn.disabled:hover,
+    :root .btn[disabled]:hover {
+      border-color: #202b3a !important;
+      text-shadow: none !important;
+      background-color: #17202c;
+    }
+    :root .btn:hover {
+      background-color: #10161f;
+    }
+    :root #messageItem .b-text-part a:visited {
+      color: #b5a4dc;
+    }
+    :root .select,
+    :root select {
+      background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20height%3D%2210px%22%20width%3D%2215px%22%3E%3Ctext%20x%3D%220%22%20y%3D%2210%22%20fill%3D%22%23c2d0dc%22%3E%E2%96%BE%3C/text%3E%3C/svg%3E") !important;
+    }
+    :root .e-checkbox.material-design input:checked + div {
+      border-color: #61b986;
+    }
+    @keyframes checkmark-to-box {
+      0% {
+        top: -1px;
+        left: 5px;
+        width: 10px;
+        height: 18px;
+        border: 2px solid #61b986;
+        border-width: 0 2px 2px 0;
+        transform: rotate(45deg);
+      }
+      50% {
+        top: 13px;
+        left: 5px;
+        width: 4px;
+        height: 4px;
+        transform: rotate(45deg);
+      }
+      100% {
+        top: 0;
+        left: 0;
+        width: 18px;
+        height: 18px;
+        border: 2px solid #55687b;
+        transform: rotate(0);
+      }
+    }
+    @keyframes box-to-checkmark {
+      0% {
+        top: 0;
+        left: 0;
+        width: 18px;
+        height: 18px;
+        border: 2px solid #55687b;
+        transform: rotate(0);
+      }
+      50% {
+        top: 13px;
+        left: 5px;
+        width: 4px;
+        height: 4px;
+        transform: rotate(45deg);
+      }
+      100% {
+        top: -1px;
+        left: 5px;
+        width: 10px;
+        height: 18px;
+        border: 2px solid #61b986;
+        border-width: 0 2px 2px 0;
+        transform: rotate(45deg);
+      }
+    }
+    :root .messageView .b-message-view-desc,
+    :root #V-PopupsContacts .b-view-content .b-contact-view-desc {
+      color: #55687b;
+    }
+    :root .messageList .b-content .listDragOver,
+    :root .messageList .b-content .listEmptyMessage,
+    :root .messageList .b-content .listError,
+    :root .messageList .b-content .listLoading {
+      color: #55687b;
+    }
+    :root .messageList .b-content .listError {
+      color: #d96373;
+    }
+    :root #messageItem .loading,
+    :root #V-PopupsContacts .b-list-content .listEmptyList,
+    :root #V-PopupsContacts .b-list-content .listEmptyListLoading,
+    :root #V-PopupsContacts .b-list-content .listEmptySearchList {
+      color: #55687b;
+    }
+    :root .icon-spinner {
+      border-color: #29374a;
+      border-top-color: #dce6ee;
+    }
+    :root .iconcolor-green {
+      color: #84c9a1;
+    }
+    :root .iconcolor-red {
+      color: #d96373;
+    }
+    :root .b-folders .is-flagged .flag-icon::after,
+    :root .messageListItem.hasFlaggedSubMessage .flagParent::after,
+    :root .messageListItem.msgflag-\\flagged .flagParent::after {
+      color: #e3ad76;
+    }
+    :root .msgflag-\$important .checkboxMessage {
+      background-color: #d96373;
+    }
+    :root .msgflag-\$important.focused {
+      background-color: rgba(217, 99, 115, 0.3);
+    }
+    :root .msgflag-\$important:not(.focused) {
+      color: #d96373;
+    }
+    :root .msgflag-\$todo .checkboxMessage {
+      background-color: #8ab4e8;
+      color: #dce6ee;
+    }
+    :root .msgflag-\$todo.focused {
+      background-color: rgba(138, 180, 232, 0.3);
+    }
+    :root .msgflag-\$todo:not(.focused) {
+      color: #8ab4e8;
+    }
+    :root .msgflag-\$label5 .checkboxMessage {
+      background-color: #d781aa;
+      color: #dce6ee;
+    }
+    :root .msgflag-\$label4 .checkboxMessage {
+      background-color: #8ab4e8;
+      color: #dce6ee;
+    }
+    :root .msgflag-\$label3 .checkboxMessage {
+      background-color: #84c9a1;
+      color: #dce6ee;
+    }
+    :root .msgflag-\$label2 .checkboxMessage {
+      background-color: #e3ad76;
+      color: #dce6ee;
+    }
+    :root .msgflag-\$label1 .checkboxMessage {
+      background-color: #d96373;
+      color: #dce6ee;
+    }
+    :root .msgflag-\$label5.focused {
+      background-color: rgba(227, 168, 196, 0.3);
+    }
+    :root .msgflag-\$label4.focused {
+      background-color: rgba(138, 180, 232, 0.3);
+    }
+    :root .msgflag-\$label3.focused {
+      background-color: rgba(132, 201, 161, 0.3);
+    }
+    :root .msgflag-\$label2.focused {
+      background-color: rgba(224, 150, 127, 0.3);
+    }
+    :root .msgflag-\$label1.focused {
+      background-color: rgba(217, 99, 115, 0.3);
+    }
+    :root .msgflag-\$label5:not(.focused) {
+      color: #d781aa;
+    }
+    :root .msgflag-\$label4:not(.focused) {
+      color: #8ab4e8;
+    }
+    :root .msgflag-\$label3:not(.focused) {
+      color: #84c9a1;
+    }
+    :root .msgflag-\$label2:not(.focused) {
+      color: #e3ad76;
+    }
+    :root .msgflag-\$label1:not(.focused) {
+      color: #d96373;
+    }
+    :root .messageList .b-content .listSearchDesc {
+      border-bottom-color: #202b3a;
+    }
+    :root #V-Settings-Themes figure.selected {
+      background-color: rgba(132, 201, 161, 0.4);
+      border-color: #dce6ee;
+    }
+    :root #V-Settings-Themes figure:hover {
+      border-color: #202b3a;
+    }
+    :root #V-PopupsContacts .e-contact-item.focused,
+    :root .messageListItem.focused {
+      border-left-color: #35465c;
+      background-color: #202b3a;
+    }
+    :root #V-PopupsContacts .e-contact-item.checked,
+    :root .messageListItem.checked {
+      border-left-color: #b1d8e6;
+    }
+    :root #V-PopupsContacts .e-contact-item.checked.focused,
+    :root .messageListItem.checked.focused,
+    :root #V-PopupsContacts .e-contact-item.selected,
+    :root .messageListItem.selected {
+      border-left-color: #8bc4d9;
+    }
+    :root #V-PopupsContacts .e-contact-item.selected,
+    :root .messageListItem.selected {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root #V-PopupsContacts .e-contact-item {
+      border-left-color: #202b3a;
+    }
+    :root .squire-toolbar,
+    :root #V-PopupsCompose .attachmentAreaParent {
+      border-color: #202b3a;
+    }
+    :root #V-PopupsCompose header {
+      color: #dce6ee;
+    }
+    :root #V-PopupsCompose header div.pull-right a.minimize-custom,
+    :root #V-PopupsCompose .close,
+    :root .close {
+      border-color: #dce6ee;
+      color: #dce6ee;
+    }
+    :root .emailaddresses li[draggable] {
+      background-color: #10161f;
+      border-color: #202b3a;
+      box-shadow: 0 1px 0 rgba(16, 22, 31, 0.75) inset;
+      color: #dce6ee;
+    }
+    :root .emailaddresses li a {
+      color: #202b3a;
+    }
+    :root div:has(> .bodyText) {
+      color: #333;
+      background-color: #fff;
+    }
+  }

@@ -1,0 +1,368 @@
+/* ==UserStyle==
+@name        Rei Ayanami - Twitch (Dashboard)
+@description Cold clinical slate & ice-blue Rei Ayanami theme for Twitch (Dashboard)
+@version     1.0.0
+@match       *://*.dashboard.twitch.tv/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+.tw-root--theme-dark {
+    /* Twitch alerts */
+    /* Analytics */
+    /* Stream Manager */
+    /* Autohost / managed channels list */
+    /* Research */
+    /* Collection thumbnails */
+    /* AutoMod shadow */
+    /* Tables */
+    /* Achievements & activity page */
+    /* Clips player background */
+    /* Announcements button */
+    /* Achievements */
+    /* Stream Manager quick actions */
+    /* Stream Manager statistics */
+  }
+  .tw-root--theme-dark .edit-video-properties-modal__content {
+    --color-background-float: #17202c;
+  }
+  .tw-root--theme-dark .simplebar-content {
+    background-color: #10161f;
+  }
+  .tw-root--theme-dark .scrollable-area--suppress-scroll-x > .simplebar-scroll-content,
+  .tw-root--theme-dark .scrollable-area--suppress-scroll-x > .simplebar-scroll-content > .simplebar-content {
+    background-color: #17202c;
+  }
+  .tw-root--theme-dark .sunlight-page .simplebar-scroll-content .simplebar-content {
+    background-color: #17202c;
+  }
+  .tw-root--theme-dark .info_box_row {
+    background: #0c1118;
+  }
+  .tw-root--theme-dark .info_box_row_label {
+    color: #dce6ee;
+  }
+  .tw-root--theme-dark .video-card-thumbnail__video-state-overlay {
+    color: #dce6ee !important;
+    background: rgba(16, 22, 31, 0.8) !important;
+  }
+  .tw-root--theme-dark .alerts-home-main-wrapper {
+    color: #dce6ee !important;
+  }
+  .tw-root--theme-dark .alerts-home-scrollable-area,
+  .tw-root--theme-dark .alert-boxes-section-border-container {
+    color: #dce6ee !important;
+  }
+  .tw-root--theme-dark .alerts-home-scrollable-area .simplebar-content,
+  .tw-root--theme-dark .alert-boxes-section-border-container .simplebar-content {
+    background: #10161f !important;
+  }
+  .tw-root--theme-dark .alerts-home-scrollable-area .alert-set-card,
+  .tw-root--theme-dark .alert-boxes-section-border-container .alert-set-card {
+    background: #0c1118 !important;
+  }
+  .tw-root--theme-dark .top-stats-tab--active {
+    color: #8bc4d9 !important;
+    box-shadow: 0 calc(var(--border-width-default) * -3) 0 #8bc4d9 inset;
+  }
+  .tw-root--theme-dark .top-stats-tab--active .top-stats-tab__title {
+    color: #8bc4d9 !important;
+  }
+  .tw-root--theme-dark .top-stats-tab:hover {
+    box-shadow: inset 0 -2px 0 #8bc4d9, 0 4px 6px -4px #8bc4d9;
+    background: #17202c !important;
+  }
+  .tw-root--theme-dark .stream-manager--page-view .mosaic-tile .simplebar-content,
+  .tw-root--theme-dark .stream-manager--page-view .stream-manager-edit-mode-item,
+  .tw-root--theme-dark .stream-manager--page-view .stream-manager-edit-mode-stat-item {
+    background: #10161f !important;
+  }
+  .tw-root--theme-dark .dashboard-centered-page {
+    --color-background-alt: #17202c;
+  }
+  .tw-root--theme-dark .dashboard-centered-page .simplebar-scroll-content,
+  .tw-root--theme-dark .dashboard-centered-page .simplebar-content {
+    background: transparent !important;
+  }
+  .tw-root--theme-dark .dashboard-centered-page .autohost-list-item--hovered {
+    color: #dce6ee;
+    background: #17202c;
+  }
+  .tw-root--theme-dark .dashboard-centered-page .autohost-list-item--hovered button svg path {
+    fill: #dce6ee !important;
+  }
+  .tw-root--theme-dark .time-to-stream-tab--active {
+    box-shadow: 0 calc(var(--border-width-default) * -3) 0 #8bc4d9 inset;
+  }
+  .tw-root--theme-dark .collection-preview-image__wrapper {
+    color: #dce6ee !important;
+    background: linear-gradient(90deg, rgba(16, 22, 31, 0), #10161f 75%);
+  }
+  .tw-root--theme-dark .automod-level-controls__categories--bottom::after {
+    background-image: linear-gradient(rgba(16, 22, 31, 0), #10161f);
+  }
+  .tw-root--theme-dark .tw-table,
+  .tw-root--theme-dark .tw-table-heading {
+    border-color: #202b3a;
+    background: #0c1118;
+  }
+  .tw-root--theme-dark .ach-sb,
+  .tw-root--theme-dark .activity-page__scrollable .simplebar-content {
+    background: #10161f !important;
+  }
+  .tw-root--theme-dark .clips-player-container {
+    background: #0c1118;
+  }
+  .tw-root--theme-dark .clmgr-table__row:hover {
+    background: #202b3a !important;
+  }
+  .tw-root--theme-dark .announcements-icon--green svg {
+    fill: #84c9a1 !important;
+  }
+  .tw-root--theme-dark .ach-q-item.ach-q-item--expanded {
+    box-shadow: 0 0 0 1px #8bc4d9;
+  }
+  .tw-root--theme-dark .ach-q-item [data-test-selector="is-affiliate-banner"] span,
+  .tw-root--theme-dark .ach-q-item [data-test-selector="is-affiliate-banner"] a {
+    color: #17202c !important;
+  }
+  .tw-root--theme-dark .ach-q-item .quest-progress-bars__incomplete {
+    background-color: #202b3a !important;
+  }
+  .tw-root--theme-dark [data-target="video-card"] {
+    background: #10161f !important;
+  }
+  .tw-root--theme-dark .quick-action,
+  .tw-root--theme-dark .quick-actions-store-card-layout--top {
+    color: #17202c;
+  }
+  .tw-root--theme-dark .quick-action.quick-action--purple,
+  .tw-root--theme-dark .quick-actions-store-card-layout--top.quick-action--purple,
+  .tw-root--theme-dark .quick-action.quick-actions-store-card-layout--purple,
+  .tw-root--theme-dark .quick-actions-store-card-layout--top.quick-actions-store-card-layout--purple {
+    background-color: #b5a4dc;
+  }
+  .tw-root--theme-dark .quick-action.quick-action--blue,
+  .tw-root--theme-dark .quick-actions-store-card-layout--top.quick-action--blue,
+  .tw-root--theme-dark .quick-action.quick-actions-store-card-layout--blue,
+  .tw-root--theme-dark .quick-actions-store-card-layout--top.quick-actions-store-card-layout--blue {
+    background-color: #8ab4e8;
+  }
+  .tw-root--theme-dark .quick-action.quick-action--magenta,
+  .tw-root--theme-dark .quick-actions-store-card-layout--top.quick-action--magenta,
+  .tw-root--theme-dark .quick-action.quick-actions-store-card-layout--magenta,
+  .tw-root--theme-dark .quick-actions-store-card-layout--top.quick-actions-store-card-layout--magenta {
+    background-color: #e3a8c4;
+  }
+  .tw-root--theme-dark .quick-action.quick-action--green,
+  .tw-root--theme-dark .quick-actions-store-card-layout--top.quick-action--green,
+  .tw-root--theme-dark .quick-action.quick-actions-store-card-layout--green,
+  .tw-root--theme-dark .quick-actions-store-card-layout--top.quick-actions-store-card-layout--green {
+    background-color: #84c9a1;
+  }
+  .tw-root--theme-dark .quick-action.quick-action--red,
+  .tw-root--theme-dark .quick-actions-store-card-layout--top.quick-action--red,
+  .tw-root--theme-dark .quick-action.quick-actions-store-card-layout--red,
+  .tw-root--theme-dark .quick-actions-store-card-layout--top.quick-actions-store-card-layout--red {
+    background-color: #d96373;
+  }
+  .tw-root--theme-dark .quick-action.quick-action-layout--disabled,
+  .tw-root--theme-dark .quick-actions-store-card-layout--top.quick-action-layout--disabled {
+    color: #92a7ba;
+    background-color: #202b3a;
+  }
+  .tw-root--theme-dark .sunlight-tile {
+    background-color: #0c1118;
+  }
+  .tw-root--theme-dark .creator-home-card__icon-background--yellow {
+    background-color: #e6c88a;
+  }
+  .tw-root--theme-dark .stream-manager--page-view .mosaic-window-body,
+  .tw-root--theme-dark .sunlight-expanded-nav-drop-down-menu-layout__scrollable-area,
+  .tw-root--theme-dark .sunlight-collapsed-nav-drop-down-menu__scrollable-area {
+    background-color: #10161f;
+  }
+  .tw-root--theme-dark [class*="progressContainer--"] {
+    background-color: #202b3a;
+  }
+  .tw-root--theme-light {
+    /* Twitch alerts */
+    /* Analytics */
+    /* Stream Manager */
+    /* Autohost / managed channels list */
+    /* Research */
+    /* Collection thumbnails */
+    /* AutoMod shadow */
+    /* Tables */
+    /* Achievements & activity page */
+    /* Clips player background */
+    /* Announcements button */
+    /* Achievements */
+    /* Stream Manager quick actions */
+    /* Stream Manager statistics */
+  }
+  .tw-root--theme-light .edit-video-properties-modal__content {
+    --color-background-float: #17202c;
+  }
+  .tw-root--theme-light .simplebar-content {
+    background-color: #10161f;
+  }
+  .tw-root--theme-light .scrollable-area--suppress-scroll-x > .simplebar-scroll-content,
+  .tw-root--theme-light .scrollable-area--suppress-scroll-x > .simplebar-scroll-content > .simplebar-content {
+    background-color: #17202c;
+  }
+  .tw-root--theme-light .sunlight-page .simplebar-scroll-content .simplebar-content {
+    background-color: #17202c;
+  }
+  .tw-root--theme-light .info_box_row {
+    background: #0c1118;
+  }
+  .tw-root--theme-light .info_box_row_label {
+    color: #dce6ee;
+  }
+  .tw-root--theme-light .video-card-thumbnail__video-state-overlay {
+    color: #dce6ee !important;
+    background: rgba(16, 22, 31, 0.8) !important;
+  }
+  .tw-root--theme-light .alerts-home-main-wrapper {
+    color: #dce6ee !important;
+  }
+  .tw-root--theme-light .alerts-home-scrollable-area,
+  .tw-root--theme-light .alert-boxes-section-border-container {
+    color: #dce6ee !important;
+  }
+  .tw-root--theme-light .alerts-home-scrollable-area .simplebar-content,
+  .tw-root--theme-light .alert-boxes-section-border-container .simplebar-content {
+    background: #10161f !important;
+  }
+  .tw-root--theme-light .alerts-home-scrollable-area .alert-set-card,
+  .tw-root--theme-light .alert-boxes-section-border-container .alert-set-card {
+    background: #0c1118 !important;
+  }
+  .tw-root--theme-light .top-stats-tab--active {
+    color: #8bc4d9 !important;
+    box-shadow: 0 calc(var(--border-width-default) * -3) 0 #8bc4d9 inset;
+  }
+  .tw-root--theme-light .top-stats-tab--active .top-stats-tab__title {
+    color: #8bc4d9 !important;
+  }
+  .tw-root--theme-light .top-stats-tab:hover {
+    box-shadow: inset 0 -2px 0 #8bc4d9, 0 4px 6px -4px #8bc4d9;
+    background: #17202c !important;
+  }
+  .tw-root--theme-light .stream-manager--page-view .mosaic-tile .simplebar-content,
+  .tw-root--theme-light .stream-manager--page-view .stream-manager-edit-mode-item,
+  .tw-root--theme-light .stream-manager--page-view .stream-manager-edit-mode-stat-item {
+    background: #10161f !important;
+  }
+  .tw-root--theme-light .dashboard-centered-page {
+    --color-background-alt: #17202c;
+  }
+  .tw-root--theme-light .dashboard-centered-page .simplebar-scroll-content,
+  .tw-root--theme-light .dashboard-centered-page .simplebar-content {
+    background: transparent !important;
+  }
+  .tw-root--theme-light .dashboard-centered-page .autohost-list-item--hovered {
+    color: #dce6ee;
+    background: #17202c;
+  }
+  .tw-root--theme-light .dashboard-centered-page .autohost-list-item--hovered button svg path {
+    fill: #dce6ee !important;
+  }
+  .tw-root--theme-light .time-to-stream-tab--active {
+    box-shadow: 0 calc(var(--border-width-default) * -3) 0 #8bc4d9 inset;
+  }
+  .tw-root--theme-light .collection-preview-image__wrapper {
+    color: #dce6ee !important;
+    background: linear-gradient(90deg, rgba(16, 22, 31, 0), #10161f 75%);
+  }
+  .tw-root--theme-light .automod-level-controls__categories--bottom::after {
+    background-image: linear-gradient(rgba(16, 22, 31, 0), #10161f);
+  }
+  .tw-root--theme-light .tw-table,
+  .tw-root--theme-light .tw-table-heading {
+    border-color: #202b3a;
+    background: #0c1118;
+  }
+  .tw-root--theme-light .ach-sb,
+  .tw-root--theme-light .activity-page__scrollable .simplebar-content {
+    background: #10161f !important;
+  }
+  .tw-root--theme-light .clips-player-container {
+    background: #0c1118;
+  }
+  .tw-root--theme-light .clmgr-table__row:hover {
+    background: #202b3a !important;
+  }
+  .tw-root--theme-light .announcements-icon--green svg {
+    fill: #84c9a1 !important;
+  }
+  .tw-root--theme-light .ach-q-item.ach-q-item--expanded {
+    box-shadow: 0 0 0 1px #8bc4d9;
+  }
+  .tw-root--theme-light .ach-q-item [data-test-selector="is-affiliate-banner"] span,
+  .tw-root--theme-light .ach-q-item [data-test-selector="is-affiliate-banner"] a {
+    color: #17202c !important;
+  }
+  .tw-root--theme-light .ach-q-item .quest-progress-bars__incomplete {
+    background-color: #202b3a !important;
+  }
+  .tw-root--theme-light [data-target="video-card"] {
+    background: #10161f !important;
+  }
+  .tw-root--theme-light .quick-action,
+  .tw-root--theme-light .quick-actions-store-card-layout--top {
+    color: #17202c;
+  }
+  .tw-root--theme-light .quick-action.quick-action--purple,
+  .tw-root--theme-light .quick-actions-store-card-layout--top.quick-action--purple,
+  .tw-root--theme-light .quick-action.quick-actions-store-card-layout--purple,
+  .tw-root--theme-light .quick-actions-store-card-layout--top.quick-actions-store-card-layout--purple {
+    background-color: #b5a4dc;
+  }
+  .tw-root--theme-light .quick-action.quick-action--blue,
+  .tw-root--theme-light .quick-actions-store-card-layout--top.quick-action--blue,
+  .tw-root--theme-light .quick-action.quick-actions-store-card-layout--blue,
+  .tw-root--theme-light .quick-actions-store-card-layout--top.quick-actions-store-card-layout--blue {
+    background-color: #8ab4e8;
+  }
+  .tw-root--theme-light .quick-action.quick-action--magenta,
+  .tw-root--theme-light .quick-actions-store-card-layout--top.quick-action--magenta,
+  .tw-root--theme-light .quick-action.quick-actions-store-card-layout--magenta,
+  .tw-root--theme-light .quick-actions-store-card-layout--top.quick-actions-store-card-layout--magenta {
+    background-color: #e3a8c4;
+  }
+  .tw-root--theme-light .quick-action.quick-action--green,
+  .tw-root--theme-light .quick-actions-store-card-layout--top.quick-action--green,
+  .tw-root--theme-light .quick-action.quick-actions-store-card-layout--green,
+  .tw-root--theme-light .quick-actions-store-card-layout--top.quick-actions-store-card-layout--green {
+    background-color: #84c9a1;
+  }
+  .tw-root--theme-light .quick-action.quick-action--red,
+  .tw-root--theme-light .quick-actions-store-card-layout--top.quick-action--red,
+  .tw-root--theme-light .quick-action.quick-actions-store-card-layout--red,
+  .tw-root--theme-light .quick-actions-store-card-layout--top.quick-actions-store-card-layout--red {
+    background-color: #d96373;
+  }
+  .tw-root--theme-light .quick-action.quick-action-layout--disabled,
+  .tw-root--theme-light .quick-actions-store-card-layout--top.quick-action-layout--disabled {
+    color: #92a7ba;
+    background-color: #202b3a;
+  }
+  .tw-root--theme-light .sunlight-tile {
+    background-color: #0c1118;
+  }
+  .tw-root--theme-light .creator-home-card__icon-background--yellow {
+    background-color: #e6c88a;
+  }
+  .tw-root--theme-light .stream-manager--page-view .mosaic-window-body,
+  .tw-root--theme-light .sunlight-expanded-nav-drop-down-menu-layout__scrollable-area,
+  .tw-root--theme-light .sunlight-collapsed-nav-drop-down-menu__scrollable-area {
+    background-color: #10161f;
+  }
+  .tw-root--theme-light [class*="progressContainer--"] {
+    background-color: #202b3a;
+  }

@@ -1,0 +1,113 @@
+/* ==UserStyle==
+@name        Rei Ayanami - Shinigami Eyes
+@description Cold clinical slate & ice-blue Rei Ayanami theme for Shinigami Eyes
+@version     1.0.0
+@match       *://*.facebook.com/*
+@match       *://*.youtube.com/*
+@match       *://*.reddit.com/*
+@match       *://*.twitter.com/*
+@match       *://*.x.com/*
+@match       *://*.medium.com/*
+@match       *://*.disqus.com/*
+@match       *://*.tumblr.com/*
+@match       *://*.wikipedia.org/*
+@match       *://*.rationalwiki.org/*
+@match       *://*.cohost.org/*
+@match       *://*.bsky.app/*
+@match       *://*.anarchism.space/*
+@match       *://*.aus.social/*
+@match       *://*.c.im/*
+@match       *://*.chaos.social/*
+@match       *://*.eightpoint.app/*
+@match       *://*.eldritch.cafe/*
+@match       *://*.fosstodon.org/*
+@match       *://*.hachyderm.io/*
+@match       *://*.infosec.exchange/*
+@match       *://*.kolektiva.social/*
+@match       *://*.mas.to/*
+@match       *://*.masto.ai/*
+@match       *://*.chaosfem.tw/*
+@match       *://*.mastodon.art/*
+@match       *://*.mastodon.cloud/*
+@match       *://*.mastodon.green/*
+@match       *://*.mastodon.ie/*
+@match       *://*.mastodon.nz/*
+@match       *://*.mastodon.online/*
+@match       *://*.mastodon.scot/*
+@match       *://*.mastodon.social/*
+@match       *://*.mastodon.world/*
+@match       *://*.mastodon.xyz/*
+@match       *://*.mastodonapp.uk/*
+@match       *://*.meow.social/*
+@match       *://*.mstdn.ca/*
+@match       *://*.mstdn.jp/*
+@match       *://*.mstdn.social/*
+@match       *://*.octodon.social/*
+@match       *://*.ohai.social/*
+@match       *://*.pixelfed.social/*
+@match       *://*.queer.party/*
+@match       *://*.sfba.social/*
+@match       *://*.social.transsafety.network/*
+@match       *://*.tech.lgbt/*
+@match       *://*.techhub.social/*
+@match       *://*.toot.cat/*
+@match       *://*.toot.community/*
+@match       *://*.toot.wales/*
+@match       *://*.vulpine.club/*
+@match       *://*.wandering.shop/*
+@match       *://*.lgbtqia.space/*
+@match       *://*.threads.net/*
+@match       *://*.duckduckgo.com/*
+@match       *://*.bing.com/*
+@match       *://*.google.ar/*
+@match       *://*.google.at/*
+@match       *://*.google.be/*
+@match       *://*.google.ca/*
+@match       *://*.google.ch/*
+@match       *://*.google.co.uk/*
+@match       *://*.google.com/*
+@match       *://*.google.de/*
+@match       *://*.google.dk/*
+@match       *://*.google.es/*
+@match       *://*.google.fi/*
+@match       *://*.google.fr/*
+@match       *://*.google.is/*
+@match       *://*.google.it/*
+@match       *://*.google.no/*
+@match       *://*.google.pt/*
+@match       *://*.google.se/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: light) {
+    :root body {
+      --ShinigamiEyesTFriendly: #84c9a1 !important;
+      --ShinigamiEyesTransphobic: #d96373 !important;
+    }
+    :root .shinigami-eyes-theme-purple-yellow {
+      --ShinigamiEyesTFriendly: #b5a4dc !important;
+      --ShinigamiEyesTransphobic: #e6c88a !important;
+    }
+    :root .shinigami-eyes-theme-cyan-orange {
+      --ShinigamiEyesTFriendly: #7bb6d8 !important;
+      --ShinigamiEyesTransphobic: #df9162 !important;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root body {
+      --ShinigamiEyesTFriendly: #84c9a1 !important;
+      --ShinigamiEyesTransphobic: #d96373 !important;
+    }
+    :root .shinigami-eyes-theme-purple-yellow {
+      --ShinigamiEyesTFriendly: #b5a4dc !important;
+      --ShinigamiEyesTransphobic: #e6c88a !important;
+    }
+    :root .shinigami-eyes-theme-cyan-orange {
+      --ShinigamiEyesTFriendly: #7bb6d8 !important;
+      --ShinigamiEyesTransphobic: #df9162 !important;
+    }
+  }

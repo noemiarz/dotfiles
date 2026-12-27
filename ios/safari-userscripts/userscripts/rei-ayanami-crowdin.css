@@ -1,0 +1,90 @@
+/* ==UserStyle==
+@name        Rei Ayanami - Crowdin
+@description Cold clinical slate & ice-blue Rei Ayanami theme for Crowdin
+@version     1.0.0
+@include     /https://crowdin.com(?!/translate).*/
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: light) {
+    :root {
+      color-scheme: dark;
+    }
+    :root ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root :root:root:root:root:root {
+      --app-bg: #10161f;
+      --body-bg: #17202c;
+      --light-bg: #202b3a;
+      --search-bg: #202b3a;
+      --super-light-bg: #29374a;
+      --body-color: #dce6ee;
+      --link-hover: #84c9a1;
+      --primary: #84c9a1;
+      --secondary: #e8d4d8;
+      --tertiary: #e3a8c4;
+      --primary-btn: #84c9a1;
+      --primary-btn-hover: #8bc4d9;
+      --warning-content: #e6c88a;
+      --info: #8ab4e8;
+      --crowdin-primary-blue-gray-05: #29374a;
+      --crowdin-primary-blue-gray: #55687b;
+    }
+    :root .btn-primary,
+    :root .btn-primary:hover {
+      color: #17202c;
+    }
+    :root .btn-outline-primary,
+    :root .btn-outline-primary:hover {
+      color: #84c9a1;
+      border-color: #84c9a1;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+    }
+    :root ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root :root:root:root:root:root {
+      --app-bg: #10161f;
+      --body-bg: #17202c;
+      --light-bg: #202b3a;
+      --search-bg: #202b3a;
+      --super-light-bg: #29374a;
+      --body-color: #dce6ee;
+      --link-hover: #84c9a1;
+      --primary: #84c9a1;
+      --secondary: #e8d4d8;
+      --tertiary: #e3a8c4;
+      --primary-btn: #84c9a1;
+      --primary-btn-hover: #8bc4d9;
+      --warning-content: #e6c88a;
+      --info: #8ab4e8;
+      --crowdin-primary-blue-gray-05: #29374a;
+      --crowdin-primary-blue-gray: #55687b;
+    }
+    :root .btn-primary,
+    :root .btn-primary:hover {
+      color: #17202c;
+    }
+    :root .btn-outline-primary,
+    :root .btn-outline-primary:hover {
+      color: #84c9a1;
+      border-color: #84c9a1;
+    }
+  }

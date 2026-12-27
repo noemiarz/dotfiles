@@ -1,0 +1,166 @@
+/* ==UserStyle==
+@name        Rei Ayanami - Scalar
+@description Cold clinical slate & ice-blue Rei Ayanami theme for Scalar
+@version     1.0.0
+@match       *://*.scalar.com/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+@import url("https://unpkg.com/@catppuccin/highlightjs@1.0.0/css/catppuccin-variables.important.css");
+  code.hljs {
+    background: none !important;
+  }
+  .light-mode {
+    color-scheme: dark;
+    --ctp-rosewater: #e8d4d8;
+    --ctp-flamingo: #dfc0c8;
+    --ctp-pink: #e3a8c4;
+    --ctp-mauve: #b5a4dc;
+    --ctp-red: #d96373;
+    --ctp-maroon: #cf5062;
+    --ctp-peach: #df9162;
+    --ctp-yellow: #e6c88a;
+    --ctp-green: #84c9a1;
+    --ctp-teal: #8bc4d9;
+    --ctp-sky: #82cde0;
+    --ctp-sapphire: #7bb6d8;
+    --ctp-blue: #8ab4e8;
+    --ctp-lavender: #b4c3eb;
+    --ctp-text: #dce6ee;
+    --ctp-subtext1: #c2d0dc;
+    --ctp-subtext0: #92a7ba;
+    --ctp-overlay2: #7b90a3;
+    --ctp-overlay1: #667a8d;
+    --ctp-overlay0: #55687b;
+    --ctp-surface2: #35465c;
+    --ctp-surface1: #29374a;
+    --ctp-surface0: #202b3a;
+    --ctp-base: #17202c;
+    --ctp-mantle: #10161f;
+    --ctp-crust: #0c1118;
+    --scalar-color-1: #dce6ee;
+    --scalar-color-2: #c2d0dc;
+    --scalar-color-3: #92a7ba;
+    --scalar-color-accent: #8bc4d9;
+    --scalar-background-1: #17202c;
+    --scalar-background-2: #202b3a;
+    --scalar-background-3: #29374a;
+    --scalar-background-accent: rgba(139, 196, 217, 0.12);
+    --scalar-border-color: #29374a;
+    --scalar-color-green: #84c9a1;
+    --scalar-color-red: #d96373;
+    --scalar-color-yellow: #e6c88a;
+    --scalar-color-blue: #8ab4e8;
+    --scalar-color-orange: #df9162;
+    --scalar-color-purple: #b5a4dc;
+    --scalar-selection-1: rgba(139, 196, 217, 0.3);
+    --scalar-button-1: #8bc4d9;
+    --scalar-button-1-hover: #78bad3;
+    --scalar-button-1-color: #17202c;
+    background-color: #17202c;
+  }
+  .light-mode ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  .light-mode input::placeholder,
+  .light-mode textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  .light-mode .sidebar {
+    --scalar-sidebar-background-1: #10161f;
+    --scalar-sidebar-item-hover-background: #202b3a;
+    --scalar-sidebar-item-active-background: rgba(139, 196, 217, 0.1);
+    --scalar-sidebar-color-active: #8bc4d9;
+  }
+  .light-mode .scalar-code-block,
+  .light-mode .t-editor__code {
+    background-color: #10161f;
+  }
+  .light-mode .brightness-lifted {
+    filter: none;
+  }
+  .light-mode .text-white {
+    color: #17202c;
+  }
+  .light-mode .logo {
+    filter: brightness(0) saturate(100%) invert(90%) sepia(30%) saturate(99%) hue-rotate(178deg) brightness(95%) contrast(97%);
+  }
+  .dark-mode {
+    color-scheme: dark;
+    --ctp-rosewater: #e8d4d8;
+    --ctp-flamingo: #dfc0c8;
+    --ctp-pink: #e3a8c4;
+    --ctp-mauve: #b5a4dc;
+    --ctp-red: #d96373;
+    --ctp-maroon: #cf5062;
+    --ctp-peach: #df9162;
+    --ctp-yellow: #e6c88a;
+    --ctp-green: #84c9a1;
+    --ctp-teal: #8bc4d9;
+    --ctp-sky: #82cde0;
+    --ctp-sapphire: #7bb6d8;
+    --ctp-blue: #8ab4e8;
+    --ctp-lavender: #b4c3eb;
+    --ctp-text: #dce6ee;
+    --ctp-subtext1: #c2d0dc;
+    --ctp-subtext0: #92a7ba;
+    --ctp-overlay2: #7b90a3;
+    --ctp-overlay1: #667a8d;
+    --ctp-overlay0: #55687b;
+    --ctp-surface2: #35465c;
+    --ctp-surface1: #29374a;
+    --ctp-surface0: #202b3a;
+    --ctp-base: #17202c;
+    --ctp-mantle: #10161f;
+    --ctp-crust: #0c1118;
+    --scalar-color-1: #dce6ee;
+    --scalar-color-2: #c2d0dc;
+    --scalar-color-3: #92a7ba;
+    --scalar-color-accent: #8bc4d9;
+    --scalar-background-1: #17202c;
+    --scalar-background-2: #202b3a;
+    --scalar-background-3: #29374a;
+    --scalar-background-accent: rgba(139, 196, 217, 0.12);
+    --scalar-border-color: #29374a;
+    --scalar-color-green: #84c9a1;
+    --scalar-color-red: #d96373;
+    --scalar-color-yellow: #e6c88a;
+    --scalar-color-blue: #8ab4e8;
+    --scalar-color-orange: #df9162;
+    --scalar-color-purple: #b5a4dc;
+    --scalar-selection-1: rgba(139, 196, 217, 0.3);
+    --scalar-button-1: #8bc4d9;
+    --scalar-button-1-hover: #78bad3;
+    --scalar-button-1-color: #17202c;
+    background-color: #17202c;
+  }
+  .dark-mode ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  .dark-mode input::placeholder,
+  .dark-mode textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  .dark-mode .sidebar {
+    --scalar-sidebar-background-1: #10161f;
+    --scalar-sidebar-item-hover-background: #202b3a;
+    --scalar-sidebar-item-active-background: rgba(139, 196, 217, 0.1);
+    --scalar-sidebar-color-active: #8bc4d9;
+  }
+  .dark-mode .scalar-code-block,
+  .dark-mode .t-editor__code {
+    background-color: #10161f;
+  }
+  .dark-mode .brightness-lifted {
+    filter: none;
+  }
+  .dark-mode .text-white {
+    color: #17202c;
+  }
+  .dark-mode .logo {
+    filter: brightness(0) saturate(100%) invert(90%) sepia(30%) saturate(99%) hue-rotate(178deg) brightness(95%) contrast(97%);
+  }

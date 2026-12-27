@@ -1,0 +1,322 @@
+/* ==UserStyle==
+@name        Rei Ayanami - Advent Of Code
+@description Cold clinical slate & ice-blue Rei Ayanami theme for Advent Of Code
+@version     1.0.0
+@match       *://*.adventofcode.com/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: light) {
+    :root {
+      color-scheme: dark;
+    }
+    :root ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root body {
+      background: #17202c;
+      color: #dce6ee;
+    }
+    :root body header h1 a,
+    :root body header h1 span {
+      color: #84c9a1;
+      text-shadow: 0 0 2px #84c9a1, 0 0 5px #84c9a1;
+    }
+    :root body a {
+      color: #84c9a1;
+    }
+    :root body .star-count {
+      color: #e6c88a;
+    }
+    :root body .quiet {
+      color: #92a7ba;
+      opacity: 1;
+    }
+    :root body .share,
+    :root body .share:hover,
+    :root body input[type="submit"] {
+      color: #84c9a1;
+    }
+    :root body main article em {
+      color: #dce6ee;
+      text-shadow: 0 0 5px #dce6ee;
+    }
+    :root body main article h2 {
+      color: #dce6ee;
+    }
+    :root body main article input[type="radio"]:checked ~ span,
+    :root body main article input[type="checkbox"]:checked ~ span {
+      color: #dce6ee;
+    }
+    :root body main article input[type="radio"] ~ span:hover,
+    :root body main article input[type="radio"] ~ span:focus,
+    :root body main article input[type="checkbox"]:hover ~ span,
+    :root body main article input[type="checkbox"]:focus ~ span {
+      background-color: #0c1118;
+    }
+    :root body main .supporter-badge {
+      color: #e6c88a;
+    }
+    :root body main .supporter-badge:hover {
+      color: #e6c88a;
+      text-shadow: 0 0 5px #e6c88a;
+    }
+    :root body main .sponsor-badge {
+      color: #8ab4e8;
+    }
+    :root body main .sponsor-badge:hover,
+    :root body main .sponsor-badge:focus {
+      color: #8ab4e8;
+      text-shadow: 0 0 5px #8ab4e8;
+    }
+    :root body main .leaderboard-entry .leaderboard-position {
+      color: #c2d0dc;
+    }
+    :root body main .leaderboard-entry .leaderboard-totalscore {
+      color: #dce6ee;
+    }
+    :root body main .leaderboard-daylinks-selected {
+      color: #dce6ee;
+      text-shadow: 0 0 5px #dce6ee;
+    }
+    :root body main .leaderboard-daylinks-selected:hover {
+      color: #84c9a1;
+    }
+    :root body main .leaderboard-anon {
+      opacity: 1;
+      color: #92a7ba;
+    }
+    :root body main .calendar .calendar-color-w {
+      color: #dce6ee;
+    }
+    :root body main .calendar .calendar-color-s {
+      color: #e6c88a;
+    }
+    :root body main .calendar .calendar-color-c {
+      color: #c2d0dc;
+    }
+    :root body main .calendar .calendar-color-g3 {
+      color: #79c499;
+    }
+    :root body main .calendar .calendar-color-g2 {
+      color: #84c9a1;
+    }
+    :root body main .calendar .calendar-color-g4 {
+      color: #78c498;
+    }
+    :root body main .calendar .calendar-color-u {
+      color: #82cde0;
+    }
+    :root body main .calendar .calendar-color-a {
+      color: #92a7ba;
+    }
+    :root body main .calendar .calendar-color-g1 {
+      color: #7bc59a;
+    }
+    :root body main .calendar .calendar-color-g0 {
+      color: #7dc69c;
+    }
+    :root body main .calendar .calendar-color-l {
+      color: #d96373;
+    }
+    :root body main .calendar .calendar-mark-complete {
+      color: #e6c88a;
+    }
+    :root body main .calendar .calendar-mark-verycomplete {
+      color: #e6c88a;
+    }
+    :root body main .calendar .calendar-day {
+      color: #c2d0dc;
+    }
+    :root body main .calendar #calendar-countdown {
+      color: #c2d0dc;
+    }
+    :root body main .calendar span {
+      color: #202b3a;
+    }
+    :root body main .calendar a {
+      color: #35465c;
+    }
+    :root body main .day-success {
+      color: #e6c88a;
+      text-shadow: 0 0 5px #e6c88a;
+    }
+    :root body main .stats-both {
+      color: #e6c88a;
+    }
+    :root body main .stats-firstonly {
+      color: #55687b;
+    }
+    :root body main a:hover {
+      background-color: #10161f !important;
+    }
+    :root body main input[type="text"],
+    :root body main textarea,
+    :root body main code::before {
+      border-color: #202b3a;
+      background: #0c1118;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+    }
+    :root ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root body {
+      background: #17202c;
+      color: #dce6ee;
+    }
+    :root body header h1 a,
+    :root body header h1 span {
+      color: #84c9a1;
+      text-shadow: 0 0 2px #84c9a1, 0 0 5px #84c9a1;
+    }
+    :root body a {
+      color: #84c9a1;
+    }
+    :root body .star-count {
+      color: #e6c88a;
+    }
+    :root body .quiet {
+      color: #92a7ba;
+      opacity: 1;
+    }
+    :root body .share,
+    :root body .share:hover,
+    :root body input[type="submit"] {
+      color: #84c9a1;
+    }
+    :root body main article em {
+      color: #dce6ee;
+      text-shadow: 0 0 5px #dce6ee;
+    }
+    :root body main article h2 {
+      color: #dce6ee;
+    }
+    :root body main article input[type="radio"]:checked ~ span,
+    :root body main article input[type="checkbox"]:checked ~ span {
+      color: #dce6ee;
+    }
+    :root body main article input[type="radio"] ~ span:hover,
+    :root body main article input[type="radio"] ~ span:focus,
+    :root body main article input[type="checkbox"]:hover ~ span,
+    :root body main article input[type="checkbox"]:focus ~ span {
+      background-color: #0c1118;
+    }
+    :root body main .supporter-badge {
+      color: #e6c88a;
+    }
+    :root body main .supporter-badge:hover {
+      color: #e6c88a;
+      text-shadow: 0 0 5px #e6c88a;
+    }
+    :root body main .sponsor-badge {
+      color: #8ab4e8;
+    }
+    :root body main .sponsor-badge:hover,
+    :root body main .sponsor-badge:focus {
+      color: #8ab4e8;
+      text-shadow: 0 0 5px #8ab4e8;
+    }
+    :root body main .leaderboard-entry .leaderboard-position {
+      color: #c2d0dc;
+    }
+    :root body main .leaderboard-entry .leaderboard-totalscore {
+      color: #dce6ee;
+    }
+    :root body main .leaderboard-daylinks-selected {
+      color: #dce6ee;
+      text-shadow: 0 0 5px #dce6ee;
+    }
+    :root body main .leaderboard-daylinks-selected:hover {
+      color: #84c9a1;
+    }
+    :root body main .leaderboard-anon {
+      opacity: 1;
+      color: #92a7ba;
+    }
+    :root body main .calendar .calendar-color-w {
+      color: #dce6ee;
+    }
+    :root body main .calendar .calendar-color-s {
+      color: #e6c88a;
+    }
+    :root body main .calendar .calendar-color-c {
+      color: #c2d0dc;
+    }
+    :root body main .calendar .calendar-color-g3 {
+      color: #79c499;
+    }
+    :root body main .calendar .calendar-color-g2 {
+      color: #84c9a1;
+    }
+    :root body main .calendar .calendar-color-g4 {
+      color: #78c498;
+    }
+    :root body main .calendar .calendar-color-u {
+      color: #82cde0;
+    }
+    :root body main .calendar .calendar-color-a {
+      color: #92a7ba;
+    }
+    :root body main .calendar .calendar-color-g1 {
+      color: #7bc59a;
+    }
+    :root body main .calendar .calendar-color-g0 {
+      color: #7dc69c;
+    }
+    :root body main .calendar .calendar-color-l {
+      color: #d96373;
+    }
+    :root body main .calendar .calendar-mark-complete {
+      color: #e6c88a;
+    }
+    :root body main .calendar .calendar-mark-verycomplete {
+      color: #e6c88a;
+    }
+    :root body main .calendar .calendar-day {
+      color: #c2d0dc;
+    }
+    :root body main .calendar #calendar-countdown {
+      color: #c2d0dc;
+    }
+    :root body main .calendar span {
+      color: #202b3a;
+    }
+    :root body main .calendar a {
+      color: #35465c;
+    }
+    :root body main .day-success {
+      color: #e6c88a;
+      text-shadow: 0 0 5px #e6c88a;
+    }
+    :root body main .stats-both {
+      color: #e6c88a;
+    }
+    :root body main .stats-firstonly {
+      color: #55687b;
+    }
+    :root body main a:hover {
+      background-color: #10161f !important;
+    }
+    :root body main input[type="text"],
+    :root body main textarea,
+    :root body main code::before {
+      border-color: #202b3a;
+      background: #0c1118;
+    }
+  }

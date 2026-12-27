@@ -1,0 +1,173 @@
+/* ==UserStyle==
+@name        Rei Ayanami - status.cafe
+@description Cold clinical slate & ice-blue Rei Ayanami theme for status.cafe
+@version     1.0.0
+@match       *://*.forum.status.cafe/*
+@include     /https://status\.cafe/(?!users).*/
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: light) {
+    :root {
+      color-scheme: dark;
+      background-color: #17202c;
+    }
+    :root ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root body {
+      background-color: #17202c;
+      color: #dce6ee;
+    }
+    :root textarea {
+      background-color: #10161f;
+      color: #dce6ee;
+      border-color: #29374a;
+      border-style: solid;
+      border-width: 1px;
+      border-radius: 2px;
+      padding: 3px;
+    }
+    :root input {
+      background-color: #10161f;
+      color: #dce6ee;
+      border-color: #29374a;
+      border-style: solid;
+      border-width: 1px;
+      border-radius: 4px;
+      padding: 2px 5px;
+    }
+    :root input :hover {
+      background-color: #0d1118;
+    }
+    :root input :active {
+      background-color: #0c1118;
+      border-color: #202b3a;
+    }
+    :root textarea:hover,
+    :root input:hover {
+      border-color: #202b3a;
+    }
+    :root .flash {
+      background-color: #84c9a1;
+    }
+    :root a:not(.flash a) {
+      color: #8bc4d9;
+    }
+    :root a:visited:not(.flash a) {
+      color: #78bad3;
+    }
+    :root table,
+    :root th,
+    :root td {
+      border-color: #29374a !important;
+    }
+    :root thead {
+      background-color: #29374a;
+      color: #dce6ee;
+    }
+    :root .forum {
+      background-color: #e6c88a;
+    }
+    :root .forum a {
+      color: #5f99e0 !important;
+    }
+    :root tbody,
+    :root .topic > tbody > tr:nth-child(2n) {
+      background-color: #10161f;
+    }
+    :root hr {
+      background-color: #29374a;
+    }
+    :root .signature {
+      border-top-color: #202b3a;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      background-color: #17202c;
+    }
+    :root ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root body {
+      background-color: #17202c;
+      color: #dce6ee;
+    }
+    :root textarea {
+      background-color: #10161f;
+      color: #dce6ee;
+      border-color: #29374a;
+      border-style: solid;
+      border-width: 1px;
+      border-radius: 2px;
+      padding: 3px;
+    }
+    :root input {
+      background-color: #10161f;
+      color: #dce6ee;
+      border-color: #29374a;
+      border-style: solid;
+      border-width: 1px;
+      border-radius: 4px;
+      padding: 2px 5px;
+    }
+    :root input :hover {
+      background-color: #0d1118;
+    }
+    :root input :active {
+      background-color: #0c1118;
+      border-color: #202b3a;
+    }
+    :root textarea:hover,
+    :root input:hover {
+      border-color: #202b3a;
+    }
+    :root .flash {
+      background-color: #84c9a1;
+    }
+    :root a:not(.flash a) {
+      color: #8bc4d9;
+    }
+    :root a:visited:not(.flash a) {
+      color: #78bad3;
+    }
+    :root table,
+    :root th,
+    :root td {
+      border-color: #29374a !important;
+    }
+    :root thead {
+      background-color: #29374a;
+      color: #dce6ee;
+    }
+    :root .forum {
+      background-color: #e6c88a;
+    }
+    :root .forum a {
+      color: #5f99e0 !important;
+    }
+    :root tbody,
+    :root .topic > tbody > tr:nth-child(2n) {
+      background-color: #10161f;
+    }
+    :root hr {
+      background-color: #29374a;
+    }
+    :root .signature {
+      border-top-color: #202b3a;
+    }
+  }

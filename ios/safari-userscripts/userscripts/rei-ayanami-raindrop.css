@@ -1,0 +1,400 @@
+/* ==UserStyle==
+@name        Rei Ayanami - Raindrop
+@description Cold clinical slate & ice-blue Rei Ayanami theme for Raindrop
+@version     1.0.0
+@match       *://*.app.raindrop.io/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+[data-theme="night"] {
+    color-scheme: dark !important;
+  }
+  [data-theme="night"] ::selection {
+    background-color: rgba(139, 196, 217, 0.3) !important;
+  }
+  [data-theme="night"] input::placeholder,
+  [data-theme="night"] textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  [data-theme="night"],
+  [data-theme="night"] [data-theme] {
+    --background-color: #17202c !important;
+    --disable-background-color: #0c1118 !important;
+    --disable-text-color: #667a8d !important;
+    --accent-color: #8bc4d9 !important;
+    --alternative-background-color: #10161f !important;
+    --sidebar-background-color: #10161f !important;
+    --hover-background-color: rgba(85, 104, 123, 0.2) !important;
+    --active-background-color: #29374a !important;
+    --primary-text-color: #dce6ee !important;
+    --secondary-text-color: #92a7ba !important;
+    --shadow-color: rgba(220, 230, 238, 0.1) !important;
+    --shadow-light-color: rgba(220, 230, 238, 0.1) !important;
+    --danger-color: #d96373 !important;
+    --important-color: #d96373 !important;
+    --success-color: #84c9a1 !important;
+    --highlights-color: #b5a4dc !important;
+    --reminder-color: #df9162 !important;
+    --note-color: #e6c88a !important;
+    --article-color: #df9162 !important;
+    --audio-color: #b5a4dc !important;
+    --document-color: #92a7ba !important;
+    --book-color: #e8d4d8 !important;
+    --image-color: #84c9a1 !important;
+    --video-color: #8ab4e8 !important;
+    --broken-color: #cf5062 !important;
+    --duplicate-color: #7bb6d8 !important;
+    --tag-color: #92a7ba !important;
+    --filter-color: #92a7ba !important;
+    color: #dce6ee !important;
+  }
+  [data-theme="night"] [data-variant="active"],
+  [data-theme="night"] [data-theme] [data-variant="active"] {
+    background: rgba(139, 196, 217, 0.1) !important;
+  }
+  [data-theme="night"] [class^="header-"][data-fancy="true"],
+  [data-theme="night"] [data-theme] [class^="header-"][data-fancy="true"] {
+    background: linear-gradient(to bottom, var(--background-color) 30%, rgba(23, 32, 44, 0.6) 100%) !important;
+  }
+  [data-theme="night"] [class^="cover-"] > [class^="more-"],
+  [data-theme="night"] [data-theme] [class^="cover-"] > [class^="more-"] {
+    background: rgba(139, 196, 217, 0.85) !important;
+  }
+  [data-theme="night"] [title="Add Bookmark"],
+  [data-theme="night"] [data-theme] [title="Add Bookmark"] {
+    color: #17202c !important;
+  }
+  [data-theme="night"] [class^="button-"][data-variant="primary"][disabled],
+  [data-theme="night"] [data-theme] [class^="button-"][data-variant="primary"][disabled] {
+    filter: none !important;
+    opacity: 100% !important;
+    background: #55687b !important;
+    color: #0c1118 !important;
+  }
+  [data-theme="night"] [class*="isDropping-"],
+  [data-theme="night"] [data-theme] [class*="isDropping-"] {
+    background-color: rgba(139, 196, 217, 0.1) !important;
+  }
+  [data-theme="night"] .svSidebar,
+  [data-theme="night"] [data-theme] .svSidebar {
+    background: var(--sidebar-background-color) !important;
+  }
+  [data-theme="night"] [href^="https://api.raindrop.io/v1/auth/google"] > span {
+    color: #dce6ee !important;
+  }
+  [data-theme="day"],
+  [data-theme="sunset"] {
+    color-scheme: dark;
+  }
+  [data-theme="day"] ::selection,
+  [data-theme="sunset"] ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  [data-theme="day"] input::placeholder,
+  [data-theme="sunset"] input::placeholder,
+  [data-theme="day"] textarea::placeholder,
+  [data-theme="sunset"] textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  [data-theme="day"],
+  [data-theme="sunset"],
+  [data-theme="day"] [data-theme],
+  [data-theme="sunset"] [data-theme] {
+    --background-color: #17202c;
+    --disable-background-color: #0c1118;
+    --disable-text-color: #667a8d;
+    --accent-color: #8bc4d9;
+    --alternative-background-color: #10161f;
+    --sidebar-background-color: #10161f;
+    --hover-background-color: rgba(85, 104, 123, 0.2);
+    --active-background-color: #29374a;
+    --primary-text-color: #dce6ee;
+    --secondary-text-color: #92a7ba;
+    --shadow-color: rgba(220, 230, 238, 0.1);
+    --shadow-light-color: rgba(220, 230, 238, 0.1);
+    --danger-color: #d96373;
+    --important-color: #d96373;
+    --success-color: #84c9a1;
+    --highlights-color: #b5a4dc;
+    --reminder-color: #df9162;
+    --note-color: #e6c88a;
+    --article-color: #df9162;
+    --audio-color: #b5a4dc;
+    --document-color: #92a7ba;
+    --book-color: #e8d4d8;
+    --image-color: #84c9a1;
+    --video-color: #8ab4e8;
+    --broken-color: #cf5062;
+    --duplicate-color: #7bb6d8;
+    --tag-color: #92a7ba;
+    --filter-color: #92a7ba;
+    color: #dce6ee;
+  }
+  [data-theme="day"] [data-variant="active"],
+  [data-theme="sunset"] [data-variant="active"],
+  [data-theme="day"] [data-theme] [data-variant="active"],
+  [data-theme="sunset"] [data-theme] [data-variant="active"] {
+    background: rgba(139, 196, 217, 0.1) !important;
+  }
+  [data-theme="day"] [class^="header-"][data-fancy="true"],
+  [data-theme="sunset"] [class^="header-"][data-fancy="true"],
+  [data-theme="day"] [data-theme] [class^="header-"][data-fancy="true"],
+  [data-theme="sunset"] [data-theme] [class^="header-"][data-fancy="true"] {
+    background: linear-gradient(to bottom, var(--background-color) 30%, rgba(23, 32, 44, 0.6) 100%);
+  }
+  [data-theme="day"] [class^="cover-"] > [class^="more-"],
+  [data-theme="sunset"] [class^="cover-"] > [class^="more-"],
+  [data-theme="day"] [data-theme] [class^="cover-"] > [class^="more-"],
+  [data-theme="sunset"] [data-theme] [class^="cover-"] > [class^="more-"] {
+    background: rgba(139, 196, 217, 0.85);
+  }
+  [data-theme="day"] [title="Add Bookmark"],
+  [data-theme="sunset"] [title="Add Bookmark"],
+  [data-theme="day"] [data-theme] [title="Add Bookmark"],
+  [data-theme="sunset"] [data-theme] [title="Add Bookmark"] {
+    color: #17202c;
+  }
+  [data-theme="day"] [class^="button-"][data-variant="primary"][disabled],
+  [data-theme="sunset"] [class^="button-"][data-variant="primary"][disabled],
+  [data-theme="day"] [data-theme] [class^="button-"][data-variant="primary"][disabled],
+  [data-theme="sunset"] [data-theme] [class^="button-"][data-variant="primary"][disabled] {
+    filter: none;
+    opacity: 100%;
+    background: #55687b;
+    color: #0c1118;
+  }
+  [data-theme="day"] [class*="isDropping-"],
+  [data-theme="sunset"] [class*="isDropping-"],
+  [data-theme="day"] [data-theme] [class*="isDropping-"],
+  [data-theme="sunset"] [data-theme] [class*="isDropping-"] {
+    background-color: rgba(139, 196, 217, 0.1);
+  }
+  [data-theme="day"] .svSidebar,
+  [data-theme="sunset"] .svSidebar,
+  [data-theme="day"] [data-theme] .svSidebar,
+  [data-theme="sunset"] [data-theme] .svSidebar {
+    background: var(--sidebar-background-color);
+  }
+  [data-theme="day"] [href^="https://api.raindrop.io/v1/auth/google"] > span,
+  [data-theme="sunset"] [href^="https://api.raindrop.io/v1/auth/google"] > span {
+    color: #dce6ee;
+  }
+  [class^="theme-"][data-index="0"],
+  [class^="theme-"][data-index="2"] > [class^="main-"],
+  [class^="theme-"][data-index="3"] {
+    color-scheme: dark !important;
+  }
+  [class^="theme-"][data-index="0"] ::selection,
+  [class^="theme-"][data-index="2"] > [class^="main-"] ::selection,
+  [class^="theme-"][data-index="3"] ::selection {
+    background-color: rgba(139, 196, 217, 0.3) !important;
+  }
+  [class^="theme-"][data-index="0"] input::placeholder,
+  [class^="theme-"][data-index="2"] > [class^="main-"] input::placeholder,
+  [class^="theme-"][data-index="3"] input::placeholder,
+  [class^="theme-"][data-index="0"] textarea::placeholder,
+  [class^="theme-"][data-index="2"] > [class^="main-"] textarea::placeholder,
+  [class^="theme-"][data-index="3"] textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  [class^="theme-"][data-index="0"],
+  [class^="theme-"][data-index="2"] > [class^="main-"],
+  [class^="theme-"][data-index="3"],
+  [class^="theme-"][data-index="0"] [data-theme],
+  [class^="theme-"][data-index="2"] > [class^="main-"] [data-theme],
+  [class^="theme-"][data-index="3"] [data-theme] {
+    --background-color: #17202c !important;
+    --disable-background-color: #0c1118 !important;
+    --disable-text-color: #667a8d !important;
+    --accent-color: #8bc4d9 !important;
+    --alternative-background-color: #10161f !important;
+    --sidebar-background-color: #10161f !important;
+    --hover-background-color: rgba(85, 104, 123, 0.2) !important;
+    --active-background-color: #29374a !important;
+    --primary-text-color: #dce6ee !important;
+    --secondary-text-color: #92a7ba !important;
+    --shadow-color: rgba(220, 230, 238, 0.1) !important;
+    --shadow-light-color: rgba(220, 230, 238, 0.1) !important;
+    --danger-color: #d96373 !important;
+    --important-color: #d96373 !important;
+    --success-color: #84c9a1 !important;
+    --highlights-color: #b5a4dc !important;
+    --reminder-color: #df9162 !important;
+    --note-color: #e6c88a !important;
+    --article-color: #df9162 !important;
+    --audio-color: #b5a4dc !important;
+    --document-color: #92a7ba !important;
+    --book-color: #e8d4d8 !important;
+    --image-color: #84c9a1 !important;
+    --video-color: #8ab4e8 !important;
+    --broken-color: #cf5062 !important;
+    --duplicate-color: #7bb6d8 !important;
+    --tag-color: #92a7ba !important;
+    --filter-color: #92a7ba !important;
+    color: #dce6ee !important;
+  }
+  [class^="theme-"][data-index="0"] [data-variant="active"],
+  [class^="theme-"][data-index="2"] > [class^="main-"] [data-variant="active"],
+  [class^="theme-"][data-index="3"] [data-variant="active"],
+  [class^="theme-"][data-index="0"] [data-theme] [data-variant="active"],
+  [class^="theme-"][data-index="2"] > [class^="main-"] [data-theme] [data-variant="active"],
+  [class^="theme-"][data-index="3"] [data-theme] [data-variant="active"] {
+    background: rgba(139, 196, 217, 0.1) !important;
+  }
+  [class^="theme-"][data-index="0"] [class^="header-"][data-fancy="true"],
+  [class^="theme-"][data-index="2"] > [class^="main-"] [class^="header-"][data-fancy="true"],
+  [class^="theme-"][data-index="3"] [class^="header-"][data-fancy="true"],
+  [class^="theme-"][data-index="0"] [data-theme] [class^="header-"][data-fancy="true"],
+  [class^="theme-"][data-index="2"] > [class^="main-"] [data-theme] [class^="header-"][data-fancy="true"],
+  [class^="theme-"][data-index="3"] [data-theme] [class^="header-"][data-fancy="true"] {
+    background: linear-gradient(to bottom, var(--background-color) 30%, rgba(23, 32, 44, 0.6) 100%) !important;
+  }
+  [class^="theme-"][data-index="0"] [class^="cover-"] > [class^="more-"],
+  [class^="theme-"][data-index="2"] > [class^="main-"] [class^="cover-"] > [class^="more-"],
+  [class^="theme-"][data-index="3"] [class^="cover-"] > [class^="more-"],
+  [class^="theme-"][data-index="0"] [data-theme] [class^="cover-"] > [class^="more-"],
+  [class^="theme-"][data-index="2"] > [class^="main-"] [data-theme] [class^="cover-"] > [class^="more-"],
+  [class^="theme-"][data-index="3"] [data-theme] [class^="cover-"] > [class^="more-"] {
+    background: rgba(139, 196, 217, 0.85) !important;
+  }
+  [class^="theme-"][data-index="0"] [title="Add Bookmark"],
+  [class^="theme-"][data-index="2"] > [class^="main-"] [title="Add Bookmark"],
+  [class^="theme-"][data-index="3"] [title="Add Bookmark"],
+  [class^="theme-"][data-index="0"] [data-theme] [title="Add Bookmark"],
+  [class^="theme-"][data-index="2"] > [class^="main-"] [data-theme] [title="Add Bookmark"],
+  [class^="theme-"][data-index="3"] [data-theme] [title="Add Bookmark"] {
+    color: #17202c !important;
+  }
+  [class^="theme-"][data-index="0"] [class^="button-"][data-variant="primary"][disabled],
+  [class^="theme-"][data-index="2"] > [class^="main-"] [class^="button-"][data-variant="primary"][disabled],
+  [class^="theme-"][data-index="3"] [class^="button-"][data-variant="primary"][disabled],
+  [class^="theme-"][data-index="0"] [data-theme] [class^="button-"][data-variant="primary"][disabled],
+  [class^="theme-"][data-index="2"] > [class^="main-"] [data-theme] [class^="button-"][data-variant="primary"][disabled],
+  [class^="theme-"][data-index="3"] [data-theme] [class^="button-"][data-variant="primary"][disabled] {
+    filter: none !important;
+    opacity: 100% !important;
+    background: #55687b !important;
+    color: #0c1118 !important;
+  }
+  [class^="theme-"][data-index="0"] [class*="isDropping-"],
+  [class^="theme-"][data-index="2"] > [class^="main-"] [class*="isDropping-"],
+  [class^="theme-"][data-index="3"] [class*="isDropping-"],
+  [class^="theme-"][data-index="0"] [data-theme] [class*="isDropping-"],
+  [class^="theme-"][data-index="2"] > [class^="main-"] [data-theme] [class*="isDropping-"],
+  [class^="theme-"][data-index="3"] [data-theme] [class*="isDropping-"] {
+    background-color: rgba(139, 196, 217, 0.1) !important;
+  }
+  [class^="theme-"][data-index="0"] .svSidebar,
+  [class^="theme-"][data-index="2"] > [class^="main-"] .svSidebar,
+  [class^="theme-"][data-index="3"] .svSidebar,
+  [class^="theme-"][data-index="0"] [data-theme] .svSidebar,
+  [class^="theme-"][data-index="2"] > [class^="main-"] [data-theme] .svSidebar,
+  [class^="theme-"][data-index="3"] [data-theme] .svSidebar {
+    background: var(--sidebar-background-color) !important;
+  }
+  [class^="theme-"][data-index="0"] [href^="https://api.raindrop.io/v1/auth/google"] > span,
+  [class^="theme-"][data-index="2"] > [class^="main-"] [href^="https://api.raindrop.io/v1/auth/google"] > span,
+  [class^="theme-"][data-index="3"] [href^="https://api.raindrop.io/v1/auth/google"] > span {
+    color: #dce6ee !important;
+  }
+  [class^="theme-"][data-index="1"],
+  [class^="theme-"][data-index="2"] > [class^="sidebar-"] {
+    color-scheme: dark !important;
+  }
+  [class^="theme-"][data-index="1"] ::selection,
+  [class^="theme-"][data-index="2"] > [class^="sidebar-"] ::selection {
+    background-color: rgba(139, 196, 217, 0.3) !important;
+  }
+  [class^="theme-"][data-index="1"] input::placeholder,
+  [class^="theme-"][data-index="2"] > [class^="sidebar-"] input::placeholder,
+  [class^="theme-"][data-index="1"] textarea::placeholder,
+  [class^="theme-"][data-index="2"] > [class^="sidebar-"] textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  [class^="theme-"][data-index="1"],
+  [class^="theme-"][data-index="2"] > [class^="sidebar-"],
+  [class^="theme-"][data-index="1"] [data-theme],
+  [class^="theme-"][data-index="2"] > [class^="sidebar-"] [data-theme] {
+    --background-color: #17202c !important;
+    --disable-background-color: #0c1118 !important;
+    --disable-text-color: #667a8d !important;
+    --accent-color: #8bc4d9 !important;
+    --alternative-background-color: #10161f !important;
+    --sidebar-background-color: #10161f !important;
+    --hover-background-color: rgba(85, 104, 123, 0.2) !important;
+    --active-background-color: #29374a !important;
+    --primary-text-color: #dce6ee !important;
+    --secondary-text-color: #92a7ba !important;
+    --shadow-color: rgba(220, 230, 238, 0.1) !important;
+    --shadow-light-color: rgba(220, 230, 238, 0.1) !important;
+    --danger-color: #d96373 !important;
+    --important-color: #d96373 !important;
+    --success-color: #84c9a1 !important;
+    --highlights-color: #b5a4dc !important;
+    --reminder-color: #df9162 !important;
+    --note-color: #e6c88a !important;
+    --article-color: #df9162 !important;
+    --audio-color: #b5a4dc !important;
+    --document-color: #92a7ba !important;
+    --book-color: #e8d4d8 !important;
+    --image-color: #84c9a1 !important;
+    --video-color: #8ab4e8 !important;
+    --broken-color: #cf5062 !important;
+    --duplicate-color: #7bb6d8 !important;
+    --tag-color: #92a7ba !important;
+    --filter-color: #92a7ba !important;
+    color: #dce6ee !important;
+  }
+  [class^="theme-"][data-index="1"] [data-variant="active"],
+  [class^="theme-"][data-index="2"] > [class^="sidebar-"] [data-variant="active"],
+  [class^="theme-"][data-index="1"] [data-theme] [data-variant="active"],
+  [class^="theme-"][data-index="2"] > [class^="sidebar-"] [data-theme] [data-variant="active"] {
+    background: rgba(139, 196, 217, 0.1) !important;
+  }
+  [class^="theme-"][data-index="1"] [class^="header-"][data-fancy="true"],
+  [class^="theme-"][data-index="2"] > [class^="sidebar-"] [class^="header-"][data-fancy="true"],
+  [class^="theme-"][data-index="1"] [data-theme] [class^="header-"][data-fancy="true"],
+  [class^="theme-"][data-index="2"] > [class^="sidebar-"] [data-theme] [class^="header-"][data-fancy="true"] {
+    background: linear-gradient(to bottom, var(--background-color) 30%, rgba(23, 32, 44, 0.6) 100%) !important;
+  }
+  [class^="theme-"][data-index="1"] [class^="cover-"] > [class^="more-"],
+  [class^="theme-"][data-index="2"] > [class^="sidebar-"] [class^="cover-"] > [class^="more-"],
+  [class^="theme-"][data-index="1"] [data-theme] [class^="cover-"] > [class^="more-"],
+  [class^="theme-"][data-index="2"] > [class^="sidebar-"] [data-theme] [class^="cover-"] > [class^="more-"] {
+    background: rgba(139, 196, 217, 0.85) !important;
+  }
+  [class^="theme-"][data-index="1"] [title="Add Bookmark"],
+  [class^="theme-"][data-index="2"] > [class^="sidebar-"] [title="Add Bookmark"],
+  [class^="theme-"][data-index="1"] [data-theme] [title="Add Bookmark"],
+  [class^="theme-"][data-index="2"] > [class^="sidebar-"] [data-theme] [title="Add Bookmark"] {
+    color: #17202c !important;
+  }
+  [class^="theme-"][data-index="1"] [class^="button-"][data-variant="primary"][disabled],
+  [class^="theme-"][data-index="2"] > [class^="sidebar-"] [class^="button-"][data-variant="primary"][disabled],
+  [class^="theme-"][data-index="1"] [data-theme] [class^="button-"][data-variant="primary"][disabled],
+  [class^="theme-"][data-index="2"] > [class^="sidebar-"] [data-theme] [class^="button-"][data-variant="primary"][disabled] {
+    filter: none !important;
+    opacity: 100% !important;
+    background: #55687b !important;
+    color: #0c1118 !important;
+  }
+  [class^="theme-"][data-index="1"] [class*="isDropping-"],
+  [class^="theme-"][data-index="2"] > [class^="sidebar-"] [class*="isDropping-"],
+  [class^="theme-"][data-index="1"] [data-theme] [class*="isDropping-"],
+  [class^="theme-"][data-index="2"] > [class^="sidebar-"] [data-theme] [class*="isDropping-"] {
+    background-color: rgba(139, 196, 217, 0.1) !important;
+  }
+  [class^="theme-"][data-index="1"] .svSidebar,
+  [class^="theme-"][data-index="2"] > [class^="sidebar-"] .svSidebar,
+  [class^="theme-"][data-index="1"] [data-theme] .svSidebar,
+  [class^="theme-"][data-index="2"] > [class^="sidebar-"] [data-theme] .svSidebar {
+    background: var(--sidebar-background-color) !important;
+  }
+  [class^="theme-"][data-index="1"] [href^="https://api.raindrop.io/v1/auth/google"] > span,
+  [class^="theme-"][data-index="2"] > [class^="sidebar-"] [href^="https://api.raindrop.io/v1/auth/google"] > span {
+    color: #dce6ee !important;
+  }

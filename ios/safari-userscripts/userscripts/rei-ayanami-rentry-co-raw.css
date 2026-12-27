@@ -1,0 +1,38 @@
+/* ==UserStyle==
+@name        Rei Ayanami - Rentry.co (Raw)
+@description Cold clinical slate & ice-blue Rei Ayanami theme for Rentry.co (Raw)
+@version     1.0.0
+@match       https://rentry.co/static/*
+@match       *://*.export3.rentry.co/*
+@include     /https?://rentry\.(co|org)/.+/(raw|exists)/
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: light) {
+    :root {
+      color-scheme: dark;
+    }
+    :root ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root body {
+      color: #dce6ee !important;
+      background: #17202c !important;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+    }
+    :root ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root body {
+      color: #dce6ee !important;
+      background: #17202c !important;
+    }
+  }

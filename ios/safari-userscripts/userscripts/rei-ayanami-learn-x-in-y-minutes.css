@@ -1,0 +1,485 @@
+/* ==UserStyle==
+@name        Rei Ayanami - Learn X in Y Minutes
+@description Cold clinical slate & ice-blue Rei Ayanami theme for Learn X in Y Minutes
+@version     1.0.0
+@match       *://*.learnxinyminutes.com/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+@import url("https://python.catppuccin.com/pygments/catppuccin-variables.important.css");
+  html.light {
+    color-scheme: dark;
+    --ctp-rosewater: #e8d4d8;
+    --ctp-flamingo: #dfc0c8;
+    --ctp-pink: #e3a8c4;
+    --ctp-mauve: #b5a4dc;
+    --ctp-red: #d96373;
+    --ctp-maroon: #cf5062;
+    --ctp-peach: #df9162;
+    --ctp-yellow: #e6c88a;
+    --ctp-green: #84c9a1;
+    --ctp-teal: #8bc4d9;
+    --ctp-sky: #82cde0;
+    --ctp-sapphire: #7bb6d8;
+    --ctp-blue: #8ab4e8;
+    --ctp-lavender: #b4c3eb;
+    --ctp-text: #dce6ee;
+    --ctp-subtext1: #c2d0dc;
+    --ctp-subtext0: #92a7ba;
+    --ctp-overlay2: #7b90a3;
+    --ctp-overlay1: #667a8d;
+    --ctp-overlay0: #55687b;
+    --ctp-surface2: #35465c;
+    --ctp-surface1: #29374a;
+    --ctp-surface0: #202b3a;
+    --ctp-base: #17202c;
+    --ctp-mantle: #10161f;
+    --ctp-crust: #0c1118;
+  }
+  html.light ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  html.light input::placeholder,
+  html.light textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  html.light .highlight {
+    background-color: #10161f;
+  }
+  html.light .highlight pre {
+    background-color: #10161f !important;
+  }
+  html.light:not(.dark, .light) p {
+    color: #92a7ba !important;
+  }
+  html.light:not(.dark, .light) span {
+    color: #dce6ee;
+  }
+  html.light .share {
+    background-color: #10161f;
+    border-color: #0c1118;
+  }
+  html.light .share:hover {
+    background-color: #202b3a;
+  }
+  html.light .theme-choice button {
+    color: #dce6ee;
+    background-color: #10161f;
+    border-color: #0c1118;
+  }
+  html.light .theme-choice button:hover {
+    background-color: #202b3a;
+  }
+  html.light #lang-select {
+    color: #dce6ee;
+    background-color: #10161f;
+    border-color: #0c1118;
+  }
+  html.light td.lang span a {
+    color: #dce6ee;
+    background-color: #10161f;
+    border-color: #0c1118;
+  }
+  html.light td.lang span a:hover {
+    background-color: #202b3a;
+  }
+  html.light,
+  html.light body {
+    background-color: #17202c;
+    color: #dce6ee;
+    border-color: #17202c;
+    box-shadow: none;
+  }
+  html.light td,
+  html.light th {
+    color: #dce6ee;
+    border-bottom-color: #202b3a;
+  }
+  html.light footer p {
+    color: #c2d0dc;
+  }
+  html.light a {
+    color: #8bc4d9 !important;
+  }
+  html.light a code {
+    color: #8bc4d9 !important;
+  }
+  html.light a:visited {
+    color: #78bad3 !important;
+  }
+  html.light a.active {
+    color: #17202c !important;
+    background-color: #8bc4d9 !important;
+    border-color: #51a7c6 !important;
+  }
+  html.light a.active:visited {
+    background-color: #78bad3 !important;
+    color: #17202c !important;
+    border-color: #65b0cc !important;
+  }
+  html.light hr {
+    border-color: #29374a;
+  }
+  html.light code {
+    background-color: #10161f;
+    color: #dce6ee;
+  }
+  html.dark {
+    color-scheme: dark;
+    --ctp-rosewater: #e8d4d8;
+    --ctp-flamingo: #dfc0c8;
+    --ctp-pink: #e3a8c4;
+    --ctp-mauve: #b5a4dc;
+    --ctp-red: #d96373;
+    --ctp-maroon: #cf5062;
+    --ctp-peach: #df9162;
+    --ctp-yellow: #e6c88a;
+    --ctp-green: #84c9a1;
+    --ctp-teal: #8bc4d9;
+    --ctp-sky: #82cde0;
+    --ctp-sapphire: #7bb6d8;
+    --ctp-blue: #8ab4e8;
+    --ctp-lavender: #b4c3eb;
+    --ctp-text: #dce6ee;
+    --ctp-subtext1: #c2d0dc;
+    --ctp-subtext0: #92a7ba;
+    --ctp-overlay2: #7b90a3;
+    --ctp-overlay1: #667a8d;
+    --ctp-overlay0: #55687b;
+    --ctp-surface2: #35465c;
+    --ctp-surface1: #29374a;
+    --ctp-surface0: #202b3a;
+    --ctp-base: #17202c;
+    --ctp-mantle: #10161f;
+    --ctp-crust: #0c1118;
+  }
+  html.dark ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  html.dark input::placeholder,
+  html.dark textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  html.dark .highlight {
+    background-color: #10161f;
+  }
+  html.dark .highlight pre {
+    background-color: #10161f !important;
+  }
+  html.dark:not(.dark, .light) p {
+    color: #92a7ba !important;
+  }
+  html.dark:not(.dark, .light) span {
+    color: #dce6ee;
+  }
+  html.dark .share {
+    background-color: #10161f;
+    border-color: #0c1118;
+  }
+  html.dark .share:hover {
+    background-color: #202b3a;
+  }
+  html.dark .theme-choice button {
+    color: #dce6ee;
+    background-color: #10161f;
+    border-color: #0c1118;
+  }
+  html.dark .theme-choice button:hover {
+    background-color: #202b3a;
+  }
+  html.dark #lang-select {
+    color: #dce6ee;
+    background-color: #10161f;
+    border-color: #0c1118;
+  }
+  html.dark td.lang span a {
+    color: #dce6ee;
+    background-color: #10161f;
+    border-color: #0c1118;
+  }
+  html.dark td.lang span a:hover {
+    background-color: #202b3a;
+  }
+  html.dark,
+  html.dark body {
+    background-color: #17202c;
+    color: #dce6ee;
+    border-color: #17202c;
+    box-shadow: none;
+  }
+  html.dark td,
+  html.dark th {
+    color: #dce6ee;
+    border-bottom-color: #202b3a;
+  }
+  html.dark footer p {
+    color: #c2d0dc;
+  }
+  html.dark a {
+    color: #8bc4d9 !important;
+  }
+  html.dark a code {
+    color: #8bc4d9 !important;
+  }
+  html.dark a:visited {
+    color: #78bad3 !important;
+  }
+  html.dark a.active {
+    color: #17202c !important;
+    background-color: #8bc4d9 !important;
+    border-color: #51a7c6 !important;
+  }
+  html.dark a.active:visited {
+    background-color: #78bad3 !important;
+    color: #17202c !important;
+    border-color: #65b0cc !important;
+  }
+  html.dark hr {
+    border-color: #29374a;
+  }
+  html.dark code {
+    background-color: #10161f;
+    color: #dce6ee;
+  }
+  @media (prefers-color-scheme: light) {
+    html:not(.dark, .light) {
+      color-scheme: dark;
+      --ctp-rosewater: #e8d4d8;
+      --ctp-flamingo: #dfc0c8;
+      --ctp-pink: #e3a8c4;
+      --ctp-mauve: #b5a4dc;
+      --ctp-red: #d96373;
+      --ctp-maroon: #cf5062;
+      --ctp-peach: #df9162;
+      --ctp-yellow: #e6c88a;
+      --ctp-green: #84c9a1;
+      --ctp-teal: #8bc4d9;
+      --ctp-sky: #82cde0;
+      --ctp-sapphire: #7bb6d8;
+      --ctp-blue: #8ab4e8;
+      --ctp-lavender: #b4c3eb;
+      --ctp-text: #dce6ee;
+      --ctp-subtext1: #c2d0dc;
+      --ctp-subtext0: #92a7ba;
+      --ctp-overlay2: #7b90a3;
+      --ctp-overlay1: #667a8d;
+      --ctp-overlay0: #55687b;
+      --ctp-surface2: #35465c;
+      --ctp-surface1: #29374a;
+      --ctp-surface0: #202b3a;
+      --ctp-base: #17202c;
+      --ctp-mantle: #10161f;
+      --ctp-crust: #0c1118;
+    }
+    html:not(.dark, .light) ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    html:not(.dark, .light) input::placeholder,
+    html:not(.dark, .light) textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    html:not(.dark, .light) .highlight {
+      background-color: #10161f;
+    }
+    html:not(.dark, .light) .highlight pre {
+      background-color: #10161f !important;
+    }
+    html:not(.dark, .light):not(.dark, .light) p {
+      color: #92a7ba !important;
+    }
+    html:not(.dark, .light):not(.dark, .light) span {
+      color: #dce6ee;
+    }
+    html:not(.dark, .light) .share {
+      background-color: #10161f;
+      border-color: #0c1118;
+    }
+    html:not(.dark, .light) .share:hover {
+      background-color: #202b3a;
+    }
+    html:not(.dark, .light) .theme-choice button {
+      color: #dce6ee;
+      background-color: #10161f;
+      border-color: #0c1118;
+    }
+    html:not(.dark, .light) .theme-choice button:hover {
+      background-color: #202b3a;
+    }
+    html:not(.dark, .light) #lang-select {
+      color: #dce6ee;
+      background-color: #10161f;
+      border-color: #0c1118;
+    }
+    html:not(.dark, .light) td.lang span a {
+      color: #dce6ee;
+      background-color: #10161f;
+      border-color: #0c1118;
+    }
+    html:not(.dark, .light) td.lang span a:hover {
+      background-color: #202b3a;
+    }
+    html:not(.dark, .light),
+    html:not(.dark, .light) body {
+      background-color: #17202c;
+      color: #dce6ee;
+      border-color: #17202c;
+      box-shadow: none;
+    }
+    html:not(.dark, .light) td,
+    html:not(.dark, .light) th {
+      color: #dce6ee;
+      border-bottom-color: #202b3a;
+    }
+    html:not(.dark, .light) footer p {
+      color: #c2d0dc;
+    }
+    html:not(.dark, .light) a {
+      color: #8bc4d9 !important;
+    }
+    html:not(.dark, .light) a code {
+      color: #8bc4d9 !important;
+    }
+    html:not(.dark, .light) a:visited {
+      color: #78bad3 !important;
+    }
+    html:not(.dark, .light) a.active {
+      color: #17202c !important;
+      background-color: #8bc4d9 !important;
+      border-color: #51a7c6 !important;
+    }
+    html:not(.dark, .light) a.active:visited {
+      background-color: #78bad3 !important;
+      color: #17202c !important;
+      border-color: #65b0cc !important;
+    }
+    html:not(.dark, .light) hr {
+      border-color: #29374a;
+    }
+    html:not(.dark, .light) code {
+      background-color: #10161f;
+      color: #dce6ee;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    html:not(.dark, .light) {
+      color-scheme: dark;
+      --ctp-rosewater: #e8d4d8;
+      --ctp-flamingo: #dfc0c8;
+      --ctp-pink: #e3a8c4;
+      --ctp-mauve: #b5a4dc;
+      --ctp-red: #d96373;
+      --ctp-maroon: #cf5062;
+      --ctp-peach: #df9162;
+      --ctp-yellow: #e6c88a;
+      --ctp-green: #84c9a1;
+      --ctp-teal: #8bc4d9;
+      --ctp-sky: #82cde0;
+      --ctp-sapphire: #7bb6d8;
+      --ctp-blue: #8ab4e8;
+      --ctp-lavender: #b4c3eb;
+      --ctp-text: #dce6ee;
+      --ctp-subtext1: #c2d0dc;
+      --ctp-subtext0: #92a7ba;
+      --ctp-overlay2: #7b90a3;
+      --ctp-overlay1: #667a8d;
+      --ctp-overlay0: #55687b;
+      --ctp-surface2: #35465c;
+      --ctp-surface1: #29374a;
+      --ctp-surface0: #202b3a;
+      --ctp-base: #17202c;
+      --ctp-mantle: #10161f;
+      --ctp-crust: #0c1118;
+    }
+    html:not(.dark, .light) ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    html:not(.dark, .light) input::placeholder,
+    html:not(.dark, .light) textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    html:not(.dark, .light) .highlight {
+      background-color: #10161f;
+    }
+    html:not(.dark, .light) .highlight pre {
+      background-color: #10161f !important;
+    }
+    html:not(.dark, .light):not(.dark, .light) p {
+      color: #92a7ba !important;
+    }
+    html:not(.dark, .light):not(.dark, .light) span {
+      color: #dce6ee;
+    }
+    html:not(.dark, .light) .share {
+      background-color: #10161f;
+      border-color: #0c1118;
+    }
+    html:not(.dark, .light) .share:hover {
+      background-color: #202b3a;
+    }
+    html:not(.dark, .light) .theme-choice button {
+      color: #dce6ee;
+      background-color: #10161f;
+      border-color: #0c1118;
+    }
+    html:not(.dark, .light) .theme-choice button:hover {
+      background-color: #202b3a;
+    }
+    html:not(.dark, .light) #lang-select {
+      color: #dce6ee;
+      background-color: #10161f;
+      border-color: #0c1118;
+    }
+    html:not(.dark, .light) td.lang span a {
+      color: #dce6ee;
+      background-color: #10161f;
+      border-color: #0c1118;
+    }
+    html:not(.dark, .light) td.lang span a:hover {
+      background-color: #202b3a;
+    }
+    html:not(.dark, .light),
+    html:not(.dark, .light) body {
+      background-color: #17202c;
+      color: #dce6ee;
+      border-color: #17202c;
+      box-shadow: none;
+    }
+    html:not(.dark, .light) td,
+    html:not(.dark, .light) th {
+      color: #dce6ee;
+      border-bottom-color: #202b3a;
+    }
+    html:not(.dark, .light) footer p {
+      color: #c2d0dc;
+    }
+    html:not(.dark, .light) a {
+      color: #8bc4d9 !important;
+    }
+    html:not(.dark, .light) a code {
+      color: #8bc4d9 !important;
+    }
+    html:not(.dark, .light) a:visited {
+      color: #78bad3 !important;
+    }
+    html:not(.dark, .light) a.active {
+      color: #17202c !important;
+      background-color: #8bc4d9 !important;
+      border-color: #51a7c6 !important;
+    }
+    html:not(.dark, .light) a.active:visited {
+      background-color: #78bad3 !important;
+      color: #17202c !important;
+      border-color: #65b0cc !important;
+    }
+    html:not(.dark, .light) hr {
+      border-color: #29374a;
+    }
+    html:not(.dark, .light) code {
+      background-color: #10161f;
+      color: #dce6ee;
+    }
+  }

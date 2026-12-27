@@ -1,0 +1,100 @@
+/* ==UserStyle==
+@name        Rei Ayanami - npmx
+@description Cold clinical slate & ice-blue Rei Ayanami theme for npmx
+@version     1.0.0
+@match       *://*.npmx.dev/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+:root[data-theme="dark"][data-bg-theme] {
+    color-scheme: dark;
+    --bg: #17202c;
+    --bg-subtle: #10161f;
+    --bg-muted: #0c1118;
+    --bg-elevated: #202b3a;
+    --fg: #dce6ee;
+    --fg-subtle: #667a8d;
+    --fg-muted: #92a7ba;
+    --fg-elevated: #92a7ba;
+    --accent: #8bc4d9;
+    --accent-muted: #8bc4d9;
+    --border: #29374a;
+    --border-subtle: #202b3a;
+    --border-hover: #55687b;
+    --swatch-sky: #82cde0;
+    --swatch-coral: #df9162;
+    --swatch-amber: #e6c88a;
+    --swatch-emerald: #84c9a1;
+    --swatch-violet: #b5a4dc;
+    --swatch-magenta: #e3a8c4;
+    --swatch-neutral: #dce6ee;
+    --badge-orange: #df9162;
+    --badge-yellow: #e6c88a;
+    --badge-green: #84c9a1;
+    --badge-cyan: #8bc4d9;
+    --badge-blue: #8ab4e8;
+    --badge-indigo: #b4c3eb;
+    --badge-purple: #b5a4dc;
+    --badge-pink: #e3a8c4;
+    --colors-red-500: #d96373;
+    --colors-emerald-500: #84c9a1;
+    --colors-yellow-600: #e6c88a;
+    --colors-amber-500: #df9162;
+    --colors-emerald-400: #84c9a1;
+    --colors-orange-500: #df9162;
+  }
+  :root[data-theme="dark"][data-bg-theme] ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  :root[data-theme="dark"][data-bg-theme] input::placeholder,
+  :root[data-theme="dark"][data-bg-theme] textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  :root[data-theme="light"][data-bg-theme] {
+    color-scheme: dark;
+    --bg: #17202c;
+    --bg-subtle: #10161f;
+    --bg-muted: #0c1118;
+    --bg-elevated: #202b3a;
+    --fg: #dce6ee;
+    --fg-subtle: #667a8d;
+    --fg-muted: #92a7ba;
+    --fg-elevated: #92a7ba;
+    --accent: #8bc4d9;
+    --accent-muted: #8bc4d9;
+    --border: #29374a;
+    --border-subtle: #202b3a;
+    --border-hover: #55687b;
+    --swatch-sky: #82cde0;
+    --swatch-coral: #df9162;
+    --swatch-amber: #e6c88a;
+    --swatch-emerald: #84c9a1;
+    --swatch-violet: #b5a4dc;
+    --swatch-magenta: #e3a8c4;
+    --swatch-neutral: #dce6ee;
+    --badge-orange: #df9162;
+    --badge-yellow: #e6c88a;
+    --badge-green: #84c9a1;
+    --badge-cyan: #8bc4d9;
+    --badge-blue: #8ab4e8;
+    --badge-indigo: #b4c3eb;
+    --badge-purple: #b5a4dc;
+    --badge-pink: #e3a8c4;
+    --colors-red-500: #d96373;
+    --colors-emerald-500: #84c9a1;
+    --colors-yellow-600: #e6c88a;
+    --colors-amber-500: #df9162;
+    --colors-emerald-400: #84c9a1;
+    --colors-orange-500: #df9162;
+  }
+  :root[data-theme="light"][data-bg-theme] ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  :root[data-theme="light"][data-bg-theme] input::placeholder,
+  :root[data-theme="light"][data-bg-theme] textarea::placeholder {
+    color: #92a7ba !important;
+  }

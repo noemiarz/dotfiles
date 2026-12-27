@@ -1,0 +1,211 @@
+/* ==UserStyle==
+@name        Rei Ayanami - homepage
+@description Cold clinical slate & ice-blue Rei Ayanami theme for homepage
+@version     1.0.0
+@match       *://*.homepage.example.com/*
+@include     /https?://homepage\..*/
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: light) {
+    :root {
+      color-scheme: dark;
+    }
+    :root ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root :is(.dark .dark\:bg-theme-800) {
+      --tw-bg-opacity: 1;
+      background-color: #17202c;
+    }
+    :root .dark {
+      --bg-color: #17202c;
+      --scrollbar-thumb: #8bc4d9;
+      --scrollbar-track: #10161f;
+    }
+    :root :is(.dark .dark\:bg-theme-200\/20) {
+      background-color: #55687b;
+    }
+    :root :is(.dark .dark\:bg-theme-200\/50) {
+      background-color: #dce6ee;
+    }
+    :root .border-theme-300 {
+      --tw-border-opacity: 1;
+      border-color: #202b3a !important;
+    }
+    :root :is(.dark .dark\:bg-white\/10) {
+      background-color: #17202c;
+    }
+    :root :is(.dark .dark\:focus\:ring-white\/50:focus) {
+      --tw-ring-color: #dce6ee;
+    }
+    :root :is(.dark .dark\:text-white) {
+      --tw-text-opacity: 1;
+      color: #8bc4d9;
+    }
+    :root :is(.dark .dark\:bg-white\/5) {
+      background-color: #10161f;
+    }
+    :root :is(.dark .dark\:shadow-theme-900\/20) {
+      --tw-shadow-color: #10161f;
+      --tw-shadow: var(--tw-shadow-colored);
+    }
+    :root :is(.dark .dark\:hover\:bg-white\/10:hover) {
+      background-color: #29374a;
+    }
+    :root :is(.dark .dark\:bg-theme-900\/50) {
+      background-color: #0c1118;
+    }
+    :root :is(.dark .dark\:bg-theme-900\/20) {
+      background-color: #202b3a;
+    }
+    :root :is(.dark .dark\:bg-theme-900\/40) {
+      background-color: #8bc4d9;
+    }
+    :root :is(.dark .dark\:text-theme-300) {
+      color: #dce6ee;
+    }
+    :root .text-theme-900 {
+      --tw-border-opacity: 1;
+      color: #17202c;
+    }
+    :root .bg-rose-900\/80 {
+      --tw-border-opacity: 1;
+      background-color: #d96373;
+    }
+    :root :is(.dark .dark\:text-theme-400) {
+      --tw-border-opacity: 1;
+      color: #dce6ee;
+    }
+    :root .text-white {
+      color: #c2d0dc;
+    }
+    :root :is(.dark .dark\:border-theme-200\/50) {
+      --tw-border-opacity: 1;
+      border-color: #35465c;
+    }
+    :root :is(.dark .dark\:hover\:text-theme-300:hover) {
+      --tw-text-opacity: 1;
+      color: #65b0cc;
+    }
+    :root :is(.dark .dark\:text-theme-200) {
+      --tw-text-opacity: 1;
+      color: #dce6ee;
+    }
+    :root .text-emerald-500\/80 {
+      color: #a7d9bc;
+    }
+    :root .text-orange-400\/50 {
+      color: #efdcb4;
+    }
+    :root .text-rose-500\/80 {
+      color: #cf3a4e;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+    }
+    :root ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root :is(.dark .dark\:bg-theme-800) {
+      --tw-bg-opacity: 1;
+      background-color: #17202c;
+    }
+    :root .dark {
+      --bg-color: #17202c;
+      --scrollbar-thumb: #8bc4d9;
+      --scrollbar-track: #10161f;
+    }
+    :root :is(.dark .dark\:bg-theme-200\/20) {
+      background-color: #55687b;
+    }
+    :root :is(.dark .dark\:bg-theme-200\/50) {
+      background-color: #dce6ee;
+    }
+    :root .border-theme-300 {
+      --tw-border-opacity: 1;
+      border-color: #202b3a !important;
+    }
+    :root :is(.dark .dark\:bg-white\/10) {
+      background-color: #17202c;
+    }
+    :root :is(.dark .dark\:focus\:ring-white\/50:focus) {
+      --tw-ring-color: #dce6ee;
+    }
+    :root :is(.dark .dark\:text-white) {
+      --tw-text-opacity: 1;
+      color: #8bc4d9;
+    }
+    :root :is(.dark .dark\:bg-white\/5) {
+      background-color: #10161f;
+    }
+    :root :is(.dark .dark\:shadow-theme-900\/20) {
+      --tw-shadow-color: #10161f;
+      --tw-shadow: var(--tw-shadow-colored);
+    }
+    :root :is(.dark .dark\:hover\:bg-white\/10:hover) {
+      background-color: #29374a;
+    }
+    :root :is(.dark .dark\:bg-theme-900\/50) {
+      background-color: #0c1118;
+    }
+    :root :is(.dark .dark\:bg-theme-900\/20) {
+      background-color: #202b3a;
+    }
+    :root :is(.dark .dark\:bg-theme-900\/40) {
+      background-color: #8bc4d9;
+    }
+    :root :is(.dark .dark\:text-theme-300) {
+      color: #dce6ee;
+    }
+    :root .text-theme-900 {
+      --tw-border-opacity: 1;
+      color: #17202c;
+    }
+    :root .bg-rose-900\/80 {
+      --tw-border-opacity: 1;
+      background-color: #d96373;
+    }
+    :root :is(.dark .dark\:text-theme-400) {
+      --tw-border-opacity: 1;
+      color: #dce6ee;
+    }
+    :root .text-white {
+      color: #c2d0dc;
+    }
+    :root :is(.dark .dark\:border-theme-200\/50) {
+      --tw-border-opacity: 1;
+      border-color: #35465c;
+    }
+    :root :is(.dark .dark\:hover\:text-theme-300:hover) {
+      --tw-text-opacity: 1;
+      color: #65b0cc;
+    }
+    :root :is(.dark .dark\:text-theme-200) {
+      --tw-text-opacity: 1;
+      color: #dce6ee;
+    }
+    :root .text-emerald-500\/80 {
+      color: #a7d9bc;
+    }
+    :root .text-orange-400\/50 {
+      color: #efdcb4;
+    }
+    :root .text-rose-500\/80 {
+      color: #cf3a4e;
+    }
+  }

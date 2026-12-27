@@ -1,0 +1,208 @@
+/* ==UserStyle==
+@name        Rei Ayanami - Startpage
+@description Cold clinical slate & ice-blue Rei Ayanami theme for Startpage
+@version     1.0.0
+@match       *://*.startpage.com/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: light) {
+    :root {
+      color-scheme: dark;
+      /* fonts */
+    }
+    :root ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root,
+    :root body {
+      --sx-accent: #8bc4d9;
+      --sx-background: #17202c;
+      --sx-border: #202b3a;
+      --sx-tabLinkHover: #8bc4d9;
+      --sx-foreground: #dce6ee;
+      --sx-foregroundAlt: #c2d0dc;
+      --sx-foregroundEmphasis: #feffff;
+      --sx-popupBackground: #202b3a;
+      --sx-popupForeground: #dce6ee;
+      --sx-popupForegroundEm: #dce6ee;
+      --sx-popupUrl: #8ab4e8;
+      --sx-buttonHighlight: #8bc4d9;
+      --sx-loadingBars: #10161f;
+      --sx-darkIcons: #0c1118;
+      --sx-arrowButtonBackground: #dce6ee;
+      --sx-arrowButtonForeground: #dce6ee;
+    }
+    :root .css-nguon6 button {
+      color: #8bc4d9;
+      border-color: #8bc4d9;
+    }
+    :root .css-fg9wif,
+    :root .header,
+    :root .wp-qi-sb__result,
+    :root .linkHover,
+    :root .footer__container {
+      background: #10161f !important;
+    }
+    :root body {
+      color: #dce6ee;
+    }
+    :root body,
+    :root .layout-web,
+    :root .layout-web__body,
+    :root .ex-qi-kp:not(.ex-qi-kp--light, .ex-qi-kp--night, .ex-qi-kp--air) .sx-kp-infobox-wrap .sx-infobox tr:not(.sx-heading-row) > *,
+    :root .w-gl {
+      background: #17202c !important;
+    }
+    :root .wp-qi-sb__result {
+      border-color: #10161f !important;
+    }
+    :root .wp-qi-sb__top-square-img {
+      border-bottom-color: #10161f !important;
+    }
+    :root .w-gl__result-title,
+    :root .inline-nav-menu__link,
+    :root .wp-qi-sb__title {
+      color: #dce6ee !important;
+    }
+    :root .w-gl__result,
+    :root .search-filter-time__dropdown,
+    :root .search-filter-region__dropdown,
+    :root .search-filter-family__field-label,
+    :root .wp-qi-sb__extract {
+      color: #c2d0dc !important;
+    }
+    :root .w-gl__result-url {
+      color: #8bc4d9 !important;
+    }
+    :root .wp-qi-sb__expand-text,
+    :root .inline-nav-menu__link__active,
+    :root .inline-nav-menu__link:hover {
+      color: #84c9a1 !important;
+    }
+    :root .inline-nav-menu__link__active,
+    :root .inline-nav-menu__link__post-link:hover {
+      border-bottom-color: #84c9a1 !important;
+    }
+    :root .pagination .num--active {
+      background: #dfc0c8 !important;
+      border-color: #dfc0c8 !important;
+    }
+    :root .pagination__num:hover,
+    :root .pagination__next-prev-button:hover {
+      background: #8ab4e8 !important;
+      border-color: #8ab4e8 !important;
+    }
+    :root header {
+      background-color: #10161f !important;
+    }
+    :root .w-gl__result-title:visited {
+      color: #b4c3eb !important;
+    }
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      /* fonts */
+    }
+    :root ::selection {
+      background-color: rgba(139, 196, 217, 0.3);
+    }
+    :root input::placeholder,
+    :root textarea::placeholder {
+      color: #92a7ba !important;
+    }
+    :root,
+    :root body {
+      --sx-accent: #8bc4d9;
+      --sx-background: #17202c;
+      --sx-border: #202b3a;
+      --sx-tabLinkHover: #8bc4d9;
+      --sx-foreground: #dce6ee;
+      --sx-foregroundAlt: #c2d0dc;
+      --sx-foregroundEmphasis: #feffff;
+      --sx-popupBackground: #202b3a;
+      --sx-popupForeground: #dce6ee;
+      --sx-popupForegroundEm: #dce6ee;
+      --sx-popupUrl: #8ab4e8;
+      --sx-buttonHighlight: #8bc4d9;
+      --sx-loadingBars: #10161f;
+      --sx-darkIcons: #0c1118;
+      --sx-arrowButtonBackground: #dce6ee;
+      --sx-arrowButtonForeground: #dce6ee;
+    }
+    :root .css-nguon6 button {
+      color: #8bc4d9;
+      border-color: #8bc4d9;
+    }
+    :root .css-fg9wif,
+    :root .header,
+    :root .wp-qi-sb__result,
+    :root .linkHover,
+    :root .footer__container {
+      background: #10161f !important;
+    }
+    :root body {
+      color: #dce6ee;
+    }
+    :root body,
+    :root .layout-web,
+    :root .layout-web__body,
+    :root .ex-qi-kp:not(.ex-qi-kp--light, .ex-qi-kp--night, .ex-qi-kp--air) .sx-kp-infobox-wrap .sx-infobox tr:not(.sx-heading-row) > *,
+    :root .w-gl {
+      background: #17202c !important;
+    }
+    :root .wp-qi-sb__result {
+      border-color: #10161f !important;
+    }
+    :root .wp-qi-sb__top-square-img {
+      border-bottom-color: #10161f !important;
+    }
+    :root .w-gl__result-title,
+    :root .inline-nav-menu__link,
+    :root .wp-qi-sb__title {
+      color: #dce6ee !important;
+    }
+    :root .w-gl__result,
+    :root .search-filter-time__dropdown,
+    :root .search-filter-region__dropdown,
+    :root .search-filter-family__field-label,
+    :root .wp-qi-sb__extract {
+      color: #c2d0dc !important;
+    }
+    :root .w-gl__result-url {
+      color: #8bc4d9 !important;
+    }
+    :root .wp-qi-sb__expand-text,
+    :root .inline-nav-menu__link__active,
+    :root .inline-nav-menu__link:hover {
+      color: #84c9a1 !important;
+    }
+    :root .inline-nav-menu__link__active,
+    :root .inline-nav-menu__link__post-link:hover {
+      border-bottom-color: #84c9a1 !important;
+    }
+    :root .pagination .num--active {
+      background: #dfc0c8 !important;
+      border-color: #dfc0c8 !important;
+    }
+    :root .pagination__num:hover,
+    :root .pagination__next-prev-button:hover {
+      background: #8ab4e8 !important;
+      border-color: #8ab4e8 !important;
+    }
+    :root header {
+      background-color: #10161f !important;
+    }
+    :root .w-gl__result-title:visited {
+      color: #b4c3eb !important;
+    }
+  }

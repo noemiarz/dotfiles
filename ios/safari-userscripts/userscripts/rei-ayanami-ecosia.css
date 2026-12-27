@@ -1,0 +1,168 @@
+/* ==UserStyle==
+@name        Rei Ayanami - Ecosia
+@description Cold clinical slate & ice-blue Rei Ayanami theme for Ecosia
+@version     1.0.0
+@match       *://*.ecosia.org/*
+==/UserStyle== */
+
+:root {
+  --rei-ayanami-active: 1;
+  color-scheme: dark;
+}
+
+:root.light {
+    color-scheme: dark;
+    --color-brand-primary: #8bc4d9 !important;
+    --color-brand-secondary: #0c1118 !important;
+    --color-error: #d96373 !important;
+    --color-success: #84c9a1 !important;
+    --color-disabled: #667a8d !important;
+    --color-button-background-primary: #8bc4d9 !important;
+    --color-button-background-primary-active: #8bc4d9 !important;
+    --color-button-background-primary-hover: #8bc4d9;
+    --color-button-background-secondary: #202b3a !important;
+    --color-button-background-secondary-active: #35465c !important;
+    --color-button-background-secondary-hover: #29374a !important;
+    --color-button-content-primary: #17202c !important;
+    --color-button-content-secondary: #dce6ee !important;
+    --color-button-content-tertiary: #8bc4d9 !important;
+    --color-button-border: #202b3a !important;
+    --color-button-background-transparent-hover: #29374a;
+    --color-button-background-transparent-active: #35465c;
+    --color-background-primary: #17202c !important;
+    --color-background-secondary: #0c1118 !important;
+    --color-background-tertiary: #10161f !important;
+    --color-background-quaternary: #202b3a;
+    --color-background-elevation-1: #10161f !important;
+    --color-highlighter: #202b3a !important;
+    --color-highlight-primary: #202b3a !important;
+    --color-overlay-primary: #55687b !important;
+    --color-overlay-secondary: #667a8d !important;
+    --color-text-primary: #dce6ee !important;
+    --color-text-secondary: #92a7ba !important;
+    --color-text-tertiary: #dce6ee !important;
+    --color-link-primary: #7bb6d8 !important;
+    --color-link-secondary: #82cde0 !important;
+    --color-url: #7bb6d8 !important;
+    --color-link-results-default: #7bb6d8 !important;
+    --color-link-results-visited: #8bc4d9 !important;
+    --color-decorative-icon: #8bc4d9 !important;
+    --color-elevation-layer-1: #29374a;
+    --color-elevation-layer-2: #35465c;
+    --color-decorative-border-1: #29374a !important;
+    --color-focused: #8bc4d9 !important;
+    --color-form-border-default: #202b3a !important;
+    --color-form-border-hover: #29374a !important;
+    --color-form-border-primary-active: #8bc4d9 !important;
+    --color-tripadvisor-rating: #92a7ba !important;
+    --color-tree-counter-tree-tall: #e6c88a !important;
+    --color-green-leaf-icon-color-top: #84c9a1 !important;
+    --color-green-leaf-icon-color-bottom: #84c9a1 !important;
+    --color-fossil-fuel-icon-color-top: #dfc0c8 !important;
+    --color-fossil-fuel-icon-color-bottom: #cf5062 !important;
+    /* search page */
+    --color-above-fold-background: #202b3a !important;
+    --color-above-fold-background-addon: #667a8d !important;
+    --color-above-fold-text: #dce6ee !important;
+    --color-section-wrapper-background-gray: #29374a !important;
+    --color-section-wrapper-background-dark-green: #202b3a !important;
+    --color-section-wrapper-background-light-green: #202b3a !important;
+    --color-section-header-title: #dce6ee !important;
+    --color-projects-title: #dce6ee !important;
+    --color-projects-description: #29374a;
+    --color-financial-report-total-background: #202b3a !important;
+    --color-financial-report-total-text: #dce6ee !important;
+    --color-forest-background-addon: #29374a !important;
+    --color-forest-background-secondary: #202b3a !important;
+    --color-before-after-text: #dce6ee !important;
+    /* override color digit on homepage */
+  }
+  :root.light ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  :root.light input::placeholder,
+  :root.light textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  :root.light .count__digit,
+  :root.light .counter__description {
+    color: #dce6ee !important;
+  }
+  :root.dark {
+    color-scheme: dark;
+    --color-brand-primary: #8bc4d9 !important;
+    --color-brand-secondary: #0c1118 !important;
+    --color-error: #d96373 !important;
+    --color-success: #84c9a1 !important;
+    --color-disabled: #667a8d !important;
+    --color-button-background-primary: #8bc4d9 !important;
+    --color-button-background-primary-active: #8bc4d9 !important;
+    --color-button-background-primary-hover: #8bc4d9;
+    --color-button-background-secondary: #202b3a !important;
+    --color-button-background-secondary-active: #35465c !important;
+    --color-button-background-secondary-hover: #29374a !important;
+    --color-button-content-primary: #17202c !important;
+    --color-button-content-secondary: #dce6ee !important;
+    --color-button-content-tertiary: #8bc4d9 !important;
+    --color-button-border: #202b3a !important;
+    --color-button-background-transparent-hover: #29374a;
+    --color-button-background-transparent-active: #35465c;
+    --color-background-primary: #17202c !important;
+    --color-background-secondary: #0c1118 !important;
+    --color-background-tertiary: #10161f !important;
+    --color-background-quaternary: #202b3a;
+    --color-background-elevation-1: #10161f !important;
+    --color-highlighter: #202b3a !important;
+    --color-highlight-primary: #202b3a !important;
+    --color-overlay-primary: #55687b !important;
+    --color-overlay-secondary: #667a8d !important;
+    --color-text-primary: #dce6ee !important;
+    --color-text-secondary: #92a7ba !important;
+    --color-text-tertiary: #dce6ee !important;
+    --color-link-primary: #7bb6d8 !important;
+    --color-link-secondary: #82cde0 !important;
+    --color-url: #7bb6d8 !important;
+    --color-link-results-default: #7bb6d8 !important;
+    --color-link-results-visited: #8bc4d9 !important;
+    --color-decorative-icon: #8bc4d9 !important;
+    --color-elevation-layer-1: #29374a;
+    --color-elevation-layer-2: #35465c;
+    --color-decorative-border-1: #29374a !important;
+    --color-focused: #8bc4d9 !important;
+    --color-form-border-default: #202b3a !important;
+    --color-form-border-hover: #29374a !important;
+    --color-form-border-primary-active: #8bc4d9 !important;
+    --color-tripadvisor-rating: #92a7ba !important;
+    --color-tree-counter-tree-tall: #e6c88a !important;
+    --color-green-leaf-icon-color-top: #84c9a1 !important;
+    --color-green-leaf-icon-color-bottom: #84c9a1 !important;
+    --color-fossil-fuel-icon-color-top: #dfc0c8 !important;
+    --color-fossil-fuel-icon-color-bottom: #cf5062 !important;
+    /* search page */
+    --color-above-fold-background: #202b3a !important;
+    --color-above-fold-background-addon: #667a8d !important;
+    --color-above-fold-text: #dce6ee !important;
+    --color-section-wrapper-background-gray: #29374a !important;
+    --color-section-wrapper-background-dark-green: #202b3a !important;
+    --color-section-wrapper-background-light-green: #202b3a !important;
+    --color-section-header-title: #dce6ee !important;
+    --color-projects-title: #dce6ee !important;
+    --color-projects-description: #29374a;
+    --color-financial-report-total-background: #202b3a !important;
+    --color-financial-report-total-text: #dce6ee !important;
+    --color-forest-background-addon: #29374a !important;
+    --color-forest-background-secondary: #202b3a !important;
+    --color-before-after-text: #dce6ee !important;
+    /* override color digit on homepage */
+  }
+  :root.dark ::selection {
+    background-color: rgba(139, 196, 217, 0.3);
+  }
+  :root.dark input::placeholder,
+  :root.dark textarea::placeholder {
+    color: #92a7ba !important;
+  }
+  :root.dark .count__digit,
+  :root.dark .counter__description {
+    color: #dce6ee !important;
+  }
