@@ -1,0 +1,43 @@
+(defcfg
+  process-unmapped-keys yes
+  movemouse-inherit-accel-state yes
+  movemouse-smooth-diagonals yes
+)
+
+(defsrc
+  tab  q  w  e  r  i  p
+  j  k  l  ;
+  lalt  spc
+)
+
+(defalias
+  ;; Tap = Tab, Hold (>300ms) = mouse layer while held
+  ;; Swap `tap-hold` for `tap-hold-press` if you want Tab + i/j/k/l to trigger immediately without waiting 300ms
+  tab-ms (tap-hold 200 300 tab (layer-while-held mouse))
+
+  ;; Movement: 8ms interval, 200ms accel, 1px -> 6px (~750 px/s max, matching baseMouseSpeed: 750)
+  ms-u (movemouse-accel-up    8 200 1 6)
+  ms-d (movemouse-accel-down  8 200 1 6)
+  ms-l (movemouse-accel-left  8 200 1 6)
+  ms-r (movemouse-accel-right 8 200 1 6)
+
+  ;; Scroll: (mwheel-<dir> interval_ms distance) — on macOS distance is small (1–5)
+  mw-u (mwheel-up   50 3)
+  mw-d (mwheel-down 50 3)
+
+  ;; Speed modifiers: Left Option = 4x (400%), Space = 0.3x (30%)
+  fast (movemouse-speed 400)
+  slow (movemouse-speed 30)
+)
+
+(deflayer base
+  @tab-ms  q  w  e  r  i  p
+  j  k  l  ;
+  lalt  spc
+)
+
+(deflayer mouse
+  _      mlft  mmid  mrgt  lrld  @ms-u  @mw-d
+  @ms-l  @ms-d  @ms-r  @mw-u
+  @fast  @slow
+)
