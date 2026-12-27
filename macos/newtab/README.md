@@ -17,13 +17,13 @@ No tasks, no focus timer, no main goal prompt — just the clock, greeting, shor
 - **Live Weather**: Keyless Open-Meteo API with 30-minute local cache and customizable city + `°C`/`°F`.
 - **Random Evangelion Quotes**: 32 Neon Genesis Evangelion quotes; hover to reveal the speaker and click the quote (or `↻`) to roll another.
 - **Edit Mode & Optional Widgets** *(all off by default)*: Click **`✎ Edit`** (bottom-right) or **Customize Optional Widgets…** in `⚙` Settings to toggle on, drag-position, or hide any of the 5 optional widgets (**Year Left**, **Pets Given**, **Calendar**, **Day Left**, and **Quick Memo**), quick-sort shortcuts, or reset layout. Press `Done` or `Escape` to lock everything in place.
-- **Oneko Rei Ayanami Pet**: 8-directional chibi Rei pixel-art pet that wanders around, follows your cursor, sits down, curls up to sleep with floating `z`/`Z` bubbles, swaps between randomized lifted/dangling sprites when dragged, and speaks in context-aware **speech bubbles** (greetings, petting, dragging — including `"I am not a doll."`, sitting, sleeping, waking, and quiet musings) — click to pet (`♥`), drag to move, or toggle **Rei Pet (Oneko)** / **Pet Speech Bubbles** in Settings. Uses `requestAnimationFrame` only while moving or dragging (`0%` CPU while resting).
+- **Oneko Rei Ayanami Pet**: 8-directional chibi Rei pixel-art pet that wanders around, follows your cursor, sits down, curls up to sleep with floating `z`/`Z` bubbles, swaps between randomized lifted/dangling sprites when dragged, and speaks in context-aware **speech bubbles** (greetings, petting, dragging — including `"I am not a doll."`, sitting, sleeping, waking, and quiet musings). **Click** to pet (`♥`), **drag** to move, **click-and-hold** (or **right-click**) to open the **circular radial menu** (`Feed`, `Pet`, `Talk`, `Sleep`, `Sit`, `Follow`), and feed her from a **9-item pixel-art Food Wheel** (including **Fanta / LCL** with orange soda meme quotes and a Bacon Burger she refuses with `"I don't eat meat."`!). If you pet her too fast, she gets **overstimulated**, walks away to a quiet corner, curls up for a nap, and blocks petting until she wakes up. Toggle via **Rei Pet (Oneko)** / **Pet Speech Bubbles** in Settings. Uses `requestAnimationFrame` only while moving or dragging (`0%` CPU while resting).
 
 ## Optional Widgets & Edit Mode
 All dashboard widgets are **optional and disabled by default** to keep the New Tab clean and minimal. Click **`✎ Edit`** (bottom-right) — or **Customize Optional Widgets…** inside `⚙` Settings — to enable, hide, or drag any widget freely around the viewport (positions persist across tabs via `localStorage` + `chrome.storage.local`):
 
 - **Year Left** — days remaining until the end of the year (DST-safe), day counter, and progress bar.
-- **Pets Given** — persistent counter of pets given to chibi Rei (synced live with clicking Rei or its `+ Pet` button) plus an EVA-00 sync rate bar.
+- **Pets Given** — persistent counter of pets given to chibi Rei (synced live with petting Rei, showing a `Resting…` status badge while she is overstimulated) plus an EVA-00 sync rate bar.
 - **Calendar** — compact Monday-first monthly calendar highlighting today, with month navigation and click-the-month to jump back to today.
 - **Day Left** — hours and minutes left in today with progress bar.
 - **Quick Memo** — auto-saving scratchpad note (`max 400` chars).
@@ -57,7 +57,8 @@ rei-ayanami-newtab/
 │   ├── sitting_down/          (8 directions)
 │   ├── sleeping/              (8 directions)
 │   ├── getting_dragged_up/    (8 directions)
-│   └── lifted_and_held_up_f/  (8 directions)
+│   ├── lifted_and_held_up_f/  (8 directions)
+│   └── foods/                 (9 pixel-art items)
 └── backgrounds/
     ├── rei.webp
     ├── rei.png

@@ -239,21 +239,12 @@
       countWrap.appendChild(heart);
       countWrap.appendChild(num);
 
-      const petBtn = createEl('button', 'widget-pet-btn', '+ Pet');
-      petBtn.type = 'button';
-      petBtn.title = 'Pet Rei Ayanami';
-      petBtn.addEventListener('click', (e) => {
-        e.stopPropagation();
-        if (editMode) return;
-        if (window.ReiPet && typeof window.ReiPet.triggerPet === 'function') {
-          window.ReiPet.triggerPet();
-        } else {
-          window.dispatchEvent(new CustomEvent('rei:petted'));
-        }
-      });
+      const statusBadge = createEl('span', 'widget-pet-status', 'Resting…');
+      statusBadge.hidden = true;
+      statusBadge.title = 'Rei is overstimulated and resting';
 
       row.appendChild(countWrap);
-      row.appendChild(petBtn);
+      row.appendChild(statusBadge);
 
       const track = createEl('div', 'widget-progress-track');
       const fill = createEl('div', 'widget-progress-fill widget-progress-fill-crimson');
@@ -266,7 +257,7 @@
       card.appendChild(row);
       card.appendChild(track);
       card.appendChild(syncLabel);
-      refs.pets = { heart, num, petBtn, fill, statusText };
+      refs.pets = { heart, num, statusBadge, fill, statusText };
     }
 
     // 3. Calendar
@@ -661,6 +652,12 @@
       state.petCount += 1;
       saveState();
       refreshPetsWidget(true);
+    });
+
+    window.addEventListener('rei:overstimulated', (e) => {
+      if (!refs.pets || !refs.pets.statusBadge) return;
+      const active = Boolean(e && e.detail && e.detail.active);
+      refs.pets.statusBadge.hidden = !active;
     });
 
     window.addEventListener(

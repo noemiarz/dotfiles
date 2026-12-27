@@ -108,11 +108,13 @@
     <button id="edit-done-btn" type="button" class="edit-pill-btn edit-pill-accent">Done</button>
   </div>
 
-  <div id="rei-pet" class="rei-pet" title="Rei Ayanami — click to pet, drag to move" hidden>
+  <div id="rei-pet" class="rei-pet" title="Rei Ayanami — click to pet, hold for menu, drag to move" hidden>
     <div class="rei-pet-shadow" aria-hidden="true"></div>
+    <div id="rei-hold-ring" class="rei-hold-ring" aria-hidden="true" hidden></div>
     <img id="rei-pet-sprite" class="rei-pet-sprite" alt="Chibi Rei Ayanami" draggable="false">
     <div id="rei-pet-bubble" class="rei-pet-bubble" role="status" aria-live="polite" hidden></div>
     <div id="rei-pet-fx" class="rei-pet-fx" aria-hidden="true"></div>
+    <div id="rei-radial-menu" class="rei-radial-menu" role="menu" aria-label="Rei pet actions" hidden></div>
   </div>
 
   <aside id="settings-popover" class="settings-popover" aria-label="New Tab Settings" hidden>
