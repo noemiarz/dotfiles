@@ -24,6 +24,8 @@
     showSeconds: false,
     font: 'mono',
     showWeather: true,
+    showPet: true,
+    showPetSpeech: true,
     city: 'Frankfurt am Main',
     lat: 50.1109,
     lon: 8.6821,
@@ -110,6 +112,8 @@
     toggleSeconds: document.getElementById('toggle-seconds'),
     toggleMono: document.getElementById('toggle-mono'),
     toggleWeather: document.getElementById('toggle-weather'),
+    togglePet: document.getElementById('toggle-pet'),
+    togglePetSpeech: document.getElementById('toggle-pet-speech'),
     toggleUnit: document.getElementById('toggle-unit'),
     cityInput: document.getElementById('city-input'),
     cityApply: document.getElementById('city-apply'),
@@ -153,6 +157,8 @@
     if (typeof raw.showSeconds === 'boolean') merged.showSeconds = raw.showSeconds;
     if (raw.font === 'mono' || raw.font === 'sans') merged.font = raw.font;
     if (typeof raw.showWeather === 'boolean') merged.showWeather = raw.showWeather;
+    if (typeof raw.showPet === 'boolean') merged.showPet = raw.showPet;
+    if (typeof raw.showPetSpeech === 'boolean') merged.showPetSpeech = raw.showPetSpeech;
     if (typeof raw.city === 'string' && raw.city.trim()) merged.city = raw.city.trim().slice(0, 80);
     if (Number.isFinite(Number(raw.lat))) merged.lat = Number(raw.lat);
     if (Number.isFinite(Number(raw.lon))) merged.lon = Number(raw.lon);
@@ -274,6 +280,10 @@
     document.documentElement.style.setProperty('--bg-blur', `${state.blur}px`);
     el.body.dataset.font = state.font;
     el.weatherBtn.hidden = !state.showWeather;
+    if (window.ReiPet) {
+      if (window.ReiPet.setSpeechEnabled) window.ReiPet.setSpeechEnabled(state.showPetSpeech);
+      window.ReiPet.setEnabled(state.showPet);
+    }
   }
 
   function pad2(n) {
@@ -728,6 +738,8 @@
     el.toggleSeconds.checked = state.showSeconds;
     el.toggleMono.checked = state.font === 'mono';
     el.toggleWeather.checked = state.showWeather;
+    el.togglePet.checked = state.showPet;
+    el.togglePetSpeech.checked = state.showPetSpeech;
     el.toggleUnit.textContent = `°${state.unit}`;
     el.cityInput.value = state.city;
   }
@@ -865,6 +877,18 @@
       saveState();
       applyAppearance();
       if (state.showWeather) renderWeatherFromCacheOrFetch();
+    });
+
+    el.togglePet.addEventListener('change', () => {
+      state.showPet = el.togglePet.checked;
+      saveState();
+      applyAppearance();
+    });
+
+    el.togglePetSpeech.addEventListener('change', () => {
+      state.showPetSpeech = el.togglePetSpeech.checked;
+      saveState();
+      applyAppearance();
     });
 
     el.toggleUnit.addEventListener('click', () => {

@@ -902,6 +902,236 @@ input[type="range"] {
   margin-top: 6px;
 }
 
+/* Oneko Rei Ayanami Pixel-Art Pet */
+.rei-pet {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 15;
+  width: 72px;
+  height: 72px;
+  cursor: grab;
+  user-select: none;
+  touch-action: none;
+  will-change: transform;
+}
+
+.rei-pet.is-dragging {
+  cursor: grabbing;
+}
+
+.rei-pet-shadow {
+  position: absolute;
+  left: 50%;
+  bottom: 2px;
+  width: 34px;
+  height: 10px;
+  border-radius: 999px;
+  background: radial-gradient(ellipse at center, rgba(7, 11, 16, 0.56) 0%, rgba(7, 11, 16, 0) 72%);
+  transform: translateX(-50%);
+  transition: transform 140ms ease, opacity 140ms ease;
+  pointer-events: none;
+}
+
+.rei-pet.is-dragging .rei-pet-shadow {
+  transform: translateX(-50%) scale(0.76);
+  opacity: 0.38;
+}
+
+.rei-pet-sprite {
+  position: relative;
+  display: block;
+  width: 72px;
+  height: 72px;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  filter: drop-shadow(0 2px 6px rgba(7, 11, 16, 0.45));
+  pointer-events: none;
+  transition: transform 80ms ease;
+}
+
+.rei-pet-sprite.is-drag-pose {
+  width: 78px;
+  height: 78px;
+  margin: -3px;
+}
+
+.rei-pet-sprite.is-stepping {
+  transform: translateY(-2px);
+}
+
+.rei-pet.is-dragging .rei-pet-sprite {
+  transform: translateY(-4px);
+}
+
+/* Speech Bubble (edge-aware, pointer-events: none) */
+.rei-pet-bubble {
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  width: max-content;
+  max-width: 196px;
+  padding: 6px 10px;
+  border-radius: 10px;
+  background-color: rgba(16, 22, 31, 0.92);
+  border: 1px solid rgba(139, 196, 217, 0.45);
+  box-shadow:
+    0 6px 18px rgba(7, 11, 16, 0.55),
+    inset 0 1px 0 rgba(220, 230, 238, 0.08);
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  line-height: 1.35;
+  color: var(--text);
+  text-align: center;
+  pointer-events: none;
+  opacity: 0;
+  transform: translate3d(-50%, 6px, 0) scale(0.95);
+  transition: opacity 180ms ease, transform 180ms cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.rei-pet-bubble.is-visible {
+  opacity: 1;
+  transform: translate3d(-50%, 0, 0) scale(1);
+}
+
+.rei-pet-bubble[data-align="left"] {
+  left: 4px;
+  right: auto;
+  transform: translate3d(0, 6px, 0) scale(0.95);
+}
+
+.rei-pet-bubble[data-align="left"].is-visible {
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+.rei-pet-bubble[data-align="right"] {
+  left: auto;
+  right: 4px;
+  transform: translate3d(0, 6px, 0) scale(0.95);
+}
+
+.rei-pet-bubble[data-align="right"].is-visible {
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+.rei-pet-bubble[data-pos="below"] {
+  bottom: auto;
+  top: calc(100% + 8px);
+}
+
+/* Tail triangles (outer border + inner fill) */
+.rei-pet-bubble::before,
+.rei-pet-bubble::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  transform: translateX(-50%);
+}
+
+.rei-pet-bubble::before {
+  top: 100%;
+  border-width: 6px 6px 0 6px;
+  border-color: rgba(139, 196, 217, 0.45) transparent transparent transparent;
+}
+
+.rei-pet-bubble::after {
+  top: calc(100% - 1px);
+  border-width: 5px 5px 0 5px;
+  border-color: rgba(16, 22, 31, 0.92) transparent transparent transparent;
+}
+
+.rei-pet-bubble[data-align="left"]::before,
+.rei-pet-bubble[data-align="left"]::after {
+  left: 24px;
+}
+
+.rei-pet-bubble[data-align="right"]::before,
+.rei-pet-bubble[data-align="right"]::after {
+  left: auto;
+  right: 24px;
+  transform: translateX(50%);
+}
+
+.rei-pet-bubble[data-pos="below"]::before {
+  top: auto;
+  bottom: 100%;
+  border-width: 0 6px 6px 6px;
+  border-color: transparent transparent rgba(139, 196, 217, 0.45) transparent;
+}
+
+.rei-pet-bubble[data-pos="below"]::after {
+  top: auto;
+  bottom: calc(100% - 1px);
+  border-width: 0 5px 5px 5px;
+  border-color: transparent transparent rgba(16, 22, 31, 0.92) transparent;
+}
+
+.rei-pet-fx {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.rei-fx-zzz {
+  position: absolute;
+  right: 8px;
+  top: 8px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--accent);
+  text-shadow: 0 1px 6px rgba(7, 11, 16, 0.9);
+  animation: rei-zzz-float 1.7s ease-out forwards;
+  will-change: transform, opacity;
+}
+
+.rei-fx-heart {
+  position: absolute;
+  left: 50%;
+  top: -4px;
+  font-size: 16px;
+  color: var(--crimson);
+  text-shadow: 0 1px 8px rgba(7, 11, 16, 0.85);
+  animation: rei-heart-pop 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  will-change: transform, opacity;
+}
+
+@keyframes rei-zzz-float {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 6px, 0) scale(0.75);
+  }
+  20% {
+    opacity: 0.95;
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(14px, -24px, 0) scale(1.15);
+  }
+}
+
+@keyframes rei-heart-pop {
+  0% {
+    opacity: 0;
+    transform: translate3d(-50%, 6px, 0) scale(0.6);
+  }
+  25% {
+    opacity: 1;
+    transform: translate3d(-50%, -8px, 0) scale(1.2);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(-50%, -30px, 0) scale(0.95);
+  }
+}
+
 @media (max-width: 780px) {
   .app-shell {
     padding: 16px 18px;
