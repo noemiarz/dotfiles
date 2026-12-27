@@ -32,12 +32,12 @@
   }
 
   /* ------------------------------------------------------------------------
-   * 1. Idempotent Scheme Detection (dark | light | glass)
+   * 1. Idempotent Scheme Detection (dark | light | glass | glass-static)
    * ------------------------------------------------------------------------ */
 
   function getActiveScheme() {
     const raw = (window.Spicetify?.Config?.color_scheme || "dark").toLowerCase().trim();
-    if (raw === "light" || raw === "glass" || raw === "dark") {
+    if (raw === "light" || raw === "glass" || raw === "glass-static" || raw === "dark") {
       return raw;
     }
     return raw || "dark";
