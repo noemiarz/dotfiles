@@ -32,7 +32,7 @@
   }
 
   /* ------------------------------------------------------------------------
-   * 1. Idempotent Scheme Detection (dark | light | glass | glass-static | glass-static-dark)
+   * 1. Idempotent Scheme Detection (dark | light | glass | glass-dark | glass-static | glass-static-dark)
    * ------------------------------------------------------------------------ */
 
   function getActiveScheme() {
@@ -40,6 +40,7 @@
     if (
       raw === "light" ||
       raw === "glass" ||
+      raw === "glass-dark" ||
       raw === "glass-static" ||
       raw === "glass-static-dark" ||
       raw === "dark"
