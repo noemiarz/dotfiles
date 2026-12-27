@@ -2004,7 +2004,6 @@ body,
 
 [class*="sidebar_"] {
     background: var(--rei-bar-bg) !important;
-    contain: layout style;
     border-right: 1px solid rgba(139, 196, 217, 0.12);
 }
 
@@ -2024,7 +2023,6 @@ body,
 /* Main chat pane stays airy while maintaining crisp contrast without text-shadow */
 [class*="chat_"] {
     background: rgba(12, 18, 26, 0.28) !important;
-    contain: layout style;
 }
 
 [class*="chatContent_"],
@@ -2057,7 +2055,6 @@ div[class*="container_"][class*="themed_"] {
 
 [class*="membersWrap_"] {
     background: var(--rei-bar-bg) !important;
-    contain: layout style;
     border-left: 1px solid rgba(139, 196, 217, 0.12);
 }
 
@@ -2077,10 +2074,6 @@ div[class*="container_"][class*="themed_"] {
 }
 
 /* Message composer — crisp dark smoked glass with Rei ice-blue focus border */
-[class*="channelTextArea_"] {
-    contain: layout style;
-}
-
 [class*="channelTextArea_"] > [class*="scrollableContainer_"] {
     background: rgba(12, 18, 26, 0.82) !important;
     border: 1px solid rgba(139, 196, 217, 0.24);
