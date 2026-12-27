@@ -7,7 +7,7 @@
 (defsrc
   f1   f2   f3   f4   f5   f6   f7   f8   f9   f10  f11  f12
   tab  q  w  e  r  i  p
-  j  k  l  ;
+  caps j  k  l  ;
   fn   lalt  spc
 )
 
@@ -15,6 +15,10 @@
   ;; Tap = Tab, Hold (>300ms) = mouse layer while held
   ;; Swap `tap-hold` for `tap-hold-press` if you want Tab + i/j/k/l to trigger immediately without waiting 300ms
   tab-ms (tap-hold 200 300 tab (layer-while-held mouse))
+
+  ;; Caps Lock = Hyperkey (Ctrl + Opt + Cmd + Shift)
+  ;; To also send Esc or Caps Lock on quick tap, use: (tap-hold-press 200 200 esc (multi lctl lalt lmet lsft))
+  hyper (multi lctl lalt lmet lsft)
 
   ;; Hold Fn to send standard F1-F12 while keeping normal macOS fn behavior
   fnl (multi fn (layer-while-held fn-layer))
@@ -37,20 +41,20 @@
 (deflayer base
   brdn brup mctl sls  dtn  dnd  prev pp   next mute vold volu
   @tab-ms  q  w  e  r  i  p
-  j  k  l  ;
+  @hyper   j  k  l  ;
   @fnl lalt  spc
 )
 
 (deflayer fn-layer
   f1   f2   f3   f4   f5   f6   f7   f8   f9   f10  f11  f12
   _    _  _  _  _  _  _
-  _  _  _  _
+  _    _  _  _  _
   _    _     _
 )
 
 (deflayer mouse
   _    _    _    _    _    _    _    _    _    _    _    _
   _      mlft  mmid  mrgt  lrld  @ms-u  @mw-d
-  @ms-l  @ms-d  @ms-r  @mw-u
+  _      @ms-l @ms-d @ms-r @mw-u
   _    @fast  @slow
 )

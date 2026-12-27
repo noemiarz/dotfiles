@@ -15,6 +15,8 @@ Hold **Tab** (>300ms) to activate the mouse layer; tap **Tab** normally for Tab.
 | `Space` (`spc`) | 0.3× precision speed (`30%`) |
 | `r` | Live-reload config (`lrld`) |
 
+**Hyperkey:** **Caps Lock** is mapped directly to `Ctrl + Opt + Cmd + Shift` (`⌃⌥⌘⇧`), replacing the standalone Hyperkey app (which can't see Caps Lock while Kanata grabs the keyboard). To also send `Esc` or `Caps Lock` on a quick tap, swap `hyper` to `(tap-hold-press 200 200 esc (multi lctl lalt lmet lsft))`.
+
 Emergency exit: **LCtrl + Space + Esc** (physical keys before remapping).
 
 ### Top-row macOS media & system keys
