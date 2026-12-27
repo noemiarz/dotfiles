@@ -1,0 +1,2223 @@
+/**
+ * @name Rei Ayanami (Static)
+ * @description Cold clinical slate & ice-blue Discord Visual Refresh theme inspired by Rei Ayanami (Neon Genesis Evangelion), with Iosevka Nerd Font typography, a static PNG background, and frosted glass panels.
+ * @author Antigravity
+ * @version 1.6.0
+ */
+
+/* ============================================================================
+   REI AYANAMI — DARK MODE
+   ============================================================================ */
+
+/* Inverted foreground text on bright accent badges & buttons */
+.visual-refresh.theme-dark div[class^=item_][class*=addFriend_],
+.visual-refresh .theme-dark div[class^=item_][class*=addFriend_],
+.visual-refresh.theme-dark div[class^=numberBadge_][style*="background-color: var(--background-feedback-notification);"],
+.visual-refresh .theme-dark div[class^=numberBadge_][style*="background-color: var(--background-feedback-notification);"],
+.visual-refresh.theme-dark div[class^=numberBadge_][style*="background-color: var(--badge-notification-background);"],
+.visual-refresh .theme-dark div[class^=numberBadge_][style*="background-color: var(--badge-notification-background);"],
+.visual-refresh.theme-dark div[class*=iconBadge_][class*=isCurrentUserConnected_],
+.visual-refresh .theme-dark div[class*=iconBadge_][class*=isCurrentUserConnected_],
+.visual-refresh.theme-dark span[class*=botTag_],
+.visual-refresh .theme-dark span[class*=botTag_],
+.visual-refresh.theme-dark span[class^=unreadPill_],
+.visual-refresh .theme-dark span[class^=unreadPill_],
+.visual-refresh.theme-dark div[class^=listItem_] div[class^=wrapper_] [class*=selected_],
+.visual-refresh .theme-dark div[class^=listItem_] div[class^=wrapper_] [class*=selected_],
+.visual-refresh.theme-dark div[class^=icon_][class*=noIcon_],
+.visual-refresh .theme-dark div[class^=icon_][class*=noIcon_],
+.visual-refresh.theme-dark button[class^=container_]>div[class^=icon_]>svg,
+.visual-refresh .theme-dark button[class^=container_]>div[class^=icon_]>svg,
+.visual-refresh.theme-dark div[class^=newBadge_],
+.visual-refresh .theme-dark div[class^=newBadge_],
+.visual-refresh.theme-dark button[class*=button_][class*=lookFilled_][class*=colorRed_],
+.visual-refresh .theme-dark button[class*=button_][class*=lookFilled_][class*=colorRed_],
+.visual-refresh.theme-dark button[class*=button_][class*=lookFilled_][class*=colorGreen_],
+.visual-refresh .theme-dark button[class*=button_][class*=lookFilled_][class*=colorGreen_],
+.visual-refresh.theme-dark button[class*=button_][class*=lookFilled_][class*=colorLink_],
+.visual-refresh .theme-dark button[class*=button_][class*=lookFilled_][class*=colorLink_],
+.visual-refresh.theme-dark button[class*=button_][class*=lookFilled_][class*=colorBrand_],
+.visual-refresh .theme-dark button[class*=button_][class*=lookFilled_][class*=colorBrand_],
+.visual-refresh.theme-dark button[class*=colorable_][class*=join_],
+.visual-refresh .theme-dark button[class*=colorable_][class*=join_],
+.visual-refresh.theme-dark svg[class^=status_],
+.visual-refresh .theme-dark svg[class^=status_],
+.visual-refresh.theme-dark svg[class^=dots_],
+.visual-refresh .theme-dark svg[class^=dots_],
+.visual-refresh.theme-dark div[class*=textBadge_][class*=base_],
+.visual-refresh .theme-dark div[class*=textBadge_][class*=base_],
+.visual-refresh.theme-dark svg[class^=descriptionIcon_],
+.visual-refresh .theme-dark svg[class^=descriptionIcon_],
+.visual-refresh.theme-dark div[class^=uploadDropModal_],
+.visual-refresh .theme-dark div[class^=uploadDropModal_],
+.visual-refresh.theme-dark svg[class^=stepIcon_],
+.visual-refresh .theme-dark svg[class^=stepIcon_],
+.visual-refresh.theme-dark svg[class^=activeIcon_],
+.visual-refresh .theme-dark svg[class^=activeIcon_],
+.visual-refresh.theme-dark div[class*=tooltipBrand_],
+.visual-refresh .theme-dark div[class*=tooltipBrand_],
+.visual-refresh.theme-dark div[class*=tooltipGreen_],
+.visual-refresh .theme-dark div[class*=tooltipGreen_],
+.visual-refresh.theme-dark span[class*=planOptionDiscount_],
+.visual-refresh .theme-dark span[class*=planOptionDiscount_],
+.visual-refresh.theme-dark div[class*=memberCount_],
+.visual-refresh .theme-dark div[class*=memberCount_],
+.visual-refresh.theme-dark svg[class*=flowerStar_]+div[class*=childContainer_],
+.visual-refresh .theme-dark svg[class*=flowerStar_]+div[class*=childContainer_],
+.visual-refresh.theme-dark div[class*=streamerModeEnabledBtn_],
+.visual-refresh .theme-dark div[class*=streamerModeEnabledBtn_],
+.visual-refresh.theme-dark div[class*=nowPlaying_],
+.visual-refresh .theme-dark div[class*=nowPlaying_],
+.visual-refresh.theme-dark div[class^=pageControlContainer_],
+.visual-refresh .theme-dark div[class^=pageControlContainer_],
+.visual-refresh.theme-dark [class*=notice_][class*=colorBrand_],
+.visual-refresh .theme-dark [class*=notice_][class*=colorBrand_],
+.visual-refresh.theme-dark [class*=colorStreamerMode_],
+.visual-refresh .theme-dark [class*=colorStreamerMode_],
+.visual-refresh.theme-dark [class*=colorSpotify_],
+.visual-refresh .theme-dark [class*=colorSpotify_],
+.visual-refresh.theme-dark [class*=colorPremium_],
+.visual-refresh .theme-dark [class*=colorPremium_],
+.visual-refresh.theme-dark [class*=colorPlayStation_],
+.visual-refresh .theme-dark [class*=colorPlayStation_],
+.visual-refresh.theme-dark .interactive:hover,
+.visual-refresh .theme-dark .interactive:hover {
+    --white: #0c1118;
+    --white-500: #0c1118;
+}
+
+.visual-refresh.theme-dark button[class*=button_][class*=lookFilled_][class*=colorBrand_]:not(:has(>div>div[class*=buttonIcon_])),
+.visual-refresh .theme-dark button[class*=button_][class*=lookFilled_][class*=colorBrand_]:not(:has(>div>div[class*=buttonIcon_])) {
+    color: #0c1118 !important;
+}
+
+.visual-refresh.theme-dark button.vc-btn-primary,
+.visual-refresh .theme-dark button.vc-btn-primary {
+    color: #0c1118 !important;
+    background-color: #8bc4d9 !important;
+}
+.visual-refresh.theme-dark button.vc-btn-primary:hover,
+.visual-refresh .theme-dark button.vc-btn-primary:hover {
+    background-color: #74b5ce !important;
+}
+.visual-refresh.theme-dark button.vc-btn-primary:active,
+.visual-refresh .theme-dark button.vc-btn-primary:active {
+    background-color: #5ea6c2 !important;
+}
+
+.visual-refresh.theme-dark button[class^=button_][class*=" primary_"],
+.visual-refresh .theme-dark button[class^=button_][class*=" primary_"] {
+    color: #0c1118 !important;
+    background-color: #8bc4d9 !important;
+}
+.visual-refresh.theme-dark button[class^=button_][class*=" primary_"]:hover,
+.visual-refresh .theme-dark button[class^=button_][class*=" primary_"]:hover {
+    background-color: #74b5ce !important;
+}
+.visual-refresh.theme-dark button[class^=button_][class*=" primary_"]:active,
+.visual-refresh .theme-dark button[class^=button_][class*=" primary_"]:active {
+    background-color: #5ea6c2 !important;
+}
+
+.visual-refresh.theme-dark button[class*=button_][class*=active_],
+.visual-refresh .theme-dark button[class*=button_][class*=active_],
+.visual-refresh.theme-dark button.vc-btn-positive,
+.visual-refresh .theme-dark button.vc-btn-positive {
+    color: #0c1118 !important;
+}
+
+.visual-refresh.theme-dark div[class^=automodText_],
+.visual-refresh .theme-dark div[class^=automodText_] {
+    color: #0c1118;
+}
+
+.visual-refresh.theme-dark div[class^=pinIcon_]>svg>path,
+.visual-refresh .theme-dark div[class^=pinIcon_]>svg>path {
+    fill: #0c1118;
+}
+
+.visual-refresh.theme-dark div[class^=bannerContainer_] [style*="color: white"],
+.visual-refresh .theme-dark div[class^=bannerContainer_] [style*="color: white"],
+.visual-refresh.theme-dark div[class^=friendRequestContainer_]>button[class*=colorGreen_] [style*="color: white"],
+.visual-refresh .theme-dark div[class^=friendRequestContainer_]>button[class*=colorGreen_] [style*="color: white"] {
+    color: #0c1118 !important;
+}
+
+.visual-refresh.theme-dark .vcd-screen-picker-option-radio[data-checked=true],
+.visual-refresh .theme-dark .vcd-screen-picker-option-radio[data-checked=true] {
+    --text-default: #0c1118;
+}
+
+.visual-refresh.theme-dark button[class*=selectorButtonSelected_] div[class*=selectorText_],
+.visual-refresh .theme-dark button[class*=selectorButtonSelected_] div[class*=selectorText_],
+.visual-refresh.theme-dark button:hover div[class*=selectorText_],
+.visual-refresh .theme-dark button:hover div[class*=selectorText_] {
+    color: #0c1118;
+}
+
+.visual-refresh.theme-dark svg[class^=selectedIcon_]>circle[fill=white],
+.visual-refresh .theme-dark svg[class^=selectedIcon_]>circle[fill=white] {
+    fill: #0c1118;
+}
+
+.visual-refresh.theme-dark div[class*=textBadge_][class*=base_][style*="background-color: var(--background-accent)"],
+.visual-refresh .theme-dark div[class*=textBadge_][class*=base_][style*="background-color: var(--background-accent)"] {
+    --white: #dce6ee;
+}
+
+.visual-refresh.theme-dark div[class*=winButtonClose_]:hover,
+.visual-refresh .theme-dark div[class*=winButtonClose_]:hover {
+    color: #0c1118;
+}
+
+.visual-refresh.theme-dark div[class^=bar_][class*=unreadMentionsBar_],
+.visual-refresh .theme-dark div[class^=bar_][class*=unreadMentionsBar_] {
+    color: #0c1118;
+}
+
+
+.visual-refresh.theme-dark,
+.visual-refresh .theme-dark {
+    --brand-100: #ffffff;
+    --brand-130: #ffffff;
+    --brand-160: #ffffff;
+    --brand-200: #ffffff;
+    --brand-230: #ffffff;
+    --brand-260: #f8fcfe;
+    --brand-300: #e5f2f7;
+    --brand-330: #d5eaf1;
+    --brand-360: #c5e2ec;
+    --brand-400: #b5d9e7;
+    --brand-430: #a7d2e2;
+    --brand-460: #99cbde;
+    --brand-500: #8bc4d9 !important;
+    --brand-530: #7db4c8;
+    --brand-560: #6fa3b7;
+    --brand-600: #6294a8;
+    --brand-630: #56879a;
+    --brand-660: #4c7b8d;
+    --brand-700: #427082;
+    --brand-730: #3a6678;
+    --brand-760: #335e70;
+    --brand-800: #2c5668;
+    --brand-830: #264f61;
+    --brand-860: #224a5b;
+    --brand-900: #1d4455;
+    --brand-05a: rgba(139, 196, 217, 0.05);
+    --brand-10a: rgba(139, 196, 217, 0.10);
+    --brand-15a: rgba(139, 196, 217, 0.15);
+    --brand-20a: rgba(139, 196, 217, 0.20);
+    --brand-25a: rgba(139, 196, 217, 0.25);
+    --brand-30a: rgba(139, 196, 217, 0.30);
+    --brand-35a: rgba(139, 196, 217, 0.35);
+    --brand-40a: rgba(139, 196, 217, 0.40);
+    --brand-45a: rgba(139, 196, 217, 0.45);
+    --brand-50a: rgba(139, 196, 217, 0.50);
+    --brand-55a: rgba(139, 196, 217, 0.55);
+    --brand-60a: rgba(139, 196, 217, 0.60);
+    --brand-65a: rgba(139, 196, 217, 0.65);
+    --brand-70a: rgba(139, 196, 217, 0.70);
+    --brand-75a: rgba(139, 196, 217, 0.75);
+    --brand-80a: rgba(139, 196, 217, 0.80);
+    --brand-85a: rgba(139, 196, 217, 0.85);
+    --brand-90a: rgba(139, 196, 217, 0.90);
+    --brand-95a: rgba(139, 196, 217, 0.95);
+    --__header-bar-background: rgba(11, 16, 23, 0.44) !important;
+    --text-default: #dce6ee;
+    --text-muted: #92a7ba !important;
+    --text-link: #8ab4e8 !important;
+    --text-brand: #8bc4d9;
+    --text-strong: #dce6ee !important;
+    --text-subtle: #c2d0dc;
+    --text-feedback-positive: #84c9a1;
+    --text-feedback-critical: #d96373;
+    --text-feedback-warning: #e6c88a;
+    --text-feedback-info: #8ab4e8;
+    --message-reacted-background-default: rgba(139, 196, 217, 0.28) !important;
+    --message-reacted-text-default: #8bc4d9;
+    --opacity-blurple-8: rgba(139, 196, 217, 0.08);
+    --opacity-blurple-16: rgba(139, 196, 217, 0.16);
+    --opacity-blurple-24: rgba(139, 196, 217, 0.24);
+    --opacity-blurple-32: rgba(139, 196, 217, 0.32);
+    --opacity-blurple-60: rgba(139, 196, 217, 0.6);
+    --blurple-50: #8bc4d9;
+    --blurple-60: #6fa3b7;
+    --app-frame-background: transparent !important;
+    --bg-overlay-app-frame: transparent !important;
+    --bg-overlay-chat: transparent !important;
+    --bg-overlay-home: transparent !important;
+    --bg-overlay-1: transparent !important;
+    --bg-overlay-2: transparent !important;
+    --bg-overlay-3: transparent !important;
+    --bg-base-primary: transparent !important;
+    --bg-base-secondary: transparent !important;
+    --bg-base-tertiary: transparent !important;
+    --background-primary: transparent !important;
+    --background-secondary: rgba(13, 19, 28, 0.42) !important;
+    --background-tertiary: transparent !important;
+    --background-secondary-alt: rgba(16, 23, 34, 0.56) !important;
+    --background-accent: #29374a !important;
+    --background-surface-highest: rgba(33, 45, 62, 0.92) !important;
+    --background-surface-higher: rgba(25, 35, 49, 0.90) !important;
+    --background-surface-high: rgba(18, 26, 38, 0.84) !important;
+    --background-base-lowest: transparent !important;
+    --background-base-lower: rgba(13, 19, 28, 0.42) !important;
+    --background-base-low: rgba(16, 23, 34, 0.56) !important;
+    --bg-surface-raised: rgba(16, 23, 33, 0.92);
+    --background-gradient-highest: rgba(16, 23, 34, 0.56);
+    --home-background: rgba(12, 18, 26, 0.28) !important;
+    --chat-background: transparent !important;
+    --chat-background-default: transparent !important;
+    --chat-border: rgba(139, 196, 217, 0.16);
+    --chat-text-muted: #92a7ba;
+    --checkbox-icon-active: #0c1118;
+    --checkbox-border-default: #667a8d;
+    --radio-thumb-background-active: #0c1118;
+    --border-muted: rgba(139, 196, 217, 0.22);
+    --border-strong: rgba(10, 15, 22, 0.65);
+    --border-normal: rgba(139, 196, 217, 0.16);
+    --border-subtle: rgba(139, 196, 217, 0.12) !important;
+    --background-mod-muted: rgba(110, 140, 168, 0.06);
+    --background-mod-normal: rgba(110, 140, 168, 0.14);
+    --background-mod-subtle: rgba(110, 140, 168, 0.22) !important;
+    --background-mod-strong: rgba(110, 140, 168, 0.36) !important;
+    --custom-channel-members-bg: transparent;
+    --custom-status-bubble-background: #0c1118 !important;
+    --custom-status-bubble-background-color: #10161f !important;
+    --card-background-default: rgba(33, 45, 62, 0.92) !important;
+    --background-feedback-positive: rgba(132, 201, 161, 0.15);
+    --icon-feedback-positive: #84c9a1;
+    --background-feedback-warning: rgba(230, 200, 138, 0.15);
+    --icon-feedback-warning: #e6c88a;
+    --background-feedback-critical: rgba(217, 99, 115, 0.15);
+    --icon-feedback-critical: #d96373;
+    --background-feedback-info: rgba(130, 205, 224, 0.15);
+    --icon-feedback-info: #82cde0;
+    --background-feedback-notification: #d96373;
+    --icon-feedback-notification: #d96373;
+    --badge-notification-background: #d96373;
+    --status-positive: #84c9a1;
+    --status-positive-background: #84c9a1;
+    --status-positive-text: #17202c;
+    --status-warning: #e6c88a;
+    --status-warning-background: #e6c88a;
+    --status-warning-text: #17202c;
+    --status-danger: #d96373;
+    --black-500: #0c1118;
+    --green-360: #84c9a1;
+    --green-300: #84c9a1;
+    --yellow-360: #e6c88a;
+    --yellow-300: #e6c88a;
+    --red-400: #d96373;
+    --red-430: #c23f52;
+    --red-500: #b03244;
+    --blue-500: #6593cf;
+    --blue-530: #5180c0;
+    --primary-100: #c2d0dc;
+    --primary-200: #92a7ba;
+    --primary-300: #c2d0dc;
+    --primary-400: #c2d0dc;
+    --primary-630: #202b3a;
+    --primary-700: #29374a;
+    --primary-800: #0c1118;
+    --white: #dce6ee;
+    --white-500: #dce6ee;
+    --guild-boosting-pink: #e3a8c4;
+    --guild-boosting-blue: #8ab4e8;
+    --guild-boosting-purple: #b5a4dc;
+    --premium-perk-yellow: #e6c88a;
+    --premium-perk-purple: #b5a4dc;
+    --premium-perk-dark-blue: #6593cf;
+    --premium-perk-light-blue: #a7c9f0;
+    --premium-perk-blue: #8ab4e8;
+    --premium-perk-green: #84c9a1;
+    --premium-perk-pink: #e3a8c4;
+    --premium-perk-orange: #df9162;
+    --premium-tier-0-blue: #8ab4e8;
+    --premium-tier-0-purple: #b5a4dc;
+    --premium-tier-1-blue-for-gradients: #7bb6d8;
+    --premium-tier-1-dark-blue-for-gradients: #8ab4e8;
+    --premium-tier-2-purple-for-gradients: #9985cc;
+    --premium-tier-2-purple-for-gradients-2: #b5a4dc;
+    --premium-tier-2-pink-for-gradients: #e3a8c4;
+    --control-primary-background-default: #8bc4d9;
+    --control-primary-background-hover: #74b5ce;
+    --control-primary-background-active: #5ea6c2;
+    --control-secondary-background-default: #29374a !important;
+    --control-secondary-background-hover: #233041;
+    --control-secondary-background-active: #1e2a39;
+    --control-secondary-border-default: #202b3a;
+    --control-secondary-text-default: #dce6ee !important;
+    --control-secondary-text-hover: #dce6ee;
+    --control-critical-primary-background-default: #d96373;
+    --control-critical-primary-background-hover: #cf5062;
+    --control-critical-primary-background-active: #c23f52;
+    --control-critical-primary-text-default: #17202c;
+    --control-critical-primary-text-hover: #17202c;
+    --control-critical-secondary-background-default: transparent;
+    --control-critical-secondary-background-hover: #cf5062;
+    --control-critical-secondary-background-active: #c23f52;
+    --control-critical-secondary-border-default: #d96373;
+    --control-critical-secondary-border-hover: #cf5062;
+    --control-critical-secondary-border-active: #cf5062;
+    --control-critical-secondary-text-default: #dce6ee;
+    --control-critical-secondary-text-hover: #17202c;
+    --control-critical-secondary-text-active: #17202c;
+    --control-connected-background-default: #84c9a1;
+    --control-connected-background-hover: #6fbb8f;
+    --control-connected-background-active: #5ead80;
+    --control-connected-border-default: #84c9a1;
+    --control-connected-border-hover: #96d3b0;
+    --control-connected-border-active: #96d3b0;
+    --button-outline-primary-text: #dce6ee;
+    --button-outline-brand-text: #dce6ee;
+    --button-outline-brand-background-hover: #74b5ce;
+    --button-outline-brand-border-active: #74b5ce;
+    --modal-background: rgba(16, 23, 33, 0.94) !important;
+    --modal-footer-background: rgba(13, 19, 28, 0.94);
+    --scrollbar-thin-thumb: rgba(139, 196, 217, 0.68);
+    --scrollbar-thin-track: transparent;
+    --scrollbar-auto-thumb: rgba(139, 196, 217, 0.72);
+    --scrollbar-auto-track: rgba(12, 17, 24, 0.45);
+    --scrollbar-auto-scrollbar-color-thumb: rgba(139, 196, 217, 0.72);
+    --scrollbar-auto-scrollbar-color-track: rgba(12, 17, 24, 0.45);
+    --input-background-default: rgba(11, 16, 23, 0.78);
+    --input-text-default: #dce6ee;
+    --input-placeholder-text-default: #c2d0dc;
+    --input-border-default: #667a8d;
+    --logo-primary: #dce6ee;
+    --control-brand-foreground: #8bc4d9;
+    --control-brand-foreground-new: #8bc4d9;
+    --mention-foreground: #8bc4d9;
+    --mention-background: rgba(139, 196, 217, 0.25);
+    --message-mentioned-background-default: rgba(230, 200, 138, 0.12);
+    --message-mentioned-background-hover: rgba(230, 200, 138, 0.08);
+    --message-background-hover: rgba(12, 17, 24, 0.30) !important;
+    --message-automod-background-default: rgba(223, 192, 200, 0.06);
+    --message-automod-background-hover: rgba(223, 192, 200, 0.11);
+    --message-highlight-background-default: rgba(139, 196, 217, 0.1);
+    --message-highlight-background-hover: rgba(139, 196, 217, 0.07);
+    --background-code: rgba(11, 16, 23, 0.82);
+    --channels-default: #90a4b7 !important;
+    --channel-icon: #90a4b7 !important;
+    --channel-text-area-placeholder: rgba(220, 230, 238, 0.5);
+    --channeltextarea-background: rgba(12, 18, 26, 0.72);
+    --icon-muted: #90a4b7 !important;
+    --icon-voice-muted: #d96373;
+    --icon-default: #dce6ee;
+    --icon-strong: #dce6ee;
+    --icon-subtle: #c2d0dc;
+    --textbox-markdown-syntax: #667a8d;
+    --spoiler-revealed-background: #202b3a;
+    --spoiler-hidden-background: #35465c;
+    --__adaptive-focus-ring-color: #8bc4d9;
+    --interactive-icon-default: #dce6ee !important;
+    --interactive-icon-hover: #dce6ee;
+    --interactive-icon-active: #dce6ee;
+    --interactive-text-default: #dce6ee !important;
+    --interactive-text-hover: #dce6ee;
+    --interactive-text-active: #dce6ee;
+    --interactive-muted: #667a8d;
+    --interactive-background-hover: rgba(139, 196, 217, 0.15);
+    --interactive-background-selected: rgba(139, 196, 217, 0.22);
+    --interactive-background-active: rgba(220, 230, 238, 0.18);
+    --__spoiler-background-color--hidden: #35465c;
+    --__spoiler-warning-background-color: #3d4f66;
+    --user-profile-overlay-background: rgba(14, 20, 29, 0.92);
+    --user-profile-overlay-background-hover: rgba(33, 45, 62, 0.92);
+    --plum-23: #17202c;
+    --badge-text-brand: #17202c;
+    --text-status-online: #84c9a1;
+    --text-status-idle: #e6c88a;
+    --text-status-dnd: #d96373;
+    --text-status-offline: #c2d0dc;
+    --icon-status-online: #84c9a1;
+    --icon-status-idle: #e6c88a;
+    --icon-status-dnd: #d96373;
+    --icon-status-offline: #c2d0dc;
+    --twitch: #9985cc;
+    --playstation: #6593cf;
+    --spotify: #84c9a1;
+    --notice-background-critical: #d96373;
+    --notice-background-info: #8ab4e8;
+    --notice-background-positive: #84c9a1;
+    --notice-background-warning: #e6c88a;
+    --notice-text-critical: #0c1118;
+    --notice-text-info: #0c1118;
+    --notice-text-positive: #0c1118;
+    --notice-text-warning: #0c1118;
+    --thread-default: var(--rei-rainbow-thread-disabled) var(--channels-default);
+    --thread-core: var(--rei-rainbow-thread-disabled) var(--text-default);
+    --thread-spine: var(--rei-rainbow-thread-disabled) var(--spine-default);
+    --thread-muted: var(--rei-rainbow-thread-disabled) var(--text-muted);
+}
+
+.visual-refresh.theme-dark ::selection,
+.visual-refresh .theme-dark ::selection {
+    background-color: rgba(139, 196, 217, 0.48);
+}
+
+.visual-refresh.theme-dark [class*=staffBadge_],
+.visual-refresh .theme-dark [class*=staffBadge_] {
+    background-image: url("data:image/svg+xml,%3Csvg fill='none' height='24' viewBox='0 0 24 24' width='24' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%230c1118'%3E%3Cpath d='m5.92127 6.03526s.22115-.33086.31286-.47743c.09172-.14657-.23743-.49286-.36514-.60257-.12772-.10971-.32914-.05486-.32914-.05486-1.60715.71229-2.41115 2.17372-2.52086 2.466-.10972.29229.27943.61115.56657.76715.132.072.342-.08743.47143-.20572l.04371-.04457.06772-.06857.00085-.00086 4.37229 4.35517.59743-.5975 1.09801-1.098-4.32173-4.43224z'/%3E%3Cpath d='m16.2505 10.6294.2306-.2194 2.0717 2.052c.0146.0129.03.018.0437.018.0395 0 .072-.036.072-.036s2.2937-2.2757 2.3015-2.2834c.0677-.0669 0-.1037 0-.1037l-1.7692-1.78119-.0026.00258-.2425-.23743.1354-.13029.2897.03343-.0548-.384.0728-.07371-.1088-.55372c-.378-.53571-1.4135-1.39371-1.4135-1.39371l-.5417-.09772-.0548.07286-.408-.06086.0394.348.0257.02572-.1209.12171-.6685-.654s-3.8795-2.10686-4.086-2.20457c-.1166-.054-.2023-.09-.2846-.09-.0634 0-.1251.02143-.1963.072-.1646.11571-.0677.34886-.0677.34886l2.412 4.45714.4826.47829-.1509.15085-.0557.05572-.3857-.05315.0591.38229-.1114.11143-.0197-.01972c-.018-.018-.0429-.02742-.0669-.02742s-.048.00942-.0668.02742c-.0369.03686-.0369.09686 0 .13372l.0197.01971-.0532.054-.0137-.01457c-.0188-.018-.0428-.02743-.0668-.02743-.0249 0-.0489.00943-.0669.02743-.0368.03686-.0368.09686 0 .13372l.0146.01457-1.0149 1.02004-.0231-.0232c-.0189-.018-.0429-.0274-.0669-.0274s-.048.0094-.0668.0274c-.0369.0369-.0369.0969 0 .1337l.024.0232-.054.054-.018-.0172c-.018-.0188-.0429-.0283-.066-.0283-.0249 0-.0489.0095-.0677.0283-.036.0369-.036.096 0 .1329l.018.018-.132.1337-.018.1697.0694.0712-.0017.0008-.084.0857-5.47632 5.4755-.07114-.0592-.22714.0326-.12858.1303-.00857-.0086c-.01885-.0189-.04285-.0283-.06685-.0283s-.04886.0094-.06686.0283c-.03686.0369-.03686.096 0 .1329l.01028.0102-.05314.0549-.00514-.0051c-.018-.0189-.04286-.0283-.06686-.0283s-.048.0094-.06686.0283c-.036.0368-.036.096 0 .1328l.006.0069-1.002 1.0191-.02057-.0206c-.01885-.0188-.042-.0274-.06685-.0274-.024 0-.048.0086-.06686.0274-.03686.0369-.03686.0969 0 .1338l.02228.0214-.05314.054-.01628-.0163c-.01886-.018-.04286-.0274-.06772-.0274-.02314 0-.048.0094-.066.0274-.03686.0369-.03686.0969 0 .1337l.01714.018-.07457.0763-.38828-.0694.02914.4337-.12257.1251.10628.5846s.16286.5091.498.8469c.32486.3274.82029.4842.84172.5005l.55971.0977.138-.1354.38572.0626-.06343-.3814.11743-.1149.054.054c.018.018.042.0274.066.0274s.04885-.0094.06685-.0274c.03686-.0377.03686-.0969 0-.1337l-.05314-.0532.05486-.0531.04628.0463c.018.0188.04286.0283.06686.0283s.048-.0095.06686-.0283c.03686-.0369.03686-.096 0-.1329l-.04543-.0463 1.01743-1.0037.04457.0446c.018.0189.04286.0274.06686.0274s.048-.0085.06685-.0274c.036-.0369.036-.0969 0-.1337l-.04371-.0429.054-.054.03771.0377c.018.018.042.0275.066.0275.02486 0 .04886-.0095.06686-.0275.03686-.0368.03686-.0968 0-.1337l-.03686-.0368.114-.1115.04115-.2442-.06086-.0609.00086-.0009.11057-.1097 5.43946-5.4411-.0026-.0052.1063.1098.1706-.0189.1534-.1543.0248.0249c.0189.018.0429.0274.0669.0274s.0489-.0094.0669-.0274c.0368-.0369.0368-.0969 0-.1337l-.0249-.0249.054-.0531.0189.0188c.018.018.042.0274.0668.0274.024 0 .048-.0094.066-.0274.0369-.0368.0369-.0968 0-.1337l-.0188-.0197 1.0165-1.0183.0266.0266c.018.018.042.0274.066.0274.0249 0 .0489-.0094.0669-.0274.0368-.0369.0368-.0969 0-.1337l-.0266-.0266.054-.054.0206.0214c.0188.018.0428.0274.0668.0274s.048-.0094.0669-.0274c.0368-.0377.0368-.0968 0-.1337l-.0206-.0214.1131-.1132.378.0592z'/%3E%3Cpath d='m17.0057 16.7793-2.4111-1.8274-.4294-.4423-1.6637 1.6637.4183.3995 1.5711 2.3562 2.1188 2.3203 2.4421-2.2783z'/%3E%3C/g%3E%3C/svg%3E") !important;
+}
+
+.visual-refresh.theme-dark [class*=permissionCheckmark_],
+.visual-refresh .theme-dark [class*=permissionCheckmark_] {
+    background-image: url("data:image/svg+xml,%3Csvg height='18' width='18' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cpath d='m0 0h18v18h-18z'/%3E%3Cpath d='m14.25 14.25h-10.5v-10.5h7.5v-1.5h-7.5c-.8325 0-1.5.6675-1.5 1.5v10.5c0 .8284271.67157288 1.5 1.5 1.5h10.5c.8284271 0 1.5-.6715729 1.5-1.5v-6h-1.5zm-7.5675-6.94-1.0575 1.065 3.375 3.375 7.5-7.5-1.0575-1.065-6.4425 6.4425z' fill='%2384c9a1'/%3E%3C/g%3E%3C/svg%3E") !important;
+}
+
+.visual-refresh.theme-dark [class*=removeKeybind_],
+.visual-refresh .theme-dark [class*=removeKeybind_] {
+    background-image: url('data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" width="18" height="18"%3E%3Cg fill="none" fill-rule="evenodd"%3E%3Cpath d="M0 0h18v18H0"/%3E%3Cpath fill="%230c1118" d="M14.25 4.8075L13.1925 3.75 9 7.9425 4.8075 3.75 3.75 4.8075 7.9425 9 3.75 13.1925 4.8075 14.25 9 10.0575l4.1925 4.1925 1.0575-1.0575L10.0575 9"/%3E%3C/g%3E%3C/svg%3E') !important;
+}
+
+.visual-refresh.theme-dark [class*=removeGame_],
+.visual-refresh .theme-dark [class*=removeGame_],
+.visual-refresh.theme-dark [class*=emojiRemove_],
+.visual-refresh .theme-dark [class*=emojiRemove_],
+.visual-refresh.theme-dark [class*=revokeInvite_],
+.visual-refresh .theme-dark [class*=revokeInvite_] {
+    background-image: url("data:image/svg+xml,%3Csvg height='18' viewBox='0 0 18 18' width='18' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cpath d='m14.25 4.808-1.057-1.058-4.193 4.192-4.192-4.192-1.058 1.058 4.192 4.192-4.192 4.193 1.058 1.057 4.192-4.193 4.193 4.193 1.057-1.057-4.193-4.193z' fill-rule='nonzero' fill='%23d96373'/%3E%3Cpath d='m0 0h18v18h-18z'/%3E%3C/g%3E%3C/svg%3E") !important;
+}
+
+.visual-refresh.theme-dark div[class^=icon_][class*=document_],
+.visual-refresh .theme-dark div[class^=icon_][class*=document_] {
+    background-image: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23e6f2f6'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%238bc4d9'/%3E%3Cpath clip-rule='evenodd' d='m56 40h-16v4h16zm0 12h-16v4h16zm-40 12h40v4h-40zm40 12h-40v4h40zm-30-20h-4v-12h-6v-4h16v4h-6z' fill='%236da7be' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-dark img[class^=icon_][title=document],
+.visual-refresh .theme-dark img[class^=icon_][title=document] {
+    content: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23e6f2f6'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%238bc4d9'/%3E%3Cpath clip-rule='evenodd' d='m56 40h-16v4h16zm0 12h-16v4h16zm-40 12h40v4h-40zm40 12h-40v4h40zm-30-20h-4v-12h-6v-4h16v4h-6z' fill='%236da7be' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-dark div[class^=icon_][class*=image_],
+.visual-refresh .theme-dark div[class^=icon_][class*=image_] {
+    background-image: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3CclipPath id='a'%3E%3Cpath d='m0 0h72v96h-72z'/%3E%3C/clipPath%3E%3CclipPath id='b'%3E%3Cpath d='m0 0h72v96h-72z'/%3E%3C/clipPath%3E%3CclipPath id='c'%3E%3Cpath d='m12 36h48v48h-48z'/%3E%3C/clipPath%3E%3Cg clip-path='url(%23a)'%3E%3Cg clip-path='url(%23b)'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23e6f2f6'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%238bc4d9'/%3E%3C/g%3E%3Cg clip-path='url(%23c)' fill='%236da7be'%3E%3Cpath d='m24 56c4.4183 0 8-3.5817 8-8s-3.5817-8-8-8-8 3.5817-8 8 3.5817 8 8 8z'/%3E%3Cpath d='m44 55.998-10.352 15.528-5.648-7.528-12 16h40z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-dark img[class^=icon_][title=image],
+.visual-refresh .theme-dark img[class^=icon_][title=image] {
+    content: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3CclipPath id='a'%3E%3Cpath d='m0 0h72v96h-72z'/%3E%3C/clipPath%3E%3CclipPath id='b'%3E%3Cpath d='m0 0h72v96h-72z'/%3E%3C/clipPath%3E%3CclipPath id='c'%3E%3Cpath d='m12 36h48v48h-48z'/%3E%3C/clipPath%3E%3Cg clip-path='url(%23a)'%3E%3Cg clip-path='url(%23b)'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23e6f2f6'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%238bc4d9'/%3E%3C/g%3E%3Cg clip-path='url(%23c)' fill='%236da7be'%3E%3Cpath d='m24 56c4.4183 0 8-3.5817 8-8s-3.5817-8-8-8-8 3.5817-8 8 3.5817 8 8 8z'/%3E%3Cpath d='m44 55.998-10.352 15.528-5.648-7.528-12 16h40z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-dark div[class^=icon_][class*=code_],
+.visual-refresh .theme-dark div[class^=icon_][class*=code_] {
+    background-image: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23e6f2f6'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%238bc4d9'/%3E%3Cpath clip-rule='evenodd' d='m23.7 40.46c.66-.28 1.32-.38 1.98-.42.62-.04 1.38-.04 2.26-.04h.06v4c-.96 0-1.58 0-2.04.02-.46.04-.64.08-.72.12-.48.2-.88.6-1.08 1.08-.04.1-.08.26-.12.72-.04.48-.04 1.1-.04 2.06v6.06c0 .88 0 1.64-.04 2.26-.06.66-.14 1.32-.42 1.98-.26.64-.64 1.2-1.1 1.7.46.5.84 1.06 1.1 1.7.28.66.38 1.32.42 1.98.04.62.04 1.38.04 2.26v6.06c0 .96 0 1.58.02 2.04.04.46.08.64.12.72.2.48.6.88 1.08 1.08.1.04.26.08.72.12.48.04 1.1.04 2.06.04v4h-.06c-.88 0-1.64 0-2.26-.04-.66-.06-1.32-.14-1.98-.42-1.46-.6-2.64-1.76-3.24-3.24-.28-.66-.38-1.32-.42-1.98-.04-.62-.04-1.38-.04-2.26v-6.06c0-.96 0-1.58-.02-2.04-.04-.46-.08-.64-.12-.72-.2-.48-.6-.88-1.08-1.08-.1-.04-.26-.08-.72-.12-.48-.04-1.1-.04-2.06-.04v-4c.96 0 1.58 0 2.04-.02.46-.04.64-.08.72-.12.48-.2.88-.58 1.08-1.08.04-.1.08-.26.12-.72.04-.48.04-1.1.04-2.06v-6.06c0-.88 0-1.64.04-2.26.06-.66.14-1.32.42-1.98.6-1.46 1.76-2.64 3.24-3.24zm29.52 17.38c.1.04.26.08.72.12.48.04 1.1.04 2.06.04v4c-.96 0-1.58 0-2.04.02-.46.04-.64.08-.72.12-.48.2-.88.6-1.08 1.08-.04.1-.08.26-.12.72-.04.48-.04 1.1-.04 2.06v6.06c0 .88 0 1.64-.04 2.26-.06.66-.14 1.32-.42 1.98-.6 1.46-1.78 2.64-3.24 3.24-.66.28-1.32.38-1.98.42-.62.04-1.38.04-2.26.04h-.06v-4c.96 0 1.58 0 2.04-.02.46-.04.64-.08.72-.12.48-.2.88-.58 1.08-1.08.04-.1.08-.26.12-.72.04-.48.04-1.1.04-2.06v-6.06c0-.88 0-1.64.04-2.26.06-.66.16-1.32.42-1.98.26-.64.64-1.2 1.1-1.7-.46-.5-.84-1.06-1.1-1.7-.28-.66-.38-1.32-.42-1.98-.04-.62-.04-1.38-.04-2.26v-6.06c0-.96 0-1.58-.02-2.04-.04-.46-.08-.64-.12-.72-.2-.48-.6-.88-1.08-1.08-.1-.04-.26-.08-.72-.12-.48-.04-1.1-.04-2.06-.04v-4h.06c.88 0 1.64 0 2.26.04.66.06 1.32.14 1.98.42 1.46.6 2.64 1.76 3.24 3.24.28.66.38 1.32.42 1.98.04.62.04 1.38.04 2.26v6.06c0 .96 0 1.58.02 2.04.04.46.08.64.12.72.2.48.6.88 1.08 1.08z' fill='%236da7be' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-dark img[class^=icon_][title=code],
+.visual-refresh .theme-dark img[class^=icon_][title=code] {
+    content: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23e6f2f6'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%238bc4d9'/%3E%3Cpath clip-rule='evenodd' d='m23.7 40.46c.66-.28 1.32-.38 1.98-.42.62-.04 1.38-.04 2.26-.04h.06v4c-.96 0-1.58 0-2.04.02-.46.04-.64.08-.72.12-.48.2-.88.6-1.08 1.08-.04.1-.08.26-.12.72-.04.48-.04 1.1-.04 2.06v6.06c0 .88 0 1.64-.04 2.26-.06.66-.14 1.32-.42 1.98-.26.64-.64 1.2-1.1 1.7.46.5.84 1.06 1.1 1.7.28.66.38 1.32.42 1.98.04.62.04 1.38.04 2.26v6.06c0 .96 0 1.58.02 2.04.04.46.08.64.12.72.2.48.6.88 1.08 1.08.1.04.26.08.72.12.48.04 1.1.04 2.06.04v4h-.06c-.88 0-1.64 0-2.26-.04-.66-.06-1.32-.14-1.98-.42-1.46-.6-2.64-1.76-3.24-3.24-.28-.66-.38-1.32-.42-1.98-.04-.62-.04-1.38-.04-2.26v-6.06c0-.96 0-1.58-.02-2.04-.04-.46-.08-.64-.12-.72-.2-.48-.6-.88-1.08-1.08-.1-.04-.26-.08-.72-.12-.48-.04-1.1-.04-2.06-.04v-4c.96 0 1.58 0 2.04-.02.46-.04.64-.08.72-.12.48-.2.88-.58 1.08-1.08.04-.1.08-.26.12-.72.04-.48.04-1.1.04-2.06v-6.06c0-.88 0-1.64.04-2.26.06-.66.14-1.32.42-1.98.6-1.46 1.76-2.64 3.24-3.24zm29.52 17.38c.1.04.26.08.72.12.48.04 1.1.04 2.06.04v4c-.96 0-1.58 0-2.04.02-.46.04-.64.08-.72.12-.48.2-.88.6-1.08 1.08-.04.1-.08.26-.12.72-.04.48-.04 1.1-.04 2.06v6.06c0 .88 0 1.64-.04 2.26-.06.66-.14 1.32-.42 1.98-.6 1.46-1.78 2.64-3.24 3.24-.66.28-1.32.38-1.98.42-.62.04-1.38.04-2.26.04h-.06v-4c.96 0 1.58 0 2.04-.02.46-.04.64-.08.72-.12.48-.2.88-.58 1.08-1.08.04-.1.08-.26.12-.72.04-.48.04-1.1.04-2.06v-6.06c0-.88 0-1.64.04-2.26.06-.66.16-1.32.42-1.98.26-.64.64-1.2 1.1-1.7-.46-.5-.84-1.06-1.1-1.7-.28-.66-.38-1.32-.42-1.98-.04-.62-.04-1.38-.04-2.26v-6.06c0-.96 0-1.58-.02-2.04-.04-.46-.08-.64-.12-.72-.2-.48-.6-.88-1.08-1.08-.1-.04-.26-.08-.72-.12-.48-.04-1.1-.04-2.06-.04v-4h.06c.88 0 1.64 0 2.26.04.66.06 1.32.14 1.98.42 1.46.6 2.64 1.76 3.24 3.24.28.66.38 1.32.42 1.98.04.62.04 1.38.04 2.26v6.06c0 .96 0 1.58.02 2.04.04.46.08.64.12.72.2.48.6.88 1.08 1.08z' fill='%236da7be' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-dark div[class^=icon_][class*=video_],
+.visual-refresh .theme-dark div[class^=icon_][class*=video_] {
+    background-image: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23e6f2f6'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%238bc4d9'/%3E%3Cg fill='%236da7be'%3E%3Cpath clip-rule='evenodd' d='m16 0h-8v8h8zm0 16h-8v8h8zm-8 16h8v8h-8zm56 0h-8v8h8zm-56 16h8v8h-8zm56 0h-8v8h8zm-56 16h8v8h-8zm56 0h-8v8h8zm-56 16h8v8h-8zm56 0h-8v8h8z' fill-rule='evenodd'/%3E%3Cpath d='m30 50.98v18l15-9z'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-dark img[class^=icon_][title=video],
+.visual-refresh .theme-dark img[class^=icon_][title=video] {
+    content: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23e6f2f6'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%238bc4d9'/%3E%3Cg fill='%236da7be'%3E%3Cpath clip-rule='evenodd' d='m16 0h-8v8h8zm0 16h-8v8h8zm-8 16h8v8h-8zm56 0h-8v8h8zm-56 16h8v8h-8zm56 0h-8v8h8zm-56 16h8v8h-8zm56 0h-8v8h8zm-56 16h8v8h-8zm56 0h-8v8h8z' fill-rule='evenodd'/%3E%3Cpath d='m30 50.98v18l15-9z'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-dark div[class^=icon_][class*=acrobat_],
+.visual-refresh .theme-dark div[class^=icon_][class*=acrobat_] {
+    background-image: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23e6f2f6'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%238bc4d9'/%3E%3Cpath d='m56.1014 65.0909c-3.1394-3.2-11.7-1.8909-13.7625-1.6545-2.2633-2.2182-4.1981-4.7273-5.7861-7.4546 1.1317-3.1636 1.7705-6.4727 1.9348-9.8182 0-2.9636-1.2047-6.1636-4.5815-6.1636-1.1864.0364-2.2815.6545-2.9021 1.6545-1.442 2.491-.8397 7.4546 1.4419 12.5455-1.5697 4.6545-3.5592 9.1636-5.9138 13.4909-3.5046 1.4182-10.8604 4.7273-11.4627 8.2909-.2373 1.0909.146 2.2.9674 2.9637.8578.6909 1.9165 1.0545 3.0299 1.0545 4.4719 0 8.8161-6.0364 11.8278-11.1273 3.4315-1.1454 6.936-2.0545 10.4952-2.7272 4.7092 4.0181 8.8161 4.6181 10.9882 4.6181 2.9021 0 3.9791-1.1818 4.3441-2.2545.5293-1.1455.2921-2.5091-.6206-3.4182zm-3.0117 2.0182c-.1277.8364-1.2047 1.6545-3.1394 1.1818-2.2451-.5818-4.3442-1.6364-6.1512-3.0727 1.5697-.2364 5.0743-.6 7.5931-.1273.9674.2364 1.9348.8182 1.6975 2.0182zm-20.1509-24.3818c.2007-.3455.5658-.5637.9673-.6 1.077 0 1.3325 1.3091 1.3325 2.3636-.1278 2.5091-.6023 4.9636-1.442 7.3455-1.8252-4.7273-1.4602-8.0546-.8578-9.1091zm-.2373 22.9454c1.0404-2.1636 1.9713-4.3636 2.7744-6.6182 1.1134 1.7455 2.4093 3.3637 3.8695 4.8546-.0182.1091-3.76.8182-6.6439 1.7636zm-7.1186 4.7455c-2.7744 4.4909-5.6766 7.3454-7.2463 7.3454-.2555-.0181-.5111-.1091-.7301-.2363-.3651-.2364-.5111-.6728-.3651-1.0728.3651-1.6545 3.5046-3.909 8.3415-6.0363z' fill='%236da7be'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-dark img[class^=icon_][title=acrobat],
+.visual-refresh .theme-dark img[class^=icon_][title=acrobat] {
+    content: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23e6f2f6'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%238bc4d9'/%3E%3Cpath d='m56.1014 65.0909c-3.1394-3.2-11.7-1.8909-13.7625-1.6545-2.2633-2.2182-4.1981-4.7273-5.7861-7.4546 1.1317-3.1636 1.7705-6.4727 1.9348-9.8182 0-2.9636-1.2047-6.1636-4.5815-6.1636-1.1864.0364-2.2815.6545-2.9021 1.6545-1.442 2.491-.8397 7.4546 1.4419 12.5455-1.5697 4.6545-3.5592 9.1636-5.9138 13.4909-3.5046 1.4182-10.8604 4.7273-11.4627 8.2909-.2373 1.0909.146 2.2.9674 2.9637.8578.6909 1.9165 1.0545 3.0299 1.0545 4.4719 0 8.8161-6.0364 11.8278-11.1273 3.4315-1.1454 6.936-2.0545 10.4952-2.7272 4.7092 4.0181 8.8161 4.6181 10.9882 4.6181 2.9021 0 3.9791-1.1818 4.3441-2.2545.5293-1.1455.2921-2.5091-.6206-3.4182zm-3.0117 2.0182c-.1277.8364-1.2047 1.6545-3.1394 1.1818-2.2451-.5818-4.3442-1.6364-6.1512-3.0727 1.5697-.2364 5.0743-.6 7.5931-.1273.9674.2364 1.9348.8182 1.6975 2.0182zm-20.1509-24.3818c.2007-.3455.5658-.5637.9673-.6 1.077 0 1.3325 1.3091 1.3325 2.3636-.1278 2.5091-.6023 4.9636-1.442 7.3455-1.8252-4.7273-1.4602-8.0546-.8578-9.1091zm-.2373 22.9454c1.0404-2.1636 1.9713-4.3636 2.7744-6.6182 1.1134 1.7455 2.4093 3.3637 3.8695 4.8546-.0182.1091-3.76.8182-6.6439 1.7636zm-7.1186 4.7455c-2.7744 4.4909-5.6766 7.3454-7.2463 7.3454-.2555-.0181-.5111-.1091-.7301-.2363-.3651-.2364-.5111-.6728-.3651-1.0728.3651-1.6545 3.5046-3.909 8.3415-6.0363z' fill='%236da7be'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-dark div[class^=icon_][class*=ae_],
+.visual-refresh .theme-dark div[class^=icon_][class*=ae_] {
+    background-image: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23e6f2f6'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%238bc4d9'/%3E%3Cpath clip-rule='evenodd' d='m22.06 66.96h8.42l1.5 5.04h5.84l-7.7-24h-7.64l-7.62 24h5.72zm4.14-14.24 3.02 10.02h-5.94zm18.34 11.92h11.88.02v-2.26c0-1.76-.32-3.26-.96-4.48s-1.56-2.16-2.8-2.78-2.7-.94-4.42-.94c-1.84 0-3.46.38-4.84 1.14s-2.44 1.82-3.18 3.2-1.1 2.94-1.1 4.72c0 1.88.4 3.52 1.22 4.92s1.98 2.46 3.48 3.22 3.26 1.14 5.3 1.14c1.38 0 2.64-.18 3.78-.52s2.06-.78 2.78-1.32v-3.92c-.72.48-1.54.86-2.46 1.14s-1.86.42-2.84.42c-1.66 0-2.98-.32-3.96-.96s-1.62-1.54-1.9-2.72zm.06-3.04c.16-1.06.54-1.88 1.18-2.48.64-.58 1.5-.88 2.56-.88s1.88.28 2.48.86.92 1.4.96 2.5z' fill='%236da7be' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-dark img[class^=icon_][title=ae],
+.visual-refresh .theme-dark img[class^=icon_][title=ae] {
+    content: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23e6f2f6'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%238bc4d9'/%3E%3Cpath clip-rule='evenodd' d='m22.06 66.96h8.42l1.5 5.04h5.84l-7.7-24h-7.64l-7.62 24h5.72zm4.14-14.24 3.02 10.02h-5.94zm18.34 11.92h11.88.02v-2.26c0-1.76-.32-3.26-.96-4.48s-1.56-2.16-2.8-2.78-2.7-.94-4.42-.94c-1.84 0-3.46.38-4.84 1.14s-2.44 1.82-3.18 3.2-1.1 2.94-1.1 4.72c0 1.88.4 3.52 1.22 4.92s1.98 2.46 3.48 3.22 3.26 1.14 5.3 1.14c1.38 0 2.64-.18 3.78-.52s2.06-.78 2.78-1.32v-3.92c-.72.48-1.54.86-2.46 1.14s-1.86.42-2.84.42c-1.66 0-2.98-.32-3.96-.96s-1.62-1.54-1.9-2.72zm.06-3.04c.16-1.06.54-1.88 1.18-2.48.64-.58 1.5-.88 2.56-.88s1.88.28 2.48.86.92 1.4.96 2.5z' fill='%236da7be' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-dark div[class^=icon_][class*=sketch_],
+.visual-refresh .theme-dark div[class^=icon_][class*=sketch_] {
+    background-image: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23e6f2f6'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%238bc4d9'/%3E%3Cpath clip-rule='evenodd' d='m36 42 8 8h-16zm20 8h-7.76l-8-8h7.76zm-10.38 3h-19.24l9.62 25zm-29.62 0h7.18l6.62 17.26zm15.76-11h-7.76l-8 8h7.76zm24.24 11-13.8 17.26 6.62-17.26z' fill='%236da7be' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-dark img[class^=icon_][title=sketch],
+.visual-refresh .theme-dark img[class^=icon_][title=sketch] {
+    content: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23e6f2f6'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%238bc4d9'/%3E%3Cpath clip-rule='evenodd' d='m36 42 8 8h-16zm20 8h-7.76l-8-8h7.76zm-10.38 3h-19.24l9.62 25zm-29.62 0h7.18l6.62 17.26zm15.76-11h-7.76l-8 8h7.76zm24.24 11-13.8 17.26 6.62-17.26z' fill='%236da7be' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-dark div[class^=icon_][class*=ai_],
+.visual-refresh .theme-dark div[class^=icon_][class*=ai_] {
+    background-image: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23e6f2f6'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%238bc4d9'/%3E%3Cpath clip-rule='evenodd' d='m45.36 51.24c.26.42.62.76 1.08 1s.98.36 1.54.36 1.08-.12 1.52-.36c.46-.24.8-.58 1.06-1s.38-.92.38-1.46-.14-1.02-.38-1.44-.6-.74-1.04-.98-.96-.36-1.54-.36-1.1.12-1.56.36-.8.56-1.06.98-.38.9-.38 1.44.12 1.04.38 1.46zm5.3 3.46h-5.36v17.3h5.36zm-23.8 12.26h8.42l1.5 5.04h5.84l-7.7-24h-7.64l-7.62 24h5.72zm4.14-14.24 3.02 10.02h-5.94z' fill='%236da7be' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-dark img[class^=icon_][title=ai],
+.visual-refresh .theme-dark img[class^=icon_][title=ai] {
+    content: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23e6f2f6'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%238bc4d9'/%3E%3Cpath clip-rule='evenodd' d='m45.36 51.24c.26.42.62.76 1.08 1s.98.36 1.54.36 1.08-.12 1.52-.36c.46-.24.8-.58 1.06-1s.38-.92.38-1.46-.14-1.02-.38-1.44-.6-.74-1.04-.98-.96-.36-1.54-.36-1.1.12-1.56.36-.8.56-1.06.98-.38.9-.38 1.44.12 1.04.38 1.46zm5.3 3.46h-5.36v17.3h5.36zm-23.8 12.26h8.42l1.5 5.04h5.84l-7.7-24h-7.64l-7.62 24h5.72zm4.14-14.24 3.02 10.02h-5.94z' fill='%236da7be' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-dark div[class^=icon_][class*=archive_],
+.visual-refresh .theme-dark div[class^=icon_][class*=archive_] {
+    background-image: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23e6f2f6'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%238bc4d9'/%3E%3Cpath clip-rule='evenodd' d='m24 24c4.42 0 8-3.58 8-8 0-.72-.1-1.42-.28-2.08l-3.72-13.92h-8l-3.72 13.92c-.18.66-.28 1.36-.28 2.08 0 4.42 3.58 8 8 8zm0-4c2.2091 0 4-1.7909 4-4s-1.7909-4-4-4-4 1.7909-4 4 1.7909 4 4 4zm0 20v-8h-8v8zm0 8h8v-8h-8zm0 8v-8h-8v8zm0 8h8v-8h-8zm0 8v-8h-8v8zm0 8h8v-8h-8zm0 8h-8v-8h8zm0 0h8v8h-8z' fill='%236da7be' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-dark img[class^=icon_][title=archive],
+.visual-refresh .theme-dark img[class^=icon_][title=archive] {
+    content: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23e6f2f6'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%238bc4d9'/%3E%3Cpath clip-rule='evenodd' d='m24 24c4.42 0 8-3.58 8-8 0-.72-.1-1.42-.28-2.08l-3.72-13.92h-8l-3.72 13.92c-.18.66-.28 1.36-.28 2.08 0 4.42 3.58 8 8 8zm0-4c2.2091 0 4-1.7909 4-4s-1.7909-4-4-4-4 1.7909-4 4 1.7909 4 4 4zm0 20v-8h-8v8zm0 8h8v-8h-8zm0 8v-8h-8v8zm0 8h8v-8h-8zm0 8v-8h-8v8zm0 8h8v-8h-8zm0 8h-8v-8h8zm0 0h8v8h-8z' fill='%236da7be' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-dark div[class^=icon_][class*=photoshop_],
+.visual-refresh .theme-dark div[class^=icon_][class*=photoshop_] {
+    background-image: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23e6f2f6'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%238bc4d9'/%3E%3Cpath clip-rule='evenodd' d='m36.72 51.8c-.68-1.22-1.66-2.16-2.94-2.82s-2.8-.98-4.58-.98h-9.72v24h5.52v-7.96h4c1.82 0 3.38-.34 4.7-1s2.32-1.6 3-2.78c.7-1.18 1.04-2.56 1.04-4.12 0-1.68-.34-3.12-1.02-4.34zm-4.64 4.34c0 1.24-.34 2.18-1.04 2.84-.7.64-1.7.96-3.02.96h-3.02v-7.36h3.34c1.16 0 2.08.3 2.74.9s1 1.48 1 2.66zm7.82 10.06v4.26c2.02 1.38 4.3 2.06 6.8 2.1 1.48 0 2.8-.24 3.92-.74 1.12-.48 1.98-1.18 2.6-2.06s.92-1.9.92-3.04c0-2.72-1.54-4.42-4.6-5.1l-2.54-.58c-.6-.16-1.04-.34-1.32-.6s-.42-.56-.42-.92c0-.42.18-.76.58-.98s.98-.34 1.78-.34c.98 0 1.94.14 2.9.44s1.86.72 2.68 1.28v-4.06c-1.78-1.1-3.82-1.66-6.1-1.66-1.48 0-2.78.22-3.88.68s-1.94 1.1-2.52 1.92-.88 1.8-.88 2.9c0 1.26.38 2.3 1.12 3.1s1.88 1.38 3.38 1.76l2.48.66c.64.18 1.1.4 1.38.66s.42.58.42.98c0 .54-.2.96-.64 1.24s-1.04.42-1.8.42c-.96 0-2.02-.22-3.18-.64-1.16-.44-2.18-.98-3.08-1.68z' fill='%236da7be' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-dark img[class^=icon_][title=photoshop],
+.visual-refresh .theme-dark img[class^=icon_][title=photoshop] {
+    content: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23e6f2f6'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%238bc4d9'/%3E%3Cpath clip-rule='evenodd' d='m36.72 51.8c-.68-1.22-1.66-2.16-2.94-2.82s-2.8-.98-4.58-.98h-9.72v24h5.52v-7.96h4c1.82 0 3.38-.34 4.7-1s2.32-1.6 3-2.78c.7-1.18 1.04-2.56 1.04-4.12 0-1.68-.34-3.12-1.02-4.34zm-4.64 4.34c0 1.24-.34 2.18-1.04 2.84-.7.64-1.7.96-3.02.96h-3.02v-7.36h3.34c1.16 0 2.08.3 2.74.9s1 1.48 1 2.66zm7.82 10.06v4.26c2.02 1.38 4.3 2.06 6.8 2.1 1.48 0 2.8-.24 3.92-.74 1.12-.48 1.98-1.18 2.6-2.06s.92-1.9.92-3.04c0-2.72-1.54-4.42-4.6-5.1l-2.54-.58c-.6-.16-1.04-.34-1.32-.6s-.42-.56-.42-.92c0-.42.18-.76.58-.98s.98-.34 1.78-.34c.98 0 1.94.14 2.9.44s1.86.72 2.68 1.28v-4.06c-1.78-1.1-3.82-1.66-6.1-1.66-1.48 0-2.78.22-3.88.68s-1.94 1.1-2.52 1.92-.88 1.8-.88 2.9c0 1.26.38 2.3 1.12 3.1s1.88 1.38 3.38 1.76l2.48.66c.64.18 1.1.4 1.38.66s.42.58.42.98c0 .54-.2.96-.64 1.24s-1.04.42-1.8.42c-.96 0-2.02-.22-3.18-.64-1.16-.44-2.18-.98-3.08-1.68z' fill='%236da7be' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-dark div[class^=icon_][class*=ps_],
+.visual-refresh .theme-dark div[class^=icon_][class*=ps_] {
+    background-image: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23e6f2f6'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%238bc4d9'/%3E%3Cpath clip-rule='evenodd' d='m36.72 51.8c-.68-1.22-1.66-2.16-2.94-2.82s-2.8-.98-4.58-.98h-9.72v24h5.52v-7.96h4c1.82 0 3.38-.34 4.7-1s2.32-1.6 3-2.78c.7-1.18 1.04-2.56 1.04-4.12 0-1.68-.34-3.12-1.02-4.34zm-4.64 4.34c0 1.24-.34 2.18-1.04 2.84-.7.64-1.7.96-3.02.96h-3.02v-7.36h3.34c1.16 0 2.08.3 2.74.9s1 1.48 1 2.66zm7.82 10.06v4.26c2.02 1.38 4.3 2.06 6.8 2.1 1.48 0 2.8-.24 3.92-.74 1.12-.48 1.98-1.18 2.6-2.06s.92-1.9.92-3.04c0-2.72-1.54-4.42-4.6-5.1l-2.54-.58c-.6-.16-1.04-.34-1.32-.6s-.42-.56-.42-.92c0-.42.18-.76.58-.98s.98-.34 1.78-.34c.98 0 1.94.14 2.9.44s1.86.72 2.68 1.28v-4.06c-1.78-1.1-3.82-1.66-6.1-1.66-1.48 0-2.78.22-3.88.68s-1.94 1.1-2.52 1.92-.88 1.8-.88 2.9c0 1.26.38 2.3 1.12 3.1s1.88 1.38 3.38 1.76l2.48.66c.64.18 1.1.4 1.38.66s.42.58.42.98c0 .54-.2.96-.64 1.24s-1.04.42-1.8.42c-.96 0-2.02-.22-3.18-.64-1.16-.44-2.18-.98-3.08-1.68z' fill='%236da7be' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-dark img[class^=icon_][title=ps],
+.visual-refresh .theme-dark img[class^=icon_][title=ps] {
+    content: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23e6f2f6'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%238bc4d9'/%3E%3Cpath clip-rule='evenodd' d='m36.72 51.8c-.68-1.22-1.66-2.16-2.94-2.82s-2.8-.98-4.58-.98h-9.72v24h5.52v-7.96h4c1.82 0 3.38-.34 4.7-1s2.32-1.6 3-2.78c.7-1.18 1.04-2.56 1.04-4.12 0-1.68-.34-3.12-1.02-4.34zm-4.64 4.34c0 1.24-.34 2.18-1.04 2.84-.7.64-1.7.96-3.02.96h-3.02v-7.36h3.34c1.16 0 2.08.3 2.74.9s1 1.48 1 2.66zm7.82 10.06v4.26c2.02 1.38 4.3 2.06 6.8 2.1 1.48 0 2.8-.24 3.92-.74 1.12-.48 1.98-1.18 2.6-2.06s.92-1.9.92-3.04c0-2.72-1.54-4.42-4.6-5.1l-2.54-.58c-.6-.16-1.04-.34-1.32-.6s-.42-.56-.42-.92c0-.42.18-.76.58-.98s.98-.34 1.78-.34c.98 0 1.94.14 2.9.44s1.86.72 2.68 1.28v-4.06c-1.78-1.1-3.82-1.66-6.1-1.66-1.48 0-2.78.22-3.88.68s-1.94 1.1-2.52 1.92-.88 1.8-.88 2.9c0 1.26.38 2.3 1.12 3.1s1.88 1.38 3.38 1.76l2.48.66c.64.18 1.1.4 1.38.66s.42.58.42.98c0 .54-.2.96-.64 1.24s-1.04.42-1.8.42c-.96 0-2.02-.22-3.18-.64-1.16-.44-2.18-.98-3.08-1.68z' fill='%236da7be' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-dark div[class^=icon_][class*=spreadsheet_],
+.visual-refresh .theme-dark div[class^=icon_][class*=spreadsheet_] {
+    background-image: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23e6f2f6'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%238bc4d9'/%3E%3Cpath clip-rule='evenodd' d='m16 40h16v8h-16zm24 0h16v8h-16zm-8 16h-16v8h16zm8 0h16v8h-16zm-8 16h-16v8h16zm8 0h16v8h-16z' fill='%236da7be' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-dark img[class^=icon_][title=spreadsheet],
+.visual-refresh .theme-dark img[class^=icon_][title=spreadsheet] {
+    content: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23e6f2f6'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%238bc4d9'/%3E%3Cpath clip-rule='evenodd' d='m16 40h16v8h-16zm24 0h16v8h-16zm-8 16h-16v8h16zm8 0h16v8h-16zm-8 16h-16v8h16zm8 0h16v8h-16z' fill='%236da7be' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-dark div[class^=icon_][class*=webcode_],
+.visual-refresh .theme-dark div[class^=icon_][class*=webcode_] {
+    background-image: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23e6f2f6'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%238bc4d9'/%3E%3Cpath clip-rule='evenodd' d='m25.56 80h4.32l16.56-40h-4.32zm1.1-12-8-8 8-8h-5.66l-8 8 8 8zm26.68-8-8 8h5.66l8-8-8-8h-5.66z' fill='%236da7be' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-dark img[class^=icon_][title=webcode],
+.visual-refresh .theme-dark img[class^=icon_][title=webcode] {
+    content: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23e6f2f6'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%238bc4d9'/%3E%3Cpath clip-rule='evenodd' d='m25.56 80h4.32l16.56-40h-4.32zm1.1-12-8-8 8-8h-5.66l-8 8 8 8zm26.68-8-8 8h5.66l8-8-8-8h-5.66z' fill='%236da7be' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-dark div[class^=icon_][class*=audio_],
+.visual-refresh .theme-dark div[class^=icon_][class*=audio_] {
+    background-image: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23e6f2f6'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%238bc4d9'/%3E%3Cpath clip-rule='evenodd' d='m34.76 42.16c-.74-.3-1.6-.14-2.18.44l-8.58 9.4h-6c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h6l8.58 9.42c.58.58 1.44.74 2.18.44.76-.32 1.24-1.06 1.24-1.86v-32c0-.8-.48-1.54-1.24-1.84zm5.24 3.84v4c5.52 0 10 4.48 10 10s-4.48 10-10 10v4c7.72 0 14-6.28 14-14s-6.28-14-14-14zm0 8c3.3 0 6 2.7 6 6s-2.7 6-6 6v-4c1.1 0 2-.9 2-2s-.9-2-2-2z' fill='%236da7be' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-dark img[class^=icon_][title=audio],
+.visual-refresh .theme-dark img[class^=icon_][title=audio] {
+    content: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23e6f2f6'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%238bc4d9'/%3E%3Cpath clip-rule='evenodd' d='m34.76 42.16c-.74-.3-1.6-.14-2.18.44l-8.58 9.4h-6c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h6l8.58 9.42c.58.58 1.44.74 2.18.44.76-.32 1.24-1.06 1.24-1.86v-32c0-.8-.48-1.54-1.24-1.84zm5.24 3.84v4c5.52 0 10 4.48 10 10s-4.48 10-10 10v4c7.72 0 14-6.28 14-14s-6.28-14-14-14zm0 8c3.3 0 6 2.7 6 6s-2.7 6-6 6v-4c1.1 0 2-.9 2-2s-.9-2-2-2z' fill='%236da7be' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-dark div[class^=icon_][class*=unknown_],
+.visual-refresh .theme-dark div[class^=icon_][class*=unknown_] {
+    background-image: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23e6f2f6'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%238bc4d9'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-dark img[class^=icon_][title=unknown],
+.visual-refresh .theme-dark img[class^=icon_][title=unknown] {
+    content: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23e6f2f6'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%238bc4d9'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-dark svg[class*=noItemsIcon_],
+.visual-refresh .theme-dark svg[class*=noItemsIcon_] { background-color: #29374a; }
+.visual-refresh.theme-dark svg[class*=tier1ProfilePerk_],
+.visual-refresh .theme-dark svg[class*=tier1ProfilePerk_] { color: #8ab4e8 !important; }
+.visual-refresh.theme-dark svg[class*=tier1BoostPerk_],
+.visual-refresh .theme-dark svg[class*=tier1BoostPerk_] { color: #e3a8c4 !important; }
+.visual-refresh.theme-dark svg[class*=tier1CustomEmojiPerk_],
+.visual-refresh .theme-dark svg[class*=tier1CustomEmojiPerk_] { color: #e6c88a !important; }
+.visual-refresh.theme-dark svg[class*=tier1UploadPerk_],
+.visual-refresh .theme-dark svg[class*=tier1UploadPerk_] { color: #b4c3eb !important; }
+.visual-refresh.theme-dark svg[class*=tier1StreamPerk_],
+.visual-refresh .theme-dark svg[class*=tier1StreamPerk_] { color: #84c9a1 !important; }
+.visual-refresh.theme-dark svg[class*=threadIcon_],
+.visual-refresh .theme-dark svg[class*=threadIcon_] { color: #dce6ee !important; }
+.visual-refresh.theme-dark svg[class*=premiumIcon_],
+.visual-refresh .theme-dark svg[class*=premiumIcon_] { color: #e3a8c4 !important; }
+.visual-refresh.theme-dark svg[class*=gameIcon_],
+.visual-refresh .theme-dark svg[class*=gameIcon_] { color: #dce6ee !important; }
+.visual-refresh.theme-dark svg[class*=currentTierIcon_],
+.visual-refresh .theme-dark svg[class*=currentTierIcon_] { color: #e3a8c4 !important; }
+.visual-refresh.theme-dark svg[class*=tier3Icon_],
+.visual-refresh .theme-dark svg[class*=tier3Icon_] { color: #e3a8c4 !important; }
+.visual-refresh.theme-dark svg[class*=searchIcon_],
+.visual-refresh .theme-dark svg[class*=searchIcon_] { color: #92a7ba !important; }
+.visual-refresh.theme-dark svg[class*=upsellIcon_],
+.visual-refresh .theme-dark svg[class*=upsellIcon_] { color: #e3a8c4 !important; }
+
+/* Cohesive Rei / Evangelion thread spine palette */
+.visual-refresh.theme-dark ul[class^=content_]>li[class^=container_]>ul[role=group]>div[class^=spineBorder_],
+.visual-refresh .theme-dark ul[class^=content_]>li[class^=container_]>ul[role=group]>div[class^=spineBorder_] {
+    --step: calc(var(--channels-name-line-height) + 10px);
+    background: var(--thread-spine, repeating-linear-gradient(
+        #7b434f calc(var(--step) * 0), #7b434f calc(var(--step) * 1),
+        #7e5a44 calc(var(--step) * 1), #7e5a44 calc(var(--step) * 2),
+        #7d7154 calc(var(--step) * 2), #7d7154 calc(var(--step) * 3),
+        #4a735e calc(var(--step) * 3), #4a735e calc(var(--step) * 4),
+        #4c6684 calc(var(--step) * 4), #4c6684 calc(var(--step) * 5),
+        #62587c calc(var(--step) * 5), #62587c calc(var(--step) * 6)
+    ));
+}
+.visual-refresh.theme-dark ul[class^=content_]>li[class^=container_]>ul[role=group]>li:nth-of-type(6n + 1),
+.visual-refresh .theme-dark ul[class^=content_]>li[class^=container_]>ul[role=group]>li:nth-of-type(6n + 1) {
+    --channels-default: var(--thread-default, rgba(217, 99, 115, 0.78));
+    --interactive-text-hover: var(--thread-default, #d96373);
+    --interactive-text-active: var(--thread-default, #d96373);
+    --text-strong: var(--thread-default, #d96373);
+    --text-default: var(--thread-core, #d96373);
+    --text-muted: var(--thread-muted, #7b434f);
+    --spine-default: var(--thread-spine, #7b434f);
+}
+.visual-refresh.theme-dark ul[class^=content_]>li[class^=container_]>ul[role=group]>li:nth-of-type(6n + 2),
+.visual-refresh .theme-dark ul[class^=content_]>li[class^=container_]>ul[role=group]>li:nth-of-type(6n + 2) {
+    --channels-default: var(--thread-default, rgba(223, 145, 98, 0.78));
+    --interactive-text-hover: var(--thread-default, #df9162);
+    --interactive-text-active: var(--thread-default, #df9162);
+    --text-strong: var(--thread-default, #df9162);
+    --text-default: var(--thread-core, #df9162);
+    --text-muted: var(--thread-muted, #7e5a44);
+    --spine-default: var(--thread-spine, #7e5a44);
+}
+.visual-refresh.theme-dark ul[class^=content_]>li[class^=container_]>ul[role=group]>li:nth-of-type(6n + 3),
+.visual-refresh .theme-dark ul[class^=content_]>li[class^=container_]>ul[role=group]>li:nth-of-type(6n + 3) {
+    --channels-default: var(--thread-default, rgba(230, 200, 138, 0.78));
+    --interactive-text-hover: var(--thread-default, #e6c88a);
+    --interactive-text-active: var(--thread-default, #e6c88a);
+    --text-strong: var(--thread-default, #e6c88a);
+    --text-default: var(--thread-core, #e6c88a);
+    --text-muted: var(--thread-muted, #7d7154);
+    --spine-default: var(--thread-spine, #7d7154);
+}
+.visual-refresh.theme-dark ul[class^=content_]>li[class^=container_]>ul[role=group]>li:nth-of-type(6n + 4),
+.visual-refresh .theme-dark ul[class^=content_]>li[class^=container_]>ul[role=group]>li:nth-of-type(6n + 4) {
+    --channels-default: var(--thread-default, rgba(132, 201, 161, 0.78));
+    --interactive-text-hover: var(--thread-default, #84c9a1);
+    --interactive-text-active: var(--thread-default, #84c9a1);
+    --text-strong: var(--thread-default, #84c9a1);
+    --text-default: var(--thread-core, #84c9a1);
+    --text-muted: var(--thread-muted, #4a735e);
+    --spine-default: var(--thread-spine, #4a735e);
+}
+.visual-refresh.theme-dark ul[class^=content_]>li[class^=container_]>ul[role=group]>li:nth-of-type(6n + 5),
+.visual-refresh .theme-dark ul[class^=content_]>li[class^=container_]>ul[role=group]>li:nth-of-type(6n + 5) {
+    --channels-default: var(--thread-default, rgba(138, 180, 232, 0.78));
+    --interactive-text-hover: var(--thread-default, #8ab4e8);
+    --interactive-text-active: var(--thread-default, #8ab4e8);
+    --text-strong: var(--thread-default, #8ab4e8);
+    --text-default: var(--thread-core, #8ab4e8);
+    --text-muted: var(--thread-muted, #4c6684);
+    --spine-default: var(--thread-spine, #4c6684);
+}
+.visual-refresh.theme-dark ul[class^=content_]>li[class^=container_]>ul[role=group]>li:nth-of-type(6n + 6),
+.visual-refresh .theme-dark ul[class^=content_]>li[class^=container_]>ul[role=group]>li:nth-of-type(6n + 6) {
+    --channels-default: var(--thread-default, rgba(181, 164, 220, 0.78));
+    --interactive-text-hover: var(--thread-default, #b5a4dc);
+    --interactive-text-active: var(--thread-default, #b5a4dc);
+    --text-strong: var(--thread-default, #b5a4dc);
+    --text-default: var(--thread-core, #b5a4dc);
+    --text-muted: var(--thread-muted, #62587c);
+    --spine-default: var(--thread-spine, #62587c);
+}
+.visual-refresh.theme-dark ul[class^=content_]>li[class^=container_]>ul[role=group] li:only-of-type,
+.visual-refresh .theme-dark ul[class^=content_]>li[class^=container_]>ul[role=group] li:only-of-type {
+    --channels-default: var(--thread-default, rgba(139, 196, 217, 0.78));
+    --interactive-text-hover: var(--thread-default, #8bc4d9);
+    --interactive-text-active: var(--thread-default, #8bc4d9);
+    --text-strong: var(--thread-default, #8bc4d9);
+    --text-default: var(--thread-core, #8bc4d9);
+    --text-muted: var(--thread-muted, #496d7b);
+    --spine-default: var(--thread-spine, #496d7b);
+}
+
+/* Hardcoded status SVG & inline style overrides */
+.visual-refresh.theme-dark svg [fill="#45a366"],
+.visual-refresh .theme-dark svg [fill="#45a366"],
+.visual-refresh.theme-dark svg[fill="#45a366"],
+.visual-refresh .theme-dark svg[fill="#45a366"] { fill: #84c9a1; }
+.visual-refresh.theme-dark div[style="background-color: rgb(69, 163, 102);"],
+.visual-refresh .theme-dark div[style="background-color: rgb(69, 163, 102);"] { background-color: #84c9a1 !important; }
+.visual-refresh.theme-dark svg [fill="#ffc04e"],
+.visual-refresh .theme-dark svg [fill="#ffc04e"],
+.visual-refresh.theme-dark svg[fill="#ffc04e"],
+.visual-refresh .theme-dark svg[fill="#ffc04e"] { fill: #e6c88a; }
+.visual-refresh.theme-dark div[style="background-color: rgb(255, 192, 78);"],
+.visual-refresh .theme-dark div[style="background-color: rgb(255, 192, 78);"] { background-color: #e6c88a !important; }
+.visual-refresh.theme-dark svg [fill="#da3e44"],
+.visual-refresh .theme-dark svg [fill="#da3e44"],
+.visual-refresh.theme-dark svg[fill="#da3e44"],
+.visual-refresh .theme-dark svg[fill="#da3e44"] { fill: #d96373; }
+.visual-refresh.theme-dark div[style="background-color: rgb(218, 62, 68);"],
+.visual-refresh .theme-dark div[style="background-color: rgb(218, 62, 68);"] { background-color: #d96373 !important; }
+.visual-refresh.theme-dark svg [fill="#84858d"],
+.visual-refresh .theme-dark svg [fill="#84858d"],
+.visual-refresh.theme-dark svg[fill="#84858d"],
+.visual-refresh .theme-dark svg[fill="#84858d"] { fill: #7b90a3; }
+.visual-refresh.theme-dark div[style="background-color: rgb(132, 133, 141);"],
+.visual-refresh .theme-dark div[style="background-color: rgb(132, 133, 141);"] { background-color: #7b90a3 !important; }
+.visual-refresh.theme-dark svg [fill="#9147ff"],
+.visual-refresh .theme-dark svg [fill="#9147ff"],
+.visual-refresh.theme-dark svg[fill="#9147ff"],
+.visual-refresh .theme-dark svg[fill="#9147ff"] { fill: var(--twitch); }
+.visual-refresh.theme-dark div[style="background-color: rgb(145, 71, 255);"],
+.visual-refresh .theme-dark div[style="background-color: rgb(145, 71, 255);"] { background-color: var(--twitch) !important; }
+
+.visual-refresh.theme-dark div[class^=newMessagesBar_],
+.visual-refresh .theme-dark div[class^=newMessagesBar_] {
+    --white: #0c1118;
+    --control-secondary-background-default: var(--brand-500);
+    --control-secondary-background-hover: var(--brand-530);
+}
+
+.visual-refresh.theme-dark span[class^=folderGroupBackground_],
+.visual-refresh .theme-dark span[class^=folderGroupBackground_] {
+    --background-mod-subtle: rgba(13, 19, 28, 0.64) !important;
+}
+
+/* Switches (Discord Mana & Vencord) */
+.visual-refresh.theme-dark label[class^=container_]>div[data-mana-component=switch],
+.visual-refresh .theme-dark label[class^=container_]>div[data-mana-component=switch] {
+    background-color: #35465c !important;
+    border: unset !important;
+    transition: background-color 0.2s;
+}
+.visual-refresh.theme-dark label[class^=container_]>div[data-mana-component=switch]:hover,
+.visual-refresh .theme-dark label[class^=container_]>div[data-mana-component=switch]:hover {
+    background-color: #29374a !important;
+}
+.visual-refresh.theme-dark label[class^=container_]>div[data-mana-component=switch]>svg>rect,
+.visual-refresh .theme-dark label[class^=container_]>div[data-mana-component=switch]>svg>rect {
+    fill: var(--white);
+    transition: fill 0.2s;
+}
+.visual-refresh.theme-dark label[class^=container_]>div[data-mana-component=switch]:has(+span>input:checked),
+.visual-refresh .theme-dark label[class^=container_]>div[data-mana-component=switch]:has(+span>input:checked) {
+    background-color: var(--brand-500) !important;
+}
+.visual-refresh.theme-dark label[class^=container_]>div[data-mana-component=switch]:has(+span>input:checked):hover,
+.visual-refresh .theme-dark label[class^=container_]>div[data-mana-component=switch]:has(+span>input:checked):hover {
+    background-color: var(--brand-560) !important;
+}
+.visual-refresh.theme-dark label[class^=container_]>div[data-mana-component=switch]:has(+span>input:checked)>svg>rect,
+.visual-refresh .theme-dark label[class^=container_]>div[data-mana-component=switch]:has(+span>input:checked)>svg>rect {
+    fill: #0c1118;
+}
+.visual-refresh.theme-dark div.vc-switch-container,
+.visual-refresh .theme-dark div.vc-switch-container {
+    --primary-400: #35465c;
+}
+.visual-refresh.theme-dark div.vc-switch-container svg.vc-switch-slider>rect,
+.visual-refresh .theme-dark div.vc-switch-container svg.vc-switch-slider>rect {
+    fill: var(--white);
+    transition: fill 0.2s;
+}
+.visual-refresh.theme-dark div.vc-switch-container.vc-switch-checked>svg.vc-switch-slider>rect,
+.visual-refresh .theme-dark div.vc-switch-container.vc-switch-checked>svg.vc-switch-slider>rect {
+    fill: #0c1118;
+}
+
+/* System message icon recolors */
+.visual-refresh.theme-dark div[class^=message_][class*=isSystemMessage_] div[class^=icon_][style*="/assets/61ccab047dad737a.svg"],
+.visual-refresh .theme-dark div[class^=message_][class*=isSystemMessage_] div[class^=icon_][style*="/assets/61ccab047dad737a.svg"] {
+    filter: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg"><filter id="rei-recolor" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 0.5176470588 0 0 0 0 0.7882352941 0 0 0 0 0.6313725490 0 0 0 1 0"/></filter></svg>#rei-recolor');
+}
+.visual-refresh.theme-dark div[class^=message_][class*=isSystemMessage_] div[class^=icon_][style*="/assets/6f076a64de25de4b.svg"],
+.visual-refresh .theme-dark div[class^=message_][class*=isSystemMessage_] div[class^=icon_][style*="/assets/6f076a64de25de4b.svg"] {
+    filter: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg"><filter id="rei-recolor" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 0.5725490196 0 0 0 0 0.6549019608 0 0 0 0 0.7294117647 0 0 0 1 0"/></filter></svg>#rei-recolor');
+}
+.visual-refresh.theme-dark div[class^=message_][class*=isSystemMessage_] div[class^=icon_][style*="/assets/53e42368b1409f1a.svg"],
+.visual-refresh .theme-dark div[class^=message_][class*=isSystemMessage_] div[class^=icon_][style*="/assets/53e42368b1409f1a.svg"] {
+    filter: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg"><filter id="rei-recolor" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 0.8509803922 0 0 0 0 0.3882352941 0 0 0 0 0.4509803922 0 0 0 1 0"/></filter></svg>#rei-recolor');
+}
+.visual-refresh.theme-dark div[class^=message_][class*=isSystemMessage_] div[class^=icon_][style*="/assets/8b9de960da063cb9.svg"],
+.visual-refresh .theme-dark div[class^=message_][class*=isSystemMessage_] div[class^=icon_][style*="/assets/8b9de960da063cb9.svg"] {
+    filter: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg"><filter id="rei-recolor" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 0.5176470588 0 0 0 0 0.7882352941 0 0 0 0 0.6313725490 0 0 0 1 0"/></filter></svg>#rei-recolor');
+}
+.visual-refresh.theme-dark img[class*=maskIcon_][src*="/assets/c8ae30e56eb87fdf.svg"],
+.visual-refresh .theme-dark img[class*=maskIcon_][src*="/assets/c8ae30e56eb87fdf.svg"] {
+    filter: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg"><filter id="rei-recolor" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 0.0470588235 0 0 0 0 0.0666666667 0 0 0 0 0.0941176471 0 0 0 1 0"/></filter></svg>#rei-recolor');
+}
+.visual-refresh.theme-dark i[class^=check_],
+.visual-refresh .theme-dark i[class^=check_] {
+    filter: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg"><filter id="rei-recolor" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 0.5450980392 0 0 0 0 0.7686274510 0 0 0 0 0.8509803922 0 0 0 1 0"/></filter></svg>#rei-recolor');
+}
+
+/* Misc components */
+.visual-refresh.theme-dark div[class^=overlay_][class*=darkThemeGradient_],
+.visual-refresh .theme-dark div[class^=overlay_][class*=darkThemeGradient_] {
+    background: linear-gradient(0deg, rgba(16, 22, 31, 0.96) 0, rgba(32, 43, 58, 0.55) 50%, rgba(53, 70, 92, 0));
+}
+.visual-refresh.theme-dark div[class^=textContentFooter_],
+.visual-refresh .theme-dark div[class^=textContentFooter_] {
+    background: linear-gradient(0deg, rgba(16, 22, 31, 0.96), rgba(29, 40, 54, 0.94) 36px, rgba(53, 70, 92, 0.4)) !important;
+}
+.visual-refresh.theme-dark div[class^=textContentFooter_] [class*=tagPill_],
+.visual-refresh .theme-dark div[class^=textContentFooter_] [class*=tagPill_] {
+    background-color: rgba(41, 55, 74, 0.9);
+}
+.visual-refresh.theme-dark div[class^=newBadge_][class*=textBadge_][style="background-color: var(--brand-260);"],
+.visual-refresh .theme-dark div[class^=newBadge_][class*=textBadge_][style="background-color: var(--brand-260);"],
+.visual-refresh.theme-dark span[class*=botTagOP_],
+.visual-refresh .theme-dark span[class*=botTagOP_] {
+    background-color: var(--brand-500) !important;
+    color: var(--white);
+}
+.visual-refresh.theme-dark div[class^=quickSelectPopoutOption_]:hover[role=option],
+.visual-refresh .theme-dark div[class^=quickSelectPopoutOption_]:hover[role=option] {
+    background-color: var(--interactive-background-hover);
+}
+.visual-refresh.theme-dark [class*=greenGlow_],
+.visual-refresh .theme-dark [class*=greenGlow_] {
+    background: rgba(132, 201, 161, 0.12);
+}
+.visual-refresh.theme-dark [class*=greenGlow_]:hover,
+.visual-refresh .theme-dark [class*=greenGlow_]:hover {
+    background: rgba(132, 201, 161, 0.22);
+}
+.visual-refresh.theme-dark [class*=redGlow_],
+.visual-refresh .theme-dark [class*=redGlow_] {
+    background: rgba(217, 99, 115, 0.12);
+}
+.visual-refresh.theme-dark [class*=redGlow_]:hover,
+.visual-refresh .theme-dark [class*=redGlow_]:hover {
+    background: rgba(217, 99, 115, 0.22) !important;
+}
+.visual-refresh.theme-dark button[class^=experimentButton_][class*=buttonColor_][class*=buttonActive_],
+.visual-refresh .theme-dark button[class^=experimentButton_][class*=buttonColor_][class*=buttonActive_] {
+    background-color: rgba(132, 201, 161, 0.12);
+    border: 1px solid rgba(132, 201, 161, 0.15);
+}
+.visual-refresh.theme-dark button[class^=experimentButton_][class*=buttonColor_][class*=buttonActive_]:hover,
+.visual-refresh .theme-dark button[class^=experimentButton_][class*=buttonColor_][class*=buttonActive_]:hover {
+    background-color: rgba(132, 201, 161, 0.22);
+}
+.visual-refresh.theme-dark [style*="color: white"],
+.visual-refresh .theme-dark [style*="color: white"] {
+    color: var(--white) !important;
+}
+.visual-refresh.theme-dark div[class*=container_]:focus-within:has(>div[class^=inner_]>input),
+.visual-refresh .theme-dark div[class*=container_]:focus-within:has(>div[class^=inner_]>input),
+.visual-refresh.theme-dark [class*=input_][type=text]:not([readOnly]):focus,
+.visual-refresh .theme-dark [class*=input_][type=text]:not([readOnly]):focus,
+.visual-refresh.theme-dark [class*=input_][type=text]:not([readOnly]):focus:hover,
+.visual-refresh .theme-dark [class*=input_][type=text]:not([readOnly]):focus:hover {
+    --text-link: var(--brand-500);
+}
+.visual-refresh.theme-dark div[class^=toast_][data-type=success],
+.visual-refresh .theme-dark div[class^=toast_][data-type=success] {
+    --status-positive: #17202c;
+}
+.visual-refresh.theme-dark div[class^=toast_][data-type=failure],
+.visual-refresh .theme-dark div[class^=toast_][data-type=failure] {
+    --icon-feedback-critical: #17202c;
+}
+.visual-refresh.theme-dark div[class*=button_][class*=dangerous_],
+.visual-refresh .theme-dark div[class*=button_][class*=dangerous_] {
+    color: #d96373;
+}
+
+/* Code syntax highlighting (highlight.js) */
+.visual-refresh.theme-dark.hljs,
+.visual-refresh .theme-dark.hljs {
+    color: #dce6ee;
+    background: rgba(11, 16, 23, 0.82);
+}
+.visual-refresh.theme-dark .hljs-keyword,
+.visual-refresh .theme-dark .hljs-keyword { color: #b5a4dc; }
+.visual-refresh.theme-dark .hljs-built_in,
+.visual-refresh .theme-dark .hljs-built_in { color: #d96373; }
+.visual-refresh.theme-dark .hljs-type,
+.visual-refresh .theme-dark .hljs-type { color: #e6c88a; }
+.visual-refresh.theme-dark .hljs-literal,
+.visual-refresh .theme-dark .hljs-literal { color: #df9162; }
+.visual-refresh.theme-dark .hljs-number,
+.visual-refresh .theme-dark .hljs-number { color: #df9162; }
+.visual-refresh.theme-dark .hljs-operator,
+.visual-refresh .theme-dark .hljs-operator { color: #82cde0; }
+.visual-refresh.theme-dark .hljs-punctuation,
+.visual-refresh .theme-dark .hljs-punctuation { color: #c2d0dc; }
+.visual-refresh.theme-dark .hljs-property,
+.visual-refresh .theme-dark .hljs-property { color: #8bc4d9; }
+.visual-refresh.theme-dark .hljs-regexp,
+.visual-refresh .theme-dark .hljs-regexp { color: #e3a8c4; }
+.visual-refresh.theme-dark .hljs-string,
+.visual-refresh .theme-dark .hljs-string { color: #84c9a1; }
+.visual-refresh.theme-dark .hljs-char.escape_,
+.visual-refresh .theme-dark .hljs-char.escape_ { color: #84c9a1; }
+.visual-refresh.theme-dark .hljs-subst,
+.visual-refresh .theme-dark .hljs-subst { color: #92a7ba; }
+.visual-refresh.theme-dark .hljs-symbol,
+.visual-refresh .theme-dark .hljs-symbol { color: #dfc0c8; }
+.visual-refresh.theme-dark .hljs-variable,
+.visual-refresh .theme-dark .hljs-variable { color: #b5a4dc; }
+.visual-refresh.theme-dark .hljs-variable.language_,
+.visual-refresh .theme-dark .hljs-variable.language_ { color: #b5a4dc; }
+.visual-refresh.theme-dark .hljs-variable.constant_,
+.visual-refresh .theme-dark .hljs-variable.constant_ { color: #df9162; }
+.visual-refresh.theme-dark .hljs-title,
+.visual-refresh .theme-dark .hljs-title { color: #8ab4e8; }
+.visual-refresh.theme-dark .hljs-title.class_,
+.visual-refresh .theme-dark .hljs-title.class_ { color: #e6c88a; }
+.visual-refresh.theme-dark .hljs-title.function_,
+.visual-refresh .theme-dark .hljs-title.function_ { color: #8ab4e8; }
+.visual-refresh.theme-dark .hljs-params,
+.visual-refresh .theme-dark .hljs-params { color: #dce6ee; }
+.visual-refresh.theme-dark .hljs-comment,
+.visual-refresh .theme-dark .hljs-comment { color: #7b90a3; }
+.visual-refresh.theme-dark .hljs-doctag,
+.visual-refresh .theme-dark .hljs-doctag { color: #d96373; }
+.visual-refresh.theme-dark .hljs-meta,
+.visual-refresh .theme-dark .hljs-meta { color: #df9162; }
+.visual-refresh.theme-dark .hljs-section,
+.visual-refresh .theme-dark .hljs-section { color: #8ab4e8; }
+.visual-refresh.theme-dark .hljs-tag,
+.visual-refresh .theme-dark .hljs-tag { color: #8bc4d9; }
+.visual-refresh.theme-dark .hljs-name,
+.visual-refresh .theme-dark .hljs-name { color: #b5a4dc; }
+.visual-refresh.theme-dark .hljs-attr,
+.visual-refresh .theme-dark .hljs-attr { color: #8ab4e8; }
+.visual-refresh.theme-dark .hljs-attribute,
+.visual-refresh .theme-dark .hljs-attribute { color: #84c9a1; }
+.visual-refresh.theme-dark .hljs-bullet,
+.visual-refresh .theme-dark .hljs-bullet { color: #8bc4d9; }
+.visual-refresh.theme-dark .hljs-code,
+.visual-refresh .theme-dark .hljs-code { color: #84c9a1; }
+.visual-refresh.theme-dark .hljs-emphasis,
+.visual-refresh .theme-dark .hljs-emphasis { color: #d96373; font-style: italic; }
+.visual-refresh.theme-dark .hljs-strong,
+.visual-refresh .theme-dark .hljs-strong { color: #d96373; font-weight: bold; }
+.visual-refresh.theme-dark .hljs-formula,
+.visual-refresh .theme-dark .hljs-formula { color: #8bc4d9; }
+.visual-refresh.theme-dark .hljs-link,
+.visual-refresh .theme-dark .hljs-link { color: #7bb6d8; font-style: italic; }
+.visual-refresh.theme-dark .hljs-quote,
+.visual-refresh .theme-dark .hljs-quote { color: #84c9a1; font-style: italic; }
+.visual-refresh.theme-dark .hljs-selector-tag,
+.visual-refresh .theme-dark .hljs-selector-tag { color: #e6c88a; }
+.visual-refresh.theme-dark .hljs-selector-id,
+.visual-refresh .theme-dark .hljs-selector-id { color: #8ab4e8; }
+.visual-refresh.theme-dark .hljs-selector-class,
+.visual-refresh .theme-dark .hljs-selector-class { color: #8bc4d9; }
+.visual-refresh.theme-dark .hljs-selector-attr,
+.visual-refresh .theme-dark .hljs-selector-attr { color: #b5a4dc; }
+.visual-refresh.theme-dark .hljs-selector-pseudo,
+.visual-refresh .theme-dark .hljs-selector-pseudo { color: #8bc4d9; }
+.visual-refresh.theme-dark .hljs-template-tag,
+.visual-refresh .theme-dark .hljs-template-tag { color: #dfc0c8; }
+.visual-refresh.theme-dark .hljs-template-variable,
+.visual-refresh .theme-dark .hljs-template-variable { color: #dfc0c8; }
+.visual-refresh.theme-dark .hljs-addition,
+.visual-refresh .theme-dark .hljs-addition { color: #84c9a1; background: rgba(132, 201, 161, 0.15); }
+.visual-refresh.theme-dark .hljs-deletion,
+.visual-refresh .theme-dark .hljs-deletion { color: #d96373; background: rgba(217, 99, 115, 0.15); }
+
+/* ============================================================================
+   REI AYANAMI — LIGHT MODE
+   ============================================================================ */
+
+.visual-refresh.theme-light,
+.visual-refresh .theme-light {
+    --white: #d5e0e8 !important;
+    --white-500: #d5e0e8 !important;
+    --black-500: #2c3a48 !important;
+}
+
+.visual-refresh.theme-light div[class*=tooltipGrey_],
+.visual-refresh .theme-light div[class*=tooltipGrey_] {
+    --white-500: #2c3a48;
+    --white: #2c3a48;
+}
+
+
+.visual-refresh.theme-light,
+.visual-refresh .theme-light {
+    --brand-100: #cde0e6;
+    --brand-130: #c0d7de;
+    --brand-160: #b4ced7;
+    --brand-200: #a8c5cf;
+    --brand-230: #97b9c4;
+    --brand-260: #86adba;
+    --brand-300: #76a1b0;
+    --brand-330: #6595a5;
+    --brand-360: #55899b;
+    --brand-400: #467e92;
+    --brand-430: #387489;
+    --brand-460: #2b6b81;
+    --brand-500: #1f6279 !important;
+    --brand-530: #1c596f;
+    --brand-560: #195164;
+    --brand-600: #16485a;
+    --brand-630: #133f4f;
+    --brand-660: #113745;
+    --brand-700: #0e2e3a;
+    --brand-730: #0b2732;
+    --brand-760: #09212b;
+    --brand-800: #081e26;
+    --brand-830: #051116;
+    --brand-860: #030b0e;
+    --brand-900: #020608;
+    --brand-05a: rgba(31, 98, 121, 0.05);
+    --brand-10a: rgba(31, 98, 121, 0.10);
+    --brand-15a: rgba(31, 98, 121, 0.15);
+    --brand-20a: rgba(31, 98, 121, 0.20);
+    --brand-25a: rgba(31, 98, 121, 0.25);
+    --brand-30a: rgba(31, 98, 121, 0.30);
+    --brand-35a: rgba(31, 98, 121, 0.35);
+    --brand-40a: rgba(31, 98, 121, 0.40);
+    --brand-45a: rgba(31, 98, 121, 0.45);
+    --brand-50a: rgba(31, 98, 121, 0.50);
+    --brand-55a: rgba(31, 98, 121, 0.55);
+    --brand-60a: rgba(31, 98, 121, 0.60);
+    --brand-65a: rgba(31, 98, 121, 0.65);
+    --brand-70a: rgba(31, 98, 121, 0.70);
+    --brand-75a: rgba(31, 98, 121, 0.75);
+    --brand-80a: rgba(31, 98, 121, 0.80);
+    --brand-85a: rgba(31, 98, 121, 0.85);
+    --brand-90a: rgba(31, 98, 121, 0.90);
+    --brand-95a: rgba(31, 98, 121, 0.95);
+    --__header-bar-background: rgba(226, 235, 242, 0.54) !important;
+    --text-default: #2c3a48;
+    --text-muted: #55687b !important;
+    --text-link: #2e64b8 !important;
+    --text-brand: #1f6279;
+    --text-strong: #2c3a48 !important;
+    --text-subtle: #3e4f60;
+    --text-feedback-positive: #2e7d54;
+    --text-feedback-critical: #b8324a;
+    --text-feedback-warning: #b87a24;
+    --text-feedback-info: #2e64b8;
+    --message-reacted-background-default: rgba(31, 98, 121, 0.28) !important;
+    --message-reacted-text-default: #1f6279;
+    --opacity-blurple-8: rgba(31, 98, 121, 0.08);
+    --opacity-blurple-16: rgba(31, 98, 121, 0.16);
+    --opacity-blurple-24: rgba(31, 98, 121, 0.24);
+    --opacity-blurple-32: rgba(31, 98, 121, 0.32);
+    --opacity-blurple-60: rgba(31, 98, 121, 0.6);
+    --blurple-50: #1f6279;
+    --blurple-60: #195164;
+    --app-frame-background: transparent !important;
+    --bg-overlay-app-frame: transparent !important;
+    --bg-overlay-chat: transparent !important;
+    --bg-overlay-home: transparent !important;
+    --bg-overlay-1: transparent !important;
+    --bg-overlay-2: transparent !important;
+    --bg-overlay-3: transparent !important;
+    --bg-base-primary: transparent !important;
+    --bg-base-secondary: transparent !important;
+    --bg-base-tertiary: transparent !important;
+    --background-primary: transparent !important;
+    --background-secondary: rgba(226, 235, 242, 0.50) !important;
+    --background-tertiary: transparent !important;
+    --background-secondary-alt: rgba(232, 239, 245, 0.62) !important;
+    --background-accent: #bfd0dd !important;
+    --background-surface-highest: rgba(191, 208, 221, 0.92) !important;
+    --background-surface-higher: rgba(205, 218, 228, 0.90) !important;
+    --background-surface-high: rgba(238, 243, 247, 0.86) !important;
+    --background-base-lowest: transparent !important;
+    --background-base-lower: rgba(226, 235, 242, 0.50) !important;
+    --background-base-low: rgba(232, 239, 245, 0.62) !important;
+    --bg-surface-raised: rgba(226, 235, 242, 0.92);
+    --background-gradient-highest: rgba(232, 239, 245, 0.62);
+    --home-background: rgba(238, 243, 247, 0.34) !important;
+    --chat-background: transparent !important;
+    --chat-background-default: transparent !important;
+    --chat-border: rgba(43, 122, 148, 0.18);
+    --chat-text-muted: #55687b;
+    --checkbox-icon-active: #d5e0e8;
+    --checkbox-border-default: #6f8396;
+    --radio-thumb-background-active: #d5e0e8;
+    --border-muted: rgba(43, 122, 148, 0.25);
+    --border-strong: rgba(173, 193, 208, 0.65);
+    --border-normal: rgba(43, 122, 148, 0.18);
+    --border-subtle: rgba(43, 122, 148, 0.14) !important;
+    --background-mod-muted: rgba(131, 150, 168, 0.08);
+    --background-mod-normal: rgba(131, 150, 168, 0.16);
+    --background-mod-subtle: rgba(131, 150, 168, 0.26) !important;
+    --background-mod-strong: rgba(131, 150, 168, 0.42) !important;
+    --custom-channel-members-bg: transparent;
+    --custom-status-bubble-background: #d5e0e8 !important;
+    --custom-status-bubble-background-color: #e2ebf2 !important;
+    --card-background-default: rgba(191, 208, 221, 0.92) !important;
+    --background-feedback-positive: rgba(46, 125, 84, 0.15);
+    --icon-feedback-positive: #2e7d54;
+    --background-feedback-warning: rgba(184, 122, 36, 0.15);
+    --icon-feedback-warning: #b87a24;
+    --background-feedback-critical: rgba(184, 50, 74, 0.15);
+    --icon-feedback-critical: #b8324a;
+    --background-feedback-info: rgba(30, 130, 158, 0.15);
+    --icon-feedback-info: #1e829e;
+    --background-feedback-notification: #b8324a;
+    --icon-feedback-notification: #b8324a;
+    --badge-notification-background: #b8324a;
+    --status-positive: #2e7d54;
+    --status-positive-background: #2e7d54;
+    --status-positive-text: #eef3f7;
+    --status-warning: #b87a24;
+    --status-warning-background: #b87a24;
+    --status-warning-text: #eef3f7;
+    --status-danger: #b8324a;
+    --black-500: #d5e0e8;
+    --green-360: #2e7d54;
+    --green-300: #2e7d54;
+    --yellow-360: #b87a24;
+    --yellow-300: #b87a24;
+    --red-400: #b8324a;
+    --red-430: #8c2235;
+    --red-500: #781b2c;
+    --blue-500: #23529c;
+    --blue-530: #1b4382;
+    --primary-100: #3e4f60;
+    --primary-200: #55687b;
+    --primary-300: #3e4f60;
+    --primary-400: #3e4f60;
+    --primary-630: #cddae4;
+    --primary-700: #bfd0dd;
+    --primary-800: #d5e0e8;
+    --white: #2c3a48;
+    --white-500: #2c3a48;
+    --guild-boosting-pink: #b84f86;
+    --guild-boosting-blue: #2e64b8;
+    --guild-boosting-purple: #6f53ad;
+    --premium-perk-yellow: #b87a24;
+    --premium-perk-purple: #6f53ad;
+    --premium-perk-dark-blue: #23529c;
+    --premium-perk-light-blue: #4d82d1;
+    --premium-perk-blue: #2e64b8;
+    --premium-perk-green: #2e7d54;
+    --premium-perk-pink: #b84f86;
+    --premium-perk-orange: #c4622d;
+    --premium-tier-0-blue: #2e64b8;
+    --premium-tier-0-purple: #6f53ad;
+    --premium-tier-1-blue-for-gradients: #257599;
+    --premium-tier-1-dark-blue-for-gradients: #2e64b8;
+    --premium-tier-2-purple-for-gradients: #5a3f96;
+    --premium-tier-2-purple-for-gradients-2: #6f53ad;
+    --premium-tier-2-pink-for-gradients: #b84f86;
+    --control-primary-background-default: #1f6279;
+    --control-primary-background-hover: #185164;
+    --control-primary-background-active: #134152;
+    --control-secondary-background-default: #bfd0dd !important;
+    --control-secondary-background-hover: #b0c3d2;
+    --control-secondary-background-active: #a2b7c7;
+    --control-secondary-border-default: #cddae4;
+    --control-secondary-text-default: #2c3a48 !important;
+    --control-secondary-text-hover: #2c3a48;
+    --control-critical-primary-background-default: #b8324a;
+    --control-critical-primary-background-hover: #a22a3f;
+    --control-critical-primary-background-active: #8c2235;
+    --control-critical-primary-text-default: #eef3f7;
+    --control-critical-primary-text-hover: #eef3f7;
+    --control-critical-secondary-background-default: transparent;
+    --control-critical-secondary-background-hover: #a22a3f;
+    --control-critical-secondary-background-active: #8c2235;
+    --control-critical-secondary-border-default: #b8324a;
+    --control-critical-secondary-border-hover: #a22a3f;
+    --control-critical-secondary-border-active: #a22a3f;
+    --control-critical-secondary-text-default: #2c3a48;
+    --control-critical-secondary-text-hover: #eef3f7;
+    --control-critical-secondary-text-active: #eef3f7;
+    --control-connected-background-default: #2e7d54;
+    --control-connected-background-hover: #266b47;
+    --control-connected-background-active: #1f5a3b;
+    --control-connected-border-default: #2e7d54;
+    --control-connected-border-hover: #389163;
+    --control-connected-border-active: #389163;
+    --button-outline-primary-text: #2c3a48;
+    --button-outline-brand-text: #2c3a48;
+    --button-outline-brand-background-hover: #185164;
+    --button-outline-brand-border-active: #185164;
+    --modal-background: rgba(238, 243, 247, 0.95) !important;
+    --modal-footer-background: rgba(226, 235, 242, 0.95);
+    --scrollbar-thin-thumb: rgba(31, 98, 121, 0.68);
+    --scrollbar-thin-track: transparent;
+    --scrollbar-auto-thumb: rgba(31, 98, 121, 0.72);
+    --scrollbar-auto-track: rgba(213, 224, 232, 0.45);
+    --scrollbar-auto-scrollbar-color-thumb: rgba(31, 98, 121, 0.72);
+    --scrollbar-auto-scrollbar-color-track: rgba(213, 224, 232, 0.45);
+    --input-background-default: rgba(213, 224, 232, 0.82);
+    --input-text-default: #2c3a48;
+    --input-placeholder-text-default: #3e4f60;
+    --input-border-default: #6f8396;
+    --logo-primary: #2c3a48;
+    --control-brand-foreground: #1f6279;
+    --control-brand-foreground-new: #1f6279;
+    --mention-foreground: #1f6279;
+    --mention-background: rgba(31, 98, 121, 0.25);
+    --message-mentioned-background-default: rgba(184, 122, 36, 0.12);
+    --message-mentioned-background-hover: rgba(184, 122, 36, 0.08);
+    --message-background-hover: rgba(213, 224, 232, 0.36) !important;
+    --message-automod-background-default: rgba(168, 92, 107, 0.06);
+    --message-automod-background-hover: rgba(168, 92, 107, 0.11);
+    --message-highlight-background-default: rgba(31, 98, 121, 0.1);
+    --message-highlight-background-hover: rgba(31, 98, 121, 0.07);
+    --background-code: rgba(226, 235, 242, 0.88);
+    --channels-default: #4f6275 !important;
+    --channel-icon: #4f6275 !important;
+    --channel-text-area-placeholder: rgba(44, 58, 72, 0.5);
+    --channeltextarea-background: rgba(226, 235, 242, 0.78);
+    --icon-muted: #4f6275 !important;
+    --icon-voice-muted: #b8324a;
+    --icon-default: #2c3a48;
+    --icon-strong: #2c3a48;
+    --icon-subtle: #3e4f60;
+    --textbox-markdown-syntax: #6f8396;
+    --spoiler-revealed-background: #cddae4;
+    --spoiler-hidden-background: #adc1d0;
+    --__adaptive-focus-ring-color: #1f6279;
+    --interactive-icon-default: #2c3a48 !important;
+    --interactive-icon-hover: #2c3a48;
+    --interactive-icon-active: #2c3a48;
+    --interactive-text-default: #2c3a48 !important;
+    --interactive-text-hover: #2c3a48;
+    --interactive-text-active: #2c3a48;
+    --interactive-muted: #6f8396;
+    --interactive-background-hover: rgba(43, 122, 148, 0.14);
+    --interactive-background-selected: rgba(43, 122, 148, 0.20);
+    --interactive-background-active: rgba(44, 58, 72, 0.16);
+    --__spoiler-background-color--hidden: #adc1d0;
+    --__spoiler-warning-background-color: #b9cad8;
+    --user-profile-overlay-background: rgba(226, 235, 242, 0.94);
+    --user-profile-overlay-background-hover: rgba(205, 218, 228, 0.94);
+    --plum-23: #eef3f7;
+    --badge-text-brand: #eef3f7;
+    --text-status-online: #2e7d54;
+    --text-status-idle: #b87a24;
+    --text-status-dnd: #b8324a;
+    --text-status-offline: #3e4f60;
+    --icon-status-online: #2e7d54;
+    --icon-status-idle: #b87a24;
+    --icon-status-dnd: #b8324a;
+    --icon-status-offline: #3e4f60;
+    --twitch: #5a3f96;
+    --playstation: #23529c;
+    --spotify: #2e7d54;
+    --notice-background-critical: #b8324a;
+    --notice-background-info: #2e64b8;
+    --notice-background-positive: #2e7d54;
+    --notice-background-warning: #b87a24;
+    --notice-text-critical: #d5e0e8;
+    --notice-text-info: #d5e0e8;
+    --notice-text-positive: #d5e0e8;
+    --notice-text-warning: #d5e0e8;
+    --thread-default: var(--rei-rainbow-thread-disabled) var(--channels-default);
+    --thread-core: var(--rei-rainbow-thread-disabled) var(--text-default);
+    --thread-spine: var(--rei-rainbow-thread-disabled) var(--spine-default);
+    --thread-muted: var(--rei-rainbow-thread-disabled) var(--text-muted);
+}
+
+.visual-refresh.theme-light ::selection,
+.visual-refresh .theme-light ::selection {
+    background-color: rgba(31, 98, 121, 0.35);
+}
+
+.visual-refresh.theme-light [class*=staffBadge_],
+.visual-refresh .theme-light [class*=staffBadge_] {
+    background-image: url("data:image/svg+xml,%3Csvg fill='none' height='24' viewBox='0 0 24 24' width='24' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23d5e0e8'%3E%3Cpath d='m5.92127 6.03526s.22115-.33086.31286-.47743c.09172-.14657-.23743-.49286-.36514-.60257-.12772-.10971-.32914-.05486-.32914-.05486-1.60715.71229-2.41115 2.17372-2.52086 2.466-.10972.29229.27943.61115.56657.76715.132.072.342-.08743.47143-.20572l.04371-.04457.06772-.06857.00085-.00086 4.37229 4.35517.59743-.5975 1.09801-1.098-4.32173-4.43224z'/%3E%3Cpath d='m16.2505 10.6294.2306-.2194 2.0717 2.052c.0146.0129.03.018.0437.018.0395 0 .072-.036.072-.036s2.2937-2.2757 2.3015-2.2834c.0677-.0669 0-.1037 0-.1037l-1.7692-1.78119-.0026.00258-.2425-.23743.1354-.13029.2897.03343-.0548-.384.0728-.07371-.1088-.55372c-.378-.53571-1.4135-1.39371-1.4135-1.39371l-.5417-.09772-.0548.07286-.408-.06086.0394.348.0257.02572-.1209.12171-.6685-.654s-3.8795-2.10686-4.086-2.20457c-.1166-.054-.2023-.09-.2846-.09-.0634 0-.1251.02143-.1963.072-.1646.11571-.0677.34886-.0677.34886l2.412 4.45714.4826.47829-.1509.15085-.0557.05572-.3857-.05315.0591.38229-.1114.11143-.0197-.01972c-.018-.018-.0429-.02742-.0669-.02742s-.048.00942-.0668.02742c-.0369.03686-.0369.09686 0 .13372l.0197.01971-.0532.054-.0137-.01457c-.0188-.018-.0428-.02743-.0668-.02743-.0249 0-.0489.00943-.0669.02743-.0368.03686-.0368.09686 0 .13372l.0146.01457-1.0149 1.02004-.0231-.0232c-.0189-.018-.0429-.0274-.0669-.0274s-.048.0094-.0668.0274c-.0369.0369-.0369.0969 0 .1337l.024.0232-.054.054-.018-.0172c-.018-.0188-.0429-.0283-.066-.0283-.0249 0-.0489.0095-.0677.0283-.036.0369-.036.096 0 .1329l.018.018-.132.1337-.018.1697.0694.0712-.0017.0008-.084.0857-5.47632 5.4755-.07114-.0592-.22714.0326-.12858.1303-.00857-.0086c-.01885-.0189-.04285-.0283-.06685-.0283s-.04886.0094-.06686.0283c-.03686.0369-.03686.096 0 .1329l.01028.0102-.05314.0549-.00514-.0051c-.018-.0189-.04286-.0283-.06686-.0283s-.048.0094-.06686.0283c-.036.0368-.036.096 0 .1328l.006.0069-1.002 1.0191-.02057-.0206c-.01885-.0188-.042-.0274-.06685-.0274-.024 0-.048.0086-.06686.0274-.03686.0369-.03686.0969 0 .1338l.02228.0214-.05314.054-.01628-.0163c-.01886-.018-.04286-.0274-.06772-.0274-.02314 0-.048.0094-.066.0274-.03686.0369-.03686.0969 0 .1337l.01714.018-.07457.0763-.38828-.0694.02914.4337-.12257.1251.10628.5846s.16286.5091.498.8469c.32486.3274.82029.4842.84172.5005l.55971.0977.138-.1354.38572.0626-.06343-.3814.11743-.1149.054.054c.018.018.042.0274.066.0274s.04885-.0094.06685-.0274c.03686-.0377.03686-.0969 0-.1337l-.05314-.0532.05486-.0531.04628.0463c.018.0188.04286.0283.06686.0283s.048-.0095.06686-.0283c.03686-.0369.03686-.096 0-.1329l-.04543-.0463 1.01743-1.0037.04457.0446c.018.0189.04286.0274.06686.0274s.048-.0085.06685-.0274c.036-.0369.036-.0969 0-.1337l-.04371-.0429.054-.054.03771.0377c.018.018.042.0275.066.0275.02486 0 .04886-.0095.06686-.0275.03686-.0368.03686-.0968 0-.1337l-.03686-.0368.114-.1115.04115-.2442-.06086-.0609.00086-.0009.11057-.1097 5.43946-5.4411-.0026-.0052.1063.1098.1706-.0189.1534-.1543.0248.0249c.0189.018.0429.0274.0669.0274s.0489-.0094.0669-.0274c.0368-.0369.0368-.0969 0-.1337l-.0249-.0249.054-.0531.0189.0188c.018.018.042.0274.0668.0274.024 0 .048-.0094.066-.0274.0369-.0368.0369-.0968 0-.1337l-.0188-.0197 1.0165-1.0183.0266.0266c.018.018.042.0274.066.0274.0249 0 .0489-.0094.0669-.0274.0368-.0369.0368-.0969 0-.1337l-.0266-.0266.054-.054.0206.0214c.0188.018.0428.0274.0668.0274s.048-.0094.0669-.0274c.0368-.0377.0368-.0968 0-.1337l-.0206-.0214.1131-.1132.378.0592z'/%3E%3Cpath d='m17.0057 16.7793-2.4111-1.8274-.4294-.4423-1.6637 1.6637.4183.3995 1.5711 2.3562 2.1188 2.3203 2.4421-2.2783z'/%3E%3C/g%3E%3C/svg%3E") !important;
+}
+
+.visual-refresh.theme-light [class*=permissionCheckmark_],
+.visual-refresh .theme-light [class*=permissionCheckmark_] {
+    background-image: url("data:image/svg+xml,%3Csvg height='18' width='18' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cpath d='m0 0h18v18h-18z'/%3E%3Cpath d='m14.25 14.25h-10.5v-10.5h7.5v-1.5h-7.5c-.8325 0-1.5.6675-1.5 1.5v10.5c0 .8284271.67157288 1.5 1.5 1.5h10.5c.8284271 0 1.5-.6715729 1.5-1.5v-6h-1.5zm-7.5675-6.94-1.0575 1.065 3.375 3.375 7.5-7.5-1.0575-1.065-6.4425 6.4425z' fill='%232e7d54'/%3E%3C/g%3E%3C/svg%3E") !important;
+}
+
+.visual-refresh.theme-light [class*=removeKeybind_],
+.visual-refresh .theme-light [class*=removeKeybind_] {
+    background-image: url('data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" width="18" height="18"%3E%3Cg fill="none" fill-rule="evenodd"%3E%3Cpath d="M0 0h18v18H0"/%3E%3Cpath fill="%23d5e0e8" d="M14.25 4.8075L13.1925 3.75 9 7.9425 4.8075 3.75 3.75 4.8075 7.9425 9 3.75 13.1925 4.8075 14.25 9 10.0575l4.1925 4.1925 1.0575-1.0575L10.0575 9"/%3E%3C/g%3E%3C/svg%3E') !important;
+}
+
+.visual-refresh.theme-light [class*=removeGame_],
+.visual-refresh .theme-light [class*=removeGame_],
+.visual-refresh.theme-light [class*=emojiRemove_],
+.visual-refresh .theme-light [class*=emojiRemove_],
+.visual-refresh.theme-light [class*=revokeInvite_],
+.visual-refresh .theme-light [class*=revokeInvite_] {
+    background-image: url("data:image/svg+xml,%3Csvg height='18' viewBox='0 0 18 18' width='18' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cpath d='m14.25 4.808-1.057-1.058-4.193 4.192-4.192-4.192-1.058 1.058 4.192 4.192-4.192 4.193 1.058 1.057 4.192-4.193 4.193 4.193 1.057-1.057-4.193-4.193z' fill-rule='nonzero' fill='%23b8324a'/%3E%3Cpath d='m0 0h18v18h-18z'/%3E%3C/g%3E%3C/svg%3E") !important;
+}
+
+.visual-refresh.theme-light div[class^=icon_][class*=document_],
+.visual-refresh .theme-light div[class^=icon_][class*=document_] {
+    background-image: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23d6e7ee'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%231f6279'/%3E%3Cpath clip-rule='evenodd' d='m56 40h-16v4h16zm0 12h-16v4h16zm-40 12h40v4h-40zm40 12h-40v4h40zm-30-20h-4v-12h-6v-4h16v4h-6z' fill='%23185164' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-light img[class^=icon_][title=document],
+.visual-refresh .theme-light img[class^=icon_][title=document] {
+    content: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23d6e7ee'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%231f6279'/%3E%3Cpath clip-rule='evenodd' d='m56 40h-16v4h16zm0 12h-16v4h16zm-40 12h40v4h-40zm40 12h-40v4h40zm-30-20h-4v-12h-6v-4h16v4h-6z' fill='%23185164' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-light div[class^=icon_][class*=image_],
+.visual-refresh .theme-light div[class^=icon_][class*=image_] {
+    background-image: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3CclipPath id='a'%3E%3Cpath d='m0 0h72v96h-72z'/%3E%3C/clipPath%3E%3CclipPath id='b'%3E%3Cpath d='m0 0h72v96h-72z'/%3E%3C/clipPath%3E%3CclipPath id='c'%3E%3Cpath d='m12 36h48v48h-48z'/%3E%3C/clipPath%3E%3Cg clip-path='url(%23a)'%3E%3Cg clip-path='url(%23b)'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23d6e7ee'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%231f6279'/%3E%3C/g%3E%3Cg clip-path='url(%23c)' fill='%23185164'%3E%3Cpath d='m24 56c4.4183 0 8-3.5817 8-8s-3.5817-8-8-8-8 3.5817-8 8 3.5817 8 8 8z'/%3E%3Cpath d='m44 55.998-10.352 15.528-5.648-7.528-12 16h40z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-light img[class^=icon_][title=image],
+.visual-refresh .theme-light img[class^=icon_][title=image] {
+    content: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3CclipPath id='a'%3E%3Cpath d='m0 0h72v96h-72z'/%3E%3C/clipPath%3E%3CclipPath id='b'%3E%3Cpath d='m0 0h72v96h-72z'/%3E%3C/clipPath%3E%3CclipPath id='c'%3E%3Cpath d='m12 36h48v48h-48z'/%3E%3C/clipPath%3E%3Cg clip-path='url(%23a)'%3E%3Cg clip-path='url(%23b)'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23d6e7ee'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%231f6279'/%3E%3C/g%3E%3Cg clip-path='url(%23c)' fill='%23185164'%3E%3Cpath d='m24 56c4.4183 0 8-3.5817 8-8s-3.5817-8-8-8-8 3.5817-8 8 3.5817 8 8 8z'/%3E%3Cpath d='m44 55.998-10.352 15.528-5.648-7.528-12 16h40z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-light div[class^=icon_][class*=code_],
+.visual-refresh .theme-light div[class^=icon_][class*=code_] {
+    background-image: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23d6e7ee'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%231f6279'/%3E%3Cpath clip-rule='evenodd' d='m23.7 40.46c.66-.28 1.32-.38 1.98-.42.62-.04 1.38-.04 2.26-.04h.06v4c-.96 0-1.58 0-2.04.02-.46.04-.64.08-.72.12-.48.2-.88.6-1.08 1.08-.04.1-.08.26-.12.72-.04.48-.04 1.1-.04 2.06v6.06c0 .88 0 1.64-.04 2.26-.06.66-.14 1.32-.42 1.98-.26.64-.64 1.2-1.1 1.7.46.5.84 1.06 1.1 1.7.28.66.38 1.32.42 1.98.04.62.04 1.38.04 2.26v6.06c0 .96 0 1.58.02 2.04.04.46.08.64.12.72.2.48.6.88 1.08 1.08.1.04.26.08.72.12.48.04 1.1.04 2.06.04v4h-.06c-.88 0-1.64 0-2.26-.04-.66-.06-1.32-.14-1.98-.42-1.46-.6-2.64-1.76-3.24-3.24-.28-.66-.38-1.32-.42-1.98-.04-.62-.04-1.38-.04-2.26v-6.06c0-.96 0-1.58-.02-2.04-.04-.46-.08-.64-.12-.72-.2-.48-.6-.88-1.08-1.08-.1-.04-.26-.08-.72-.12-.48-.04-1.1-.04-2.06-.04v-4c.96 0 1.58 0 2.04-.02.46-.04.64-.08.72-.12.48-.2.88-.58 1.08-1.08.04-.1.08-.26.12-.72.04-.48.04-1.1.04-2.06v-6.06c0-.88 0-1.64.04-2.26.06-.66.14-1.32.42-1.98.6-1.46 1.76-2.64 3.24-3.24zm29.52 17.38c.1.04.26.08.72.12.48.04 1.1.04 2.06.04v4c-.96 0-1.58 0-2.04.02-.46.04-.64.08-.72.12-.48.2-.88.6-1.08 1.08-.04.1-.08.26-.12.72-.04.48-.04 1.1-.04 2.06v6.06c0 .88 0 1.64-.04 2.26-.06.66-.14 1.32-.42 1.98-.6 1.46-1.78 2.64-3.24 3.24-.66.28-1.32.38-1.98.42-.62.04-1.38.04-2.26.04h-.06v-4c.96 0 1.58 0 2.04-.02.46-.04.64-.08.72-.12.48-.2.88-.58 1.08-1.08.04-.1.08-.26.12-.72.04-.48.04-1.1.04-2.06v-6.06c0-.88 0-1.64.04-2.26.06-.66.16-1.32.42-1.98.26-.64.64-1.2 1.1-1.7-.46-.5-.84-1.06-1.1-1.7-.28-.66-.38-1.32-.42-1.98-.04-.62-.04-1.38-.04-2.26v-6.06c0-.96 0-1.58-.02-2.04-.04-.46-.08-.64-.12-.72-.2-.48-.6-.88-1.08-1.08-.1-.04-.26-.08-.72-.12-.48-.04-1.1-.04-2.06-.04v-4h.06c.88 0 1.64 0 2.26.04.66.06 1.32.14 1.98.42 1.46.6 2.64 1.76 3.24 3.24.28.66.38 1.32.42 1.98.04.62.04 1.38.04 2.26v6.06c0 .96 0 1.58.02 2.04.04.46.08.64.12.72.2.48.6.88 1.08 1.08z' fill='%23185164' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-light img[class^=icon_][title=code],
+.visual-refresh .theme-light img[class^=icon_][title=code] {
+    content: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23d6e7ee'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%231f6279'/%3E%3Cpath clip-rule='evenodd' d='m23.7 40.46c.66-.28 1.32-.38 1.98-.42.62-.04 1.38-.04 2.26-.04h.06v4c-.96 0-1.58 0-2.04.02-.46.04-.64.08-.72.12-.48.2-.88.6-1.08 1.08-.04.1-.08.26-.12.72-.04.48-.04 1.1-.04 2.06v6.06c0 .88 0 1.64-.04 2.26-.06.66-.14 1.32-.42 1.98-.26.64-.64 1.2-1.1 1.7.46.5.84 1.06 1.1 1.7.28.66.38 1.32.42 1.98.04.62.04 1.38.04 2.26v6.06c0 .96 0 1.58.02 2.04.04.46.08.64.12.72.2.48.6.88 1.08 1.08.1.04.26.08.72.12.48.04 1.1.04 2.06.04v4h-.06c-.88 0-1.64 0-2.26-.04-.66-.06-1.32-.14-1.98-.42-1.46-.6-2.64-1.76-3.24-3.24-.28-.66-.38-1.32-.42-1.98-.04-.62-.04-1.38-.04-2.26v-6.06c0-.96 0-1.58-.02-2.04-.04-.46-.08-.64-.12-.72-.2-.48-.6-.88-1.08-1.08-.1-.04-.26-.08-.72-.12-.48-.04-1.1-.04-2.06-.04v-4c.96 0 1.58 0 2.04-.02.46-.04.64-.08.72-.12.48-.2.88-.58 1.08-1.08.04-.1.08-.26.12-.72.04-.48.04-1.1.04-2.06v-6.06c0-.88 0-1.64.04-2.26.06-.66.14-1.32.42-1.98.6-1.46 1.76-2.64 3.24-3.24zm29.52 17.38c.1.04.26.08.72.12.48.04 1.1.04 2.06.04v4c-.96 0-1.58 0-2.04.02-.46.04-.64.08-.72.12-.48.2-.88.6-1.08 1.08-.04.1-.08.26-.12.72-.04.48-.04 1.1-.04 2.06v6.06c0 .88 0 1.64-.04 2.26-.06.66-.14 1.32-.42 1.98-.6 1.46-1.78 2.64-3.24 3.24-.66.28-1.32.38-1.98.42-.62.04-1.38.04-2.26.04h-.06v-4c.96 0 1.58 0 2.04-.02.46-.04.64-.08.72-.12.48-.2.88-.58 1.08-1.08.04-.1.08-.26.12-.72.04-.48.04-1.1.04-2.06v-6.06c0-.88 0-1.64.04-2.26.06-.66.16-1.32.42-1.98.26-.64.64-1.2 1.1-1.7-.46-.5-.84-1.06-1.1-1.7-.28-.66-.38-1.32-.42-1.98-.04-.62-.04-1.38-.04-2.26v-6.06c0-.96 0-1.58-.02-2.04-.04-.46-.08-.64-.12-.72-.2-.48-.6-.88-1.08-1.08-.1-.04-.26-.08-.72-.12-.48-.04-1.1-.04-2.06-.04v-4h.06c.88 0 1.64 0 2.26.04.66.06 1.32.14 1.98.42 1.46.6 2.64 1.76 3.24 3.24.28.66.38 1.32.42 1.98.04.62.04 1.38.04 2.26v6.06c0 .96 0 1.58.02 2.04.04.46.08.64.12.72.2.48.6.88 1.08 1.08z' fill='%23185164' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-light div[class^=icon_][class*=video_],
+.visual-refresh .theme-light div[class^=icon_][class*=video_] {
+    background-image: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23d6e7ee'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%231f6279'/%3E%3Cg fill='%23185164'%3E%3Cpath clip-rule='evenodd' d='m16 0h-8v8h8zm0 16h-8v8h8zm-8 16h8v8h-8zm56 0h-8v8h8zm-56 16h8v8h-8zm56 0h-8v8h8zm-56 16h8v8h-8zm56 0h-8v8h8zm-56 16h8v8h-8zm56 0h-8v8h8z' fill-rule='evenodd'/%3E%3Cpath d='m30 50.98v18l15-9z'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-light img[class^=icon_][title=video],
+.visual-refresh .theme-light img[class^=icon_][title=video] {
+    content: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23d6e7ee'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%231f6279'/%3E%3Cg fill='%23185164'%3E%3Cpath clip-rule='evenodd' d='m16 0h-8v8h8zm0 16h-8v8h8zm-8 16h8v8h-8zm56 0h-8v8h8zm-56 16h8v8h-8zm56 0h-8v8h8zm-56 16h8v8h-8zm56 0h-8v8h8zm-56 16h8v8h-8zm56 0h-8v8h8z' fill-rule='evenodd'/%3E%3Cpath d='m30 50.98v18l15-9z'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-light div[class^=icon_][class*=acrobat_],
+.visual-refresh .theme-light div[class^=icon_][class*=acrobat_] {
+    background-image: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23d6e7ee'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%231f6279'/%3E%3Cpath d='m56.1014 65.0909c-3.1394-3.2-11.7-1.8909-13.7625-1.6545-2.2633-2.2182-4.1981-4.7273-5.7861-7.4546 1.1317-3.1636 1.7705-6.4727 1.9348-9.8182 0-2.9636-1.2047-6.1636-4.5815-6.1636-1.1864.0364-2.2815.6545-2.9021 1.6545-1.442 2.491-.8397 7.4546 1.4419 12.5455-1.5697 4.6545-3.5592 9.1636-5.9138 13.4909-3.5046 1.4182-10.8604 4.7273-11.4627 8.2909-.2373 1.0909.146 2.2.9674 2.9637.8578.6909 1.9165 1.0545 3.0299 1.0545 4.4719 0 8.8161-6.0364 11.8278-11.1273 3.4315-1.1454 6.936-2.0545 10.4952-2.7272 4.7092 4.0181 8.8161 4.6181 10.9882 4.6181 2.9021 0 3.9791-1.1818 4.3441-2.2545.5293-1.1455.2921-2.5091-.6206-3.4182zm-3.0117 2.0182c-.1277.8364-1.2047 1.6545-3.1394 1.1818-2.2451-.5818-4.3442-1.6364-6.1512-3.0727 1.5697-.2364 5.0743-.6 7.5931-.1273.9674.2364 1.9348.8182 1.6975 2.0182zm-20.1509-24.3818c.2007-.3455.5658-.5637.9673-.6 1.077 0 1.3325 1.3091 1.3325 2.3636-.1278 2.5091-.6023 4.9636-1.442 7.3455-1.8252-4.7273-1.4602-8.0546-.8578-9.1091zm-.2373 22.9454c1.0404-2.1636 1.9713-4.3636 2.7744-6.6182 1.1134 1.7455 2.4093 3.3637 3.8695 4.8546-.0182.1091-3.76.8182-6.6439 1.7636zm-7.1186 4.7455c-2.7744 4.4909-5.6766 7.3454-7.2463 7.3454-.2555-.0181-.5111-.1091-.7301-.2363-.3651-.2364-.5111-.6728-.3651-1.0728.3651-1.6545 3.5046-3.909 8.3415-6.0363z' fill='%23185164'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-light img[class^=icon_][title=acrobat],
+.visual-refresh .theme-light img[class^=icon_][title=acrobat] {
+    content: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23d6e7ee'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%231f6279'/%3E%3Cpath d='m56.1014 65.0909c-3.1394-3.2-11.7-1.8909-13.7625-1.6545-2.2633-2.2182-4.1981-4.7273-5.7861-7.4546 1.1317-3.1636 1.7705-6.4727 1.9348-9.8182 0-2.9636-1.2047-6.1636-4.5815-6.1636-1.1864.0364-2.2815.6545-2.9021 1.6545-1.442 2.491-.8397 7.4546 1.4419 12.5455-1.5697 4.6545-3.5592 9.1636-5.9138 13.4909-3.5046 1.4182-10.8604 4.7273-11.4627 8.2909-.2373 1.0909.146 2.2.9674 2.9637.8578.6909 1.9165 1.0545 3.0299 1.0545 4.4719 0 8.8161-6.0364 11.8278-11.1273 3.4315-1.1454 6.936-2.0545 10.4952-2.7272 4.7092 4.0181 8.8161 4.6181 10.9882 4.6181 2.9021 0 3.9791-1.1818 4.3441-2.2545.5293-1.1455.2921-2.5091-.6206-3.4182zm-3.0117 2.0182c-.1277.8364-1.2047 1.6545-3.1394 1.1818-2.2451-.5818-4.3442-1.6364-6.1512-3.0727 1.5697-.2364 5.0743-.6 7.5931-.1273.9674.2364 1.9348.8182 1.6975 2.0182zm-20.1509-24.3818c.2007-.3455.5658-.5637.9673-.6 1.077 0 1.3325 1.3091 1.3325 2.3636-.1278 2.5091-.6023 4.9636-1.442 7.3455-1.8252-4.7273-1.4602-8.0546-.8578-9.1091zm-.2373 22.9454c1.0404-2.1636 1.9713-4.3636 2.7744-6.6182 1.1134 1.7455 2.4093 3.3637 3.8695 4.8546-.0182.1091-3.76.8182-6.6439 1.7636zm-7.1186 4.7455c-2.7744 4.4909-5.6766 7.3454-7.2463 7.3454-.2555-.0181-.5111-.1091-.7301-.2363-.3651-.2364-.5111-.6728-.3651-1.0728.3651-1.6545 3.5046-3.909 8.3415-6.0363z' fill='%23185164'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-light div[class^=icon_][class*=ae_],
+.visual-refresh .theme-light div[class^=icon_][class*=ae_] {
+    background-image: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23d6e7ee'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%231f6279'/%3E%3Cpath clip-rule='evenodd' d='m22.06 66.96h8.42l1.5 5.04h5.84l-7.7-24h-7.64l-7.62 24h5.72zm4.14-14.24 3.02 10.02h-5.94zm18.34 11.92h11.88.02v-2.26c0-1.76-.32-3.26-.96-4.48s-1.56-2.16-2.8-2.78-2.7-.94-4.42-.94c-1.84 0-3.46.38-4.84 1.14s-2.44 1.82-3.18 3.2-1.1 2.94-1.1 4.72c0 1.88.4 3.52 1.22 4.92s1.98 2.46 3.48 3.22 3.26 1.14 5.3 1.14c1.38 0 2.64-.18 3.78-.52s2.06-.78 2.78-1.32v-3.92c-.72.48-1.54.86-2.46 1.14s-1.86.42-2.84.42c-1.66 0-2.98-.32-3.96-.96s-1.62-1.54-1.9-2.72zm.06-3.04c.16-1.06.54-1.88 1.18-2.48.64-.58 1.5-.88 2.56-.88s1.88.28 2.48.86.92 1.4.96 2.5z' fill='%23185164' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-light img[class^=icon_][title=ae],
+.visual-refresh .theme-light img[class^=icon_][title=ae] {
+    content: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23d6e7ee'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%231f6279'/%3E%3Cpath clip-rule='evenodd' d='m22.06 66.96h8.42l1.5 5.04h5.84l-7.7-24h-7.64l-7.62 24h5.72zm4.14-14.24 3.02 10.02h-5.94zm18.34 11.92h11.88.02v-2.26c0-1.76-.32-3.26-.96-4.48s-1.56-2.16-2.8-2.78-2.7-.94-4.42-.94c-1.84 0-3.46.38-4.84 1.14s-2.44 1.82-3.18 3.2-1.1 2.94-1.1 4.72c0 1.88.4 3.52 1.22 4.92s1.98 2.46 3.48 3.22 3.26 1.14 5.3 1.14c1.38 0 2.64-.18 3.78-.52s2.06-.78 2.78-1.32v-3.92c-.72.48-1.54.86-2.46 1.14s-1.86.42-2.84.42c-1.66 0-2.98-.32-3.96-.96s-1.62-1.54-1.9-2.72zm.06-3.04c.16-1.06.54-1.88 1.18-2.48.64-.58 1.5-.88 2.56-.88s1.88.28 2.48.86.92 1.4.96 2.5z' fill='%23185164' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-light div[class^=icon_][class*=sketch_],
+.visual-refresh .theme-light div[class^=icon_][class*=sketch_] {
+    background-image: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23d6e7ee'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%231f6279'/%3E%3Cpath clip-rule='evenodd' d='m36 42 8 8h-16zm20 8h-7.76l-8-8h7.76zm-10.38 3h-19.24l9.62 25zm-29.62 0h7.18l6.62 17.26zm15.76-11h-7.76l-8 8h7.76zm24.24 11-13.8 17.26 6.62-17.26z' fill='%23185164' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-light img[class^=icon_][title=sketch],
+.visual-refresh .theme-light img[class^=icon_][title=sketch] {
+    content: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23d6e7ee'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%231f6279'/%3E%3Cpath clip-rule='evenodd' d='m36 42 8 8h-16zm20 8h-7.76l-8-8h7.76zm-10.38 3h-19.24l9.62 25zm-29.62 0h7.18l6.62 17.26zm15.76-11h-7.76l-8 8h7.76zm24.24 11-13.8 17.26 6.62-17.26z' fill='%23185164' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-light div[class^=icon_][class*=ai_],
+.visual-refresh .theme-light div[class^=icon_][class*=ai_] {
+    background-image: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23d6e7ee'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%231f6279'/%3E%3Cpath clip-rule='evenodd' d='m45.36 51.24c.26.42.62.76 1.08 1s.98.36 1.54.36 1.08-.12 1.52-.36c.46-.24.8-.58 1.06-1s.38-.92.38-1.46-.14-1.02-.38-1.44-.6-.74-1.04-.98-.96-.36-1.54-.36-1.1.12-1.56.36-.8.56-1.06.98-.38.9-.38 1.44.12 1.04.38 1.46zm5.3 3.46h-5.36v17.3h5.36zm-23.8 12.26h8.42l1.5 5.04h5.84l-7.7-24h-7.64l-7.62 24h5.72zm4.14-14.24 3.02 10.02h-5.94z' fill='%23185164' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-light img[class^=icon_][title=ai],
+.visual-refresh .theme-light img[class^=icon_][title=ai] {
+    content: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23d6e7ee'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%231f6279'/%3E%3Cpath clip-rule='evenodd' d='m45.36 51.24c.26.42.62.76 1.08 1s.98.36 1.54.36 1.08-.12 1.52-.36c.46-.24.8-.58 1.06-1s.38-.92.38-1.46-.14-1.02-.38-1.44-.6-.74-1.04-.98-.96-.36-1.54-.36-1.1.12-1.56.36-.8.56-1.06.98-.38.9-.38 1.44.12 1.04.38 1.46zm5.3 3.46h-5.36v17.3h5.36zm-23.8 12.26h8.42l1.5 5.04h5.84l-7.7-24h-7.64l-7.62 24h5.72zm4.14-14.24 3.02 10.02h-5.94z' fill='%23185164' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-light div[class^=icon_][class*=archive_],
+.visual-refresh .theme-light div[class^=icon_][class*=archive_] {
+    background-image: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23d6e7ee'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%231f6279'/%3E%3Cpath clip-rule='evenodd' d='m24 24c4.42 0 8-3.58 8-8 0-.72-.1-1.42-.28-2.08l-3.72-13.92h-8l-3.72 13.92c-.18.66-.28 1.36-.28 2.08 0 4.42 3.58 8 8 8zm0-4c2.2091 0 4-1.7909 4-4s-1.7909-4-4-4-4 1.7909-4 4 1.7909 4 4 4zm0 20v-8h-8v8zm0 8h8v-8h-8zm0 8v-8h-8v8zm0 8h8v-8h-8zm0 8v-8h-8v8zm0 8h8v-8h-8zm0 8h-8v-8h8zm0 0h8v8h-8z' fill='%23185164' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-light img[class^=icon_][title=archive],
+.visual-refresh .theme-light img[class^=icon_][title=archive] {
+    content: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23d6e7ee'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%231f6279'/%3E%3Cpath clip-rule='evenodd' d='m24 24c4.42 0 8-3.58 8-8 0-.72-.1-1.42-.28-2.08l-3.72-13.92h-8l-3.72 13.92c-.18.66-.28 1.36-.28 2.08 0 4.42 3.58 8 8 8zm0-4c2.2091 0 4-1.7909 4-4s-1.7909-4-4-4-4 1.7909-4 4 1.7909 4 4 4zm0 20v-8h-8v8zm0 8h8v-8h-8zm0 8v-8h-8v8zm0 8h8v-8h-8zm0 8v-8h-8v8zm0 8h8v-8h-8zm0 8h-8v-8h8zm0 0h8v8h-8z' fill='%23185164' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-light div[class^=icon_][class*=photoshop_],
+.visual-refresh .theme-light div[class^=icon_][class*=photoshop_] {
+    background-image: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23d6e7ee'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%231f6279'/%3E%3Cpath clip-rule='evenodd' d='m36.72 51.8c-.68-1.22-1.66-2.16-2.94-2.82s-2.8-.98-4.58-.98h-9.72v24h5.52v-7.96h4c1.82 0 3.38-.34 4.7-1s2.32-1.6 3-2.78c.7-1.18 1.04-2.56 1.04-4.12 0-1.68-.34-3.12-1.02-4.34zm-4.64 4.34c0 1.24-.34 2.18-1.04 2.84-.7.64-1.7.96-3.02.96h-3.02v-7.36h3.34c1.16 0 2.08.3 2.74.9s1 1.48 1 2.66zm7.82 10.06v4.26c2.02 1.38 4.3 2.06 6.8 2.1 1.48 0 2.8-.24 3.92-.74 1.12-.48 1.98-1.18 2.6-2.06s.92-1.9.92-3.04c0-2.72-1.54-4.42-4.6-5.1l-2.54-.58c-.6-.16-1.04-.34-1.32-.6s-.42-.56-.42-.92c0-.42.18-.76.58-.98s.98-.34 1.78-.34c.98 0 1.94.14 2.9.44s1.86.72 2.68 1.28v-4.06c-1.78-1.1-3.82-1.66-6.1-1.66-1.48 0-2.78.22-3.88.68s-1.94 1.1-2.52 1.92-.88 1.8-.88 2.9c0 1.26.38 2.3 1.12 3.1s1.88 1.38 3.38 1.76l2.48.66c.64.18 1.1.4 1.38.66s.42.58.42.98c0 .54-.2.96-.64 1.24s-1.04.42-1.8.42c-.96 0-2.02-.22-3.18-.64-1.16-.44-2.18-.98-3.08-1.68z' fill='%23185164' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-light img[class^=icon_][title=photoshop],
+.visual-refresh .theme-light img[class^=icon_][title=photoshop] {
+    content: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23d6e7ee'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%231f6279'/%3E%3Cpath clip-rule='evenodd' d='m36.72 51.8c-.68-1.22-1.66-2.16-2.94-2.82s-2.8-.98-4.58-.98h-9.72v24h5.52v-7.96h4c1.82 0 3.38-.34 4.7-1s2.32-1.6 3-2.78c.7-1.18 1.04-2.56 1.04-4.12 0-1.68-.34-3.12-1.02-4.34zm-4.64 4.34c0 1.24-.34 2.18-1.04 2.84-.7.64-1.7.96-3.02.96h-3.02v-7.36h3.34c1.16 0 2.08.3 2.74.9s1 1.48 1 2.66zm7.82 10.06v4.26c2.02 1.38 4.3 2.06 6.8 2.1 1.48 0 2.8-.24 3.92-.74 1.12-.48 1.98-1.18 2.6-2.06s.92-1.9.92-3.04c0-2.72-1.54-4.42-4.6-5.1l-2.54-.58c-.6-.16-1.04-.34-1.32-.6s-.42-.56-.42-.92c0-.42.18-.76.58-.98s.98-.34 1.78-.34c.98 0 1.94.14 2.9.44s1.86.72 2.68 1.28v-4.06c-1.78-1.1-3.82-1.66-6.1-1.66-1.48 0-2.78.22-3.88.68s-1.94 1.1-2.52 1.92-.88 1.8-.88 2.9c0 1.26.38 2.3 1.12 3.1s1.88 1.38 3.38 1.76l2.48.66c.64.18 1.1.4 1.38.66s.42.58.42.98c0 .54-.2.96-.64 1.24s-1.04.42-1.8.42c-.96 0-2.02-.22-3.18-.64-1.16-.44-2.18-.98-3.08-1.68z' fill='%23185164' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-light div[class^=icon_][class*=ps_],
+.visual-refresh .theme-light div[class^=icon_][class*=ps_] {
+    background-image: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23d6e7ee'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%231f6279'/%3E%3Cpath clip-rule='evenodd' d='m36.72 51.8c-.68-1.22-1.66-2.16-2.94-2.82s-2.8-.98-4.58-.98h-9.72v24h5.52v-7.96h4c1.82 0 3.38-.34 4.7-1s2.32-1.6 3-2.78c.7-1.18 1.04-2.56 1.04-4.12 0-1.68-.34-3.12-1.02-4.34zm-4.64 4.34c0 1.24-.34 2.18-1.04 2.84-.7.64-1.7.96-3.02.96h-3.02v-7.36h3.34c1.16 0 2.08.3 2.74.9s1 1.48 1 2.66zm7.82 10.06v4.26c2.02 1.38 4.3 2.06 6.8 2.1 1.48 0 2.8-.24 3.92-.74 1.12-.48 1.98-1.18 2.6-2.06s.92-1.9.92-3.04c0-2.72-1.54-4.42-4.6-5.1l-2.54-.58c-.6-.16-1.04-.34-1.32-.6s-.42-.56-.42-.92c0-.42.18-.76.58-.98s.98-.34 1.78-.34c.98 0 1.94.14 2.9.44s1.86.72 2.68 1.28v-4.06c-1.78-1.1-3.82-1.66-6.1-1.66-1.48 0-2.78.22-3.88.68s-1.94 1.1-2.52 1.92-.88 1.8-.88 2.9c0 1.26.38 2.3 1.12 3.1s1.88 1.38 3.38 1.76l2.48.66c.64.18 1.1.4 1.38.66s.42.58.42.98c0 .54-.2.96-.64 1.24s-1.04.42-1.8.42c-.96 0-2.02-.22-3.18-.64-1.16-.44-2.18-.98-3.08-1.68z' fill='%23185164' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-light img[class^=icon_][title=ps],
+.visual-refresh .theme-light img[class^=icon_][title=ps] {
+    content: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23d6e7ee'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%231f6279'/%3E%3Cpath clip-rule='evenodd' d='m36.72 51.8c-.68-1.22-1.66-2.16-2.94-2.82s-2.8-.98-4.58-.98h-9.72v24h5.52v-7.96h4c1.82 0 3.38-.34 4.7-1s2.32-1.6 3-2.78c.7-1.18 1.04-2.56 1.04-4.12 0-1.68-.34-3.12-1.02-4.34zm-4.64 4.34c0 1.24-.34 2.18-1.04 2.84-.7.64-1.7.96-3.02.96h-3.02v-7.36h3.34c1.16 0 2.08.3 2.74.9s1 1.48 1 2.66zm7.82 10.06v4.26c2.02 1.38 4.3 2.06 6.8 2.1 1.48 0 2.8-.24 3.92-.74 1.12-.48 1.98-1.18 2.6-2.06s.92-1.9.92-3.04c0-2.72-1.54-4.42-4.6-5.1l-2.54-.58c-.6-.16-1.04-.34-1.32-.6s-.42-.56-.42-.92c0-.42.18-.76.58-.98s.98-.34 1.78-.34c.98 0 1.94.14 2.9.44s1.86.72 2.68 1.28v-4.06c-1.78-1.1-3.82-1.66-6.1-1.66-1.48 0-2.78.22-3.88.68s-1.94 1.1-2.52 1.92-.88 1.8-.88 2.9c0 1.26.38 2.3 1.12 3.1s1.88 1.38 3.38 1.76l2.48.66c.64.18 1.1.4 1.38.66s.42.58.42.98c0 .54-.2.96-.64 1.24s-1.04.42-1.8.42c-.96 0-2.02-.22-3.18-.64-1.16-.44-2.18-.98-3.08-1.68z' fill='%23185164' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-light div[class^=icon_][class*=spreadsheet_],
+.visual-refresh .theme-light div[class^=icon_][class*=spreadsheet_] {
+    background-image: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23d6e7ee'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%231f6279'/%3E%3Cpath clip-rule='evenodd' d='m16 40h16v8h-16zm24 0h16v8h-16zm-8 16h-16v8h16zm8 0h16v8h-16zm-8 16h-16v8h16zm8 0h16v8h-16z' fill='%23185164' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-light img[class^=icon_][title=spreadsheet],
+.visual-refresh .theme-light img[class^=icon_][title=spreadsheet] {
+    content: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23d6e7ee'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%231f6279'/%3E%3Cpath clip-rule='evenodd' d='m16 40h16v8h-16zm24 0h16v8h-16zm-8 16h-16v8h16zm8 0h16v8h-16zm-8 16h-16v8h16zm8 0h16v8h-16z' fill='%23185164' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-light div[class^=icon_][class*=webcode_],
+.visual-refresh .theme-light div[class^=icon_][class*=webcode_] {
+    background-image: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23d6e7ee'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%231f6279'/%3E%3Cpath clip-rule='evenodd' d='m25.56 80h4.32l16.56-40h-4.32zm1.1-12-8-8 8-8h-5.66l-8 8 8 8zm26.68-8-8 8h5.66l8-8-8-8h-5.66z' fill='%23185164' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-light img[class^=icon_][title=webcode],
+.visual-refresh .theme-light img[class^=icon_][title=webcode] {
+    content: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23d6e7ee'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%231f6279'/%3E%3Cpath clip-rule='evenodd' d='m25.56 80h4.32l16.56-40h-4.32zm1.1-12-8-8 8-8h-5.66l-8 8 8 8zm26.68-8-8 8h5.66l8-8-8-8h-5.66z' fill='%23185164' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-light div[class^=icon_][class*=audio_],
+.visual-refresh .theme-light div[class^=icon_][class*=audio_] {
+    background-image: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23d6e7ee'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%231f6279'/%3E%3Cpath clip-rule='evenodd' d='m34.76 42.16c-.74-.3-1.6-.14-2.18.44l-8.58 9.4h-6c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h6l8.58 9.42c.58.58 1.44.74 2.18.44.76-.32 1.24-1.06 1.24-1.86v-32c0-.8-.48-1.54-1.24-1.84zm5.24 3.84v4c5.52 0 10 4.48 10 10s-4.48 10-10 10v4c7.72 0 14-6.28 14-14s-6.28-14-14-14zm0 8c3.3 0 6 2.7 6 6s-2.7 6-6 6v-4c1.1 0 2-.9 2-2s-.9-2-2-2z' fill='%23185164' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-light img[class^=icon_][title=audio],
+.visual-refresh .theme-light img[class^=icon_][title=audio] {
+    content: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23d6e7ee'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%231f6279'/%3E%3Cpath clip-rule='evenodd' d='m34.76 42.16c-.74-.3-1.6-.14-2.18.44l-8.58 9.4h-6c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h6l8.58 9.42c.58.58 1.44.74 2.18.44.76-.32 1.24-1.06 1.24-1.86v-32c0-.8-.48-1.54-1.24-1.84zm5.24 3.84v4c5.52 0 10 4.48 10 10s-4.48 10-10 10v4c7.72 0 14-6.28 14-14s-6.28-14-14-14zm0 8c3.3 0 6 2.7 6 6s-2.7 6-6 6v-4c1.1 0 2-.9 2-2s-.9-2-2-2z' fill='%23185164' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-light div[class^=icon_][class*=unknown_],
+.visual-refresh .theme-light div[class^=icon_][class*=unknown_] {
+    background-image: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23d6e7ee'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%231f6279'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-light img[class^=icon_][title=unknown],
+.visual-refresh .theme-light img[class^=icon_][title=unknown] {
+    content: url("data:image/svg+xml,%3Csvg fill='none' height='96' viewBox='0 0 72 96' width='72' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='m72 29.3v60.3c0 2.24 0 3.36-.44 4.22-.38.74-1 1.36-1.74 1.74-.86.44-1.98.44-4.22.44h-59.2c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-83.2c0-2.24 0-3.36.44-4.22.38-.74 1-1.36 1.74-1.74.86-.44 1.98-.44 4.22-.44h36.3c1.96 0 2.94 0 3.86.22.5.12.98.28 1.44.5v16.88c0 2.24 0 3.36.44 4.22.38.74 1 1.36 1.74 1.74.86.44 1.98.44 4.22.44h16.88c.22.46.38.94.5 1.44.22.92.22 1.9.22 3.86z' fill='%23d6e7ee'/%3E%3Cpath d='m68.26 20.26c1.38 1.38 2.06 2.06 2.56 2.88.18.28.32.56.46.86h-16.88c-2.24 0-3.36 0-4.22-.44-.74-.38-1.36-1-1.74-1.74-.44-.86-.44-1.98-.44-4.22v-16.880029c.3.14.58.28.86.459999.82.5 1.5 1.18 2.88 2.56z' fill='%231f6279'/%3E%3C/svg%3E");
+}
+
+.visual-refresh.theme-light svg[class*=noItemsIcon_],
+.visual-refresh .theme-light svg[class*=noItemsIcon_] { background-color: #bfd0dd; }
+.visual-refresh.theme-light svg[class*=tier1ProfilePerk_],
+.visual-refresh .theme-light svg[class*=tier1ProfilePerk_] { color: #2e64b8 !important; }
+.visual-refresh.theme-light svg[class*=tier1BoostPerk_],
+.visual-refresh .theme-light svg[class*=tier1BoostPerk_] { color: #b84f86 !important; }
+.visual-refresh.theme-light svg[class*=tier1CustomEmojiPerk_],
+.visual-refresh .theme-light svg[class*=tier1CustomEmojiPerk_] { color: #b87a24 !important; }
+.visual-refresh.theme-light svg[class*=tier1UploadPerk_],
+.visual-refresh .theme-light svg[class*=tier1UploadPerk_] { color: #5868bd !important; }
+.visual-refresh.theme-light svg[class*=tier1StreamPerk_],
+.visual-refresh .theme-light svg[class*=tier1StreamPerk_] { color: #2e7d54 !important; }
+.visual-refresh.theme-light svg[class*=threadIcon_],
+.visual-refresh .theme-light svg[class*=threadIcon_] { color: #2c3a48 !important; }
+.visual-refresh.theme-light svg[class*=premiumIcon_],
+.visual-refresh .theme-light svg[class*=premiumIcon_] { color: #b84f86 !important; }
+.visual-refresh.theme-light svg[class*=gameIcon_],
+.visual-refresh .theme-light svg[class*=gameIcon_] { color: #2c3a48 !important; }
+.visual-refresh.theme-light svg[class*=currentTierIcon_],
+.visual-refresh .theme-light svg[class*=currentTierIcon_] { color: #b84f86 !important; }
+.visual-refresh.theme-light svg[class*=tier3Icon_],
+.visual-refresh .theme-light svg[class*=tier3Icon_] { color: #b84f86 !important; }
+.visual-refresh.theme-light svg[class*=searchIcon_],
+.visual-refresh .theme-light svg[class*=searchIcon_] { color: #55687b !important; }
+.visual-refresh.theme-light svg[class*=upsellIcon_],
+.visual-refresh .theme-light svg[class*=upsellIcon_] { color: #b84f86 !important; }
+
+/* Cohesive Rei / Evangelion thread spine palette */
+.visual-refresh.theme-light ul[class^=content_]>li[class^=container_]>ul[role=group]>div[class^=spineBorder_],
+.visual-refresh .theme-light ul[class^=content_]>li[class^=container_]>ul[role=group]>div[class^=spineBorder_] {
+    --step: calc(var(--channels-name-line-height) + 10px);
+    background: var(--thread-spine, repeating-linear-gradient(
+        #c97d8d calc(var(--step) * 0), #c97d8d calc(var(--step) * 1),
+        #d49876 calc(var(--step) * 1), #d49876 calc(var(--step) * 2),
+        #cfb07a calc(var(--step) * 2), #cfb07a calc(var(--step) * 3),
+        #78b594 calc(var(--step) * 3), #78b594 calc(var(--step) * 4),
+        #7ba0d6 calc(var(--step) * 4), #7ba0d6 calc(var(--step) * 5),
+        #9d8bc9 calc(var(--step) * 5), #9d8bc9 calc(var(--step) * 6)
+    ));
+}
+.visual-refresh.theme-light ul[class^=content_]>li[class^=container_]>ul[role=group]>li:nth-of-type(6n + 1),
+.visual-refresh .theme-light ul[class^=content_]>li[class^=container_]>ul[role=group]>li:nth-of-type(6n + 1) {
+    --channels-default: var(--thread-default, rgba(184, 50, 74, 0.78));
+    --interactive-text-hover: var(--thread-default, #b8324a);
+    --interactive-text-active: var(--thread-default, #b8324a);
+    --text-strong: var(--thread-default, #b8324a);
+    --text-default: var(--thread-core, #b8324a);
+    --text-muted: var(--thread-muted, #c97d8d);
+    --spine-default: var(--thread-spine, #c97d8d);
+}
+.visual-refresh.theme-light ul[class^=content_]>li[class^=container_]>ul[role=group]>li:nth-of-type(6n + 2),
+.visual-refresh .theme-light ul[class^=content_]>li[class^=container_]>ul[role=group]>li:nth-of-type(6n + 2) {
+    --channels-default: var(--thread-default, rgba(196, 98, 45, 0.78));
+    --interactive-text-hover: var(--thread-default, #c4622d);
+    --interactive-text-active: var(--thread-default, #c4622d);
+    --text-strong: var(--thread-default, #c4622d);
+    --text-default: var(--thread-core, #c4622d);
+    --text-muted: var(--thread-muted, #d49876);
+    --spine-default: var(--thread-spine, #d49876);
+}
+.visual-refresh.theme-light ul[class^=content_]>li[class^=container_]>ul[role=group]>li:nth-of-type(6n + 3),
+.visual-refresh .theme-light ul[class^=content_]>li[class^=container_]>ul[role=group]>li:nth-of-type(6n + 3) {
+    --channels-default: var(--thread-default, rgba(184, 122, 36, 0.78));
+    --interactive-text-hover: var(--thread-default, #b87a24);
+    --interactive-text-active: var(--thread-default, #b87a24);
+    --text-strong: var(--thread-default, #b87a24);
+    --text-default: var(--thread-core, #b87a24);
+    --text-muted: var(--thread-muted, #cfb07a);
+    --spine-default: var(--thread-spine, #cfb07a);
+}
+.visual-refresh.theme-light ul[class^=content_]>li[class^=container_]>ul[role=group]>li:nth-of-type(6n + 4),
+.visual-refresh .theme-light ul[class^=content_]>li[class^=container_]>ul[role=group]>li:nth-of-type(6n + 4) {
+    --channels-default: var(--thread-default, rgba(46, 125, 84, 0.78));
+    --interactive-text-hover: var(--thread-default, #2e7d54);
+    --interactive-text-active: var(--thread-default, #2e7d54);
+    --text-strong: var(--thread-default, #2e7d54);
+    --text-default: var(--thread-core, #2e7d54);
+    --text-muted: var(--thread-muted, #78b594);
+    --spine-default: var(--thread-spine, #78b594);
+}
+.visual-refresh.theme-light ul[class^=content_]>li[class^=container_]>ul[role=group]>li:nth-of-type(6n + 5),
+.visual-refresh .theme-light ul[class^=content_]>li[class^=container_]>ul[role=group]>li:nth-of-type(6n + 5) {
+    --channels-default: var(--thread-default, rgba(46, 100, 184, 0.78));
+    --interactive-text-hover: var(--thread-default, #2e64b8);
+    --interactive-text-active: var(--thread-default, #2e64b8);
+    --text-strong: var(--thread-default, #2e64b8);
+    --text-default: var(--thread-core, #2e64b8);
+    --text-muted: var(--thread-muted, #7ba0d6);
+    --spine-default: var(--thread-spine, #7ba0d6);
+}
+.visual-refresh.theme-light ul[class^=content_]>li[class^=container_]>ul[role=group]>li:nth-of-type(6n + 6),
+.visual-refresh .theme-light ul[class^=content_]>li[class^=container_]>ul[role=group]>li:nth-of-type(6n + 6) {
+    --channels-default: var(--thread-default, rgba(111, 83, 173, 0.78));
+    --interactive-text-hover: var(--thread-default, #6f53ad);
+    --interactive-text-active: var(--thread-default, #6f53ad);
+    --text-strong: var(--thread-default, #6f53ad);
+    --text-default: var(--thread-core, #6f53ad);
+    --text-muted: var(--thread-muted, #9d8bc9);
+    --spine-default: var(--thread-spine, #9d8bc9);
+}
+.visual-refresh.theme-light ul[class^=content_]>li[class^=container_]>ul[role=group] li:only-of-type,
+.visual-refresh .theme-light ul[class^=content_]>li[class^=container_]>ul[role=group] li:only-of-type {
+    --channels-default: var(--thread-default, rgba(31, 98, 121, 0.78));
+    --interactive-text-hover: var(--thread-default, #1f6279);
+    --interactive-text-active: var(--thread-default, #1f6279);
+    --text-strong: var(--thread-default, #1f6279);
+    --text-default: var(--thread-core, #1f6279);
+    --text-muted: var(--thread-muted, #6aa6ba);
+    --spine-default: var(--thread-spine, #6aa6ba);
+}
+
+/* Hardcoded status SVG & inline style overrides */
+.visual-refresh.theme-light svg [fill="#45a366"],
+.visual-refresh .theme-light svg [fill="#45a366"],
+.visual-refresh.theme-light svg[fill="#45a366"],
+.visual-refresh .theme-light svg[fill="#45a366"] { fill: #2e7d54; }
+.visual-refresh.theme-light div[style="background-color: rgb(69, 163, 102);"],
+.visual-refresh .theme-light div[style="background-color: rgb(69, 163, 102);"] { background-color: #2e7d54 !important; }
+.visual-refresh.theme-light svg [fill="#ffc04e"],
+.visual-refresh .theme-light svg [fill="#ffc04e"],
+.visual-refresh.theme-light svg[fill="#ffc04e"],
+.visual-refresh .theme-light svg[fill="#ffc04e"] { fill: #b87a24; }
+.visual-refresh.theme-light div[style="background-color: rgb(255, 192, 78);"],
+.visual-refresh .theme-light div[style="background-color: rgb(255, 192, 78);"] { background-color: #b87a24 !important; }
+.visual-refresh.theme-light svg [fill="#da3e44"],
+.visual-refresh .theme-light svg [fill="#da3e44"],
+.visual-refresh.theme-light svg[fill="#da3e44"],
+.visual-refresh .theme-light svg[fill="#da3e44"] { fill: #b8324a; }
+.visual-refresh.theme-light div[style="background-color: rgb(218, 62, 68);"],
+.visual-refresh .theme-light div[style="background-color: rgb(218, 62, 68);"] { background-color: #b8324a !important; }
+.visual-refresh.theme-light svg [fill="#84858d"],
+.visual-refresh .theme-light svg [fill="#84858d"],
+.visual-refresh.theme-light svg[fill="#84858d"],
+.visual-refresh .theme-light svg[fill="#84858d"] { fill: #5d7184; }
+.visual-refresh.theme-light div[style="background-color: rgb(132, 133, 141);"],
+.visual-refresh .theme-light div[style="background-color: rgb(132, 133, 141);"] { background-color: #5d7184 !important; }
+.visual-refresh.theme-light svg [fill="#9147ff"],
+.visual-refresh .theme-light svg [fill="#9147ff"],
+.visual-refresh.theme-light svg[fill="#9147ff"],
+.visual-refresh .theme-light svg[fill="#9147ff"] { fill: var(--twitch); }
+.visual-refresh.theme-light div[style="background-color: rgb(145, 71, 255);"],
+.visual-refresh .theme-light div[style="background-color: rgb(145, 71, 255);"] { background-color: var(--twitch) !important; }
+
+.visual-refresh.theme-light div[class^=newMessagesBar_],
+.visual-refresh .theme-light div[class^=newMessagesBar_] {
+    --white: #d5e0e8;
+    --control-secondary-background-default: var(--brand-500);
+    --control-secondary-background-hover: var(--brand-530);
+}
+
+.visual-refresh.theme-light span[class^=folderGroupBackground_],
+.visual-refresh .theme-light span[class^=folderGroupBackground_] {
+    --background-mod-subtle: rgba(226, 235, 242, 0.70) !important;
+}
+
+/* Switches (Discord Mana & Vencord) */
+.visual-refresh.theme-light label[class^=container_]>div[data-mana-component=switch],
+.visual-refresh .theme-light label[class^=container_]>div[data-mana-component=switch] {
+    background-color: #bfd0dd !important;
+    border: unset !important;
+    transition: background-color 0.2s;
+}
+.visual-refresh.theme-light label[class^=container_]>div[data-mana-component=switch]:hover,
+.visual-refresh .theme-light label[class^=container_]>div[data-mana-component=switch]:hover {
+    background-color: #cddae4 !important;
+}
+.visual-refresh.theme-light label[class^=container_]>div[data-mana-component=switch]>svg>rect,
+.visual-refresh .theme-light label[class^=container_]>div[data-mana-component=switch]>svg>rect {
+    fill: var(--white);
+    transition: fill 0.2s;
+}
+.visual-refresh.theme-light label[class^=container_]>div[data-mana-component=switch]:has(+span>input:checked),
+.visual-refresh .theme-light label[class^=container_]>div[data-mana-component=switch]:has(+span>input:checked) {
+    background-color: var(--brand-500) !important;
+}
+.visual-refresh.theme-light label[class^=container_]>div[data-mana-component=switch]:has(+span>input:checked):hover,
+.visual-refresh .theme-light label[class^=container_]>div[data-mana-component=switch]:has(+span>input:checked):hover {
+    background-color: var(--brand-560) !important;
+}
+.visual-refresh.theme-light label[class^=container_]>div[data-mana-component=switch]:has(+span>input:checked)>svg>rect,
+.visual-refresh .theme-light label[class^=container_]>div[data-mana-component=switch]:has(+span>input:checked)>svg>rect {
+    fill: #d5e0e8;
+}
+.visual-refresh.theme-light div.vc-switch-container,
+.visual-refresh .theme-light div.vc-switch-container {
+    --primary-400: #bfd0dd;
+}
+.visual-refresh.theme-light div.vc-switch-container svg.vc-switch-slider>rect,
+.visual-refresh .theme-light div.vc-switch-container svg.vc-switch-slider>rect {
+    fill: var(--white);
+    transition: fill 0.2s;
+}
+.visual-refresh.theme-light div.vc-switch-container.vc-switch-checked>svg.vc-switch-slider>rect,
+.visual-refresh .theme-light div.vc-switch-container.vc-switch-checked>svg.vc-switch-slider>rect {
+    fill: #d5e0e8;
+}
+
+/* System message icon recolors */
+.visual-refresh.theme-light div[class^=message_][class*=isSystemMessage_] div[class^=icon_][style*="/assets/61ccab047dad737a.svg"],
+.visual-refresh .theme-light div[class^=message_][class*=isSystemMessage_] div[class^=icon_][style*="/assets/61ccab047dad737a.svg"] {
+    filter: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg"><filter id="rei-recolor" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 0.1803921569 0 0 0 0 0.4901960784 0 0 0 0 0.3294117647 0 0 0 1 0"/></filter></svg>#rei-recolor');
+}
+.visual-refresh.theme-light div[class^=message_][class*=isSystemMessage_] div[class^=icon_][style*="/assets/6f076a64de25de4b.svg"],
+.visual-refresh .theme-light div[class^=message_][class*=isSystemMessage_] div[class^=icon_][style*="/assets/6f076a64de25de4b.svg"] {
+    filter: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg"><filter id="rei-recolor" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 0.3333333333 0 0 0 0 0.4078431373 0 0 0 0 0.4823529412 0 0 0 1 0"/></filter></svg>#rei-recolor');
+}
+.visual-refresh.theme-light div[class^=message_][class*=isSystemMessage_] div[class^=icon_][style*="/assets/53e42368b1409f1a.svg"],
+.visual-refresh .theme-light div[class^=message_][class*=isSystemMessage_] div[class^=icon_][style*="/assets/53e42368b1409f1a.svg"] {
+    filter: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg"><filter id="rei-recolor" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 0.7215686275 0 0 0 0 0.1960784314 0 0 0 0 0.2901960784 0 0 0 1 0"/></filter></svg>#rei-recolor');
+}
+.visual-refresh.theme-light div[class^=message_][class*=isSystemMessage_] div[class^=icon_][style*="/assets/8b9de960da063cb9.svg"],
+.visual-refresh .theme-light div[class^=message_][class*=isSystemMessage_] div[class^=icon_][style*="/assets/8b9de960da063cb9.svg"] {
+    filter: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg"><filter id="rei-recolor" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 0.1803921569 0 0 0 0 0.4901960784 0 0 0 0 0.3294117647 0 0 0 1 0"/></filter></svg>#rei-recolor');
+}
+.visual-refresh.theme-light img[class*=maskIcon_][src*="/assets/c8ae30e56eb87fdf.svg"],
+.visual-refresh .theme-light img[class*=maskIcon_][src*="/assets/c8ae30e56eb87fdf.svg"] {
+    filter: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg"><filter id="rei-recolor" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 0.8352941176 0 0 0 0 0.8784313725 0 0 0 0 0.9098039216 0 0 0 1 0"/></filter></svg>#rei-recolor');
+}
+.visual-refresh.theme-light i[class^=check_],
+.visual-refresh .theme-light i[class^=check_] {
+    filter: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg"><filter id="rei-recolor" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 0.1215686275 0 0 0 0 0.3843137255 0 0 0 0 0.4745098039 0 0 0 1 0"/></filter></svg>#rei-recolor');
+}
+
+/* Misc components */
+.visual-refresh.theme-light div[class^=overlay_][class*=darkThemeGradient_],
+.visual-refresh .theme-light div[class^=overlay_][class*=darkThemeGradient_] {
+    background: linear-gradient(0deg, rgba(238, 243, 247, 0.96) 0, rgba(205, 218, 228, 0.55) 50%, rgba(191, 208, 221, 0));
+}
+.visual-refresh.theme-light div[class^=textContentFooter_],
+.visual-refresh .theme-light div[class^=textContentFooter_] {
+    background: linear-gradient(0deg, rgba(238, 243, 247, 0.96), rgba(205, 218, 228, 0.94) 36px, rgba(191, 208, 221, 0.4)) !important;
+}
+.visual-refresh.theme-light div[class^=textContentFooter_] [class*=tagPill_],
+.visual-refresh .theme-light div[class^=textContentFooter_] [class*=tagPill_] {
+    background-color: rgba(191, 208, 221, 0.9);
+}
+.visual-refresh.theme-light div[class^=newBadge_][class*=textBadge_][style="background-color: var(--brand-260);"],
+.visual-refresh .theme-light div[class^=newBadge_][class*=textBadge_][style="background-color: var(--brand-260);"],
+.visual-refresh.theme-light span[class*=botTagOP_],
+.visual-refresh .theme-light span[class*=botTagOP_] {
+    background-color: var(--brand-500) !important;
+    color: var(--white);
+}
+.visual-refresh.theme-light div[class^=quickSelectPopoutOption_]:hover[role=option],
+.visual-refresh .theme-light div[class^=quickSelectPopoutOption_]:hover[role=option] {
+    background-color: var(--interactive-background-hover);
+}
+.visual-refresh.theme-light [class*=greenGlow_],
+.visual-refresh .theme-light [class*=greenGlow_] {
+    background: rgba(46, 125, 84, 0.12);
+}
+.visual-refresh.theme-light [class*=greenGlow_]:hover,
+.visual-refresh .theme-light [class*=greenGlow_]:hover {
+    background: rgba(46, 125, 84, 0.22);
+}
+.visual-refresh.theme-light [class*=redGlow_],
+.visual-refresh .theme-light [class*=redGlow_] {
+    background: rgba(184, 50, 74, 0.12);
+}
+.visual-refresh.theme-light [class*=redGlow_]:hover,
+.visual-refresh .theme-light [class*=redGlow_]:hover {
+    background: rgba(184, 50, 74, 0.22) !important;
+}
+.visual-refresh.theme-light button[class^=experimentButton_][class*=buttonColor_][class*=buttonActive_],
+.visual-refresh .theme-light button[class^=experimentButton_][class*=buttonColor_][class*=buttonActive_] {
+    background-color: rgba(46, 125, 84, 0.12);
+    border: 1px solid rgba(46, 125, 84, 0.15);
+}
+.visual-refresh.theme-light button[class^=experimentButton_][class*=buttonColor_][class*=buttonActive_]:hover,
+.visual-refresh .theme-light button[class^=experimentButton_][class*=buttonColor_][class*=buttonActive_]:hover {
+    background-color: rgba(46, 125, 84, 0.22);
+}
+.visual-refresh.theme-light [style*="color: white"],
+.visual-refresh .theme-light [style*="color: white"] {
+    color: var(--white) !important;
+}
+.visual-refresh.theme-light div[class*=container_]:focus-within:has(>div[class^=inner_]>input),
+.visual-refresh .theme-light div[class*=container_]:focus-within:has(>div[class^=inner_]>input),
+.visual-refresh.theme-light [class*=input_][type=text]:not([readOnly]):focus,
+.visual-refresh .theme-light [class*=input_][type=text]:not([readOnly]):focus,
+.visual-refresh.theme-light [class*=input_][type=text]:not([readOnly]):focus:hover,
+.visual-refresh .theme-light [class*=input_][type=text]:not([readOnly]):focus:hover {
+    --text-link: var(--brand-500);
+}
+.visual-refresh.theme-light div[class^=toast_][data-type=success],
+.visual-refresh .theme-light div[class^=toast_][data-type=success] {
+    --status-positive: #eef3f7;
+}
+.visual-refresh.theme-light div[class^=toast_][data-type=failure],
+.visual-refresh .theme-light div[class^=toast_][data-type=failure] {
+    --icon-feedback-critical: #eef3f7;
+}
+.visual-refresh.theme-light div[class*=button_][class*=dangerous_],
+.visual-refresh .theme-light div[class*=button_][class*=dangerous_] {
+    color: #b8324a;
+}
+
+/* Code syntax highlighting (highlight.js) */
+.visual-refresh.theme-light.hljs,
+.visual-refresh .theme-light.hljs {
+    color: #2c3a48;
+    background: rgba(226, 235, 242, 0.88);
+}
+.visual-refresh.theme-light .hljs-keyword,
+.visual-refresh .theme-light .hljs-keyword { color: #6f53ad; }
+.visual-refresh.theme-light .hljs-built_in,
+.visual-refresh .theme-light .hljs-built_in { color: #b8324a; }
+.visual-refresh.theme-light .hljs-type,
+.visual-refresh .theme-light .hljs-type { color: #b87a24; }
+.visual-refresh.theme-light .hljs-literal,
+.visual-refresh .theme-light .hljs-literal { color: #c4622d; }
+.visual-refresh.theme-light .hljs-number,
+.visual-refresh .theme-light .hljs-number { color: #c4622d; }
+.visual-refresh.theme-light .hljs-operator,
+.visual-refresh .theme-light .hljs-operator { color: #1e829e; }
+.visual-refresh.theme-light .hljs-punctuation,
+.visual-refresh .theme-light .hljs-punctuation { color: #3e4f60; }
+.visual-refresh.theme-light .hljs-property,
+.visual-refresh .theme-light .hljs-property { color: #1f6279; }
+.visual-refresh.theme-light .hljs-regexp,
+.visual-refresh .theme-light .hljs-regexp { color: #b84f86; }
+.visual-refresh.theme-light .hljs-string,
+.visual-refresh .theme-light .hljs-string { color: #2e7d54; }
+.visual-refresh.theme-light .hljs-char.escape_,
+.visual-refresh .theme-light .hljs-char.escape_ { color: #2e7d54; }
+.visual-refresh.theme-light .hljs-subst,
+.visual-refresh .theme-light .hljs-subst { color: #55687b; }
+.visual-refresh.theme-light .hljs-symbol,
+.visual-refresh .theme-light .hljs-symbol { color: #a85c6b; }
+.visual-refresh.theme-light .hljs-variable,
+.visual-refresh .theme-light .hljs-variable { color: #6f53ad; }
+.visual-refresh.theme-light .hljs-variable.language_,
+.visual-refresh .theme-light .hljs-variable.language_ { color: #6f53ad; }
+.visual-refresh.theme-light .hljs-variable.constant_,
+.visual-refresh .theme-light .hljs-variable.constant_ { color: #c4622d; }
+.visual-refresh.theme-light .hljs-title,
+.visual-refresh .theme-light .hljs-title { color: #2e64b8; }
+.visual-refresh.theme-light .hljs-title.class_,
+.visual-refresh .theme-light .hljs-title.class_ { color: #b87a24; }
+.visual-refresh.theme-light .hljs-title.function_,
+.visual-refresh .theme-light .hljs-title.function_ { color: #2e64b8; }
+.visual-refresh.theme-light .hljs-params,
+.visual-refresh .theme-light .hljs-params { color: #2c3a48; }
+.visual-refresh.theme-light .hljs-comment,
+.visual-refresh .theme-light .hljs-comment { color: #5d7184; }
+.visual-refresh.theme-light .hljs-doctag,
+.visual-refresh .theme-light .hljs-doctag { color: #b8324a; }
+.visual-refresh.theme-light .hljs-meta,
+.visual-refresh .theme-light .hljs-meta { color: #c4622d; }
+.visual-refresh.theme-light .hljs-section,
+.visual-refresh .theme-light .hljs-section { color: #2e64b8; }
+.visual-refresh.theme-light .hljs-tag,
+.visual-refresh .theme-light .hljs-tag { color: #1f6279; }
+.visual-refresh.theme-light .hljs-name,
+.visual-refresh .theme-light .hljs-name { color: #6f53ad; }
+.visual-refresh.theme-light .hljs-attr,
+.visual-refresh .theme-light .hljs-attr { color: #2e64b8; }
+.visual-refresh.theme-light .hljs-attribute,
+.visual-refresh .theme-light .hljs-attribute { color: #2e7d54; }
+.visual-refresh.theme-light .hljs-bullet,
+.visual-refresh .theme-light .hljs-bullet { color: #1f6279; }
+.visual-refresh.theme-light .hljs-code,
+.visual-refresh .theme-light .hljs-code { color: #2e7d54; }
+.visual-refresh.theme-light .hljs-emphasis,
+.visual-refresh .theme-light .hljs-emphasis { color: #b8324a; font-style: italic; }
+.visual-refresh.theme-light .hljs-strong,
+.visual-refresh .theme-light .hljs-strong { color: #b8324a; font-weight: bold; }
+.visual-refresh.theme-light .hljs-formula,
+.visual-refresh .theme-light .hljs-formula { color: #1f6279; }
+.visual-refresh.theme-light .hljs-link,
+.visual-refresh .theme-light .hljs-link { color: #257599; font-style: italic; }
+.visual-refresh.theme-light .hljs-quote,
+.visual-refresh .theme-light .hljs-quote { color: #2e7d54; font-style: italic; }
+.visual-refresh.theme-light .hljs-selector-tag,
+.visual-refresh .theme-light .hljs-selector-tag { color: #b87a24; }
+.visual-refresh.theme-light .hljs-selector-id,
+.visual-refresh .theme-light .hljs-selector-id { color: #2e64b8; }
+.visual-refresh.theme-light .hljs-selector-class,
+.visual-refresh .theme-light .hljs-selector-class { color: #1f6279; }
+.visual-refresh.theme-light .hljs-selector-attr,
+.visual-refresh .theme-light .hljs-selector-attr { color: #6f53ad; }
+.visual-refresh.theme-light .hljs-selector-pseudo,
+.visual-refresh .theme-light .hljs-selector-pseudo { color: #1f6279; }
+.visual-refresh.theme-light .hljs-template-tag,
+.visual-refresh .theme-light .hljs-template-tag { color: #a85c6b; }
+.visual-refresh.theme-light .hljs-template-variable,
+.visual-refresh .theme-light .hljs-template-variable { color: #a85c6b; }
+.visual-refresh.theme-light .hljs-addition,
+.visual-refresh .theme-light .hljs-addition { color: #2e7d54; background: rgba(46, 125, 84, 0.15); }
+.visual-refresh.theme-light .hljs-deletion,
+.visual-refresh .theme-light .hljs-deletion { color: #b8324a; background: rgba(184, 50, 74, 0.15); }
+
+/* ============================================================================
+   REI AYANAMI — WALLPAPER & FROSTED GLASS ARCHITECTURE
+   ============================================================================ */
+:root,
+.visual-refresh,
+.visual-refresh.theme-dark,
+.visual-refresh .theme-dark,
+.visual-refresh.theme-light,
+.visual-refresh .theme-light {
+    /* Typography (local system font — zero external requests) */
+    --rei-font: "Iosevka Nerd Font", "Iosevka NF", "Iosevka Nerd Font Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Apple Color Emoji", monospace;
+    --font-primary: var(--rei-font) !important;
+    --font-display: var(--rei-font) !important;
+    --font-headline: var(--rei-font) !important;
+    --font-code: var(--rei-font) !important;
+    --font-clan-body: var(--rei-font) !important;
+}
+
+:root {
+    /* Tunable glass & scrim parameters (set blurs to 0px to save GPU/battery) */
+    --rei-bg-image: url("https://raw.githubusercontent.com/noemiarz/dotfiles/refs/heads/main/macos/spicetify/background/rei.png");
+    --rei-bg-position: center 38%;
+    --rei-bg-size: cover;
+    --rei-panel-blur: 6px;
+    --rei-popout-blur: 14px;
+    --rei-bar-bg: rgba(13, 19, 28, 0.40);
+    --rei-header-bg: rgba(13, 19, 28, 0.32);
+    --rei-bg-base-color: #0c1118;
+    --rei-bg-overlay: linear-gradient(
+        180deg,
+        rgba(10, 15, 22, 0.50) 0%,
+        rgba(11, 16, 23, 0.34) 42%,
+        rgba(11, 16, 23, 0.38) 70%,
+        rgba(9, 14, 20, 0.56) 100%
+    );
+    --rei-bg-vignette: radial-gradient(
+        ellipse at 50% 42%,
+        rgba(10, 15, 22, 0.04) 0%,
+        rgba(10, 15, 22, 0.34) 100%
+    );
+}
+
+.visual-refresh.theme-light,
+.visual-refresh .theme-light {
+    --rei-bar-bg: rgba(226, 235, 242, 0.50);
+    --rei-header-bg: rgba(226, 235, 242, 0.38);
+    --rei-bg-base-color: #e2ebf2;
+    --rei-bg-overlay: linear-gradient(
+        180deg,
+        rgba(226, 235, 242, 0.56) 0%,
+        rgba(232, 240, 246, 0.52) 52%,
+        rgba(220, 231, 240, 0.66) 100%
+    );
+    --rei-bg-vignette: linear-gradient(transparent, transparent);
+}
+
+/* Hosted static PNG (1280x720, exact first frame of the animated theme, zero animation overhead) via GitHub raw URL. */
+#app-mount {
+    background-color: var(--rei-bg-base-color) !important;
+    background-image:
+        var(--rei-bg-vignette),
+        var(--rei-bg-overlay),
+        var(--rei-bg-image) !important;
+    background-position: center, center, var(--rei-bg-position) !important;
+    background-size: cover, cover, var(--rei-bg-size) !important;
+    background-repeat: no-repeat !important;
+    background-attachment: fixed !important;
+}
+
+/* Clear ALL opaque Visual Refresh shell wrappers using [class*="..."] so multi-class
+   elements like "baseLayer_... layer_..." and "page_..." never block #app-mount */
+html,
+body,
+button,
+input,
+textarea,
+select {
+    font-family: var(--font-primary);
+}
+
+html,
+body,
+[class*="appAsidePanelWrapper_"],
+[class*="notAppAsidePanel_"],
+[class*="notAppAsidePanel_"] > [class*="app_"],
+[class*="app_"] > [class*="bg_"],
+[class*="layers_"],
+[class*="layers_"] > [class*="layer_"],
+[class*="baseLayer_"],
+[class*="layer_"] > [class*="container_"],
+[class*="base_"]:has(> [class*="content_"]),
+[class*="base_"]:has(> [class*="content_"]) > [class*="content_"],
+[class*="content_"] > [class*="page_"],
+[class*="chatLayerWrapper_"] {
+    background: transparent !important;
+    background-color: transparent !important;
+}
+
+/* Single-layer frosted panels (zero double-opacity stacking across all bars) */
+[class*="guilds_"] {
+    background: var(--rei-bar-bg) !important;
+    backdrop-filter: blur(var(--rei-panel-blur));
+    border-right: 1px solid rgba(139, 196, 217, 0.12);
+}
+
+/* In Visual Refresh, guilds_ is nested inside sidebar_ — strip duplicate fill & blur
+   so the server list matches the channel list, top bar, and member list seamlessly */
+[class*="sidebar_"] [class*="guilds_"] {
+    background: transparent !important;
+    background-color: transparent !important;
+    backdrop-filter: none !important;
+}
+
+[class*="guilds_"] [class*="tree_"],
+[class*="guilds_"] [class*="scroller_"],
+[class*="guilds_"] [class*="itemsContainer_"] {
+    background: transparent !important;
+}
+
+[class*="sidebar_"] {
+    background: var(--rei-bar-bg) !important;
+    backdrop-filter: blur(var(--rei-panel-blur));
+    border-right: 1px solid rgba(139, 196, 217, 0.12);
+}
+
+[class*="sidebarList_"],
+[class*="sidebar_"] > nav[class*="container_"],
+[class*="sidebar_"] [class*="scroller_"],
+[class*="privateChannels_"],
+[class*="privateChannels_"] [class*="scroller_"] {
+    background: transparent !important;
+}
+
+[class*="panels_"] {
+    background: rgba(12, 18, 26, 0.62) !important;
+    border-top: 1px solid rgba(139, 196, 217, 0.14);
+}
+
+/* Main chat pane stays airy so Rei Ayanami & the animated ocean shine through clearly */
+[class*="chat_"] {
+    background: rgba(12, 18, 26, 0.14) !important;
+}
+
+[class*="chatContent_"],
+[class*="chat_"] > [class*="content_"],
+[class*="messagesWrapper_"],
+[class*="scroller_"][class*="managedReactiveScroller_"],
+[class*="scrollerContent_"],
+[class*="subtitleContainer_"] {
+    background: transparent !important;
+}
+
+/* Eliminate opaque Visual Refresh fade strips above/below chat */
+[class*="chatGradient_"],
+[class*="form_"]::before,
+[class*="children_"]::after {
+    background: transparent !important;
+}
+
+/* Frosted channel header (compensated for chat_ 0.14 tint to match sidebars) */
+section[class*="title_"][class*="themed_"],
+div[class*="container_"][class*="themed_"] {
+    background: var(--rei-header-bg) !important;
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid rgba(139, 196, 217, 0.12);
+}
+
+/* Member list (handles Visual Refresh outer container_ wrapper around membersWrap_) */
+[class*="container_"]:has(> [class*="membersWrap_"]) {
+    background: transparent !important;
+}
+
+[class*="membersWrap_"] {
+    background: var(--rei-bar-bg) !important;
+    backdrop-filter: blur(var(--rei-panel-blur));
+    border-left: 1px solid rgba(139, 196, 217, 0.12);
+}
+
+[class*="members_"],
+[class*="member_"] {
+    background: transparent !important;
+}
+
+/* Home / Friends / Activity tab */
+[class*="tabBody_"]::before {
+    background: transparent !important;
+}
+
+[class*="peopleColumn_"],
+[class*="nowPlayingColumn_"] {
+    background: rgba(13, 19, 28, 0.36) !important;
+}
+
+/* Message composer — crisp dark glass with Rei ice-blue focus glow */
+[class*="channelTextArea_"] > [class*="scrollableContainer_"] {
+    background: rgba(12, 18, 26, 0.72) !important;
+    border: 1px solid rgba(139, 196, 217, 0.24);
+    backdrop-filter: blur(10px);
+    transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+[class*="channelTextArea_"] > [class*="scrollableContainer_"]:focus-within {
+    border-color: rgba(139, 196, 217, 0.70);
+    box-shadow: 0 0 0 1px rgba(139, 196, 217, 0.28), 0 0 16px rgba(139, 196, 217, 0.14);
+}
+
+/* Subtle text shadow in message list for effortless readability over bright sky/waves */
+[class*="messageContent_"],
+span[class*="username_"] {
+    text-shadow: 0 1px 3px rgba(6, 10, 15, 0.80);
+}
+
+/* Settings view frosted glass */
+[class*="standardSidebarView_"] {
+    background: rgba(11, 16, 23, 0.44) !important;
+}
+[class*="sidebarRegion_"],
+[class*="sidebarRegionScroller_"],
+[class*="contentRegion_"],
+[class*="contentRegionScroller_"] {
+    background: rgba(13, 19, 28, 0.74) !important;
+}
+
+/* Menus, popouts, modals, search results & autocomplete keep crisp solid-glass contrast */
+[class*="menu_"],
+[class*="popout_"],
+[class*="autocomplete_"],
+[class*="searchResultsWrap_"],
+[class*="modal_"] {
+    backdrop-filter: blur(var(--rei-popout-blur));
+    border: 1px solid rgba(139, 196, 217, 0.16);
+}
+
+/* Subtle translucent macOS/window title bar */
+[class*="bar_"]:has(> [class*="title_"]) {
+    background: var(--rei-bar-bg) !important;
+}
+
+/* Keep light mode clean and bright */
+.visual-refresh.theme-light [class*="guilds_"],
+.visual-refresh .theme-light [class*="guilds_"],
+.visual-refresh.theme-light [class*="sidebar_"],
+.visual-refresh .theme-light [class*="sidebar_"],
+.visual-refresh.theme-light [class*="membersWrap_"],
+.visual-refresh .theme-light [class*="membersWrap_"] {
+    background: var(--rei-bar-bg) !important;
+    border-color: rgba(43, 122, 148, 0.18);
+}
+
+.visual-refresh.theme-light [class*="sidebar_"] [class*="guilds_"],
+.visual-refresh .theme-light [class*="sidebar_"] [class*="guilds_"] {
+    background: transparent !important;
+    background-color: transparent !important;
+    backdrop-filter: none !important;
+}
+
+.visual-refresh.theme-light [class*="bar_"]:has(> [class*="title_"]),
+.visual-refresh .theme-light [class*="bar_"]:has(> [class*="title_"]) {
+    background: var(--rei-bar-bg) !important;
+}
+
+.visual-refresh.theme-light [class*="chat_"],
+.visual-refresh .theme-light [class*="chat_"] {
+    background: rgba(238, 243, 247, 0.22) !important;
+}
+
+.visual-refresh.theme-light [class*="peopleColumn_"],
+.visual-refresh .theme-light [class*="peopleColumn_"],
+.visual-refresh.theme-light [class*="nowPlayingColumn_"],
+.visual-refresh .theme-light [class*="nowPlayingColumn_"] {
+    background: rgba(238, 243, 247, 0.44) !important;
+}
+
+.visual-refresh.theme-light section[class*="title_"][class*="themed_"],
+.visual-refresh .theme-light section[class*="title_"][class*="themed_"],
+.visual-refresh.theme-light div[class*="container_"][class*="themed_"],
+.visual-refresh .theme-light div[class*="container_"][class*="themed_"] {
+    background: var(--rei-header-bg) !important;
+    border-bottom-color: rgba(43, 122, 148, 0.18);
+}
+
+.visual-refresh.theme-light [class*="panels_"],
+.visual-refresh .theme-light [class*="panels_"] {
+    background: rgba(220, 231, 240, 0.70) !important;
+    border-top-color: rgba(43, 122, 148, 0.18);
+}
+
+.visual-refresh.theme-light [class*="channelTextArea_"] > [class*="scrollableContainer_"],
+.visual-refresh .theme-light [class*="channelTextArea_"] > [class*="scrollableContainer_"] {
+    background: rgba(238, 243, 247, 0.80) !important;
+    border-color: rgba(43, 122, 148, 0.28);
+}
+
+.visual-refresh.theme-light [class*="channelTextArea_"] > [class*="scrollableContainer_"]:focus-within,
+.visual-refresh .theme-light [class*="channelTextArea_"] > [class*="scrollableContainer_"]:focus-within {
+    border-color: rgba(43, 122, 148, 0.72);
+    box-shadow: 0 0 0 1px rgba(43, 122, 148, 0.25);
+}
+
+.visual-refresh.theme-light [class*="messageContent_"],
+.visual-refresh .theme-light [class*="messageContent_"],
+.visual-refresh.theme-light span[class*="username_"],
+.visual-refresh .theme-light span[class*="username_"] {
+    text-shadow: none;
+}
+
+.visual-refresh.theme-light [class*="standardSidebarView_"],
+.visual-refresh .theme-light [class*="standardSidebarView_"] {
+    background: rgba(226, 235, 242, 0.48) !important;
+}
+.visual-refresh.theme-light [class*="sidebarRegion_"],
+.visual-refresh .theme-light [class*="sidebarRegion_"],
+.visual-refresh.theme-light [class*="sidebarRegionScroller_"],
+.visual-refresh .theme-light [class*="sidebarRegionScroller_"],
+.visual-refresh.theme-light [class*="contentRegion_"],
+.visual-refresh .theme-light [class*="contentRegion_"],
+.visual-refresh.theme-light [class*="contentRegionScroller_"],
+.visual-refresh .theme-light [class*="contentRegionScroller_"] {
+    background: rgba(232, 240, 246, 0.78) !important;
+}
+
+.visual-refresh.theme-light [class*="menu_"],
+.visual-refresh .theme-light [class*="menu_"],
+.visual-refresh.theme-light [class*="popout_"],
+.visual-refresh .theme-light [class*="popout_"],
+.visual-refresh.theme-light [class*="autocomplete_"],
+.visual-refresh .theme-light [class*="autocomplete_"],
+.visual-refresh.theme-light [class*="searchResultsWrap_"],
+.visual-refresh .theme-light [class*="searchResultsWrap_"],
+.visual-refresh.theme-light [class*="modal_"],
+.visual-refresh .theme-light [class*="modal_"] {
+    border-color: rgba(43, 122, 148, 0.20);
+}
