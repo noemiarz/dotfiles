@@ -6,8 +6,8 @@ Inspired by [nimsandu/spicetify-bloom](https://github.com/nimsandu/spicetify-blo
 
 ## Features
 
-- **Floating Fluent panels** (`12px` radius, `8px` gutters, crisp `1px` contour borders, layout containment)
-- **Single-pass GPU blur** for `glass`, `glass-static`, and `glass-static-dark` (one pre-blurred `body::before` layer instead of stacked `backdrop-filter` passes, zero SVG noise overhead)
+- **Floating Fluent panels** (`12px` radius, `8px` gutters, crisp `1px` contour borders)
+- **Single-pass GPU blur** for `glass`, `glass-dark`, `glass-static`, and `glass-static-dark` (one pre-blurred `body::before` layer + scoped frosted sticky chip bar, zero SVG noise overhead)
 - **Borderless Bloom-style buttons** (bare white play/pause glyphs, clean un-squished history & top-bar icons, single Fluent search field)
 - **Fluent card hover lift** with compositor-only transitions and crisp `8px` Home shortcut cards
 - **Active sidebar accent pill** (`3px` vertical Rei Ice bar)
@@ -26,6 +26,7 @@ Inspired by [nimsandu/spicetify-bloom](https://github.com/nimsandu/spicetify-blo
 | `dark` *(default)* | Clinical Rei Ayanami dark slate (`#0c1118` / `#17202c`) with Rei Ice (`#8bc4d9`) |
 | `light` | Hospital daylight palette (`#eef3f7` / `#d5e0e8`) with deep Rei Ice (`#1f6279`) |
 | `glass` | Frosted glass panels over the animated `rei.webp` backdrop |
+| `glass-dark` | Frosted glass panels over the animated `rei.webp` backdrop with a darker twilight vignette scrim |
 | `glass-static` | Frosted glass panels over a static `1280×720` PNG frame of `rei.webp` (matches `glass` 1:1 with zero animation overhead) |
 | `glass-static-dark` | Frosted glass panels over the darker twilight `1920×1080` beach Rei PNG |
 
@@ -49,14 +50,17 @@ Inspired by [nimsandu/spicetify-bloom](https://github.com/nimsandu/spicetify-blo
 ## Switching Schemes
 
 ```bash
+# Animated Rei WebP backdrop + darker twilight vignette
+spicetify config color_scheme glass-dark && spicetify apply
+
+# Animated Rei WebP backdrop + frosted glass
+spicetify config color_scheme glass && spicetify apply
+
 # Static PNG matching `glass` 1:1 (zero animation overhead)
 spicetify config color_scheme glass-static && spicetify apply
 
 # Darker twilight static 1920×1080 beach Rei PNG
 spicetify config color_scheme glass-static-dark && spicetify apply
-
-# Animated Rei WebP backdrop + frosted glass
-spicetify config color_scheme glass && spicetify apply
 
 # Light mode
 spicetify config color_scheme light && spicetify apply
@@ -68,6 +72,6 @@ spicetify config color_scheme dark && spicetify apply
 ## Notes
 
 - Requires **Iosevka Nerd Font** installed locally (falls back gracefully to `Iosevka`, `-apple-system`, `sans-serif`).
-- `glass` streams `https://raw.githubusercontent.com/noemiarz/dotfiles/refs/heads/main/macos/discord/background/rei.webp`.
+- `glass` and `glass-dark` stream `https://raw.githubusercontent.com/noemiarz/dotfiles/refs/heads/main/macos/discord/background/rei.webp`.
 - `glass-static` uses `https://raw.githubusercontent.com/noemiarz/dotfiles/refs/heads/main/macos/spicetify/background/rei.png` (exact frame 1 of `rei.webp`).
 - `glass-static-dark` uses `https://raw.githubusercontent.com/noemiarz/dotfiles/refs/heads/main/macos/helium/images/ntp_background_beach.png`.
