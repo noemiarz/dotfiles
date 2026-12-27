@@ -504,10 +504,17 @@ form[role="search"] input::placeholder {
   box-shadow: 0 12px 32px rgba(var(--spice-rgb-shadow), 0.45) !important;
 }
 
-/* In-view top bar */
-.main-topBar-background {
+/* In-view top bar & scrolled Home filter chips bar */
+.main-topBar-background,
+.DaFzhRDyNpM9dr4DBTM9 {
   background-color: rgba(var(--spice-rgb-main), 0.9) !important;
   border-bottom: 1px solid var(--rei-contour);
+}
+
+.DaFzhRDyNpM9dr4DBTM9::after,
+.DaFzhRDyNpM9dr4DBTM9.yWcUXGl4e5ZmkcWnVpkA::after {
+  display: none !important;
+  background-color: transparent !important;
 }
 
 .main-topBar-overlay {
@@ -1478,9 +1485,14 @@ button.arrow-btn {
   border-color: rgba(139, 196, 217, 0.36) !important;
 }
 
+/* Single scoped frosted blur bar for scrolled Home chips & sticky headers */
+:root:is([data-rei-scheme="glass"], [data-rei-scheme="glass-static"], [data-rei-scheme="glass-static-dark"]) .DaFzhRDyNpM9dr4DBTM9,
 :root:is([data-rei-scheme="glass"], [data-rei-scheme="glass-static"], [data-rei-scheme="glass-static-dark"]) .main-topBar-background,
 :root:is([data-rei-scheme="glass"], [data-rei-scheme="glass-static"], [data-rei-scheme="glass-static-dark"]) .main-trackList-trackListHeaderStuck.main-trackList-trackListHeader {
-  background-color: rgba(16, 22, 31, 0.72) !important;
+  background-color: rgba(14, 20, 29, 0.42) !important;
+  backdrop-filter: blur(14px) saturate(1.2) !important;
+  -webkit-backdrop-filter: blur(14px) saturate(1.2) !important;
+  border-bottom: 1px solid rgba(139, 196, 217, 0.14) !important;
 }
 
 :root:is([data-rei-scheme="glass"], [data-rei-scheme="glass-static"], [data-rei-scheme="glass-static-dark"]) .main-entityHeader-overlay {
