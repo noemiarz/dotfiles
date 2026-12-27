@@ -350,80 +350,127 @@ body {
 
 .main-globalNav-historyButtons button,
 .main-topBar-historyButtons button {
-  background-color: var(--spice-card) !important;
-  border: 1px solid var(--rei-contour) !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
   color: var(--spice-text) !important;
-  border-radius: 50% !important;
+  width: 32px !important;
+  height: 32px !important;
+  min-width: 32px !important;
+  padding: 0 !important;
+  border-radius: var(--border-radius-2) !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
   transition: background-color 160ms var(--ms-motion-timing-decelerate),
-    border-color 160ms var(--ms-motion-timing-decelerate),
     color 160ms ease;
+}
+
+.main-globalNav-historyButtons button:disabled,
+.main-topBar-historyButtons button:disabled {
+  opacity: 0.4 !important;
 }
 
 .main-globalNav-historyButtons button:hover:not([disabled]),
 .main-topBar-historyButtons button:hover:not([disabled]) {
-  background-color: var(--spice-selected-row) !important;
-  border-color: var(--rei-accent) !important;
+  background-color: rgba(var(--spice-rgb-text), 0.1) !important;
   color: var(--rei-accent) !important;
 }
 
-/* Nav links & right-side circular buttons (locale-independent) */
+/* Nav links & right-side icon buttons — clean borderless Bloom style (locale-independent) */
+.Root__globalNav .main-globalNav-navLink,
+.Root__globalNav .main-globalNav-navLink > span,
 .Root__globalNav .main-globalNav-link-icon,
-.main-globalNav-contentRight button:not([data-testid="user-widget-link"]) {
-  background-color: var(--spice-card) !important;
-  border: 1px solid var(--rei-contour) !important;
+.Root__globalNav .main-globalNav-link-icon > span,
+.main-globalNav-contentRight button:not([data-testid="user-widget-link"]),
+.main-globalNav-contentRight button:not([data-testid="user-widget-link"]) > span {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
   color: var(--spice-text) !important;
+  border-radius: var(--border-radius-2) !important;
   transition: background-color 180ms var(--ms-motion-timing-decelerate),
-    border-color 180ms var(--ms-motion-timing-decelerate),
     color 180ms ease;
 }
 
+.Root__globalNav .main-globalNav-navLink:hover,
 .Root__globalNav .main-globalNav-link-icon:hover,
 .main-globalNav-contentRight button:not([data-testid="user-widget-link"]):hover {
-  background-color: var(--spice-selected-row) !important;
-  border-color: var(--rei-light-border) !important;
+  background-color: rgba(var(--spice-rgb-text), 0.1) !important;
+  color: var(--spice-text) !important;
 }
 
 .Root__globalNav .main-globalNav-navLinkActive,
-.Root__globalNav .main-globalNav-navLinkActive .main-globalNav-link-icon {
+.Root__globalNav .main-globalNav-navLinkActive .main-globalNav-link-icon,
+.Root__globalNav .main-globalNav-navLinkActive svg {
   color: var(--rei-accent) !important;
-  border-color: rgba(var(--spice-rgb-button), 0.55) !important;
+  fill: var(--rei-accent) !important;
 }
 
 .main-globalNav-contentRight button[data-testid="user-widget-link"],
 button.main-userWidget-box[data-testid="user-widget-link"] {
-  background-color: var(--spice-card) !important;
-  border: 1px solid var(--rei-contour) !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
   border-radius: 50% !important;
-  padding: 2px !important;
-  transition: border-color 180ms ease;
+  transition: box-shadow 180ms ease, transform 180ms var(--ms-motion-timing-decelerate);
 }
 
 button.main-userWidget-box[data-testid="user-widget-link"]:hover {
-  border-color: var(--rei-accent) !important;
+  box-shadow: 0 0 0 2px var(--rei-accent) !important;
 }
 
-/* Global search bar (locale-safe & version-independent) */
+/* Global search bar — single unified Fluent field, zero double-box */
 .main-globalNav-searchContainer form[role="search"],
+.main-globalNav-searchInputContainer,
 .main-topBar-searchBar form[role="search"] {
-  background-color: var(--spice-card) !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+}
+
+.main-globalNav-searchInputContainer .main-topBar-searchBar {
+  background-color: rgba(var(--spice-rgb-card), 0.78) !important;
   border: 1px solid var(--rei-contour) !important;
-  border-radius: 999px !important;
+  border-radius: var(--border-radius-2) !important;
+  box-shadow: none !important;
+  color: var(--spice-text) !important;
+  caret-color: var(--rei-accent) !important;
   transition: border-color 180ms var(--ms-motion-timing-decelerate),
     background-color 180ms var(--ms-motion-timing-decelerate),
     box-shadow 180ms var(--ms-motion-timing-decelerate);
 }
 
-.main-globalNav-searchContainer form[role="search"]:hover,
-.main-topBar-searchBar form[role="search"]:hover {
-  background-color: var(--spice-highlight-elevated) !important;
+.main-globalNav-searchInputContainer:hover .main-topBar-searchBar,
+.main-globalNav-searchInputContainer .main-topBar-searchBar:hover {
+  background-color: rgba(var(--spice-rgb-highlight-elevated), 0.9) !important;
   border-color: var(--rei-light-border) !important;
+  box-shadow: none !important;
 }
 
-.main-globalNav-searchContainer form[role="search"]:focus-within,
-.main-topBar-searchBar form[role="search"]:focus-within {
-  border-color: var(--rei-accent) !important;
+.main-globalNav-searchInputContainer:focus-within .main-topBar-searchBar,
+.main-globalNav-searchInputContainer .main-topBar-searchBar:focus {
   background-color: var(--spice-main-elevated) !important;
+  border-color: var(--rei-accent) !important;
   box-shadow: 0 0 0 2px rgba(var(--spice-rgb-button), 0.22) !important;
+}
+
+.main-globalNav-searchInputContainer button,
+.main-globalNav-searchInputContainer button > span {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+.main-globalNav-browseButtonWrapper {
+  border-inline-start: 1px solid rgba(var(--spice-rgb-subtext), 0.25) !important;
 }
 
 form[role="search"] input,
@@ -659,27 +706,49 @@ form[role="search"] input::placeholder {
   }
 }
 
-/* Primary play buttons on cards & entity headers */
+/* Primary play buttons on cards & entity headers — bare Bloom-style glyphs, no circles */
+.main-actionBar-ActionBarPlayButtonContainer,
+.main-card-PlayButtonContainer,
+.main-playButton-PlayButton,
+.main-playButton-PlayButton button,
+.main-playButton-PlayButton button span,
+.main-playButton-PlayButton [class*="button-primary__inner"],
+.main-playButton-button,
+button[data-testid="play-button"],
+button[data-testid="play-button"] span,
+button[data-testid="play-button"] [class*="button-primary__inner"] {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
 .main-playButton-PlayButton button,
 button[data-testid="play-button"] {
-  background-color: var(--rei-accent) !important;
-  color: var(--rei-alt-text) !important;
-  border-radius: 50% !important;
-  box-shadow: 0 4px 14px rgba(var(--spice-rgb-shadow), 0.35) !important;
+  color: var(--rei-accent) !important;
   transition: transform 180ms var(--ms-motion-timing-decelerate),
-    background-color 180ms ease !important;
+    color 160ms ease !important;
 }
 
 .main-playButton-PlayButton button:hover,
 button[data-testid="play-button"]:hover {
-  background-color: var(--rei-accent-hover) !important;
-  transform: scale(1.05);
+  color: var(--rei-accent-hover) !important;
+  transform: scale(1.12);
 }
 
 .main-playButton-PlayButton button svg,
 button[data-testid="play-button"] svg {
-  fill: var(--rei-alt-text) !important;
-  color: var(--rei-alt-text) !important;
+  fill: currentColor !important;
+  color: currentColor !important;
+}
+
+.main-card-PlayButtonContainer button {
+  color: var(--spice-text) !important;
+  filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.75)) !important;
+}
+
+.main-card-PlayButtonContainer button:hover {
+  color: var(--rei-accent) !important;
 }
 
 /* Tracklists */
@@ -733,8 +802,8 @@ button[data-testid="play-button"] svg {
   background-size: contain;
 }
 
-/* Inline playlist search */
-.x-searchInput-searchInputInput {
+/* Inline playlist search (scoped so it never collides with global search bar) */
+.x-searchInput-searchInputInput:not(.main-topBar-searchBar) {
   background-color: rgba(var(--spice-rgb-card), 0.72) !important;
   color: var(--spice-text) !important;
   border: 1px solid var(--rei-contour) !important;
@@ -742,7 +811,7 @@ button[data-testid="play-button"] svg {
   transition: border-color 160ms ease, background-color 160ms ease;
 }
 
-.x-searchInput-searchInputInput:focus {
+.x-searchInput-searchInputInput:not(.main-topBar-searchBar):focus {
   border-color: var(--rei-accent) !important;
   background-color: var(--spice-main-elevated) !important;
 }
@@ -835,9 +904,17 @@ button[data-testid="play-button"] svg {
   width: 0 !important;
 }
 
-/* Playback controls (native crisp SVGs — locale-safe) */
+/* Playback controls — clean bare Bloom-style glyphs, no circles (locale-safe) */
 .player-controls__buttons {
   gap: 10px;
+}
+
+.player-controls__buttons button,
+.main-nowPlayingBar-extraControls button {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
 }
 
 .player-controls__buttons button:not([data-testid="control-button-playpause"]) {
@@ -850,28 +927,45 @@ button[data-testid="play-button"] svg {
 }
 
 .player-controls__buttons button:active {
-  transform: scale(0.92);
+  transform: scale(0.95);
+}
+
+/* Strip Spotify's inner invertedLight circle span on bottom Play/Pause button */
+.player-controls__buttons button[data-testid="control-button-playpause"],
+.player-controls__buttons button[data-testid="control-button-playpause"] span,
+.player-controls__buttons button[data-testid="control-button-playpause"] [class*="button-primary__inner"],
+.player-controls__buttons button[data-testid="control-button-playpause"].encore-inverted-light-set,
+.main-playPauseButton-button,
+.main-playPauseButton-button span,
+.main-playPauseButton-button [class*="button-primary__inner"] {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
 }
 
 .player-controls__buttons button[data-testid="control-button-playpause"],
 .main-playPauseButton-button {
-  background-color: var(--rei-accent) !important;
-  color: var(--rei-alt-text) !important;
-  border-radius: 50% !important;
+  color: var(--spice-text) !important;
   transition: transform 160ms var(--ms-motion-timing-decelerate),
-    background-color 160ms ease !important;
+    color 160ms ease !important;
 }
 
 .player-controls__buttons button[data-testid="control-button-playpause"]:hover,
 .main-playPauseButton-button:hover {
-  background-color: var(--rei-accent-hover) !important;
-  transform: scale(1.06);
+  color: var(--rei-accent) !important;
+  transform: scale(1.12);
+}
+
+.player-controls__buttons button[data-testid="control-button-playpause"]:active,
+.main-playPauseButton-button:active {
+  transform: scale(0.95);
 }
 
 .player-controls__buttons button[data-testid="control-button-playpause"] svg,
 .main-playPauseButton-button svg {
-  fill: var(--rei-alt-text) !important;
-  color: var(--rei-alt-text) !important;
+  fill: currentColor !important;
+  color: currentColor !important;
 }
 
 /* Active shuffle / repeat / heart / control accents */
@@ -1253,12 +1347,19 @@ button.arrow-btn {
 :root[data-rei-scheme="glass"] body {
   background-color: #0c1118 !important;
   background-image:
-    linear-gradient(180deg, rgba(12, 17, 24, 0.48) 0%, rgba(16, 22, 31, 0.62) 100%),
+    linear-gradient(180deg, rgba(12, 17, 24, 0.64) 0%, rgba(12, 17, 24, 0.48) 14%, rgba(16, 22, 31, 0.62) 100%),
     var(--rei-bg-url) !important;
   background-size: cover !important;
   background-position: center center !important;
   background-attachment: fixed !important;
   background-repeat: no-repeat !important;
+}
+
+:root[data-rei-scheme="glass"] .main-globalNav-searchInputContainer .main-topBar-searchBar {
+  background-color: rgba(16, 22, 31, 0.58) !important;
+  backdrop-filter: blur(18px) saturate(1.25);
+  -webkit-backdrop-filter: blur(18px) saturate(1.25);
+  border-color: rgba(139, 196, 217, 0.2) !important;
 }
 
 :root[data-rei-scheme="glass"] .Root__top-container {
