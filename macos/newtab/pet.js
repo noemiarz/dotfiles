@@ -25,6 +25,97 @@
   const SLEEP_LEFT_DIRS = ['west', 'south-west'];
   const SLEEP_RIGHT_DIRS = ['east', 'south-east'];
 
+  const FOODS = [
+    {
+      id: 'ramen',
+      name: 'Garlic Ramen',
+      favorite: true,
+      lines: [
+        'Garlic ramen, no pork... thank you.',
+        '...Warm. This is my favorite.',
+        'Delicious...',
+      ],
+    },
+    {
+      id: 'fanta',
+      name: 'Fanta (LCL)',
+      isDrink: true,
+      lines: [
+        'Tastes like LCL...',
+        'Wait... is this LCL or Fanta?',
+        'It all returns to Fanta...',
+        "Smells like blood... oh, it's orange soda.",
+        'Instrumentality in a can...',
+        'Tastes like Third Impact.',
+        'Wait... did Shinji turn into this?',
+      ],
+    },
+    {
+      id: 'tofu',
+      name: 'Tofu & Edamame',
+      lines: [
+        'Simple and clean... thank you.',
+        'Tofu and edamame... I like this.',
+        '...Thank you for the meal.',
+      ],
+    },
+    {
+      id: 'salad',
+      name: 'Garden Salad',
+      lines: [
+        'Fresh vegetables... crisp.',
+        'I prefer vegetables. Thank you.',
+        'Light and refreshing.',
+      ],
+    },
+    {
+      id: 'pancakes',
+      name: 'Bread Stack',
+      lines: [
+        'Warm bread... comforting.',
+        "...It's soft and good.",
+        'Thank you for sharing.',
+      ],
+    },
+    {
+      id: 'veggie_burger',
+      name: 'Veggie Burger',
+      lines: [
+        'So tall... how do I bite this?',
+        "No meat inside? ...Then I'll eat it.",
+        '...Surprisingly good.',
+      ],
+    },
+    {
+      id: 'rubik_cake',
+      name: 'Cube Cake',
+      lines: [
+        '...Do I solve it first, or eat it?',
+        'Strange geometry... sweet though.',
+        'An unfamiliar ration...',
+      ],
+    },
+    {
+      id: 'mystery_stew',
+      name: 'Mystery Stew',
+      lines: [
+        "Is this... Misato's cooking?",
+        "...Green steam? I'll try one sip.",
+        'Questionable color... not bad though.',
+      ],
+    },
+    {
+      id: 'meat_burger',
+      name: 'Bacon Burger',
+      isMeat: true,
+      lines: [
+        "I don't eat meat.",
+        "No thank you... I don't eat meat.",
+        "...Please take it back. I don't eat meat.",
+      ],
+    },
+  ];
+
   const LINES = {
     greetMorning: [
       'Good morning.',
@@ -147,6 +238,29 @@
       'I saw the moon in my dream...',
       'Systems resuming...',
     ],
+    overstimWarn: [
+      "...That's a bit much.",
+      'Too close...',
+      'Slow down...',
+      'My AT Field is tingling...',
+    ],
+    overstim: [
+      'Too much... I need some quiet.',
+      "Please stop... I'm going to lie down.",
+      'AT Field at maximum... retreating.',
+      'Too loud... I need to rest.',
+      "That's enough... I'm going to sleep.",
+    ],
+    retreatBusy: [
+      'I need a moment...',
+      'Please... quiet for a bit.',
+      'Going to sleep...',
+    ],
+    overstimSleep: [
+      'Zzz... please let me rest.',
+      '...Still tired.',
+      'Not right now... resting.',
+    ],
     ambient: [
       'So quiet here...',
       'The sea looks calm.',
@@ -183,18 +297,26 @@
   const SLEEP_WAKE_DIST = 42;
   const WANDER_SPEED = 95;
   const FOLLOW_SPEED = 125;
+  const RETREAT_SPEED = 145;
   const STEP_INTERVAL_MS = 165;
   const ZZZ_INTERVAL_MS = 1500;
   const DRAG_THRESHOLD_PX = 6;
+  const HOLD_RING_DELAY_MS = 90;
+  const HOLD_MENU_DELAY_MS = 380;
   const AUTO_SPEECH_COOLDOWN_MS = 6500;
+  const OVERSTIM_WINDOW_MS = 4500;
+  const OVERSTIM_WARN_COUNT = 4;
+  const OVERSTIM_TRIGGER_COUNT = 6;
 
   const root = document.getElementById('rei-pet');
   const sprite = document.getElementById('rei-pet-sprite');
+  const holdRing = document.getElementById('rei-hold-ring');
   const bubble = document.getElementById('rei-pet-bubble');
   const fxLayer = document.getElementById('rei-pet-fx');
+  const radialMenu = document.getElementById('rei-radial-menu');
 
   if (!root || !sprite || !fxLayer) {
-    window.ReiPet = { setEnabled() {}, setSpeechEnabled() {} };
+    window.ReiPet = { setEnabled() {}, setSpeechEnabled() {}, triggerPet() {} };
     return;
   }
 
@@ -202,7 +324,7 @@
   let enabled = false;
   let speechEnabled = true;
   let greeted = false;
-  let mode = 'idle'; // 'idle' | 'wander' | 'follow' | 'sit' | 'sleep' | 'drag'
+  let mode = 'idle'; // 'idle' | 'wander' | 'follow' | 'sit' | 'sleep' | 'drag' | 'menu' | 'eat'
   let dir = 'south';
   let x = 220;
   let y = 420;
@@ -227,6 +349,9 @@
   let dragQuipTimerId = null;
   let dragSettleTimerId = null;
   let dragPoseSwapTimerId = null;
+  let holdRingTimerId = null;
+  let holdMenuTimerId = null;
+  let feedTimerIds = [];
   let bubbleHideTimerId = null;
   let bubbleClearTimerId = null;
   let bubbleVisible = false;
@@ -236,6 +361,9 @@
 
   let followDeadline = 0;
   let listenersBound = false;
+  let recentPetTimes = [];
+  let sleepProtectedUntil = 0;
+  let isOverstimulated = false;
 
   let dragActive = false;
   let dragMoved = false;
@@ -247,6 +375,21 @@
   let activeDragState = 'getting_dragged_up';
   let lastDragClientX = 0;
   let currentSrc = '';
+
+  let menuOpen = false;
+  let menuTier = 'main';
+  let holdSlideActive = false;
+  let highlightedNode = null;
+  let radialLabelEl = null;
+  let menuCloseTimerId = null;
+
+  function setOverstimulated(active) {
+    const next = Boolean(active);
+    if (next === isOverstimulated) return;
+    isOverstimulated = next;
+    root.classList.toggle('is-overstimulated', isOverstimulated);
+    window.dispatchEvent(new CustomEvent('rei:overstimulated', { detail: { active: isOverstimulated } }));
+  }
 
   function rand(min, max) {
     return min + Math.random() * (max - min);
@@ -286,6 +429,10 @@
         img.src = `sprites/${state}/${d}.png`;
       }
     }
+    for (const food of FOODS) {
+      const img = new Image();
+      img.src = `sprites/foods/${food.id}.png`;
+    }
   }
 
   function setSprite(stateName, direction, stepping = false) {
@@ -305,6 +452,21 @@
     else bubble.dataset.align = 'center';
 
     bubble.dataset.pos = y < 105 ? 'below' : 'above';
+  }
+
+  function updateMenuPlacement() {
+    if (!radialMenu) return;
+    let shiftX = '';
+    let shiftY = '';
+    if (x < 130) shiftX = 'right';
+    else if (x > window.innerWidth - 130) shiftX = 'left';
+    if (y < 130) shiftY = 'down';
+    else if (y > window.innerHeight - 130) shiftY = 'up';
+
+    if (shiftX) radialMenu.dataset.shiftX = shiftX;
+    else delete radialMenu.dataset.shiftX;
+    if (shiftY) radialMenu.dataset.shiftY = shiftY;
+    else delete radialMenu.dataset.shiftY;
   }
 
   function hideBubble(immediate = false) {
@@ -382,7 +544,7 @@
     ambientTimerId = setTimeout(() => {
       ambientTimerId = null;
       if (!enabled || !speechEnabled) return;
-      if ((mode === 'idle' || mode === 'wander' || mode === 'sit') && !bubbleVisible) {
+      if ((mode === 'idle' || mode === 'wander' || mode === 'sit') && !bubbleVisible && !menuOpen) {
         say(LINES.ambient, { chance: 1 });
       }
       scheduleAmbientSpeech();
@@ -402,6 +564,7 @@
     const ty = Math.round(y - HALF_SIZE);
     root.style.transform = `translate3d(${tx}px, ${ty}px, 0)`;
     if (bubbleVisible) updateBubblePlacement();
+    if (menuOpen) updateMenuPlacement();
   }
 
   function clearDragQuipTimer() {
@@ -422,6 +585,28 @@
     }
   }
 
+  function clearHoldTimers() {
+    if (holdRingTimerId !== null) {
+      clearTimeout(holdRingTimerId);
+      holdRingTimerId = null;
+    }
+    if (holdMenuTimerId !== null) {
+      clearTimeout(holdMenuTimerId);
+      holdMenuTimerId = null;
+    }
+    if (holdRing) holdRing.hidden = true;
+  }
+
+  function clearFeedTimers() {
+    for (const id of feedTimerIds) clearTimeout(id);
+    feedTimerIds = [];
+    sprite.classList.remove('is-munching', 'is-refusing');
+    const strayFood = fxLayer.querySelectorAll('.rei-fx-food');
+    for (const node of strayFood) {
+      if (node.parentNode) node.parentNode.removeChild(node);
+    }
+  }
+
   function clearStateTimers() {
     if (stateTimerId !== null) {
       clearTimeout(stateTimerId);
@@ -437,6 +622,8 @@
     }
     clearDragQuipTimer();
     clearDragPoseTimers();
+    clearHoldTimers();
+    clearFeedTimers();
   }
 
   function stopLoop() {
@@ -463,6 +650,300 @@
     };
     node.addEventListener('animationend', cleanup, { once: true });
     setTimeout(cleanup, durationMs);
+  }
+
+  function createSvgIcon(paths, size = 17) {
+    const ns = 'http://www.w3.org/2000/svg';
+    const svg = document.createElementNS(ns, 'svg');
+    svg.setAttribute('viewBox', '0 0 24 24');
+    svg.setAttribute('width', String(size));
+    svg.setAttribute('height', String(size));
+    svg.setAttribute('fill', 'none');
+    svg.setAttribute('stroke', 'currentColor');
+    svg.setAttribute('stroke-width', '1.9');
+    svg.setAttribute('stroke-linecap', 'round');
+    svg.setAttribute('stroke-linejoin', 'round');
+    for (const [tag, attrs] of paths) {
+      const el = document.createElementNS(ns, tag);
+      for (const [k, v] of Object.entries(attrs)) el.setAttribute(k, v);
+      svg.appendChild(el);
+    }
+    return svg;
+  }
+
+  function setRadialLabel(text) {
+    if (!radialLabelEl) return;
+    if (text) {
+      radialLabelEl.textContent = text;
+      radialLabelEl.classList.add('is-visible');
+    } else {
+      radialLabelEl.classList.remove('is-visible');
+    }
+  }
+
+  function clearHighlightedNode() {
+    if (highlightedNode) {
+      highlightedNode.classList.remove('is-highlighted');
+      highlightedNode = null;
+    }
+  }
+
+  function closeRadialMenu(immediate = false) {
+    if (!radialMenu) return;
+    if (menuCloseTimerId !== null) {
+      clearTimeout(menuCloseTimerId);
+      menuCloseTimerId = null;
+    }
+    const wasOpen = menuOpen;
+    menuOpen = false;
+    holdSlideActive = false;
+    clearHighlightedNode();
+    radialLabelEl = null;
+    radialMenu.classList.remove('is-open');
+
+    if (immediate || !wasOpen) {
+      radialMenu.hidden = true;
+      radialMenu.textContent = '';
+      root.classList.remove('is-menu-open');
+      return;
+    }
+
+    menuCloseTimerId = setTimeout(() => {
+      menuCloseTimerId = null;
+      if (menuOpen) return;
+      radialMenu.hidden = true;
+      radialMenu.textContent = '';
+      root.classList.remove('is-menu-open');
+    }, 170);
+  }
+
+  function openRadialMenu(tier = 'main') {
+    if (!radialMenu || !enabled) return;
+    if (menuCloseTimerId !== null) {
+      clearTimeout(menuCloseTimerId);
+      menuCloseTimerId = null;
+    }
+    clearStateTimers();
+    stopLoop();
+    hideBubble(true);
+
+    menuOpen = true;
+    menuTier = tier;
+    mode = 'menu';
+    root.dataset.state = 'menu';
+    root.classList.add('is-menu-open');
+    setSprite('idle', 'south', false);
+    dir = 'south';
+
+    clearHighlightedNode();
+    radialMenu.textContent = '';
+    radialMenu.hidden = false;
+    radialMenu.classList.remove('is-open');
+    updateMenuPlacement();
+
+    const haloEl = document.createElement('div');
+    haloEl.className = tier === 'food' ? 'rei-radial-halo is-food-tier' : 'rei-radial-halo';
+    haloEl.setAttribute('aria-hidden', 'true');
+    radialMenu.appendChild(haloEl);
+
+    const labelEl = document.createElement('div');
+    labelEl.className = 'rei-radial-label';
+    radialLabelEl = labelEl;
+
+    const makeNode = (cls, label, onActivate, contentNode, extraClass = '') => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = `rei-radial-node ${cls} ${extraClass}`.trim();
+      btn.setAttribute('role', 'menuitem');
+      btn.setAttribute('aria-label', label);
+      btn.dataset.label = label;
+      btn.appendChild(contentNode);
+      btn.addEventListener('pointerenter', () => setRadialLabel(label));
+      btn.addEventListener('pointerleave', () => setRadialLabel(''));
+      btn.addEventListener('focus', () => setRadialLabel(label));
+      btn.addEventListener('blur', () => setRadialLabel(''));
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        onActivate();
+      });
+      btn._onRadialActivate = onActivate;
+      return btn;
+    };
+
+    if (tier === 'main') {
+      const ramenImg = document.createElement('img');
+      ramenImg.className = 'rei-radial-food-img';
+      ramenImg.src = 'sprites/foods/ramen.png';
+      ramenImg.alt = '';
+      ramenImg.draggable = false;
+
+      const heartSvg = createSvgIcon(
+        [['path', { d: 'M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z' }]],
+        16
+      );
+
+      const talkSvg = createSvgIcon(
+        [['path', { d: 'M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z' }]],
+        16
+      );
+
+      const zzzSpan = document.createElement('span');
+      zzzSpan.textContent = 'zZ';
+
+      const sitSvg = createSvgIcon(
+        [
+          ['circle', { cx: '12', cy: '6', r: '2.5' }],
+          ['path', { d: 'M12 9v5l4 2v4' }],
+          ['path', { d: 'M8 15h4' }],
+        ],
+        16
+      );
+
+      const followSvg = createSvgIcon(
+        [
+          ['polygon', { points: '3 11 22 2 13 21 11 13 3 11' }],
+        ],
+        15
+      );
+
+      const items = [
+        makeNode('radial-6-0', 'Feed', () => openRadialMenu('food'), ramenImg),
+        makeNode('radial-6-1', 'Pet', () => { closeRadialMenu(); triggerPet(); }, heartSvg, 'rei-radial-node-heart'),
+        makeNode('radial-6-2', 'Talk', () => { closeRadialMenu(); enterIdle('south'); say(LINES.ambient, { force: true }); }, talkSvg),
+        makeNode('radial-6-3', 'Sleep', () => { closeRadialMenu(); enterSleep(); }, zzzSpan, 'rei-radial-node-zzz'),
+        makeNode('radial-6-4', 'Sit', () => { closeRadialMenu(); enterSit(); }, sitSvg),
+        makeNode('radial-6-5', 'Follow', () => { closeRadialMenu(); enterFollow(); }, followSvg),
+      ];
+      for (const n of items) radialMenu.appendChild(n);
+
+      const closeBtn = document.createElement('button');
+      closeBtn.type = 'button';
+      closeBtn.className = 'rei-radial-center';
+      closeBtn.setAttribute('aria-label', 'Close menu');
+      closeBtn.textContent = '×';
+      closeBtn._onRadialActivate = () => {
+        closeRadialMenu();
+        enterIdle('south');
+      };
+      closeBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        closeBtn._onRadialActivate();
+      });
+      closeBtn.addEventListener('pointerenter', () => setRadialLabel('Close'));
+      closeBtn.addEventListener('pointerleave', () => setRadialLabel(''));
+      radialMenu.appendChild(closeBtn);
+    } else {
+      FOODS.forEach((food, idx) => {
+        const img = document.createElement('img');
+        img.className = 'rei-radial-food-img';
+        img.src = `sprites/foods/${food.id}.png`;
+        img.alt = '';
+        img.draggable = false;
+        const node = makeNode(
+          `radial-9-${idx}`,
+          food.name,
+          () => feedRei(food),
+          img
+        );
+        radialMenu.appendChild(node);
+      });
+
+      const backBtn = document.createElement('button');
+      backBtn.type = 'button';
+      backBtn.className = 'rei-radial-center';
+      backBtn.setAttribute('aria-label', 'Back');
+      backBtn.textContent = '←';
+      backBtn._onRadialActivate = () => openRadialMenu('main');
+      backBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        openRadialMenu('main');
+      });
+      backBtn.addEventListener('pointerenter', () => setRadialLabel('Back'));
+      backBtn.addEventListener('pointerleave', () => setRadialLabel(''));
+      radialMenu.appendChild(backBtn);
+    }
+
+    radialMenu.appendChild(labelEl);
+
+    // Commit hidden/collapsed starting geometry before adding .is-open so the spring bloom always plays
+    void radialMenu.offsetWidth;
+    if (menuOpen && radialMenu) radialMenu.classList.add('is-open');
+  }
+
+  function feedRei(food) {
+    closeRadialMenu();
+    clearStateTimers();
+    stopLoop();
+    hideBubble(true);
+
+    mode = 'eat';
+    root.dataset.state = 'eating';
+    dir = 'south';
+    setSprite('sitting_down', 'south', false);
+
+    const foodImg = document.createElement('img');
+    foodImg.className = 'rei-fx-food';
+    foodImg.src = `sprites/foods/${food.id}.png`;
+    foodImg.alt = food.name;
+    foodImg.draggable = false;
+    fxLayer.appendChild(foodImg);
+
+    const removeFood = () => {
+      if (foodImg.parentNode) foodImg.parentNode.removeChild(foodImg);
+    };
+
+    if (food.isMeat) {
+      sprite.classList.add('is-refusing');
+      say(food.lines, { force: true });
+      feedTimerIds.push(
+        setTimeout(() => {
+          foodImg.classList.add('is-rejected');
+        }, 280)
+      );
+      feedTimerIds.push(
+        setTimeout(() => {
+          sprite.classList.remove('is-refusing');
+          removeFood();
+          enterIdle('south');
+        }, 1500)
+      );
+      return;
+    }
+
+    sprite.classList.add('is-munching');
+    say(food.lines, { force: true });
+
+    const stagePrefix = food.isDrink ? 'sip' : 'bite';
+    const fxClass = food.isDrink ? 'rei-fx-lcl' : 'rei-fx-sparkle';
+    const fxGlyphA = food.isDrink ? '°' : '✦';
+    const fxGlyphB = food.isDrink ? '○' : '✦';
+
+    feedTimerIds.push(
+      setTimeout(() => {
+        foodImg.classList.add(`${stagePrefix}-1`);
+        spawnFx(fxClass, fxGlyphA, 700);
+      }, 320)
+    );
+    feedTimerIds.push(
+      setTimeout(() => {
+        foodImg.classList.add(`${stagePrefix}-2`);
+        spawnFx(fxClass, fxGlyphB, 700);
+      }, 680)
+    );
+    feedTimerIds.push(
+      setTimeout(() => {
+        foodImg.classList.add(`${stagePrefix}-3`);
+        if (food.favorite) spawnFx('rei-fx-heart', '♥', 950);
+        else spawnFx(fxClass, fxGlyphA, 700);
+      }, 1040)
+    );
+    feedTimerIds.push(
+      setTimeout(() => {
+        sprite.classList.remove('is-munching');
+        removeFood();
+        enterSit();
+      }, 1450)
+    );
   }
 
   function pickInitialPosition() {
@@ -620,7 +1101,63 @@
     }, duration);
   }
 
-  function enterSleep() {
+  function pickRetreatTarget() {
+    const pad = EDGE_MARGIN + 24;
+    const minX = Math.min(pad, window.innerWidth / 2);
+    const maxX = Math.max(minX, window.innerWidth - pad);
+    const minY = Math.min(pad, window.innerHeight / 2);
+    const maxY = Math.max(minY, window.innerHeight - pad);
+
+    const candidates = [
+      { x: minX, y: maxY },
+      { x: maxX, y: maxY },
+      { x: minX, y: minY },
+      { x: maxX, y: minY },
+    ];
+
+    if (mouseX >= 0 && mouseY >= 0) {
+      candidates.push({
+        x: clamp(window.innerWidth - mouseX, minX, maxX),
+        y: clamp(window.innerHeight - mouseY, minY, maxY),
+      });
+    }
+
+    const scored = candidates.map((pt) => {
+      const distSelf = Math.hypot(pt.x - x, pt.y - y);
+      const distCursor = mouseX >= 0 && mouseY >= 0 ? Math.hypot(pt.x - mouseX, pt.y - mouseY) : distSelf;
+      return { pt, score: distCursor * 0.65 + distSelf * 0.35 };
+    });
+    scored.sort((a, b) => b.score - a.score);
+    const topPool = scored.slice(0, 2).map((s) => s.pt);
+    const chosen = pick(topPool);
+    return clampPosition(chosen.x + rand(-24, 24), chosen.y + rand(-18, 18));
+  }
+
+  function enterOverstimulated() {
+    closeRadialMenu(true);
+    clearStateTimers();
+    stopLoop();
+    recentPetTimes = [];
+    setOverstimulated(true);
+
+    mode = 'retreat';
+    root.dataset.state = 'retreat';
+    spawnFx('rei-fx-overstim', '...!', 1000);
+    sprite.classList.add('is-refusing');
+    setTimeout(() => sprite.classList.remove('is-refusing'), 420);
+    say(LINES.overstim, { force: true });
+
+    const target = pickRetreatTarget();
+    targetX = target.x;
+    targetY = target.y;
+    dir = vectorToDir(targetX - x, targetY - y);
+    stepAccumMs = 0;
+    stepPhase = true;
+    setSprite('walking', dir, true);
+    startLoop();
+  }
+
+  function enterSleep({ deep = false } = {}) {
     if (!enabled) return;
     clearStateTimers();
     stopLoop();
@@ -628,7 +1165,11 @@
     root.dataset.state = 'sleeping';
     dir = chooseSleepDir();
     setSprite('sleeping', dir, false);
-    say(LINES.sleep, { chance: 0.55 });
+    if (deep) {
+      sleepProtectedUntil = Date.now() + 6000;
+    } else {
+      say(LINES.sleep, { chance: 0.55 });
+    }
 
     let zToggle = false;
     const emitZ = () => {
@@ -639,9 +1180,10 @@
     setTimeout(emitZ, 300);
     zzzTimerId = setInterval(emitZ, ZZZ_INTERVAL_MS);
 
-    const duration = rand(10000, 20000);
+    const duration = deep ? rand(14000, 24000) : rand(10000, 20000);
     stateTimerId = setTimeout(() => {
       if (!enabled || mode !== 'sleep') return;
+      if (isOverstimulated) setOverstimulated(false);
       say(LINES.wake, { chance: 0.6 });
       enterSit(1600, () => enterIdle('south'));
     }, duration);
@@ -649,7 +1191,7 @@
 
   function onFrame(now) {
     rafId = null;
-    if (!enabled || (mode !== 'wander' && mode !== 'follow')) return;
+    if (!enabled || (mode !== 'wander' && mode !== 'follow' && mode !== 'retreat')) return;
 
     const dt = Math.min(0.05, Math.max(0.001, (now - lastFrameAt) / 1000));
     lastFrameAt = now;
@@ -666,6 +1208,25 @@
 
       const stepDist = Math.min(dist - FOLLOW_STOP_RADIUS + 4, FOLLOW_SPEED * dt);
       const clamped = clampPosition(x + (dx / dist) * stepDist, y + (dy / dist) * stepDist);
+      x = clamped.x;
+      y = clamped.y;
+      dir = vectorToDir(dx, dy);
+    } else if (mode === 'retreat') {
+      const dx = targetX - x;
+      const dy = targetY - y;
+      const dist = Math.hypot(dx, dy);
+
+      if (dist <= 8) {
+        const clamped = clampPosition(targetX, targetY);
+        x = clamped.x;
+        y = clamped.y;
+        applyTransform();
+        enterSit(550, () => enterSleep({ deep: true }));
+        return;
+      }
+
+      const move = Math.min(dist, RETREAT_SPEED * dt);
+      const clamped = clampPosition(x + (dx / dist) * move, y + (dy / dist) * move);
       x = clamped.x;
       y = clamped.y;
       dir = vectorToDir(dx, dy);
@@ -741,6 +1302,7 @@
   }
 
   function beginActiveDrag(clientX) {
+    clearHoldTimers();
     dragMoved = true;
     root.classList.add('is-dragging');
     activeDragState = pick(DRAG_STATES);
@@ -778,11 +1340,32 @@
     }, 160);
   }
 
+  function updateHoldSlideHighlight(clientX, clientY) {
+    const elUnder = document.elementFromPoint(clientX, clientY);
+    const candidate = elUnder ? elUnder.closest('.rei-radial-node, .rei-radial-center') : null;
+    if (candidate && radialMenu && radialMenu.contains(candidate)) {
+      if (highlightedNode !== candidate) {
+        clearHighlightedNode();
+        highlightedNode = candidate;
+        candidate.classList.add('is-highlighted');
+        setRadialLabel(candidate.dataset.label || candidate.getAttribute('aria-label') || '');
+      }
+    } else if (highlightedNode) {
+      clearHighlightedNode();
+      setRadialLabel('');
+    }
+  }
+
   function onMouseMove(e) {
     if (!enabled) return;
     mouseX = e.clientX;
     mouseY = e.clientY;
     lastMouseMoveAt = Date.now();
+
+    if (holdSlideActive) {
+      updateHoldSlideHighlight(e.clientX, e.clientY);
+      return;
+    }
 
     if (dragActive) {
       const moveFromStart = Math.hypot(e.clientX - dragStartX, e.clientY - dragStartY);
@@ -799,7 +1382,10 @@
     const prevDist = lastMouseDist;
     lastMouseDist = dist;
 
+    if (mode === 'menu' || mode === 'eat' || mode === 'retreat') return;
+
     if (mode === 'sleep') {
+      if (isOverstimulated || Date.now() < sleepProtectedUntil) return;
       if (dist < SLEEP_WAKE_DIST && prevDist >= SLEEP_WAKE_DIST) {
         say(LINES.wake, { chance: 0.6 });
         enterIdle(vectorToDir(mouseX - x, mouseY - y));
@@ -818,11 +1404,23 @@
 
   function onPointerDown(e) {
     if (!enabled || e.button !== 0) return;
+    if (radialMenu && radialMenu.contains(e.target)) return;
     e.stopPropagation();
+
+    if (isOverstimulated) {
+      say(mode === 'sleep' ? LINES.overstimSleep : LINES.retreatBusy, { force: true });
+      return;
+    }
+
+    if (menuOpen) {
+      closeRadialMenu();
+    }
+
     activePointerId = e.pointerId;
     dragActive = true;
     dragMoved = false;
     grabSpoken = false;
+    holdSlideActive = false;
     dragStartX = e.clientX;
     dragStartY = e.clientY;
     lastDragClientX = e.clientX;
@@ -839,13 +1437,36 @@
     stopLoop();
     mode = 'drag';
     root.dataset.state = 'drag';
+
+    holdRingTimerId = setTimeout(() => {
+      holdRingTimerId = null;
+      if (dragActive && !dragMoved && holdRing) {
+        holdRing.hidden = false;
+      }
+    }, HOLD_RING_DELAY_MS);
+
+    holdMenuTimerId = setTimeout(() => {
+      holdMenuTimerId = null;
+      if (!dragActive || dragMoved) return;
+      if (holdRing) holdRing.hidden = true;
+      dragActive = false;
+      holdSlideActive = true;
+      openRadialMenu('main');
+    }, HOLD_MENU_DELAY_MS);
   }
 
   function onPointerMove(e) {
-    if (!dragActive || e.pointerId !== activePointerId) return;
+    if (e.pointerId !== activePointerId) return;
     mouseX = e.clientX;
     mouseY = e.clientY;
     lastMouseMoveAt = Date.now();
+
+    if (holdSlideActive) {
+      updateHoldSlideHighlight(e.clientX, e.clientY);
+      return;
+    }
+
+    if (!dragActive) return;
     const moveFromStart = Math.hypot(e.clientX - dragStartX, e.clientY - dragStartY);
     if (moveFromStart > DRAG_THRESHOLD_PX && !dragMoved) {
       beginActiveDrag(e.clientX);
@@ -855,12 +1476,58 @@
     }
   }
 
+  function triggerPet() {
+    if (enabled && isOverstimulated) {
+      say(mode === 'sleep' ? LINES.overstimSleep : LINES.retreatBusy, { force: true });
+      return;
+    }
+
+    const now = Date.now();
+    recentPetTimes = recentPetTimes.filter((t) => now - t <= OVERSTIM_WINDOW_MS);
+    recentPetTimes.push(now);
+
+    if (enabled) {
+      if (recentPetTimes.length >= OVERSTIM_TRIGGER_COUNT) {
+        enterOverstimulated();
+        return;
+      }
+      if (recentPetTimes.length >= OVERSTIM_WARN_COUNT) {
+        spawnFx('rei-fx-heart', '♥', 950);
+        say(LINES.overstimWarn, { force: true });
+        enterIdle('south');
+      } else {
+        spawnFx('rei-fx-heart', '♥', 950);
+        say(LINES.pet, { force: true });
+        enterIdle('south');
+      }
+    }
+    window.dispatchEvent(new CustomEvent('rei:petted'));
+  }
+
   function onPointerUp(e) {
-    if (!dragActive || e.pointerId !== activePointerId) return;
+    if (e.pointerId !== activePointerId) return;
+
+    if (holdSlideActive) {
+      const targetNode = highlightedNode;
+      holdSlideActive = false;
+      activePointerId = null;
+      try {
+        root.releasePointerCapture(e.pointerId);
+      } catch {
+        // ignore
+      }
+      if (targetNode && typeof targetNode._onRadialActivate === 'function') {
+        targetNode._onRadialActivate();
+      }
+      return;
+    }
+
+    if (!dragActive) return;
     const wasMoved = dragMoved;
     dragActive = false;
     dragMoved = false;
     grabSpoken = false;
+    clearHoldTimers();
     clearDragQuipTimer();
     clearDragPoseTimers();
     activePointerId = null;
@@ -880,8 +1547,37 @@
       if (Math.random() < 0.75) say(LINES.drop, { force: true });
       enterIdle('south');
     } else {
-      spawnFx('rei-fx-heart', '♥', 950);
-      say(LINES.pet, { force: true });
+      triggerPet();
+    }
+  }
+
+  function onContextMenu(e) {
+    if (!enabled) return;
+    e.preventDefault();
+    e.stopPropagation();
+    if (isOverstimulated) {
+      say(mode === 'sleep' ? LINES.overstimSleep : LINES.retreatBusy, { force: true });
+      return;
+    }
+    clearHoldTimers();
+    dragActive = false;
+    dragMoved = false;
+    holdSlideActive = false;
+    openRadialMenu('main');
+  }
+
+  function onDocumentPointerDown(e) {
+    if (!menuOpen) return;
+    if (radialMenu && radialMenu.contains(e.target)) return;
+    if (root.contains(e.target)) return;
+    closeRadialMenu();
+    enterIdle('south');
+  }
+
+  function onDocumentKeyDown(e) {
+    if (e.key === 'Escape' && menuOpen) {
+      e.stopImmediatePropagation();
+      closeRadialMenu();
       enterIdle('south');
     }
   }
@@ -898,10 +1594,13 @@
     if (listenersBound) return;
     listenersBound = true;
     document.addEventListener('mousemove', onMouseMove, { passive: true });
+    document.addEventListener('pointerdown', onDocumentPointerDown);
+    document.addEventListener('keydown', onDocumentKeyDown, true);
     root.addEventListener('pointerdown', onPointerDown);
     root.addEventListener('pointermove', onPointerMove);
     root.addEventListener('pointerup', onPointerUp);
     root.addEventListener('pointercancel', onPointerUp);
+    root.addEventListener('contextmenu', onContextMenu);
     window.addEventListener('resize', onResize, { passive: true });
   }
 
@@ -931,6 +1630,7 @@
     enabled = flag;
 
     if (!enabled) {
+      closeRadialMenu(true);
       clearStateTimers();
       stopLoop();
       if (greetTimerId !== null) {
@@ -945,6 +1645,10 @@
       dragActive = false;
       dragMoved = false;
       grabSpoken = false;
+      holdSlideActive = false;
+      recentPetTimes = [];
+      sleepProtectedUntil = 0;
+      setOverstimulated(false);
       root.classList.remove('is-dragging');
       fxLayer.textContent = '';
       root.hidden = true;
@@ -969,5 +1673,5 @@
     }
   }
 
-  window.ReiPet = { setEnabled, setSpeechEnabled };
+  window.ReiPet = { setEnabled, setSpeechEnabled, triggerPet };
 })();

@@ -79,6 +79,9 @@
       </div>
 
       <div class="bottom-right">
+        <button id="edit-mode-btn" class="subtle-pill-btn" type="button" aria-pressed="false" title="Toggle Edit Mode">
+          <span aria-hidden="true">✎</span> <span id="edit-mode-label">Edit</span>
+        </button>
         <button id="add-shortcut-bottom" class="subtle-pill-btn" type="button">
           <span aria-hidden="true">+</span> Shortcut
         </button>
@@ -86,11 +89,32 @@
     </footer>
   </div>
 
-  <div id="rei-pet" class="rei-pet" title="Rei Ayanami — click to pet, drag to move" hidden>
+  <div id="widgets-layer" class="widgets-layer" aria-label="Dashboard widgets"></div>
+
+  <div id="edit-toolbar" class="edit-toolbar" role="toolbar" aria-label="Edit mode controls" hidden>
+    <span class="edit-toolbar-label">EDIT MODE</span>
+    <span class="edit-toolbar-divider" aria-hidden="true"></span>
+    <button type="button" class="edit-pill-btn" data-widget-toggle="year" aria-pressed="false">Year Left</button>
+    <button type="button" class="edit-pill-btn" data-widget-toggle="pets" aria-pressed="false">Pets Given</button>
+    <button type="button" class="edit-pill-btn" data-widget-toggle="calendar" aria-pressed="false">Calendar</button>
+    <button type="button" class="edit-pill-btn" data-widget-toggle="day" aria-pressed="false">Day Left</button>
+    <button type="button" class="edit-pill-btn" data-widget-toggle="memo" aria-pressed="false">Memo</button>
+    <span class="edit-toolbar-divider" aria-hidden="true"></span>
+    <button type="button" class="edit-pill-btn" data-edit-sort="az" title="Sort shortcuts A to Z">A→Z</button>
+    <button type="button" class="edit-pill-btn" data-edit-sort="za" title="Sort shortcuts Z to A">Z→A</button>
+    <button type="button" class="edit-pill-btn" data-edit-sort="domain" title="Sort shortcuts by site">Site</button>
+    <span class="edit-toolbar-divider" aria-hidden="true"></span>
+    <button id="reset-widgets-btn" type="button" class="edit-pill-btn edit-pill-ghost">Reset Layout</button>
+    <button id="edit-done-btn" type="button" class="edit-pill-btn edit-pill-accent">Done</button>
+  </div>
+
+  <div id="rei-pet" class="rei-pet" title="Rei Ayanami — click to pet, hold for menu, drag to move" hidden>
     <div class="rei-pet-shadow" aria-hidden="true"></div>
+    <div id="rei-hold-ring" class="rei-hold-ring" aria-hidden="true" hidden></div>
     <img id="rei-pet-sprite" class="rei-pet-sprite" alt="Chibi Rei Ayanami" draggable="false">
     <div id="rei-pet-bubble" class="rei-pet-bubble" role="status" aria-live="polite" hidden></div>
     <div id="rei-pet-fx" class="rei-pet-fx" aria-hidden="true"></div>
+    <div id="rei-radial-menu" class="rei-radial-menu" role="menu" aria-label="Rei pet actions" hidden></div>
   </div>
 
   <aside id="settings-popover" class="settings-popover" aria-label="New Tab Settings" hidden>
@@ -168,6 +192,17 @@
       <p id="city-status" class="field-hint" aria-live="polite"></p>
     </section>
 
+    <section class="settings-section">
+      <span class="section-label">Shortcuts &amp; Optional Widgets</span>
+      <div class="sort-btn-row" role="group" aria-label="Sort shortcuts">
+        <button id="sort-az-btn" type="button" class="preset-btn">A → Z</button>
+        <button id="sort-za-btn" type="button" class="preset-btn">Z → A</button>
+        <button id="sort-domain-btn" type="button" class="preset-btn">By Site</button>
+      </div>
+      <button id="open-edit-widgets-btn" type="button" class="preset-btn preset-btn-wide mt-6">Customize Optional Widgets…</button>
+      <p class="field-hint">Tip: drag any shortcut tile to reorder manually.</p>
+    </section>
+
     <section class="settings-section settings-footer">
       <button id="reset-shortcuts-btn" type="button" class="danger-link-btn">Reset default shortcuts</button>
     </section>
@@ -197,6 +232,7 @@
   </div>
 
   <script src="pet.js"></script>
+  <script src="widgets.js"></script>
   <script src="newtab.js"></script>
 </body>
 </html>
