@@ -664,7 +664,6 @@ section[data-testid="home-page"] > div[style*="background-color"],
 /* Bloom / Fluent card styling & hover lift */
 .main-card-card,
 .main-heroCard-card,
-.view-homeShortcutsGrid-draggable,
 .x-categoryCard-CategoryCard {
   border-radius: var(--border-radius-1) !important;
   border: 1px solid var(--rei-contour) !important;
@@ -690,15 +689,43 @@ section[data-testid="home-page"] > div[style*="background-color"],
   transform: translateY(-1px);
 }
 
-.view-homeShortcutsGrid-draggable:hover {
+/* Home shortcut cards — single clean Fluent card (zero double-box) */
+.view-homeShortcutsGrid-shortcut {
+  border-radius: var(--border-radius-2) !important;
+  border: 1px solid var(--rei-contour) !important;
+  background-color: var(--spice-card) !important;
+  overflow: hidden !important;
+  transition: background-color 200ms var(--ms-motion-timing-decelerate),
+    border-color 200ms var(--ms-motion-timing-decelerate),
+    box-shadow 260ms var(--ms-motion-timing-decelerate) !important;
+}
+
+.view-homeShortcutsGrid-shortcut:hover,
+.view-homeShortcutsGrid-shortcut:focus-within,
+.view-homeShortcutsGrid-shortcut[data-context-menu-open="true"] {
   background-color: var(--spice-highlight-elevated) !important;
-  border-color: rgba(var(--spice-rgb-button), 0.4) !important;
+  border-color: rgba(var(--spice-rgb-button), 0.45) !important;
+  box-shadow: 0 6px 18px rgba(var(--spice-rgb-shadow), 0.32) !important;
+}
+
+.view-homeShortcutsGrid-draggable {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+.view-homeShortcutsGrid-imageWrapper,
+.view-homeShortcutsGrid-image {
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  background-color: transparent !important;
 }
 
 .main-cardImage-image,
 .main-cardImage-imageWrapper,
-.main-card-card img,
-.view-homeShortcutsGrid-image {
+.main-card-card img {
   border-radius: var(--border-radius-2) !important;
 }
 
@@ -735,9 +762,13 @@ section[data-testid="home-page"] > div[style*="background-color"],
   }
 }
 
-/* Primary play buttons on cards & entity headers — bare Bloom-style glyphs, no circles */
+/* Primary play buttons on cards, shortcuts & entity headers — bare white Bloom-style glyphs, no circles */
 .main-actionBar-ActionBarPlayButtonContainer,
 .main-card-PlayButtonContainer,
+.view-homeShortcutsGrid-PlayButtonContainer,
+.view-homeShortcutsGrid-playButton,
+.view-homeShortcutsGrid-playButton span,
+.view-homeShortcutsGrid-playButton [class*="button-primary__inner"],
 .main-playButton-PlayButton,
 .main-playButton-PlayButton button,
 .main-playButton-PlayButton button span,
@@ -753,31 +784,59 @@ button[data-testid="play-button"] [class*="button-primary__inner"] {
 }
 
 .main-playButton-PlayButton button,
-button[data-testid="play-button"] {
-  color: var(--rei-accent) !important;
+.main-playButton-PlayButton button span,
+.view-homeShortcutsGrid-playButton,
+.view-homeShortcutsGrid-playButton span,
+button[data-testid="play-button"],
+button[data-testid="play-button"] span {
+  color: #ffffff !important;
+  --text-base: #ffffff !important;
+  --essential-base: #ffffff !important;
   transition: transform 180ms var(--ms-motion-timing-decelerate),
-    color 160ms ease !important;
-}
-
-.main-playButton-PlayButton button:hover,
-button[data-testid="play-button"]:hover {
-  color: var(--rei-accent-hover) !important;
-  transform: scale(1.12);
+    color 160ms ease,
+    filter 180ms ease !important;
 }
 
 .main-playButton-PlayButton button svg,
-button[data-testid="play-button"] svg {
-  fill: currentColor !important;
-  color: currentColor !important;
+.main-playButton-PlayButton button svg path,
+.view-homeShortcutsGrid-playButton svg,
+.view-homeShortcutsGrid-playButton svg path,
+button[data-testid="play-button"] svg,
+button[data-testid="play-button"] svg path {
+  fill: #ffffff !important;
+  color: #ffffff !important;
+}
+
+.main-playButton-PlayButton button:hover,
+.view-homeShortcutsGrid-playButton:hover,
+button[data-testid="play-button"]:hover {
+  transform: scale(1.12);
+  filter: drop-shadow(0 0 8px rgba(139, 196, 217, 0.55)) !important;
 }
 
 .main-card-PlayButtonContainer button {
-  color: var(--spice-text) !important;
   filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.75)) !important;
 }
 
-.main-card-PlayButtonContainer button:hover {
-  color: var(--rei-accent) !important;
+:root[data-rei-scheme="light"] .main-playButton-PlayButton button,
+:root[data-rei-scheme="light"] .main-playButton-PlayButton button span,
+:root[data-rei-scheme="light"] .view-homeShortcutsGrid-playButton,
+:root[data-rei-scheme="light"] .view-homeShortcutsGrid-playButton span,
+:root[data-rei-scheme="light"] button[data-testid="play-button"],
+:root[data-rei-scheme="light"] button[data-testid="play-button"] span {
+  color: var(--spice-text) !important;
+  --text-base: var(--spice-text) !important;
+  --essential-base: var(--spice-text) !important;
+}
+
+:root[data-rei-scheme="light"] .main-playButton-PlayButton button svg,
+:root[data-rei-scheme="light"] .main-playButton-PlayButton button svg path,
+:root[data-rei-scheme="light"] .view-homeShortcutsGrid-playButton svg,
+:root[data-rei-scheme="light"] .view-homeShortcutsGrid-playButton svg path,
+:root[data-rei-scheme="light"] button[data-testid="play-button"] svg,
+:root[data-rei-scheme="light"] button[data-testid="play-button"] svg path {
+  fill: var(--spice-text) !important;
+  color: var(--spice-text) !important;
 }
 
 /* Tracklists */
@@ -974,16 +1033,21 @@ button[data-testid="play-button"] svg {
 }
 
 .player-controls__buttons button[data-testid="control-button-playpause"],
-.main-playPauseButton-button {
-  color: var(--spice-text) !important;
+.player-controls__buttons button[data-testid="control-button-playpause"] span,
+.main-playPauseButton-button,
+.main-playPauseButton-button span {
+  color: #ffffff !important;
+  --text-base: #ffffff !important;
+  --essential-base: #ffffff !important;
   transition: transform 160ms var(--ms-motion-timing-decelerate),
-    color 160ms ease !important;
+    color 160ms ease,
+    filter 180ms ease !important;
 }
 
 .player-controls__buttons button[data-testid="control-button-playpause"]:hover,
 .main-playPauseButton-button:hover {
-  color: var(--rei-accent) !important;
   transform: scale(1.12);
+  filter: drop-shadow(0 0 8px rgba(139, 196, 217, 0.55)) !important;
 }
 
 .player-controls__buttons button[data-testid="control-button-playpause"]:active,
@@ -992,9 +1056,28 @@ button[data-testid="play-button"] svg {
 }
 
 .player-controls__buttons button[data-testid="control-button-playpause"] svg,
-.main-playPauseButton-button svg {
-  fill: currentColor !important;
-  color: currentColor !important;
+.player-controls__buttons button[data-testid="control-button-playpause"] svg path,
+.main-playPauseButton-button svg,
+.main-playPauseButton-button svg path {
+  fill: #ffffff !important;
+  color: #ffffff !important;
+}
+
+:root[data-rei-scheme="light"] .player-controls__buttons button[data-testid="control-button-playpause"],
+:root[data-rei-scheme="light"] .player-controls__buttons button[data-testid="control-button-playpause"] span,
+:root[data-rei-scheme="light"] .main-playPauseButton-button,
+:root[data-rei-scheme="light"] .main-playPauseButton-button span {
+  color: var(--spice-text) !important;
+  --text-base: var(--spice-text) !important;
+  --essential-base: var(--spice-text) !important;
+}
+
+:root[data-rei-scheme="light"] .player-controls__buttons button[data-testid="control-button-playpause"] svg,
+:root[data-rei-scheme="light"] .player-controls__buttons button[data-testid="control-button-playpause"] svg path,
+:root[data-rei-scheme="light"] .main-playPauseButton-button svg,
+:root[data-rei-scheme="light"] .main-playPauseButton-button svg path {
+  fill: var(--spice-text) !important;
+  color: var(--spice-text) !important;
 }
 
 /* Active shuffle / repeat / heart / control accents */
@@ -1421,7 +1504,7 @@ button.arrow-btn {
 
 :root[data-rei-scheme="glass"] .main-card-card,
 :root[data-rei-scheme="glass"] .main-heroCard-card,
-:root[data-rei-scheme="glass"] .view-homeShortcutsGrid-draggable,
+:root[data-rei-scheme="glass"] .view-homeShortcutsGrid-shortcut,
 :root[data-rei-scheme="glass"] .main-nowPlayingView-section,
 :root[data-rei-scheme="glass"] .main-buddyFeed-friendActivity {
   background-color: rgba(23, 32, 44, 0.54) !important;
@@ -1430,7 +1513,8 @@ button.arrow-btn {
 
 :root[data-rei-scheme="glass"] .main-card-card:hover,
 :root[data-rei-scheme="glass"] .main-heroCard-card:hover,
-:root[data-rei-scheme="glass"] .view-homeShortcutsGrid-draggable:hover {
+:root[data-rei-scheme="glass"] .view-homeShortcutsGrid-shortcut:hover,
+:root[data-rei-scheme="glass"] .view-homeShortcutsGrid-shortcut:focus-within {
   background-color: rgba(32, 43, 58, 0.72) !important;
   border-color: rgba(139, 196, 217, 0.36) !important;
 }
