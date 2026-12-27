@@ -2,7 +2,7 @@
  * Rei Ayanami — Spicetify Theme (Bloom / Fluent Inspired)
  * Version: 1.0.0
  * Target:  Spotify 1.3.14+ / Spicetify 2.46.7+ (macOS, locale-safe)
- * Schemes: dark | light | glass
+ * Schemes: dark | light | glass | glass-static
  * ============================================================================ */
 
 /* ----------------------------------------------------------------------------
@@ -44,6 +44,7 @@
   --rei-player-border: var(--spice-player-border, #29374a);
   --rei-alt-text: var(--spice-alt-text, #0c1118);
   --rei-bg-url: url("https://raw.githubusercontent.com/noemiarz/dotfiles/refs/heads/main/macos/discord/background/rei.webp");
+  --rei-bg-static-url: url("https://raw.githubusercontent.com/noemiarz/dotfiles/refs/heads/main/macos/helium/images/ntp_background_beach.png");
 
   /* Inline Rei Ice animated equalizer indicator */
   --equalizer-svg: url("data:image/svg+xml,%3Csvg id='playing-icon' xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 24'%3E%3Cdefs%3E%3Cstyle%3E%23playing-icon%7Bfill:%238bc4d9%7D%40keyframes play%7B0%25%7Btransform:scaleY(1)%7D15%25%7Btransform:scaleY(0.55)%7D35%25%7Btransform:scaleY(0.85)%7D55%25%7Btransform:scaleY(0.25)%7D75%25%7Btransform:scaleY(0.7)%7D100%25%7Btransform:scaleY(1)%7D%7D%23bar1%7Btransform-origin:bottom;animation:play 0.9s -0.51s infinite%7D%23bar2%7Btransform-origin:bottom;animation:play 0.9s infinite%7D%23bar3%7Btransform-origin:bottom;animation:play 0.9s -0.15s infinite%7D%23bar4%7Btransform-origin:bottom;animation:play 0.9s -0.75s infinite%7D%3C/style%3E%3C/defs%3E%3Crect id='bar1' width='4' height='24' rx='1'/%3E%3Crect id='bar2' x='6' width='4' height='24' rx='1'/%3E%3Crect id='bar3' x='12' width='4' height='24' rx='1'/%3E%3Crect id='bar4' x='18' width='4' height='24' rx='1'/%3E%3C/svg%3E");
@@ -1392,16 +1393,20 @@ button.arrow-btn {
 }
 
 /* ----------------------------------------------------------------------------
- * 10. [glass] Scheme — Animated Rei WebP Backdrop + Frosted Glass Panels
+ * 10. [glass] & [glass-static] — Pre-Blurred Rei Backdrop + Frosted Panels
  * ---------------------------------------------------------------------------- */
 
-:root[data-rei-scheme="glass"] body {
+:root[data-rei-scheme="glass-static"] {
+  --rei-bg-url: var(--rei-bg-static-url);
+}
+
+:root:is([data-rei-scheme="glass"], [data-rei-scheme="glass-static"]) body {
   background-color: #0c1118 !important;
   background-image: none !important;
 }
 
-/* Single GPU-composited pre-blurred animated backdrop (replaces 6+ stacked backdrop-filters) */
-:root[data-rei-scheme="glass"] body::before {
+/* Single GPU-composited pre-blurred backdrop (replaces 6+ stacked backdrop-filters) */
+:root:is([data-rei-scheme="glass"], [data-rei-scheme="glass-static"]) body::before {
   content: "";
   position: fixed;
   inset: -24px;
@@ -1417,63 +1422,63 @@ button.arrow-btn {
   transform: translateZ(0);
 }
 
-:root[data-rei-scheme="glass"] #main {
+:root:is([data-rei-scheme="glass"], [data-rei-scheme="glass-static"]) #main {
   position: relative;
   z-index: 1;
 }
 
-:root[data-rei-scheme="glass"] .main-globalNav-searchInputContainer .main-topBar-searchBar {
+:root:is([data-rei-scheme="glass"], [data-rei-scheme="glass-static"]) .main-globalNav-searchInputContainer .main-topBar-searchBar {
   background-color: rgba(16, 22, 31, 0.62) !important;
   border-color: rgba(139, 196, 217, 0.2) !important;
 }
 
-:root[data-rei-scheme="glass"] .Root__top-container {
+:root:is([data-rei-scheme="glass"], [data-rei-scheme="glass-static"]) .Root__top-container {
   background-color: transparent !important;
 }
 
-:root[data-rei-scheme="glass"] .Root__main-view,
-:root[data-rei-scheme="glass"] .Root__nav-bar,
-:root[data-rei-scheme="glass"] .Root__right-sidebar,
-:root[data-rei-scheme="glass"] .Root__right-sidebar-peek {
+:root:is([data-rei-scheme="glass"], [data-rei-scheme="glass-static"]) .Root__main-view,
+:root:is([data-rei-scheme="glass"], [data-rei-scheme="glass-static"]) .Root__nav-bar,
+:root:is([data-rei-scheme="glass"], [data-rei-scheme="glass-static"]) .Root__right-sidebar,
+:root:is([data-rei-scheme="glass"], [data-rei-scheme="glass-static"]) .Root__right-sidebar-peek {
   background-color: rgba(14, 20, 29, 0.58) !important;
   border-color: rgba(139, 196, 217, 0.16) !important;
 }
 
-:root[data-rei-scheme="glass"] .Root__right-sidebar > *,
-:root[data-rei-scheme="glass"] .Root__right-sidebar aside,
-:root[data-rei-scheme="glass"] .main-nowPlayingView-container {
+:root:is([data-rei-scheme="glass"], [data-rei-scheme="glass-static"]) .Root__right-sidebar > *,
+:root:is([data-rei-scheme="glass"], [data-rei-scheme="glass-static"]) .Root__right-sidebar aside,
+:root:is([data-rei-scheme="glass"], [data-rei-scheme="glass-static"]) .main-nowPlayingView-container {
   background-color: transparent !important;
   border: none !important;
 }
 
-:root[data-rei-scheme="glass"] .main-nowPlayingBar-container {
+:root:is([data-rei-scheme="glass"], [data-rei-scheme="glass-static"]) .main-nowPlayingBar-container {
   background-color: rgba(12, 17, 24, 0.68) !important;
   border-color: rgba(139, 196, 217, 0.22) !important;
 }
 
-:root[data-rei-scheme="glass"] .main-card-card,
-:root[data-rei-scheme="glass"] .main-heroCard-card,
-:root[data-rei-scheme="glass"] .view-homeShortcutsGrid-shortcut,
-:root[data-rei-scheme="glass"] .main-nowPlayingView-section,
-:root[data-rei-scheme="glass"] .main-buddyFeed-friendActivity {
+:root:is([data-rei-scheme="glass"], [data-rei-scheme="glass-static"]) .main-card-card,
+:root:is([data-rei-scheme="glass"], [data-rei-scheme="glass-static"]) .main-heroCard-card,
+:root:is([data-rei-scheme="glass"], [data-rei-scheme="glass-static"]) .view-homeShortcutsGrid-shortcut,
+:root:is([data-rei-scheme="glass"], [data-rei-scheme="glass-static"]) .main-nowPlayingView-section,
+:root:is([data-rei-scheme="glass"], [data-rei-scheme="glass-static"]) .main-buddyFeed-friendActivity {
   background-color: rgba(23, 32, 44, 0.56) !important;
   border-color: rgba(139, 196, 217, 0.14) !important;
 }
 
-:root[data-rei-scheme="glass"] .main-card-card:hover,
-:root[data-rei-scheme="glass"] .main-heroCard-card:hover,
-:root[data-rei-scheme="glass"] .view-homeShortcutsGrid-shortcut:hover,
-:root[data-rei-scheme="glass"] .view-homeShortcutsGrid-shortcut:focus-within {
+:root:is([data-rei-scheme="glass"], [data-rei-scheme="glass-static"]) .main-card-card:hover,
+:root:is([data-rei-scheme="glass"], [data-rei-scheme="glass-static"]) .main-heroCard-card:hover,
+:root:is([data-rei-scheme="glass"], [data-rei-scheme="glass-static"]) .view-homeShortcutsGrid-shortcut:hover,
+:root:is([data-rei-scheme="glass"], [data-rei-scheme="glass-static"]) .view-homeShortcutsGrid-shortcut:focus-within {
   background-color: rgba(32, 43, 58, 0.74) !important;
   border-color: rgba(139, 196, 217, 0.36) !important;
 }
 
-:root[data-rei-scheme="glass"] .main-topBar-background,
-:root[data-rei-scheme="glass"] .main-trackList-trackListHeaderStuck.main-trackList-trackListHeader {
+:root:is([data-rei-scheme="glass"], [data-rei-scheme="glass-static"]) .main-topBar-background,
+:root:is([data-rei-scheme="glass"], [data-rei-scheme="glass-static"]) .main-trackList-trackListHeaderStuck.main-trackList-trackListHeader {
   background-color: rgba(16, 22, 31, 0.72) !important;
 }
 
-:root[data-rei-scheme="glass"] .main-entityHeader-overlay {
+:root:is([data-rei-scheme="glass"], [data-rei-scheme="glass-static"]) .main-entityHeader-overlay {
   background-image: linear-gradient(
     to bottom,
     rgba(16, 22, 31, 0.15),
