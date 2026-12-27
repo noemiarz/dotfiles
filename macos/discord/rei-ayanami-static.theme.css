@@ -2,7 +2,7 @@
  * @name Rei Ayanami (Static)
  * @description Cold clinical slate & ice-blue Discord Visual Refresh theme inspired by Rei Ayanami (Neon Genesis Evangelion), with Iosevka Nerd Font typography, a static PNG background, and frosted glass panels.
  * @author Antigravity
- * @version 1.7.0
+ * @version 1.8.0
  */
 
 /* ============================================================================
@@ -1911,8 +1911,9 @@
     --rei-bg-image: url("https://raw.githubusercontent.com/noemiarz/dotfiles/refs/heads/main/macos/spicetify/background/rei.png");
     --rei-bg-position: center 38%;
     --rei-bg-size: cover;
-    --rei-bar-bg: rgba(12, 18, 26, 0.56);
-    --rei-header-bg: rgba(12, 18, 26, 0.44);
+    --rei-bar-bg: rgba(12, 18, 26, 0.66);
+    --rei-header-bg: rgba(12, 18, 26, 0.35);
+    --rei-text-shadow: 0 1px 2px rgba(5, 9, 14, 0.95);
     --rei-bg-base-color: #0c1118;
     --rei-bg-overlay: linear-gradient(
         180deg,
@@ -1932,6 +1933,7 @@
 .visual-refresh .theme-light {
     --rei-bar-bg: rgba(226, 235, 242, 0.64);
     --rei-header-bg: rgba(226, 235, 242, 0.50);
+    --rei-text-shadow: none;
     --rei-bg-base-color: #e2ebf2;
     --rei-bg-overlay: linear-gradient(
         180deg,
@@ -2020,9 +2022,21 @@ body,
     border-top: 1px solid rgba(139, 196, 217, 0.14);
 }
 
-/* Main chat pane stays airy while maintaining crisp contrast without text-shadow */
+/* Main chat pane — deeper smoked glass + lightweight text-shadow for crisp readability */
 [class*="chat_"] {
-    background: rgba(12, 18, 26, 0.28) !important;
+    background: rgba(12, 18, 26, 0.48) !important;
+}
+
+/* Lightweight single-pass text-shadow for crisp chat & sidebar readability (disabled in light mode) */
+[class*="message_"] [class*="messageContent_"],
+[class*="message_"] [class*="username_"],
+[class*="message_"] [class*="timestamp_"],
+[class*="message_"] [class*="edited_"],
+[class*="repliedMessage_"] [class*="repliedTextPreview_"],
+[class*="repliedMessage_"] [class*="username_"],
+[class*="sidebar_"] [class*="name_"],
+[class*="membersWrap_"] [class*="name_"] {
+    text-shadow: var(--rei-text-shadow);
 }
 
 [class*="chatContent_"],
@@ -2070,7 +2084,7 @@ div[class*="container_"][class*="themed_"] {
 
 [class*="peopleColumn_"],
 [class*="nowPlayingColumn_"] {
-    background: rgba(13, 19, 28, 0.48) !important;
+    background: rgba(13, 19, 28, 0.58) !important;
 }
 
 /* Message composer — crisp dark smoked glass with Rei ice-blue focus border */
