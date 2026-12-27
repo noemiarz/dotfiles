@@ -194,7 +194,7 @@
   const fxLayer = document.getElementById('rei-pet-fx');
 
   if (!root || !sprite || !fxLayer) {
-    window.ReiPet = { setEnabled() {}, setSpeechEnabled() {} };
+    window.ReiPet = { setEnabled() {}, setSpeechEnabled() {}, triggerPet() {} };
     return;
   }
 
@@ -855,6 +855,15 @@
     }
   }
 
+  function triggerPet() {
+    if (enabled) {
+      spawnFx('rei-fx-heart', '♥', 950);
+      say(LINES.pet, { force: true });
+      enterIdle('south');
+    }
+    window.dispatchEvent(new CustomEvent('rei:petted'));
+  }
+
   function onPointerUp(e) {
     if (!dragActive || e.pointerId !== activePointerId) return;
     const wasMoved = dragMoved;
@@ -880,9 +889,7 @@
       if (Math.random() < 0.75) say(LINES.drop, { force: true });
       enterIdle('south');
     } else {
-      spawnFx('rei-fx-heart', '♥', 950);
-      say(LINES.pet, { force: true });
-      enterIdle('south');
+      triggerPet();
     }
   }
 
@@ -969,5 +976,5 @@
     }
   }
 
-  window.ReiPet = { setEnabled, setSpeechEnabled };
+  window.ReiPet = { setEnabled, setSpeechEnabled, triggerPet };
 })();

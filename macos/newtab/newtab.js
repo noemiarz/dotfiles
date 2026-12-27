@@ -118,6 +118,9 @@
     cityInput: document.getElementById('city-input'),
     cityApply: document.getElementById('city-apply'),
     cityStatus: document.getElementById('city-status'),
+    sortAzBtn: document.getElementById('sort-az-btn'),
+    sortZaBtn: document.getElementById('sort-za-btn'),
+    sortDomainBtn: document.getElementById('sort-domain-btn'),
     resetShortcutsBtn: document.getElementById('reset-shortcuts-btn'),
     addShortcutBottom: document.getElementById('add-shortcut-bottom'),
     shortcutModal: document.getElementById('shortcut-modal'),
@@ -133,6 +136,7 @@
   let lastQuoteIndex = -1;
   let editingShortcutId = null;
   let clockTimerId = null;
+  let suppressShortcutClickUntil = 0;
 
   function sanitizeState(raw) {
     const merged = { ...DEFAULT_STATE };
@@ -389,6 +393,7 @@
     const img = document.createElement('img');
     img.className = 'shortcut-icon';
     img.alt = '';
+    img.draggable = false;
     img.loading = 'lazy';
     img.decoding = 'async';
 
@@ -414,6 +419,167 @@
     return wrap;
   }
 
+  function onShortcutPointerDown(e, link, shortcut) {
+    if (
+      e.button !== 0 ||
+      e.metaKey ||
+      e.ctrlKey ||
+      e.shiftKey ||
+      e.altKey ||
+      e.target.closest('.tile-action-btn') ||
+      state.shortcuts.length <= 1
+    ) {
+      return;
+    }
+
+    const startX = e.clientX;
+    const startY = e.clientY;
+    const cardRect = link.getBoundingClientRect();
+    const offsetX = cardRect.left - startX;
+    const offsetY = cardRect.top - startY;
+    const pointerId = e.pointerId;
+
+    let dragStarted = false;
+    let ghostEl = null;
+    let lastSwapAt = 0;
+
+    const cleanup = () => {
+      window.removeEventListener('pointermove', onMove);
+      window.removeEventListener('pointerup', onEnd);
+      window.removeEventListener('pointercancel', onEnd);
+    };
+
+    const startDrag = () => {
+      dragStarted = true;
+      document.body.classList.add('is-dragging-shortcut');
+
+      ghostEl = link.cloneNode(true);
+      ghostEl.classList.add('shortcut-drag-ghost');
+      ghostEl.removeAttribute('href');
+      ghostEl.style.width = `${cardRect.width}px`;
+      ghostEl.style.height = `${cardRect.height}px`;
+      ghostEl.style.transform = `translate3d(${Math.round(cardRect.left)}px, ${Math.round(cardRect.top)}px, 0)`;
+      document.body.appendChild(ghostEl);
+
+      link.classList.add('is-drag-placeholder');
+    };
+
+    const trySwapAt = (clientX, clientY) => {
+      const now = Date.now();
+      if (now - lastSwapAt < 120) return;
+
+      const cards = Array.from(el.shortcutsGrid.querySelectorAll('.shortcut-card:not(.shortcut-add)'));
+      let targetCard = null;
+      for (const candidate of cards) {
+        if (candidate === link) continue;
+        const r = candidate.getBoundingClientRect();
+        const insetX = r.width * 0.15;
+        const insetY = r.height * 0.15;
+        if (
+          clientX >= r.left + insetX &&
+          clientX <= r.right - insetX &&
+          clientY >= r.top + insetY &&
+          clientY <= r.bottom - insetY
+        ) {
+          targetCard = candidate;
+          break;
+        }
+      }
+      if (!targetCard) return;
+
+      const fromIdx = state.shortcuts.findIndex((s) => s.id === shortcut.id);
+      const toIdx = state.shortcuts.findIndex((s) => s.id === targetCard.dataset.shortcutId);
+      if (fromIdx === -1 || toIdx === -1 || fromIdx === toIdx) return;
+
+      // Record positions before DOM reorder (FLIP)
+      const firstRects = new Map();
+      for (const card of cards) {
+        if (card !== link) firstRects.set(card, card.getBoundingClientRect());
+      }
+
+      // Reorder state array
+      const [moved] = state.shortcuts.splice(fromIdx, 1);
+      state.shortcuts.splice(toIdx, 0, moved);
+
+      // Move placeholder node in DOM to match new order
+      if (fromIdx < toIdx) {
+        el.shortcutsGrid.insertBefore(link, targetCard.nextSibling);
+      } else {
+        el.shortcutsGrid.insertBefore(link, targetCard);
+      }
+
+      // Animate siblings smoothly into their new slots
+      for (const card of cards) {
+        if (card === link) continue;
+        const first = firstRects.get(card);
+        const last = card.getBoundingClientRect();
+        const dx = first.left - last.left;
+        const dy = first.top - last.top;
+        if (Math.abs(dx) < 0.5 && Math.abs(dy) < 0.5) continue;
+        card.style.transition = 'none';
+        card.style.transform = `translate3d(${dx}px, ${dy}px, 0)`;
+        card.getBoundingClientRect();
+        card.style.transition = '';
+        card.style.transform = '';
+      }
+
+      lastSwapAt = now;
+    };
+
+    const onMove = (moveEvent) => {
+      if (moveEvent.pointerId !== pointerId) return;
+      if (!dragStarted) {
+        if (Math.hypot(moveEvent.clientX - startX, moveEvent.clientY - startY) <= 6) return;
+        startDrag();
+      }
+      moveEvent.preventDefault();
+      if (ghostEl) {
+        ghostEl.style.transform = `translate3d(${Math.round(moveEvent.clientX + offsetX)}px, ${Math.round(moveEvent.clientY + offsetY)}px, 0)`;
+      }
+      trySwapAt(moveEvent.clientX, moveEvent.clientY);
+    };
+
+    const onEnd = (endEvent) => {
+      if (endEvent.pointerId !== pointerId) return;
+      cleanup();
+      if (!dragStarted) return;
+      suppressShortcutClickUntil = Date.now() + 250;
+      if (ghostEl && ghostEl.parentNode) ghostEl.parentNode.removeChild(ghostEl);
+      ghostEl = null;
+      link.classList.remove('is-drag-placeholder');
+      document.body.classList.remove('is-dragging-shortcut');
+      saveState();
+    };
+
+    window.addEventListener('pointermove', onMove, { passive: false });
+    window.addEventListener('pointerup', onEnd);
+    window.addEventListener('pointercancel', onEnd);
+  }
+
+  function sortShortcuts(mode) {
+    if (state.shortcuts.length < 2) return;
+    if (mode === 'az') {
+      state.shortcuts.sort((a, b) =>
+        a.title.localeCompare(b.title, undefined, { sensitivity: 'base', numeric: true })
+      );
+    } else if (mode === 'za') {
+      state.shortcuts.sort((a, b) =>
+        b.title.localeCompare(a.title, undefined, { sensitivity: 'base', numeric: true })
+      );
+    } else if (mode === 'domain') {
+      state.shortcuts.sort((a, b) => {
+        const hostA = getHostname(a.url).replace(/^www\./, '');
+        const hostB = getHostname(b.url).replace(/^www\./, '');
+        return (
+          hostA.localeCompare(hostB, undefined, { sensitivity: 'base', numeric: true }) ||
+          a.title.localeCompare(b.title, undefined, { sensitivity: 'base', numeric: true })
+        );
+      });
+    }
+    saveState();
+    renderShortcuts();
+  }
+
   function renderShortcuts() {
     el.shortcutsGrid.textContent = '';
 
@@ -422,6 +588,17 @@
       link.className = 'shortcut-card';
       link.href = shortcut.url;
       link.title = shortcut.url;
+      link.draggable = false;
+      link.dataset.shortcutId = shortcut.id;
+
+      if (state.shortcuts.length > 1) {
+        const grip = document.createElement('span');
+        grip.className = 'shortcut-grip';
+        grip.setAttribute('aria-hidden', 'true');
+        grip.textContent = '⋮⋮';
+        link.appendChild(grip);
+        link.addEventListener('pointerdown', (e) => onShortcutPointerDown(e, link, shortcut));
+      }
 
       const actions = document.createElement('span');
       actions.className = 'shortcut-actions';
@@ -906,6 +1083,22 @@
       }
     });
 
+    el.sortAzBtn.addEventListener('click', () => sortShortcuts('az'));
+    el.sortZaBtn.addEventListener('click', () => sortShortcuts('za'));
+    el.sortDomainBtn.addEventListener('click', () => sortShortcuts('domain'));
+
+    el.shortcutsGrid.addEventListener(
+      'click',
+      (e) => {
+        if (Date.now() < suppressShortcutClickUntil) {
+          e.preventDefault();
+          e.stopPropagation();
+          suppressShortcutClickUntil = 0;
+        }
+      },
+      true
+    );
+
     el.resetShortcutsBtn.addEventListener('click', () => {
       state.shortcuts = DEFAULT_SHORTCUTS.map((item) => ({ ...item }));
       saveState();
@@ -924,10 +1117,17 @@
       }
     });
 
+    window.addEventListener('rei:sort-shortcuts', (e) => {
+      if (e && e.detail) sortShortcuts(e.detail);
+    });
+
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') {
         if (!el.shortcutModal.hidden) closeShortcutModal();
         else if (!el.settingsPopover.hidden) closeSettings();
+        else if (window.ReiWidgets && window.ReiWidgets.isEditMode()) {
+          window.ReiWidgets.setEditMode(false);
+        }
       }
     });
   }

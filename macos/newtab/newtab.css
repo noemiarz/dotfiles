@@ -421,6 +421,72 @@ body[data-font="sans"] .clock-time {
   color: #f39aa5;
 }
 
+body.is-dragging-shortcut,
+body.is-dragging-shortcut * {
+  cursor: grabbing !important;
+}
+
+.shortcut-grip {
+  position: absolute;
+  top: 5px;
+  left: 6px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  line-height: 1;
+  letter-spacing: -1px;
+  color: var(--muted);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 140ms ease;
+}
+
+.shortcut-card:hover .shortcut-grip {
+  opacity: 0.65;
+}
+
+.shortcut-card.is-drag-placeholder {
+  background-color: rgba(16, 22, 31, 0.26) !important;
+  border: 1px dashed rgba(139, 196, 217, 0.52) !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+.shortcut-card.is-drag-placeholder > * {
+  opacity: 0;
+}
+
+.shortcut-drag-ghost {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 45;
+  margin: 0;
+  pointer-events: none;
+  background-color: rgba(32, 43, 58, 0.92) !important;
+  border-color: var(--accent) !important;
+  box-shadow:
+    0 16px 34px rgba(7, 11, 16, 0.65),
+    0 0 0 1px rgba(139, 196, 217, 0.3) !important;
+  transition: none !important;
+  will-change: transform;
+}
+
+.shortcut-drag-ghost .shortcut-actions,
+.shortcut-drag-ghost .shortcut-grip {
+  display: none !important;
+}
+
+.sort-btn-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+
+.mt-6 {
+  margin-top: 6px;
+  width: 100%;
+}
+
 .shortcut-add {
   background-color: rgba(16, 22, 31, 0.4);
   border-style: dashed;
@@ -459,6 +525,7 @@ body[data-font="sans"] .clock-time {
 .bottom-right {
   display: flex;
   justify-content: flex-end;
+  gap: 8px;
 }
 
 .icon-btn {
@@ -507,10 +574,15 @@ body[data-font="sans"] .clock-time {
   transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
 }
 
-.subtle-pill-btn:hover {
+.subtle-pill-btn:hover,
+.subtle-pill-btn.is-active {
   background-color: rgba(32, 43, 58, 0.82);
   border-color: rgba(139, 196, 217, 0.52);
   color: var(--accent-hover);
+}
+
+.subtle-pill-btn.is-active {
+  box-shadow: 0 0 12px rgba(139, 196, 217, 0.22);
 }
 
 /* Quote */
@@ -900,6 +972,424 @@ input[type="range"] {
   justify-content: flex-end;
   gap: 8px;
   margin-top: 6px;
+}
+
+/* Dashboard Widgets Layer (zero backdrop-filter per card for smooth 60fps wallpaper) */
+.widgets-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.ntp-widget {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 214px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background-color: rgba(16, 22, 31, 0.66);
+  border: 1px solid rgba(139, 196, 217, 0.18);
+  box-shadow:
+    0 8px 24px rgba(7, 11, 16, 0.38),
+    inset 0 1px 0 rgba(220, 230, 238, 0.07);
+  color: var(--text);
+  pointer-events: auto;
+  will-change: transform;
+  transition: border-color 150ms ease, background-color 150ms ease, box-shadow 150ms ease;
+}
+
+.ntp-widget-calendar {
+  width: 232px;
+}
+
+.widget-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.widget-title {
+  flex: 1;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.widget-drag-grip {
+  display: none;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  line-height: 1;
+  letter-spacing: -1px;
+  color: var(--subtext);
+}
+
+.widget-remove-btn {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 19px;
+  height: 19px;
+  padding: 0;
+  border: none;
+  border-radius: 5px;
+  background-color: rgba(12, 17, 24, 0.72);
+  color: var(--subtext);
+  font-size: 13px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.widget-remove-btn:hover {
+  background-color: rgba(217, 99, 115, 0.28);
+  color: #f39aa5;
+}
+
+.widget-metric-row {
+  display: flex;
+  align-items: baseline;
+  gap: 7px;
+  margin-bottom: 9px;
+}
+
+.widget-big-num {
+  font-family: var(--font-mono);
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  color: #f0f5f9;
+}
+
+.widget-day-num {
+  font-size: 22px;
+}
+
+.widget-unit {
+  font-size: 12px;
+  color: var(--subtext);
+}
+
+.widget-progress-track {
+  width: 100%;
+  height: 5px;
+  border-radius: 999px;
+  background-color: rgba(220, 230, 238, 0.12);
+  overflow: hidden;
+}
+
+.widget-progress-fill {
+  height: 100%;
+  width: 0%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #7bb6d8, #9dd2e4);
+  transition: width 260ms ease;
+}
+
+.widget-progress-fill-crimson {
+  background: linear-gradient(90deg, #c95868, #e48794);
+}
+
+.widget-meta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 7px;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  color: var(--subtext);
+  font-variant-numeric: tabular-nums;
+}
+
+.widget-pet-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 9px;
+}
+
+.widget-pet-count-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.widget-pet-heart {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  color: var(--crimson);
+  filter: drop-shadow(0 0 6px rgba(217, 99, 115, 0.42));
+}
+
+.widget-pet-heart.is-pulsing,
+.widget-big-num.is-pulsing {
+  animation: widget-pulse 320ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes widget-pulse {
+  0% { transform: scale(1); }
+  45% { transform: scale(1.24); }
+  100% { transform: scale(1); }
+}
+
+.widget-pet-btn {
+  padding: 4px 10px;
+  border: 1px solid rgba(217, 99, 115, 0.38);
+  border-radius: 999px;
+  background-color: rgba(217, 99, 115, 0.14);
+  color: #f3a4ae;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  cursor: pointer;
+  transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+}
+
+.widget-pet-btn:hover {
+  background-color: rgba(217, 99, 115, 0.28);
+  border-color: rgba(217, 99, 115, 0.65);
+  color: #ffd0d6;
+}
+
+/* Calendar Widget */
+.cal-nav-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.cal-month-btn {
+  padding: 2px 8px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text);
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+}
+
+.cal-month-btn:hover {
+  background-color: rgba(139, 196, 217, 0.14);
+  color: var(--accent-hover);
+}
+
+.cal-nav-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--subtext);
+  font-size: 15px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.cal-nav-btn:hover {
+  background-color: rgba(139, 196, 217, 0.14);
+  color: var(--accent-hover);
+}
+
+.cal-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 2px;
+  text-align: center;
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.cal-weekdays {
+  margin-bottom: 4px;
+}
+
+.cal-weekday {
+  font-size: 9.5px;
+  color: var(--muted);
+}
+
+.cal-day {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 22px;
+  border-radius: 6px;
+  font-size: 11px;
+  color: var(--text);
+}
+
+.cal-day.is-outside {
+  color: rgba(123, 144, 163, 0.42);
+}
+
+.cal-day.is-today {
+  background-color: var(--accent);
+  color: var(--crust);
+  font-weight: 700;
+  box-shadow: 0 0 10px rgba(139, 196, 217, 0.42);
+}
+
+/* Quick Memo Widget */
+.widget-memo-input {
+  width: 100%;
+  resize: none;
+  padding: 7px 9px;
+  border: 1px solid rgba(146, 167, 186, 0.18);
+  border-radius: 8px;
+  background-color: rgba(12, 17, 24, 0.56);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 12px;
+  line-height: 1.4;
+  outline: none;
+}
+
+.widget-memo-input:focus {
+  border-color: rgba(139, 196, 217, 0.55);
+}
+
+/* Edit Mode */
+body.is-edit-mode .ntp-widget {
+  border: 1px dashed rgba(139, 196, 217, 0.68);
+  background-color: rgba(16, 22, 31, 0.78);
+  cursor: grab;
+  user-select: none;
+}
+
+body.is-edit-mode .ntp-widget.is-dragging-widget {
+  z-index: 12;
+  border-style: solid;
+  border-color: var(--accent);
+  box-shadow:
+    0 16px 36px rgba(7, 11, 16, 0.62),
+    0 0 0 1px rgba(139, 196, 217, 0.25);
+  cursor: grabbing;
+}
+
+body.is-edit-mode .widget-drag-grip {
+  display: inline-block;
+}
+
+body.is-edit-mode .widget-remove-btn {
+  display: inline-flex;
+}
+
+body.is-edit-mode .widget-memo-input,
+body.is-edit-mode .widget-pet-btn,
+body.is-edit-mode .cal-nav-btn,
+body.is-edit-mode .cal-month-btn {
+  pointer-events: none;
+}
+
+body.is-edit-mode .shortcut-card .shortcut-actions {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+body.is-edit-mode .shortcut-card .shortcut-grip {
+  opacity: 0.75;
+}
+
+/* Floating Edit Mode Toolbar */
+.edit-toolbar {
+  position: fixed;
+  top: 18px;
+  left: 50%;
+  z-index: 25;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  max-width: calc(100vw - 32px);
+  padding: 7px 11px;
+  border-radius: 14px;
+  background-color: rgba(16, 22, 31, 0.9);
+  backdrop-filter: blur(16px) saturate(1.2);
+  -webkit-backdrop-filter: blur(16px) saturate(1.2);
+  border: 1px solid rgba(139, 196, 217, 0.35);
+  box-shadow: 0 14px 36px rgba(7, 11, 16, 0.6);
+  transform: translateX(-50%);
+}
+
+.edit-toolbar-label {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+  padding: 0 4px;
+}
+
+.edit-toolbar-divider {
+  width: 1px;
+  height: 18px;
+  background-color: rgba(146, 167, 186, 0.24);
+  margin: 0 2px;
+}
+
+.edit-pill-btn {
+  padding: 5px 9px;
+  border: 1px solid var(--surface1);
+  border-radius: 8px;
+  background-color: rgba(23, 32, 44, 0.76);
+  color: var(--subtext);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: border-color 130ms ease, background-color 130ms ease, color 130ms ease;
+}
+
+.edit-pill-btn:hover {
+  border-color: rgba(139, 196, 217, 0.55);
+  color: var(--text);
+}
+
+.edit-pill-btn.is-active {
+  border-color: var(--accent);
+  background-color: rgba(139, 196, 217, 0.18);
+  color: var(--accent-hover);
+}
+
+.edit-pill-ghost {
+  background-color: transparent;
+}
+
+.edit-pill-accent {
+  border-color: var(--accent);
+  background-color: var(--accent);
+  color: var(--crust);
+  font-weight: 600;
+}
+
+.edit-pill-accent:hover {
+  background-color: var(--accent-hover);
+  border-color: var(--accent-hover);
+  color: var(--crust);
 }
 
 /* Oneko Rei Ayanami Pixel-Art Pet */
