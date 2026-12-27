@@ -2,7 +2,7 @@
  * @name Rei Ayanami
  * @description Cold clinical slate & ice-blue Discord Visual Refresh theme inspired by Rei Ayanami (Neon Genesis Evangelion), with Iosevka Nerd Font typography, an animated background, and frosted glass panels.
  * @author Antigravity
- * @version 1.6.0
+ * @version 1.7.0
  */
 
 /* ============================================================================
@@ -1907,14 +1907,12 @@
 }
 
 :root {
-    /* Tunable glass & scrim parameters (set blurs to 0px to save GPU/battery) */
+    /* Performance-tuned smoked-glass & scrim parameters (zero backdrop-filter passes) */
     --rei-bg-image: url("https://raw.githubusercontent.com/noemiarz/dotfiles/refs/heads/main/macos/discord/background/rei.webp");
     --rei-bg-position: center 38%;
     --rei-bg-size: cover;
-    --rei-panel-blur: 6px;
-    --rei-popout-blur: 14px;
-    --rei-bar-bg: rgba(13, 19, 28, 0.40);
-    --rei-header-bg: rgba(13, 19, 28, 0.32);
+    --rei-bar-bg: rgba(12, 18, 26, 0.56);
+    --rei-header-bg: rgba(12, 18, 26, 0.44);
     --rei-bg-base-color: #0c1118;
     --rei-bg-overlay: linear-gradient(
         180deg,
@@ -1932,8 +1930,8 @@
 
 .visual-refresh.theme-light,
 .visual-refresh .theme-light {
-    --rei-bar-bg: rgba(226, 235, 242, 0.50);
-    --rei-header-bg: rgba(226, 235, 242, 0.38);
+    --rei-bar-bg: rgba(226, 235, 242, 0.64);
+    --rei-header-bg: rgba(226, 235, 242, 0.50);
     --rei-bg-base-color: #e2ebf2;
     --rei-bg-overlay: linear-gradient(
         180deg,
@@ -1954,7 +1952,6 @@
     background-position: center, center, var(--rei-bg-position) !important;
     background-size: cover, cover, var(--rei-bg-size) !important;
     background-repeat: no-repeat !important;
-    background-attachment: fixed !important;
 }
 
 /* Clear ALL opaque Visual Refresh shell wrappers using [class*="..."] so multi-class
@@ -1978,27 +1975,25 @@ body,
 [class*="layers_"] > [class*="layer_"],
 [class*="baseLayer_"],
 [class*="layer_"] > [class*="container_"],
-[class*="base_"]:has(> [class*="content_"]),
-[class*="base_"]:has(> [class*="content_"]) > [class*="content_"],
+[class*="layers_"] [class*="base_"],
+[class*="layers_"] [class*="base_"] > [class*="content_"],
 [class*="content_"] > [class*="page_"],
 [class*="chatLayerWrapper_"] {
     background: transparent !important;
     background-color: transparent !important;
 }
 
-/* Single-layer frosted panels (zero double-opacity stacking across all bars) */
+/* Single-layer smoked-glass panels (zero backdrop-filter, zero double-opacity stacking) */
 [class*="guilds_"] {
     background: var(--rei-bar-bg) !important;
-    backdrop-filter: blur(var(--rei-panel-blur));
     border-right: 1px solid rgba(139, 196, 217, 0.12);
 }
 
-/* In Visual Refresh, guilds_ is nested inside sidebar_ — strip duplicate fill & blur
+/* In Visual Refresh, guilds_ is nested inside sidebar_ — strip duplicate fill
    so the server list matches the channel list, top bar, and member list seamlessly */
 [class*="sidebar_"] [class*="guilds_"] {
     background: transparent !important;
     background-color: transparent !important;
-    backdrop-filter: none !important;
 }
 
 [class*="guilds_"] [class*="tree_"],
@@ -2009,7 +2004,6 @@ body,
 
 [class*="sidebar_"] {
     background: var(--rei-bar-bg) !important;
-    backdrop-filter: blur(var(--rei-panel-blur));
     border-right: 1px solid rgba(139, 196, 217, 0.12);
 }
 
@@ -2022,13 +2016,13 @@ body,
 }
 
 [class*="panels_"] {
-    background: rgba(12, 18, 26, 0.62) !important;
+    background: rgba(12, 18, 26, 0.72) !important;
     border-top: 1px solid rgba(139, 196, 217, 0.14);
 }
 
-/* Main chat pane stays airy so Rei Ayanami & the animated ocean shine through clearly */
+/* Main chat pane stays airy while maintaining crisp contrast without text-shadow */
 [class*="chat_"] {
-    background: rgba(12, 18, 26, 0.14) !important;
+    background: rgba(12, 18, 26, 0.28) !important;
 }
 
 [class*="chatContent_"],
@@ -2047,22 +2041,20 @@ body,
     background: transparent !important;
 }
 
-/* Frosted channel header (compensated for chat_ 0.14 tint to match sidebars) */
+/* Channel header (compensated for chat_ tint to match sidebars) */
 section[class*="title_"][class*="themed_"],
 div[class*="container_"][class*="themed_"] {
     background: var(--rei-header-bg) !important;
-    backdrop-filter: blur(8px);
     border-bottom: 1px solid rgba(139, 196, 217, 0.12);
 }
 
 /* Member list (handles Visual Refresh outer container_ wrapper around membersWrap_) */
-[class*="container_"]:has(> [class*="membersWrap_"]) {
+[class*="chat_"] > [class*="content_"] > [class*="container_"] {
     background: transparent !important;
 }
 
 [class*="membersWrap_"] {
     background: var(--rei-bar-bg) !important;
-    backdrop-filter: blur(var(--rei-panel-blur));
     border-left: 1px solid rgba(139, 196, 217, 0.12);
 }
 
@@ -2078,15 +2070,14 @@ div[class*="container_"][class*="themed_"] {
 
 [class*="peopleColumn_"],
 [class*="nowPlayingColumn_"] {
-    background: rgba(13, 19, 28, 0.36) !important;
+    background: rgba(13, 19, 28, 0.48) !important;
 }
 
-/* Message composer — crisp dark glass with Rei ice-blue focus glow */
+/* Message composer — crisp dark smoked glass with Rei ice-blue focus border */
 [class*="channelTextArea_"] > [class*="scrollableContainer_"] {
-    background: rgba(12, 18, 26, 0.72) !important;
+    background: rgba(12, 18, 26, 0.82) !important;
     border: 1px solid rgba(139, 196, 217, 0.24);
-    backdrop-filter: blur(10px);
-    transition: border-color 0.18s ease, box-shadow 0.18s ease;
+    transition: border-color 0.15s ease;
 }
 
 [class*="channelTextArea_"] > [class*="scrollableContainer_"]:focus-within {
@@ -2094,35 +2085,28 @@ div[class*="container_"][class*="themed_"] {
     box-shadow: 0 0 0 1px rgba(139, 196, 217, 0.28), 0 0 16px rgba(139, 196, 217, 0.14);
 }
 
-/* Subtle text shadow in message list for effortless readability over bright sky/waves */
-[class*="messageContent_"],
-span[class*="username_"] {
-    text-shadow: 0 1px 3px rgba(6, 10, 15, 0.80);
-}
-
-/* Settings view frosted glass */
+/* Settings view smoked glass */
 [class*="standardSidebarView_"] {
-    background: rgba(11, 16, 23, 0.44) !important;
+    background: rgba(11, 16, 23, 0.56) !important;
 }
 [class*="sidebarRegion_"],
 [class*="sidebarRegionScroller_"],
 [class*="contentRegion_"],
 [class*="contentRegionScroller_"] {
-    background: rgba(13, 19, 28, 0.74) !important;
+    background: rgba(13, 19, 28, 0.82) !important;
 }
 
-/* Menus, popouts, modals, search results & autocomplete keep crisp solid-glass contrast */
+/* Menus, popouts, modals, search results & autocomplete keep crisp contrast */
 [class*="menu_"],
 [class*="popout_"],
 [class*="autocomplete_"],
 [class*="searchResultsWrap_"],
 [class*="modal_"] {
-    backdrop-filter: blur(var(--rei-popout-blur));
     border: 1px solid rgba(139, 196, 217, 0.16);
 }
 
 /* Subtle translucent macOS/window title bar */
-[class*="bar_"]:has(> [class*="title_"]) {
+[class*="layers_"] [class*="base_"] > [class*="bar_"] {
     background: var(--rei-bar-bg) !important;
 }
 
@@ -2141,17 +2125,16 @@ span[class*="username_"] {
 .visual-refresh .theme-light [class*="sidebar_"] [class*="guilds_"] {
     background: transparent !important;
     background-color: transparent !important;
-    backdrop-filter: none !important;
 }
 
-.visual-refresh.theme-light [class*="bar_"]:has(> [class*="title_"]),
-.visual-refresh .theme-light [class*="bar_"]:has(> [class*="title_"]) {
+.visual-refresh.theme-light [class*="layers_"] [class*="base_"] > [class*="bar_"],
+.visual-refresh .theme-light [class*="layers_"] [class*="base_"] > [class*="bar_"] {
     background: var(--rei-bar-bg) !important;
 }
 
 .visual-refresh.theme-light [class*="chat_"],
 .visual-refresh .theme-light [class*="chat_"] {
-    background: rgba(238, 243, 247, 0.22) !important;
+    background: rgba(238, 243, 247, 0.34) !important;
 }
 
 .visual-refresh.theme-light [class*="peopleColumn_"],
@@ -2177,7 +2160,7 @@ span[class*="username_"] {
 
 .visual-refresh.theme-light [class*="channelTextArea_"] > [class*="scrollableContainer_"],
 .visual-refresh .theme-light [class*="channelTextArea_"] > [class*="scrollableContainer_"] {
-    background: rgba(238, 243, 247, 0.80) !important;
+    background: rgba(238, 243, 247, 0.88) !important;
     border-color: rgba(43, 122, 148, 0.28);
 }
 
@@ -2185,13 +2168,6 @@ span[class*="username_"] {
 .visual-refresh .theme-light [class*="channelTextArea_"] > [class*="scrollableContainer_"]:focus-within {
     border-color: rgba(43, 122, 148, 0.72);
     box-shadow: 0 0 0 1px rgba(43, 122, 148, 0.25);
-}
-
-.visual-refresh.theme-light [class*="messageContent_"],
-.visual-refresh .theme-light [class*="messageContent_"],
-.visual-refresh.theme-light span[class*="username_"],
-.visual-refresh .theme-light span[class*="username_"] {
-    text-shadow: none;
 }
 
 .visual-refresh.theme-light [class*="standardSidebarView_"],
