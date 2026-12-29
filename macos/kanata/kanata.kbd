@@ -54,7 +54,7 @@
 
 (deflayer mouse
   _    _    _    _    _    _    _    _    _    _    _    _
-  _      mlft  mmid  mrgt  lrld  @ms-u  @mw-d
+  _      mlft  mrgt  mmid  lrld  @ms-u  @mw-d
   _      @ms-l @ms-d @ms-r @mw-u
   _    @fast  @slow
 )
