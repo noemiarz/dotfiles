@@ -9,7 +9,7 @@ Hold **Tab** (>300ms) to activate the mouse layer; tap **Tab** normally for Tab.
 | Key (while holding `Tab`) | Action |
 | :--- | :--- |
 | `i` / `k` / `j` / `l` | Move up / down / left / right |
-| `q` / `w` / `e` | Left / middle / right click |
+| `q` / `w` / `e` | Left / right / middle click |
 | `p` / `;` | Scroll down / up (flipped for macOS Natural Scrolling) |
 | `Left Option` (`lalt`) | 4× cursor speed (`400%`) |
 | `Space` (`spc`) | 0.3× precision speed (`30%`) |
@@ -117,4 +117,5 @@ sudo launchctl bootout system /Library/LaunchDaemons/org.pqrs.Karabiner-VirtualH
 
 - **Scroll speed:** macOS uses much smaller scroll distances than Windows/Linux (`120`). Keep the distance value in `mw-u` / `mw-d` around `1`–`5` (lower = slower per tick), or increase the `50` ms interval for a slower repeat rate.
 - **Scroll direction:** If you disable macOS Natural Scrolling, swap `@mw-d` and `@mw-u` in `deflayer mouse`.
+- **External keyboard hotplug:** If an external keyboard plugged in after boot/sleep isn't remapped, try `Tab + r` or restart the daemon with `sudo launchctl kickstart -k system/dev.kanata.kanata`.
 - **After `brew upgrade kanata`:** Remove the stale `kanata` entry from **Input Monitoring** and **Accessibility / System & App Protection Override**, re-add the new `realpath "$(which kanata)"` path, and restart the daemon with `kickstart -k`.
