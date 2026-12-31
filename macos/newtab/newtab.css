@@ -1685,6 +1685,15 @@ body.is-edit-mode .shortcut-card .shortcut-grip {
   color: var(--accent);
 }
 
+.rei-radial-node-active {
+  border-color: var(--accent);
+  background-color: rgba(139, 196, 217, 0.2);
+  color: var(--accent-hover);
+  box-shadow:
+    0 8px 20px rgba(7, 11, 16, 0.62),
+    0 0 0 1px rgba(139, 196, 217, 0.35);
+}
+
 .rei-radial-label {
   position: absolute;
   left: 0;
@@ -1863,6 +1872,71 @@ body.is-edit-mode .shortcut-card .shortcut-grip {
   transform: translateY(-4px);
 }
 
+/* Overstimulation Cooldown Pill */
+.rei-pet-cooldown {
+  position: absolute;
+  bottom: calc(100% + 6px);
+  left: 50%;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background-color: rgba(16, 22, 31, 0.92);
+  border: 1px solid rgba(139, 196, 217, 0.38);
+  box-shadow: 0 4px 12px rgba(7, 11, 16, 0.52);
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.25;
+  color: var(--accent);
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transform: translate3d(-50%, 0, 0);
+  transition: opacity 160ms ease;
+}
+
+.rei-pet-cooldown[hidden] {
+  display: none;
+}
+
+.rei-pet-cooldown.is-visible {
+  opacity: 1;
+}
+
+.rei-pet-cooldown::before {
+  content: "";
+  width: 5px;
+  height: 5px;
+  border-radius: 999px;
+  background-color: var(--accent);
+  flex-shrink: 0;
+  animation: rei-cooldown-pulse 1.3s ease-in-out infinite;
+}
+
+@keyframes rei-cooldown-pulse {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 1; }
+}
+
+.rei-pet-cooldown[data-align="left"] {
+  left: 4px;
+  right: auto;
+  transform: translate3d(0, 0, 0);
+}
+
+.rei-pet-cooldown[data-align="right"] {
+  left: auto;
+  right: 4px;
+  transform: translate3d(0, 0, 0);
+}
+
+.rei-pet-cooldown[data-pos="below"] {
+  bottom: auto;
+  top: calc(100% + 6px);
+}
+
 /* Speech Bubble (edge-aware, pointer-events: none) */
 .rei-pet-bubble {
   position: absolute;
@@ -1917,6 +1991,15 @@ body.is-edit-mode .shortcut-card .shortcut-grip {
 .rei-pet-bubble[data-pos="below"] {
   bottom: auto;
   top: calc(100% + 8px);
+}
+
+.rei-pet.is-overstimulated .rei-pet-bubble {
+  bottom: calc(100% + 34px);
+}
+
+.rei-pet.is-overstimulated .rei-pet-bubble[data-pos="below"] {
+  bottom: auto;
+  top: calc(100% + 34px);
 }
 
 /* Tail triangles (outer border + inner fill) */

@@ -209,6 +209,12 @@
       'On your six.',
       'Walking together...',
     ],
+    stopFollow: [
+      "Okay, I'll stay here.",
+      'Disengaging follow mode.',
+      'Standing by.',
+      "I'll stop following for now.",
+    ],
     sit: [
       "I'll sit here for a bit.",
       'Resting my legs.',
@@ -307,10 +313,12 @@
   const OVERSTIM_WINDOW_MS = 4500;
   const OVERSTIM_WARN_COUNT = 4;
   const OVERSTIM_TRIGGER_COUNT = 6;
+  const MANUAL_SIT_DURATION_MS = 90000;
 
   const root = document.getElementById('rei-pet');
   const sprite = document.getElementById('rei-pet-sprite');
   const holdRing = document.getElementById('rei-hold-ring');
+  const cooldownEl = document.getElementById('rei-pet-cooldown');
   const bubble = document.getElementById('rei-pet-bubble');
   const fxLayer = document.getElementById('rei-pet-fx');
   const radialMenu = document.getElementById('rei-radial-menu');
@@ -360,6 +368,10 @@
   let grabSpoken = false;
 
   let followDeadline = 0;
+  let followLocked = false;
+  let autoFollowSuppressUntil = 0;
+  let pointerDownWasFollowing = false;
+  let menuWasFollowing = false;
   let listenersBound = false;
   let recentPetTimes = [];
   let sleepProtectedUntil = 0;
@@ -382,9 +394,61 @@
   let highlightedNode = null;
   let radialLabelEl = null;
   let menuCloseTimerId = null;
+  let cooldownTimerId = null;
+  let overstimWakeAt = 0;
+
+  function stopCooldownTimer() {
+    if (cooldownTimerId !== null) {
+      clearInterval(cooldownTimerId);
+      cooldownTimerId = null;
+    }
+    overstimWakeAt = 0;
+  }
+
+  function updateCooldownPlacement() {
+    if (!cooldownEl) return;
+    if (x < 90) cooldownEl.dataset.align = 'left';
+    else if (x > window.innerWidth - 90) cooldownEl.dataset.align = 'right';
+    else cooldownEl.dataset.align = 'center';
+
+    cooldownEl.dataset.pos = y < 105 ? 'below' : 'above';
+  }
+
+  function showCooldown(text) {
+    if (!cooldownEl) return;
+    cooldownEl.textContent = text;
+    updateCooldownPlacement();
+    cooldownEl.hidden = false;
+    cooldownEl.classList.add('is-visible');
+  }
+
+  function hideCooldown() {
+    stopCooldownTimer();
+    if (!cooldownEl) return;
+    cooldownEl.classList.remove('is-visible');
+    cooldownEl.hidden = true;
+    cooldownEl.textContent = '';
+  }
+
+  function startCooldownCountdown(durationMs) {
+    stopCooldownTimer();
+    if (!cooldownEl) return;
+    overstimWakeAt = Date.now() + durationMs;
+    const render = () => {
+      if (!enabled || !isOverstimulated) {
+        hideCooldown();
+        return;
+      }
+      const secs = Math.max(1, Math.ceil((overstimWakeAt - Date.now()) / 1000));
+      showCooldown(`zZ ${secs}s`);
+    };
+    render();
+    cooldownTimerId = setInterval(render, 250);
+  }
 
   function setOverstimulated(active) {
     const next = Boolean(active);
+    if (!next) hideCooldown();
     if (next === isOverstimulated) return;
     isOverstimulated = next;
     root.classList.toggle('is-overstimulated', isOverstimulated);
@@ -563,6 +627,7 @@
     const tx = Math.round(x - HALF_SIZE);
     const ty = Math.round(y - HALF_SIZE);
     root.style.transform = `translate3d(${tx}px, ${ty}px, 0)`;
+    if (isOverstimulated) updateCooldownPlacement();
     if (bubbleVisible) updateBubblePlacement();
     if (menuOpen) updateMenuPlacement();
   }
@@ -723,6 +788,10 @@
       clearTimeout(menuCloseTimerId);
       menuCloseTimerId = null;
     }
+    if (mode !== 'menu') {
+      menuWasFollowing = followLocked || mode === 'follow' || pointerDownWasFollowing;
+      pointerDownWasFollowing = false;
+    }
     clearStateTimers();
     stopLoop();
     hideBubble(true);
@@ -799,20 +868,52 @@
         16
       );
 
-      const followSvg = createSvgIcon(
-        [
-          ['polygon', { points: '3 11 22 2 13 21 11 13 3 11' }],
-        ],
-        15
-      );
+      const followSvg = menuWasFollowing
+        ? createSvgIcon(
+          [['rect', { x: '6', y: '6', width: '12', height: '12', rx: '2' }]],
+          14
+        )
+        : createSvgIcon(
+          [['polygon', { points: '3 11 22 2 13 21 11 13 3 11' }]],
+          15
+        );
 
       const items = [
         makeNode('radial-6-0', 'Feed', () => openRadialMenu('food'), ramenImg),
         makeNode('radial-6-1', 'Pet', () => { closeRadialMenu(); triggerPet(); }, heartSvg, 'rei-radial-node-heart'),
         makeNode('radial-6-2', 'Talk', () => { closeRadialMenu(); enterIdle('south'); say(LINES.ambient, { force: true }); }, talkSvg),
-        makeNode('radial-6-3', 'Sleep', () => { closeRadialMenu(); enterSleep(); }, zzzSpan, 'rei-radial-node-zzz'),
-        makeNode('radial-6-4', 'Sit', () => { closeRadialMenu(); enterSit(); }, sitSvg),
-        makeNode('radial-6-5', 'Follow', () => { closeRadialMenu(); enterFollow(); }, followSvg),
+        makeNode('radial-6-3', 'Sleep', () => { followLocked = false; closeRadialMenu(); enterSleep(); }, zzzSpan, 'rei-radial-node-zzz'),
+        makeNode('radial-6-4', 'Sit', () => {
+          followLocked = false;
+          autoFollowSuppressUntil = Date.now() + MANUAL_SIT_DURATION_MS;
+          closeRadialMenu();
+          enterSit(MANUAL_SIT_DURATION_MS);
+        }, sitSvg),
+        menuWasFollowing
+          ? makeNode(
+            'radial-6-5',
+            'Stop Follow',
+            () => {
+              followLocked = false;
+              autoFollowSuppressUntil = Date.now() + 10000;
+              closeRadialMenu();
+              enterIdle('south');
+              say(LINES.stopFollow, { force: true });
+            },
+            followSvg,
+            'rei-radial-node-active'
+          )
+          : makeNode(
+            'radial-6-5',
+            'Follow',
+            () => {
+              followLocked = true;
+              autoFollowSuppressUntil = 0;
+              closeRadialMenu();
+              enterFollow({ persistent: true });
+            },
+            followSvg
+          ),
       ];
       for (const n of items) radialMenu.appendChild(n);
 
@@ -1025,10 +1126,12 @@
     }, rand(900, 2000));
 
     const duration = rand(2200, 5500);
+    if (followLocked) return;
     stateTimerId = setTimeout(() => {
       if (!enabled || mode !== 'idle') return;
       const roll = Math.random();
-      if (mouseRecentlyActive(2500) && distToMouse() > 75) {
+      const canAutoFollow = Date.now() >= autoFollowSuppressUntil;
+      if (canAutoFollow && mouseRecentlyActive(2500) && distToMouse() > 75) {
         if (roll < 0.5) enterFollow();
         else if (roll < 0.8) enterWander();
         else enterSit();
@@ -1055,20 +1158,25 @@
     startLoop();
   }
 
-  function enterFollow() {
-    if (!enabled || mouseX < 0 || mouseY < 0) {
+  function enterFollow({ persistent = false, silent = false } = {}) {
+    if (!enabled || (!persistent && (mouseX < 0 || mouseY < 0))) {
       enterWander();
+      return;
+    }
+    if (persistent && (mouseX < 0 || mouseY < 0)) {
+      enterIdle('south');
+      if (!silent) say(LINES.follow, { chance: 0.85 });
       return;
     }
     clearStateTimers();
     mode = 'follow';
     root.dataset.state = 'walking';
-    followDeadline = Date.now() + rand(4000, 9000);
+    followDeadline = persistent ? Infinity : Date.now() + rand(4000, 9000);
     dir = vectorToDir(mouseX - x, mouseY - y);
     stepAccumMs = 0;
     stepPhase = true;
     setSprite('walking', dir, true);
-    say(LINES.follow, { chance: 0.45 });
+    if (!silent) say(LINES.follow, { chance: persistent ? 0.85 : 0.45 });
     startLoop();
   }
 
@@ -1083,7 +1191,7 @@
     }
     setSprite('sitting_down', dir, false);
     if (typeof onComplete !== 'function') {
-      say(LINES.sit, { chance: 0.4 });
+      say(LINES.sit, customDurationMs === MANUAL_SIT_DURATION_MS ? { force: true } : { chance: 0.4 });
     }
 
     const duration = typeof customDurationMs === 'number' ? customDurationMs : rand(5000, 11000);
@@ -1094,9 +1202,10 @@
         return;
       }
       const roll = Math.random();
+      const canAutoFollow = Date.now() >= autoFollowSuppressUntil;
       if (roll < 0.45) enterSleep();
       else if (roll < 0.8) enterWander();
-      else if (mouseRecentlyActive(2500) && distToMouse() > 80) enterFollow();
+      else if (canAutoFollow && mouseRecentlyActive(2500) && distToMouse() > 80) enterFollow();
       else enterIdle();
     }, duration);
   }
@@ -1138,7 +1247,9 @@
     clearStateTimers();
     stopLoop();
     recentPetTimes = [];
+    followLocked = false;
     setOverstimulated(true);
+    showCooldown('Resting…');
 
     mode = 'retreat';
     root.dataset.state = 'retreat';
@@ -1181,6 +1292,7 @@
     zzzTimerId = setInterval(emitZ, ZZZ_INTERVAL_MS);
 
     const duration = deep ? rand(14000, 24000) : rand(10000, 20000);
+    if (deep && isOverstimulated) startCooldownCountdown(duration);
     stateTimerId = setTimeout(() => {
       if (!enabled || mode !== 'sleep') return;
       if (isOverstimulated) setOverstimulated(false);
@@ -1201,7 +1313,12 @@
       const dy = mouseY - y;
       const dist = Math.hypot(dx, dy);
 
-      if (dist <= FOLLOW_STOP_RADIUS || Date.now() >= followDeadline || !mouseRecentlyActive(3000)) {
+      if (followLocked) {
+        if (dist <= FOLLOW_STOP_RADIUS) {
+          enterIdle(vectorToDir(dx, dy));
+          return;
+        }
+      } else if (dist <= FOLLOW_STOP_RADIUS || Date.now() >= followDeadline || !mouseRecentlyActive(3000)) {
         enterIdle(vectorToDir(dx, dy));
         return;
       }
@@ -1393,7 +1510,14 @@
       return;
     }
 
-    if (dist > FOLLOW_TRIGGER_DIST) {
+    if (followLocked) {
+      if (mode === 'idle' && dist > FOLLOW_STOP_RADIUS + 20) {
+        enterFollow({ persistent: true, silent: true });
+      }
+      return;
+    }
+
+    if (Date.now() >= autoFollowSuppressUntil && dist > FOLLOW_TRIGGER_DIST) {
       if ((mode === 'idle' || mode === 'wander') && Math.random() < 0.08) {
         enterFollow();
       } else if (mode === 'sit' && Math.random() < 0.025) {
@@ -1417,6 +1541,7 @@
     }
 
     activePointerId = e.pointerId;
+    pointerDownWasFollowing = followLocked || mode === 'follow';
     dragActive = true;
     dragMoved = false;
     grabSpoken = false;
@@ -1527,6 +1652,7 @@
     dragActive = false;
     dragMoved = false;
     grabSpoken = false;
+    pointerDownWasFollowing = false;
     clearHoldTimers();
     clearDragQuipTimer();
     clearDragPoseTimers();
@@ -1563,6 +1689,7 @@
     dragActive = false;
     dragMoved = false;
     holdSlideActive = false;
+    pointerDownWasFollowing = false;
     openRadialMenu('main');
   }
 
@@ -1648,6 +1775,11 @@
       holdSlideActive = false;
       recentPetTimes = [];
       sleepProtectedUntil = 0;
+      followLocked = false;
+      autoFollowSuppressUntil = 0;
+      pointerDownWasFollowing = false;
+      menuWasFollowing = false;
+      hideCooldown();
       setOverstimulated(false);
       root.classList.remove('is-dragging');
       fxLayer.textContent = '';
